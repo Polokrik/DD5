@@ -92,7 +92,7 @@ Rezmir n'est ni montré ni dit (point non tranché).
   Glazael et refuse le partage du trésor, que les autres tentent de prendre.
 - Force 17 de Bjolnir et Kairon avant les gantelets : reconstruction validée par le MJ.
 - À Naerytar, les aventuriers ont provoqué le soulèvement des hommes-lézards.
-- Sislay a eu l'idée d'infiltrer le camp des pillards pour libérer Leosin (le MJ : « je crois », à confirmer);
+- Sislay a eu l'idée d'infiltrer le camp des pillards pour libérer Leosin;
   c'est Darrin qui y est entré, déguisé. Elle se distingue au combat par des flèches bien placées.
 - Boule et Bill, dragonnets noirs adoptés par Bjolnir, sont une blague : Easter egg discret
   (deux têtes dans le chariot sur la route), pas un élément mis en avant.

@@ -28,6 +28,6 @@ Tout est dans la [chronique](../CHRONIQUE_CAMPAGNE.md) ou dans le journal du gro
 - Le dragon vert abattu par Darrin, la caverne, l'arbre qui revit : lignes 254 et 255.
 - La révolte des kobolds obtenue par Malar : ligne 143.
 - **Sislay** : le journal ne lui donne aucun exploit individuel. L'idée d'infiltrer le camp pour libérer Leosin et les
-  flèches bien placées viennent du MJ (décembre 2026; pour l'idée, « je crois » : à confirmer avec la table). Le journal
+  flèches bien placées viennent du MJ (décembre 2026). Le journal
   confirme le reste : Darrin part seul, la nuit, déguisé (lignes 45 à 48). Ses tirs sont placés dans deux combats
   joués, l'assaut du dragon à Verdure et la bataille de Naerytar contre les brutaciens (lignes 180 à 182).
