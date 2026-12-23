@@ -71,10 +71,12 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 
 ## Vidéo du prologue
 
-« Le Clan d'Estain », 1 min 28, treize plans en papier découpé, de Verdure à l'invitation à Thay :
-[docs/video/rendu](video/rendu/) (avec texte, sans texte, `.srt`, images clés). Entièrement dessinée et
-animée par code dans [tools/video](../tools/video/LISEZMOI.md), musique du projet. Contenu et règles :
-[brief](video/BRIEF_VIDEO_RESUME.md). Le genre de Talis et de Rezmir n'est pas montré (point non tranché).
+« Le Clan d'Estain », 1 min 30, dix-neuf plans en papier découpé, de Verdure à l'invitation à Thay :
+[docs/video/rendu](video/rendu/) (avec titres, sans titres et muette, narration `.srt`, images clés). Entièrement
+dessinée et animée par code dans [tools/video](../tools/video/LISEZMOI.md). Chaque héros a son coup d'éclat, Kairon
+et Malar ont chacun leur arrivée. À l'écran, seulement des titres; le récit est une [narration](video/NARRATION.md)
+que le MJ posera au montage, avec sa musique. Règles : [brief](video/BRIEF_VIDEO_RESUME.md). Le genre de Talis et de
+Rezmir n'est ni montré ni dit (point non tranché).
 
 ## Précisions du MJ (canon confirmé)
 
@@ -90,6 +92,8 @@ animée par code dans [tools/video](../tools/video/LISEZMOI.md), musique du proj
   Glazael et refuse le partage du trésor, que les autres tentent de prendre.
 - Force 17 de Bjolnir et Kairon avant les gantelets : reconstruction validée par le MJ.
 - À Naerytar, les aventuriers ont provoqué le soulèvement des hommes-lézards.
+- Sislay a eu l'idée d'infiltrer le camp des pillards pour libérer Leosin (le MJ : « je crois », à confirmer);
+  c'est Darrin qui y est entré, déguisé. Elle se distingue au combat par des flèches bien placées.
 - Boule et Bill, dragonnets noirs adoptés par Bjolnir, sont une blague : Easter egg discret
   (deux têtes dans le chariot sur la route), pas un élément mis en avant.
 - Biographies : Bjolnir et Ellyjobell d'après les textes des joueurs; celle de Drek'Thar est en
@@ -101,8 +105,8 @@ animée par code dans [tools/video](../tools/video/LISEZMOI.md), musique du proj
   Glazael à Cumulus; redessiner les sept protagonistes au niveau de détail de Langdedrosa.
 - D'autres embranchements du type « sauvetage » (au-delà de la capture), selon les retours du MJ.
 - Découper les épisodes encore condensés (Diderius, Mer de Glace) en vraies décisions.
-- Musique et vidéo : à écouter et valider par le MJ (aucune oreille ne les a encore jugées).
-- Voix de synthèse sur la vidéo, depuis la version sans texte et le `.srt`.
+- Vidéo : voix et musique ajoutées par le MJ au montage.
+- Musique du jeu : à écouter et valider par le MJ.
 - Continuer les interviews du MJ par petites scènes; rien après l'invitation à Thay comme joué.
 
 ## Limites connues

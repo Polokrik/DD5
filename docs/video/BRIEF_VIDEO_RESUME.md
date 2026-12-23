@@ -11,12 +11,12 @@ découpage, et reste valable pour une autre version.
 | Objet | Résumer en une vidéo courte la campagne *Tyranny of Dragons* jouée par le Clan d'Estain, de l'attaque de Verdure jusqu'à l'invitation à Thay |
 | Public | Les joueurs de la campagne et leurs proches : ils connaissent l'histoire et doivent la **reconnaître** |
 | Ton | Épique et sérieux, comme une bande-annonce de chronique; aucun humour appuyé |
-| Durée | **1 min 30 maximum** (cible 1:28, 2 s de marge) |
+| Durée | **1 min 30 maximum** (version actuelle : 1:29,9) |
 | Format | 16:9, 1920×1080, 24 ou 25 i/s. Une déclinaison 9:16 est un bonus, pas un besoin |
 | Langue | Français |
-| Voix | **Aucune voix off dans cette version.** Une voix de synthèse sera ajoutée plus tard sur le texte des intertitres (§6) |
-| Son | Musique et ambiances seulement (§5). Pas de dialogue |
-| Texte | **Façon prologue de film / teaser** : peu de mots, au passé simple, en grands intertitres centrés (§6). Pas de sous-titres en bas d'écran. Fournir aussi un `.srt` du texte |
+| Voix | **Un narrateur**, ajouté au montage par le MJ : [NARRATION.md](NARRATION.md) |
+| Son | Musique ajoutée au montage par le MJ; celle du fichier livré n'est qu'un repère. Pas de dialogue |
+| Texte | À l'écran, seulement quatre grands titres de chapitre, les noms de Kairon et de Malar à leur arrivée, et le titre final. Ni sous-titres, ni phrases |
 
 ## 2. Règles à respecter absolument
 
@@ -39,12 +39,12 @@ Les silhouettes doivent se reconnaître **sans gros plan**, à la forme. Une sil
 | Héros | Peuple et classe | Ce qui doit se lire | Présent |
 | --- | --- | --- | --- |
 | **Bjolnir HautMarteau** | Nain paladin | Bas, large, défensif; grand bouclier; tête de marteau surdimensionnée; casque, barbe tressée | Toute la vidéo |
-| **Drek'Thar** | Demi-orc guerrier | Grand, massif, penché en avant; épée à deux mains en diagonale; défenses | Jusqu'au pavillon (scène 8) |
+| **Drek'Thar** | Demi-orc guerrier | Grand, massif, penché en avant; épée à deux mains en diagonale; défenses | Jusqu'au pavillon (plan 10) |
 | **Ellyjobell Folkor** | Gnome des forêts, druidesse | Toute petite; bâton tordu; feuillages superposés; capuche décalée | Toute la vidéo |
 | **Darrin Kloumsihande** | Ensorceleur (magie sauvage) | Fin, mains ouvertes, éclats de magie détachés autour des mains | Toute la vidéo |
-| **Sislay Baite** | Demi-orque rôdeuse | Athlétique, arc courbé, rapière basse, carquois | Jusqu'au pavillon (scène 8) |
-| **Kairon Erudit** | Tieffelin occultiste | Grand, cornes, long manteau fendu, bâton, queue | À partir de la scène 8 |
-| **Malar** | Semi-elfe roublard | Fin, posture basse, cape asymétrique, longue rapière | À partir de la scène 9 |
+| **Sislay Baite** | Demi-orque rôdeuse | Athlétique, arc courbé, rapière basse, carquois | Jusqu'au pavillon (plan 10) |
+| **Kairon Erudit** | Tieffelin occultiste | Grand, cornes, long manteau fendu, bâton, queue | À partir du plan 11 |
+| **Malar** | Semi-elfe roublard | Fin, posture basse, cape asymétrique, longue rapière | À partir du plan 12 |
 
 Adversaires et alliés qui apparaissent :
 - **Lennithon**, dragon bleu au-dessus de Verdure : foudre bleue contre incendie orange.
@@ -68,54 +68,49 @@ Fil visuel : **une couleur par acte**.
 - Vert sombre et brume pour la Forêt Brumeuse.
 - Pourpre pour Thay.
 
-## 5. Son
+## 5. Le texte
 
-- Musique orchestrale ou médiévale sombre, qui monte en trois temps : Verdure (tension), la route et les
-  alliances (élan), et le final (suspendu, sans résolution).
-- Ambiances ponctuelles : feu qui crépite, rugissement, choc d'épées, vent glacé, craquement de glace.
-- Laisser de la place à une voix ajoutée plus tard : pas de pic musical sous les phrases.
-- Les sons du projet seront peut-être fournis : prévoir une piste musicale remplaçable.
+- **Une voix de conteur** : des phrases complètes et liées, avec les vrais noms et les vrais gestes. Pas de
+  slogans, pas de suites de phrases de trois mots.
+- **À l'écran, presque rien** : grandes lettres de papier crème, deux secondes environ, jamais en bas d'écran.
+- « Tomber » se dit d'un duel perdu comme d'une mort : préférer « perdre », « périr », « abattre ». « Soulever »
+  seul prête à confusion : dire « se soulever » ou « pousser à la révolte ».
 
-## 6. Le texte : façon prologue
+## 6. Découpage
 
-Le ton est celui d'une **légende racontée** : un prologue de film épique ou un teaser, pas un résumé.
-- **Peu de mots** (environ 120 en tout), au **passé simple**, puis au présent pour la fin. On pose une
-  image, on suggère, on ne liste pas.
-- **Intertitres**, pas de sous-titres : grands, centrés, en police à empattements ou calligraphiée,
-  couleur crème. Ils apparaissent en fondu, **par groupes de mots**, sur l'image assombrie ou sur un noir
-  entre deux plans. On peut les découper en papier, dans le style de la vidéo.
-- Laisser respirer : 1 à 2 s de silence avant et après chaque phrase.
-- **Voix plus tard** : ce texte est le futur texte de la voix de synthèse (voix grave, lente). Les débuts
-  de phrase ci-dessous sont les repères pour la caler.
-- « Tomber », pour les dragons, veut bien dire mourir : Arauthator et le dragon vert ont été tués.
+Chaque héros a au moins un coup d'éclat; Bjolnir n'en a pas plus que les autres. Durées dans `tools/video/plans.js`.
 
-## 7. Découpage
-
-Durée totale : 1:28,5. Le texte est définitif; les plans sont des intentions. Les coupes tombent sur les
-mesures de la musique (`tools/musique/clan.py`, 80 à la noire).
-
-| # | Temps | Image | Texte |
+| # | Départ | Image et titre | À l'honneur |
 | --- | --- | --- | --- |
-| 1 | 0:00–0:07,5 | Noir. Une colonne de fumée monte à l'horizon, vue d'une colline. Un convoi s'arrête. | Tout commença par une fumée à l'horizon. |
-| 2 | 0:07,5–0:13,5 | Verdure en flammes, la nuit. Le dragon bleu passe au-dessus des toits, la foudre frappe. Des silhouettes fuient vers la forteresse. | Une ville en flammes. Un dragon bleu dans la nuit. |
-| 3 | 0:13,5–0:19,5 | Bjolnir s'avance seul, bouclier levé, face à des kobolds armés. Ils baissent leurs lances un à un. | Certains choisirent l'épée. Lui choisit d'épargner. |
-| 4 | 0:19,5–0:27 | À l'aube, un cercle de spectateurs. Drek'Thar face à Langdedrosa, bien plus grand. Drek'Thar s'effondre; ses compagnons le relèvent. | À l'aube, un champion du Culte fit plier Drek'Thar. |
-| 5 | 0:27–0:33 | Une grotte, des torches. Second duel, cadrage serré, les deux silhouettes à égalité. Coup final hors champ : une ombre, un bruit sourd. | Sous la montagne, il ne plia pas une seconde fois. |
-| 6 | 0:33–0:40,5 | Chariots sur la route; tournoi d'Elturel sous son second soleil, demi-finale de l'épreuve de force entre Bjolnir et Drek'Thar; caravane de onze chariots. *Clin d'œil : deux petites têtes de dragon noir dépassent d'un chariot, une seconde.* | Ils suivirent l'or volé, de route en route, jusqu'aux marais. |
-| 7 | 0:40,5–0:46,5 | Marais de nuit, château de Naerytar. Un couvercle de caisse entrouvert. Les hommes-lézards se dressent, armes levées. | Là, tout un peuple se leva contre ses maîtres. |
-| 8 | 0:46,5–0:52,5 | Pavillon de chasse dans la neige. Talis, silhouette sous capuche, remet à Ellyjobell une bannière à cinq bandes (noir, bleu, vert, rouge, blanc). Drek'Thar et Sislay s'éloignent; Kairon apparaît sur le seuil. | Une trahison ouvrit la route du ciel. Des compagnons partirent. D'autres vinrent. |
-| 9 | 0:52,5–1:01,5 | Un château de glace au-dessus des nuages. Malar sort de l'ombre. Bjolnir devant des runes naines lumineuses; le géant Blagothkus baisse les yeux vers elles. | Dans une forteresse de nuages, un nain parla à une morte… et un géant changea de camp. |
-| 10 | 1:01,5–1:07,5 | Waterdeep. Une onde traverse la ville, des oiseaux s'envolent. Une grande table où siègent les factions. | Puis le cor des dragons résonna sur la Côte des Épées. |
-| 11 | 1:07,5–1:15 | Trois plans : la crypte de Diderius, où Kairon verse son sang dans un bassin vide; un iceberg et un dragon blanc qui s'abat; une forêt de brume et un dragon vert qui s'écrase. | Dans la glace et dans la brume, des dragons tombèrent. |
-| 12 | 1:15–1:22,5 | Un sceau pourpre sur une lettre. Une silhouette de mage rouge tend l'invitation. Le Clan, de dos, regarde vers l'est. | Derrière le Culte, une reine attend son retour. Même Thay s'en inquiète. |
-| 13 | 1:22,5–1:28,5 | Silence. Noir. Le titre se découpe. Puis une dernière ligne. | **LE CLAN D'ESTAIN** — L'histoire reste à écrire. |
+| 1 | 0:00 | Le convoi s'arrête : une colonne de fumée à l'horizon. | — |
+| 2 | 0:04 | Verdure en flammes, le dragon bleu, la foudre. **I · Verdure** | — |
+| 3 | 0:08,5 | Le temple encerclé : la brume cache les réfugiés. | Ellyjobell |
+| 4 | 0:12 | Les remparts : la magie de Darrin, puis Sislay vise et son tir chasse le dragon. | Sislay, Darrin |
+| 5 | 0:16 | Duel de l'aube : Drek'Thar s'effondre, les otages courent vers les siens. | Drek'Thar |
+| 6 | 0:22 | Le camp, la nuit : Sislay montre la cage; l'officier du Culte est Darrin, qui l'ouvre; elle couvre la fuite. **II · La piste du trésor** | Sislay, Darrin |
+| 7 | 0:27 | Second duel sous la montagne, le dernier coup en ombre. | Drek'Thar |
+| 8 | 0:31 | Naerytar : le Clan jaillit des caisses, deux flèches abattent les sentinelles, les hommes-lézards se dressent. | Sislay, le Clan |
+| 9 | 0:37 | Le pavillon : Talis livre la bannière. **III · Les alliés** | Ellyjobell |
+| 10 | 0:43 | Drek'Thar et Sislay s'éloignent dans la neige. | — |
+| 11 | 0:45 | L'orbe s'allume devant le pavillon. **Kairon** | Kairon |
+| 12 | 0:48 | Cumulus, puis une ombre sort d'une arche. **Malar** | Malar |
+| 13 | 0:52 | Les runes d'Eskarotha, le regard du géant. | Bjolnir |
+| 14 | 0:59 | Le Draakhorn sur Waterdeep. **IV · L'appel des dragons** | — |
+| 15 | 1:01,5 | Le bassin de Diderius s'éveille. | Kairon |
+| 16 | 1:07 | Les kobolds lèvent leurs piques; Arauthator tombe sur son trésor. | Malar, puis tous |
+| 17 | 1:13 | Le dragon vert abattu dans sa caverne; un arbre retient les pierres. | Darrin |
+| 18 | 1:20 | La lettre de Thay, le Clan face à l'est. | — |
+| 19 | 1:25,5 | **Le Clan d'Estain** — L'histoire reste à écrire. | — |
 
-## 8. Ce qu'il faut livrer
+Laissés de côté pour tenir la durée : la reddition des kobolds de Verdure, le tournoi d'Elturel, la caravane
+(et donc Boule et Bill), Rezmir, le conseil des dragons métalliques.
 
-1. La vidéo finale en 16:9 (MP4, H.264), intertitres incrustés.
-2. Une version **sans texte** (pour poser plus tard la voix et un texte retouché).
-3. Le fichier `.srt`.
-4. Les images clés de chaque plan.
+## 7. Ce qui est livré
+
+1. `le-clan-destain.mp4` : avec les titres et une musique provisoire.
+2. `le-clan-destain-sans-titres.mp4` : image nue et muette, pour le montage.
+3. `narration.srt` : le texte du narrateur, minuté.
+4. `images-cles/` : une image par plan.
 
 ## Sources
 
