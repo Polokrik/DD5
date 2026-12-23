@@ -29,14 +29,15 @@
     uiState.reducedMotion = uiState.systemReducedMotion || uiState.preferences.motion === 'reduced';
 
     function readPreferences() {
-      const defaults = { effects: true, motion: 'auto', sound: false, volume: 0.25, diceAnimation: true, party: true };
+      const defaults = { effects: true, motion: 'auto', sound: false, volume: 0.4, music: 0.7, diceAnimation: true, party: true };
       try {
         const saved = JSON.parse(localStorage.getItem(PREFERENCES_KEY));
         if (!saved || typeof saved !== 'object') return defaults;
         return { effects: typeof saved.effects === 'boolean' ? saved.effects : true,
           motion: saved.motion === 'reduced' ? 'reduced' : 'auto', sound: saved.sound === true,
           diceAnimation: saved.diceAnimation !== false, party: saved.party !== false,
-          volume: typeof saved.volume === 'number' && Number.isFinite(saved.volume) ? Math.max(0, Math.min(1,saved.volume)) : 0.25 };
+          volume: typeof saved.volume === 'number' && Number.isFinite(saved.volume) ? Math.max(0, Math.min(1,saved.volume)) : 0.4,
+          music: typeof saved.music === 'number' && Number.isFinite(saved.music) ? Math.max(0, Math.min(1,saved.music)) : 0.7 };
       } catch { return defaults; }
     }
 

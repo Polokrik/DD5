@@ -10,6 +10,7 @@
       document.getElementById('motionSetting').addEventListener('change',event=>{uiState.preferences.motion=event.target.value==='reduced'?'reduced':'auto';applyAmbiancePreferences();});
       document.getElementById('soundSetting').addEventListener('change',event=>{uiState.preferences.sound=event.target.checked;storePreferences();activateSound();});
       document.getElementById('volumeSetting').addEventListener('input',event=>{uiState.preferences.volume=Math.max(0,Math.min(1,Number(event.target.value)/100));soundscape.setVolume(uiState.preferences.volume);storePreferences();syncAmbianceControls();});
+      document.getElementById('musicSetting').addEventListener('input',event=>{uiState.preferences.music=Math.max(0,Math.min(1,Number(event.target.value)/100));soundscape.setMusicVolume(uiState.preferences.music);storePreferences();syncAmbianceControls();});
       document.addEventListener('pointerdown',()=>{if(uiState.preferences.sound && !uiState.audioReady) activateSound();});
       document.addEventListener('visibilitychange',()=>{if(document.hidden){uiState.soundRequest=(uiState.soundRequest ?? 0)+1;uiState.audioReady=false;soundscape.pause();}});
       window.matchMedia?.('(prefers-reduced-motion: reduce)').addEventListener?.('change',event=>{uiState.systemReducedMotion=event.matches;uiState.reducedMotion=event.matches || uiState.preferences.motion==='reduced';uiState.effect=null;syncAmbianceControls();render();scheduleAnimation();});

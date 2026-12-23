@@ -64,7 +64,10 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   [la référence du MJ](references/langdedrosa-pixel.png), duels avec anticipation, frappe, impact
   et récupération. Verdure en flammes : feu orange contre foudre bleue de Lennithon.
 - Animation au temps réel (même vitesse sur tous les écrans), mouvement réduit respecté.
-- Son d'ambiance facultatif généré par le navigateur (en attente des sons fournis par le MJ).
+- Son facultatif, coupé par défaut : cinq boucles orchestrales originales (Verdure, route, souterrains,
+  Cumulus, Conseil) sur un thème commun, plus le vent, l'eau et les bruitages générés par le navigateur.
+  Volume général et volume de la musique séparés. Chaque lieu a sa boucle (`musicFor`, `90-son.js`).
+  Partitions et intégration : [tools/musique](../tools/musique/LISEZMOI.md).
 
 ## Précisions du MJ (canon confirmé)
 

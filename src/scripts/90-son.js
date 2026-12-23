@@ -1,8 +1,9 @@
-    // Ambiances et ponctuations synthétiques: aucune voix enregistrée, aucun réseau.
+    // Ambiances et ponctuations synthétiques, musique composée pour le jeu (06-musique.js) : aucune voix, aucun réseau.
     // Appeler enable(true) depuis un geste joueur; la construction reste silencieuse.
     function createSoundscape() {
       const state = { context: null, master: null, noise: null, ambient: null,
-        voices: new Set(), enabled: false, volume: .25, scene: 'verdure', request: 0, suspending: null };
+        voices: new Set(), enabled: false, volume: .4, scene: 'verdure', request: 0, suspending: null,
+        music: null, musicVolume: .7, track: null, playing: null, decoded: new Map() };
       const scenes = {
         verdure: { cutoff: 550, wind: .16, water: 0 },
         street: { cutoff: 700, wind: .14, water: 0 },
@@ -53,6 +54,7 @@
         [...state.voices].forEach(stop);
         (state.ambient?.entries ?? []).forEach(stop);
         state.ambient = null;
+        stop(state.playing); state.playing = null;
       }
 
       function makeNoiseBand(type, cutoff, peak, loop = false) {
@@ -81,6 +83,51 @@
         wind.filter.frequency.setTargetAtTime(scene.cutoff, now, .25);
         wind.gain.gain.setTargetAtTime(scene.wind, now, .4);
         water.gain.gain.setTargetAtTime(scene.water, now, .4);
+      }
+
+      // Décode une boucle à la demande et garde les deux dernières : une minute de musique occupe environ 25 Mo décodée.
+      async function decodeTrack(id) {
+        if (state.decoded.has(id)) return state.decoded.get(id);
+        const binary = atob(MUSIC_TRACKS[id].data), bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        const buffer = await state.context.decodeAudioData(bytes.buffer);
+        state.decoded.set(id, buffer);
+        while (state.decoded.size > 2) state.decoded.delete(state.decoded.keys().next().value);
+        return buffer;
+      }
+
+      // Change de boucle en fondu. Le fichier déborde un peu de chaque côté de la boucle : quel que soit le silence ajouté
+      // par le décodeur du navigateur, le tour se referme exactement sur sa longueur.
+      async function updateMusic() {
+        const id = state.track;
+        if (!state.enabled || state.context?.state !== 'running' || state.playing?.id === id) return;
+        const context = state.context;
+        let buffer = null;
+        try { if (id && MUSIC_TRACKS[id]) buffer = await decodeTrack(id); } catch { return; }
+        if (!state.enabled || state.context !== context || state.track !== id || state.playing?.id === id) return;
+        const now = context.currentTime, previous = state.playing;
+        state.playing = null;
+        if (previous) {
+          previous.gain.gain.cancelScheduledValues(now);
+          previous.gain.gain.setTargetAtTime(0, now, .7);
+          state.voices.add(previous);
+          previous.source.stop(now + 3.5);
+        }
+        if (!buffer) return;
+        const source = context.createBufferSource(), gain = context.createGain(), { lead, seconds, gain: level } = MUSIC_TRACKS[id];
+        source.buffer = buffer; source.loop = true; source.loopStart = lead; source.loopEnd = lead + seconds;
+        gain.gain.value = 0; source.connect(gain); gain.connect(state.music);
+        gain.gain.setTargetAtTime(level, now, previous ? .9 : .4);
+        const entry = { id, source, gain, nodes: [source, gain] };
+        source.onended = () => release(entry);
+        source.start(now, lead);
+        state.playing = entry;
+      }
+
+      function setMusicVolume(value) {
+        const n = Number(value);
+        state.musicVolume = Number.isFinite(n) ? Math.max(0, Math.min(1, n)) : state.musicVolume;
+        if (state.music && state.context) state.music.gain.setTargetAtTime(state.musicVolume * 3.2, state.context.currentTime, .05);
       }
 
       function setVolume(value) {
@@ -122,12 +169,15 @@
             state.master = state.context.createGain();
             state.master.gain.value = 0;
             state.master.connect(state.context.destination);
+            state.music = state.context.createGain();
+            state.music.gain.value = state.musicVolume * 3.2;
+            state.music.connect(state.master);
             state.noise = makeNoise(state.context);
           }
           if (state.context.state !== 'running') await state.context.resume();
           if (request !== state.request || state.context.state !== 'running') return false;
           state.enabled = true;
-          setVolume(state.volume); updateAmbient();
+          setVolume(state.volume); updateAmbient(); updateMusic();
           return true;
         } catch {
           if (request === state.request) {
@@ -167,19 +217,33 @@
         return true;
       }
 
-      function setScene(scene) {
+      function setScene(scene, track = null) {
         state.scene = Object.hasOwn(scenes, scene) ? scene : 'keep';
-        updateAmbient();
+        state.track = track;
+        updateAmbient(); updateMusic();
       }
 
       async function dispose() {
         const context = state.context;
         ++state.request; state.enabled = false; stopAll();
-        state.context = null; state.master = null; state.noise = null;
+        state.context = null; state.master = null; state.music = null; state.noise = null; state.decoded.clear();
         try { if (context && context.state !== 'closed') await context.close(); } catch {}
       }
 
-      return { enable, setVolume, setScene, play, pause: () => enable(false), dispose };
+      return { enable, setVolume, setMusicVolume, setScene, play, pause: () => enable(false), dispose, track: () => state.playing?.id ?? null };
+    }
+
+    // Quelle boucle pour quel lieu : par salle si elle fait exception, sinon par décor.
+    const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route', hatchery_exit: 'souterrains' };
+    const MUSIC_BY_ART = {
+      verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair'],
+      route: ['caravan', 'arena', 'lodge', 'ice_sea', 'waterdeep'],
+      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'forest'],
+      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave'],
+      conseil: ['council', 'dragon_audience', 'thay']
+    };
+    function musicFor(roomId, art) {
+      return MUSIC_BY_ROOM[roomId] ?? Object.keys(MUSIC_BY_ART).find(track => MUSIC_BY_ART[track].includes(art)) ?? 'verdure';
     }
 
     const soundscape = createSoundscape();

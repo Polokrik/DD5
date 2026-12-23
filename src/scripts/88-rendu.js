@@ -82,6 +82,8 @@
       document.getElementById('soundSetting').checked=uiState.preferences.sound;
       const volume=document.getElementById('volumeSetting');volume.value=Math.round(uiState.preferences.volume*100);
       volume.setAttribute('aria-valuetext',`${volume.value} %`);
+      const music=document.getElementById('musicSetting');music.value=Math.round(uiState.preferences.music*100);
+      music.setAttribute('aria-valuetext',music.value==='0'?'Musique coupée':`${music.value} %`);
       document.getElementById('motionNotice').textContent=uiState.systemReducedMotion ? 'Votre appareil demande des mouvements réduits: les illustrations restent fixes.' : 'Les secousses restent limitées à l’illustration. Le texte et les commandes restent immobiles.';
       if(uiState.preferences.sound && !uiState.audioReady) document.getElementById('soundNotice').textContent='Le son reprendra à votre prochaine action.';
     }
@@ -94,11 +96,12 @@
     async function activateSound() {
       const request=(uiState.soundRequest ?? 0)+1;uiState.soundRequest=request;
       const wanted=uiState.preferences.sound;
+      soundscape.setMusicVolume(uiState.preferences.music);
       const enabled=await soundscape.enable(wanted,uiState.preferences.volume);
       if(request!==uiState.soundRequest) return false;
       uiState.audioReady=wanted && enabled;
       if(wanted && !enabled) { uiState.preferences.sound=false;storePreferences();syncAmbianceControls(); }
-      document.getElementById('soundNotice').textContent=wanted && !enabled ? 'Le navigateur n’a pas pu activer le son. La lecture reste disponible.' : uiState.audioReady ? 'Ambiance sonore activée. Vous pouvez couper le son à tout moment.' : 'Le son est désactivé. Le récit reste entièrement compréhensible sans lui.';
+      document.getElementById('soundNotice').textContent=wanted && !enabled ? 'Le navigateur n’a pas pu activer le son. La lecture reste disponible.' : uiState.audioReady ? 'Musique et ambiance activées. Vous pouvez couper le son à tout moment.' : 'Le son est désactivé. Le récit reste entièrement compréhensible sans lui.';
       return uiState.audioReady;
     }
 

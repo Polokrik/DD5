@@ -1,0 +1,41 @@
+{
+ "source": "draw",
+ "seed": 2611176741,
+ "words": [
+  "sleepover",
+  "tarpaulin",
+  "hurdle",
+  "sugar",
+  "carpentry",
+  "strawberry",
+  "knit",
+  "stretch",
+  "sapling",
+  "meringue",
+  "chalk",
+  "howl"
+ ],
+ "whole": "Une compagnie dort sous une tarpaulin (la bâche) au bord de la route, comme une sleepover d'enfants : on partage du sugar, des strawberry et une meringue volés au marché. Au matin il faut franchir un hurdle, puis un autre. Une charpente (carpentry) brûle au loin ; quelqu'un écrit les noms des absents à la chalk sur le bois ; on knit et on stretch la même corde pour rester ensemble. Un sapling pousse dans la cendre, et la nuit un howl répond au cor.",
+ "gives": [
+  {
+   "level": "melody",
+   "what": "un seul thème pour toute la suite : la corde que tout le monde tient, retricotée dans chaque lieu",
+   "where": "les cinq boucles et le prologue"
+  },
+  {
+   "level": "form",
+   "what": "chaque boucle franchit une haie de plus : la seconde phrase du thème monte plus haut que la première",
+   "where": "section la plus pleine de chaque pièce"
+  },
+  {
+   "level": "harmony",
+   "what": "le hurlement : un accord voisin d'un demi-ton posé sur le ré (Eb/D)",
+   "where": "Verdure et Sous la montagne"
+  },
+  {
+   "level": "sounds",
+   "what": "la craie et le sucre : crotales et glockenspiel, secs et clairs",
+   "where": "Sous la montagne, Cumulus"
+  }
+ ]
+}

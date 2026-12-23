@@ -409,7 +409,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       document.getElementById('actionScene').hidden = pending || !direction || !uiState.preferences.effects;
       text('actionCaption', pending ? '' : direction?.caption ?? '');
       document.getElementById('actionCanvas').setAttribute('aria-label', direction?.caption ?? 'Illustration du résultat de votre action');
-      soundscape.setScene((view?.art === 'wall' ? 'verdure' : view?.art) ?? 'keep');
+      soundscape.setScene((view?.art === 'wall' ? 'verdure' : view?.art) ?? 'keep', musicFor(shownRoom.id, PRESENTATION.scenes[shownRoom.id]?.art));
       renderChoices(); renderParty(); renderFeedback(); updateStatusStrip(); render();
       renderObservations(); renderSceneMemories();
     }
