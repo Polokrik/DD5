@@ -28,7 +28,8 @@ Les trois assemblages (`build.cjs`, `build.ps1`, `build.sh`) produisent le même
 | `60-interface-et-choix` | cartes de choix, effets en %, compagnie, fiches |
 | `70`–`76` | règles : D20, checkpoints, salles, pertes et repos, résolution, décisions, commandes, sauvetage |
 | `80`–`88` | rendu : primitives pixel, décors, portraits et actions, Verdure en flammes, sprites, Langdedrosa, kit d'ambiance, boucle de rendu |
-| `90-son`, `99-demarrage` | ambiance sonore, branchement de l'interface |
+| `06-musique` | les cinq boucles musicales (généré par `tools/musique/integrer.py`) |
+| `90-son`, `99-demarrage` | musique, ambiance sonore et choix de la boucle par lieu, branchement de l'interface |
 
 `src/styles.css` : la feuille de style. `src/index.template.html` : le squelette HTML avec deux
 marqueurs, remplacés à l'assemblage par la feuille de style et par les scripts.

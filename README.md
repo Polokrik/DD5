@@ -29,7 +29,7 @@ Les sources sont dans `src/`; `index.html` est **généré**. Après une modific
 | --- | --- |
 | `src/` | le code et les données du jeu (voir [docs/DEVELOPPEMENT.md](docs/DEVELOPPEMENT.md)) |
 | `tests/` | tests automatiques (moteur, règles, rendu, navigateur) |
-| `tools/` | assemblage, tests, atelier de sprites, extraction des sources |
+| `tools/` | assemblage, tests, atelier de sprites, extraction des sources, musique, vidéo |
 | `sources/` | documents de la campagne : journal de partie, fiches, modules officiels |
 | `docs/` | état du projet, chronique, statistiques, précisions du MJ, références visuelles |
 

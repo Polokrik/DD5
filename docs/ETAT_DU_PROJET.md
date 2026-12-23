@@ -69,6 +69,13 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   Volume général et volume de la musique séparés. Chaque lieu a sa boucle (`musicFor`, `90-son.js`).
   Partitions et intégration : [tools/musique](../tools/musique/LISEZMOI.md).
 
+## Vidéo du prologue
+
+« Le Clan d'Estain », 1 min 28, treize plans en papier découpé, de Verdure à l'invitation à Thay :
+[docs/video/rendu](video/rendu/) (avec texte, sans texte, `.srt`, images clés). Entièrement dessinée et
+animée par code dans [tools/video](../tools/video/LISEZMOI.md), musique du projet. Contenu et règles :
+[brief](video/BRIEF_VIDEO_RESUME.md). Le genre de Talis et de Rezmir n'est pas montré (point non tranché).
+
 ## Précisions du MJ (canon confirmé)
 
 À respecter dans tout texte. Détails et interviews : [ATELIER_MJ.md](ATELIER_MJ.md),
@@ -94,7 +101,8 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   Glazael à Cumulus; redessiner les sept protagonistes au niveau de détail de Langdedrosa.
 - D'autres embranchements du type « sauvetage » (au-delà de la capture), selon les retours du MJ.
 - Découper les épisodes encore condensés (Diderius, Mer de Glace) en vraies décisions.
-- Intégrer les sons fournis par le MJ.
+- Musique et vidéo : à écouter et valider par le MJ (aucune oreille ne les a encore jugées).
+- Voix de synthèse sur la vidéo, depuis la version sans texte et le `.srt`.
 - Continuer les interviews du MJ par petites scènes; rien après l'invitation à Thay comme joué.
 
 ## Limites connues
@@ -102,5 +110,5 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 - Plusieurs scènes de chronique restent linéaires (un choix principal plus repos et « faire le point »).
 - Les sprites des protagonistes ont reçu une passe de détail (`SPRITE_DETAILS` : casque et barbe tressée de
   Bjolnir, épaulières et défenses de Drek'Thar, carquois de Sislay, queue de Kairon, liserés de Malar, coins
-  de contour adoucis) mais restent moins fins que Langdedrosa; les décors sont encore inégaux entre eux.
+  de contour adoucis) mais restent moins fins que Langdedrosa.
 - Les lanceurs Windows et Mac ne sont pas testés automatiquement : à vérifier sur chaque système.
