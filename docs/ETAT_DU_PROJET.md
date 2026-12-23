@@ -20,6 +20,10 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   Sur téléphone, un bouton collé en bas d'écran mène aux choix.
 - **Cartes** : un titre, une phrase d'intention (`src/scripts/46-textes-des-cartes.js`), puis les chances
   de réussite et les conséquences. Aucun vocabulaire de méthode (« checkpoint », « variante ») à l'écran.
+- **Décors** : 31 décors, tous passés par la même finition (`79-finition-des-decors.js` : dégradés tramés,
+  une source de lumière, bords assombris, grain léger). Scènes ajoutées ou refaites dans
+  `78-scenes-manquantes.js` : rue de Verdure, arène d'Elturel, porte des ogres, chambre des runes, assaut de
+  Cumulus, tanière du dragon vert, appartements de Mondath, Waterdeep, invitation de Thay, conseil des dragons.
 - **Police** : Alegreya et Alegreya Sans, embarquées (licence OFL, `docs/licences/`).
 
 ## Règles de jeu

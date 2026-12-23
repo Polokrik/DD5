@@ -453,60 +453,16 @@
       for(let i=0;i<13;i++)paint(g,ART.grassLight,145+i*13%170,95+i*7%53,3,2);
     }
 
-    function drawMetallicDragon(g,x,y,w,h,color,reverse=false) {
-      const point=(a,b)=>[reverse?x+w-a*w:x+a*w,y+b*h];
-      const shape=(points,shade)=>pixelPolygon(g,points.map(([a,b])=>point(a,b)),shade);
-      shape([[.1,.8],[.01,.62],[.12,.39],[.2,.09],[.43,.43],[.57,.58],[.82,.75],[.91,.88]],ART.shadow);
-      shape([[.1,.77],[.1,.56],[.22,.15],[.39,.47],[.6,.71]],color);
-      shape([[.22,.22],[.24,.56],[.46,.65],[.39,.48]],ART.wallDark);
-      shape([[.12,.8],[.28,.67],[.54,.66],[.71,.77],[.79,.92],[.32,.95]],color);
-      shape([[.53,.72],[.53,.44],[.6,.22],[.73,.14],[.86,.24],[.83,.36],[.72,.4],[.69,.7]],color);
-      shape([[.67,.19],[.65,.03],[.73,.17],[.8,.04],[.8,.22]],ART.stoneLight);
-      shape([[.75,.25],[.99,.28],[.97,.35],[.82,.36]],color);
-      const eye=point(.79,.25);paint(g,ART.night,eye[0],eye[1],2,1);
-      shape([[.28,.88],[.27,1],[.39,1],[.45,.88]],ART.wallDark);
-      shape([[.61,.88],[.65,1],[.78,1],[.74,.87]],ART.wallDark);
-      shape([[.23,.9],[.09,.96],[0,.9],[.05,1],[.25,.98]],color);
-    }
 
-    function drawDragonAudienceArt(g) {
-      paint(g,ART.night,0,0,320,200);
-      pixelPolygon(g,[[0,0],[320,0],[320,146],[276,134],[222,145],[171,134],[110,147],[49,133],[0,145]],ART.stoneDark);
-      for(let i=0;i<7;i++) {
-        const x=18+i*48;
-        paint(g,ART.wallDark,x,0,8,130);paint(g,ART.stone,x+1,0,2,130);
-        pixelPolygon(g,[[x-3,0],[x+13,0],[x+9,9],[x,9]],ART.stoneLight);
-      }
-      [135,193,251,307].forEach((x,i)=>{
-        pixelPolygon(g,[[x-16,79],[x-16,39],[x-10,23],[x,13],[x+10,23],[x+16,39],[x+16,79]],ART.shadow);
-        pixelPolygon(g,[[x-11,75],[x-11,41],[x-6,28],[x,21],[x+6,28],[x+11,41],[x+11,75]],ART.blueDark);
-        paint(g,ART.blueLight,x-8,40,2,32);paint(g,ART.stoneDark,x,23,2,50);
-      });
-      paint(g,ART.ridge,0,138,320,62);
-      pixelPolygon(g,[[85,200],[126,165],[186,148],[250,154],[304,176],[320,200]],ART.stone);
-      for(let i=0;i<8;i++)pixelLine(g,105+i*28,199,180+i*8,153,ART.wallDark);
-      paint(g,ART.wallDark,0,164,320,1);paint(g,ART.wallDark,0,186,320,1);
-      [[121,127,35,28],[162,115,35,28],[209,114,35,29],[251,124,35,29],[286,143,33,29]].forEach(([x,y,w,h])=>{
-        pixelPolygon(g,[[x-6,y+h],[x+w+7,y+h],[x+w+14,y+h+8],[x-14,y+h+8]],ART.stoneDark);
-        paint(g,ART.stoneLight,x-9,y+h,w+18,2);
-      });
-      drawMetallicDragon(g,119,98,36,54,ART.cloak);
-      drawMetallicDragon(g,161,86,38,54,ART.pathLight);
-      drawMetallicDragon(g,207,85,39,55,ART.fog,true);
-      drawMetallicDragon(g,250,94,38,57,ART.glow,true);
-      drawMetallicDragon(g,283,113,36,56,ART.accent,true);
-      pixelPolygon(g,[[167,190],[178,182],[192,182],[203,190],[191,196],[179,196]],ART.wallDark);
-      pixelPolygon(g,[[174,190],[181,186],[190,187],[196,190],[188,193],[180,193]],ART.pathLight);
-      paint(g,ART.shadow,0,0,65,200);paint(g,ART.stoneDark,61,0,8,200);paint(g,ART.stone,68,0,2,200);
-    }
 
     function getSceneArt(key, fresh = false) {
       if (fresh || !uiState.art[key]) {
         const layer = document.createElement('canvas'); layer.width = LOGICAL_WIDTH; layer.height = LOGICAL_HEIGHT;
         const g = layer.getContext('2d'); g.imageSmoothingEnabled = false;
-        if(key!=='dragon-flight') ({ street: drawStreet, keep: drawKeep, wall: drawKeep, tunnel: drawTunnel, temple: drawTemple, mill: drawMill, duel: drawDuel, cave_duel: drawCaveDuel,
+        if(key!=='dragon-flight') ({ ...EXTRA_ART, keep: drawKeep, wall: drawKeep, tunnel: drawTunnel, temple: drawTemple, mill: drawMill, duel: drawDuel, cave_duel: drawCaveDuel,
           cult_camp:drawCampArt,hatchery:drawHatcheryArt,caravan:drawCaravanArt,carnath:drawRoadhouseArt,marsh:drawMarshArt,skyreach:drawSkyreachArt,lodge:drawLodgeArt,portal:drawPortalArt,
-          council:drawCouncilArt,tomb:drawTombArt,ice_sea:drawIceSeaArt,ice_cave:drawIceCaveArt,forest:drawForestArt,dragon_audience:drawDragonAudienceArt }[key] ?? drawVerdure)(g);
+          council:drawCouncilArt,tomb:drawTombArt,ice_sea:drawIceSeaArt,ice_cave:drawIceCaveArt,forest:drawForestArt }[key] ?? drawVerdure)(g);
+        finishArt(g, key);
         if (fresh) return layer;
         uiState.art[key] = layer;
       }

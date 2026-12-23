@@ -31,26 +31,6 @@
       drawVerdureForeground(g);
     }
 
-    function drawStreet(g) {
-      drawNightSky(g); paint(g, ART.ridge, 0, 110, 320, 16); paint(g, ART.wallDark, 0, 125, 320, 75);
-      pixelPolygon(g, [[95,200],[145,113],[181,113],[229,200]], ART.path);
-      drawTower(g, 151, 123, 34, 15);
-      for (let side = 0; side < 2; side++) for (let i = 0; i < 4; i++) {
-        const w = 38 - i * 6, x = side ? 202 + i * 25 : 82 - i * 31;
-        drawHouse(g, x, 144 + (3 - i) * 12, w, 39 + (3 - i) * 11, i + side);
-      }
-      paint(g, ART.timber, 250, 121, 22, 41); pixelPolygon(g, [[249,121],[260,113],[273,121]], ART.roofDark);
-      [0,1,2,3].forEach(i => {
-        const x = 220 + i * 8, y = 147 + i % 2 * 2;
-        paint(g, i % 2 ? ART.cloak : ART.armor, x, y, 5, 11); paint(g, ART.wall, x + 1, y - 4, 3, 4);
-      });
-      for (let i = 0; i < 8; i++) {
-        const x = 113 + i * 11, y = 152 + i % 3 * 5;
-        paint(g, ART.roof, x, y, 4, 7); paint(g, ART.ember, x + 1, y - 3, 4, 4);
-        paint(g, ART.window, x + 3, y - 2, 1, 1); pixelLine(g, x + 5, y, x + 8, y - 5, ART.stoneLight);
-      }
-      paint(g, ART.shadow, 0, 192, 320, 8);
-    }
 
     function drawKeep(g) {
       drawNightSky(g); paint(g, ART.ridge, 0, 110, 320, 30); paint(g, ART.soil, 0, 139, 320, 61);
@@ -192,7 +172,8 @@
       paint(g, ART.sky, 0, 0, 320, 200);
       [ART.sky, ART.dusk, ART.haze, ART.glow, ART.moon].forEach((c,i) => paint(g, c, 0, i * 24, 320, 24));
       pixelDisc(g, 228, 95, 16, ART.hot);
-      pixelPolygon(g, [[0,111],[0,92],[38,72],[66,91],[110,75],[145,96],[184,82],[226,99],[260,77],[320,96],[320,130]], ART.far);
+      pixelPolygon(g, [[0,111],[0,92],[38,72],[66,91],[110,75],[145,96],[184,82],[226,99],[260,77],[320,96],[320,154],[0,154]], ART.far);
+      pixelPolygon(g, [[0,154],[0,122],[34,112],[82,124],[122,114],[122,154]], ART.ridge);
       paint(g, ART.stoneDark, 122, 105, 198, 47); paint(g, ART.stone, 145, 112, 175, 38);
       for (let i = 0; i < 44; i++) paint(g, ART.stoneDark, 122 + i * 5, 102, 3, 5);
       for (let row = 0; row < 5; row++) for (let col = 0; col < 18; col++) paint(g, ART.wallDark, 144 + col * 10 + row % 2 * 4, 116 + row * 7, 8, 1);
@@ -208,19 +189,28 @@
     }
 
     function drawCaveDuel(g) {
-      paint(g,ART.night,0,0,320,200);
-      pixelPolygon(g,[[0,0],[320,0],[320,165],[280,153],[234,164],[180,151],[130,166],[60,153],[0,165]],ART.ridge);
-      pixelPolygon(g,[[0,0],[320,0],[310,35],[287,28],[272,56],[255,22],[230,37],[213,19],[188,47],[166,20],[138,51],[111,25],[86,40],[54,21],[32,46],[0,30]],ART.shadow);
-      paint(g,ART.stoneDark,158,114,152,43);
-      for(let row=0;row<5;row++) for(let col=0;col<13;col++) paint(g,ART.wallDark,160+col*12+row%2*5,116+row*8,10,1);
-      paint(g,ART.soil,0,158,320,42);
-      pixelPolygon(g,[[128,200],[157,169],[220,157],[285,173],[320,200]],ART.path);
-      for(let i=0;i<30;i++) paint(g,i%2?ART.stoneDark:ART.wallDark,130+(i*19)%185,169+(i*13)%29,3,1);
-      [173,292].forEach(x=>{
-        paint(g,ART.stone, x,111,9,44);pixelPolygon(g,[[x-5,114],[x+3,94],[x+14,113],[x+11,130],[x-2,128]],ART.stoneDark);
-        pixelLine(g,x+6,98,x+10,93,ART.stoneLight);paint(g,ART.shadow,x+6,111,2,2);
-      });
-      [149,277].forEach(x=>{paint(g,ART.bark,x,122,2,21);paint(g,ART.flame,x-2,119,5,7);paint(g,ART.hot,x,121,2,4);});
-      pixelPolygon(g,[[0,0],[41,0],[53,52],[26,117],[58,166],[0,200]],ART.shadow);
+      paint(g, ART.shadow, 0, 0, 320, 200);
+      // Trois plans de roche, puis le passage étroit que garde Cyanwrath.
+      pixelPolygon(g, [[24,0],[320,0],[320,170],[40,170],[52,128],[34,84],[46,40]], ART.night);
+      pixelPolygon(g, [[70,164],[60,118],[78,66],[118,34],[176,20],[250,26],[298,58],[312,112],[304,164]], ART.ridge);
+      pixelPolygon(g, [[104,164],[98,120],[114,80],[150,56],[204,46],[256,58],[284,92],[290,164]], ART.stoneDark);
+      pixelPolygon(g, [[198,164],[196,104],[210,82],[236,74],[260,86],[270,108],[268,164]], ART.wallDark);
+      pixelPolygon(g, [[204,164],[203,107],[215,88],[236,81],[255,91],[263,110],[261,164]], ART.shadow);
+      [[118,92,12,30],[134,70,16,20],[160,62,20,12],[276,96,8,34],[180,58,14,10]].forEach(([x,y,w,h]) => pixelLine(g, x, y + h, x + w, y, ART.stone));
+      for (let i = 0; i < 26; i++) paint(g, i % 2 ? ART.ridge : ART.stone, 104 + i * 37 % 88, 84 + i * 23 % 70, 4 + i % 5, 1);
+      // Stalactites, du fond vers l'avant.
+      [[92,30],[128,44],[166,28],[196,34],[230,26],[268,40],[294,56]].forEach(([x,h]) => { pixelPolygon(g, [[x-9,0],[x+9,0],[x,h]], ART.night); pixelLine(g, x + 5, 0, x + 1, h - 6, ART.stoneDark); });
+      [[38,70],[62,48],[312,78]].forEach(([x,h]) => pixelPolygon(g, [[x-13,0],[x+13,0],[x,h]], ART.shadow));
+      paint(g, ART.soil, 0, 162, 320, 38);
+      pixelPolygon(g, [[100,200],[132,172],[204,161],[272,163],[320,180],[320,200]], ART.path);
+      pixelPolygon(g, [[140,198],[162,178],[214,168],[268,171],[300,190],[290,200]], ART.pathLight);
+      for (let i = 0; i < 34; i++) paint(g, i % 2 ? ART.stoneDark : ART.wallDark, 112 + i * 19 % 200, 170 + i * 13 % 28, 3, 1);
+      // Butin de Verdure et râtelier contre la paroi.
+      paint(g, ART.timber, 112, 150, 24, 16); paint(g, ART.wallDark, 114, 152, 20, 12); paint(g, ART.pathLight, 112, 156, 24, 1);
+      pixelDisc(g, 145, 160, 7, ART.path); paint(g, ART.wallDark, 143, 152, 4, 3); pixelDisc(g, 104, 162, 5, ART.wallDark);
+      [166,172,178].forEach((x,i) => { pixelLine(g, x, 162, x + 3, 118 + i * 3, ART.timber); pixelPolygon(g, [[x+1,119+i*3],[x+3,110+i*3],[x+6,119+i*3]], ART.stoneLight); }); paint(g, ART.timber, 161, 144, 26, 2);
+      [[150,122],[282,124]].forEach(([x,y]) => { paint(g, ART.bark, x, y + 3, 2, 14); paint(g, ART.flame, x - 2, y - 3, 5, 7); paint(g, ART.hot, x, y - 1, 2, 4); });
+      [[84,176,28],[70,184,20],[304,176,34]].forEach(([x,y,h]) => { pixelPolygon(g, [[x-10,y],[x+10,y],[x+1,y-h]], ART.night); pixelLine(g, x + 6, y, x + 1, y - h + 4, ART.stoneDark); });
+      pixelPolygon(g, [[0,0],[41,0],[53,52],[26,117],[58,166],[0,200]], ART.shadow);
     }
 
