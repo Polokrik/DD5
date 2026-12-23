@@ -92,7 +92,7 @@
         if (!option.groupAction) return option;
         const actors = Object.keys(characters).filter(id => isSkillAvailable(id));
         actors.sort((a,b) => getCheckPreview(option,b).bonus - getCheckPreview(option,a).bonus);
-        return { ...option, characterId: actors[0] };
+        return { ...option, characterId: actors.includes(option.preferredActor) ? option.preferredActor : actors[0] };
       });
       const available = candidates.filter(option => {
         if (!['title_screen', 'credits'].includes(roomId) && !option.onSelect && !canAct && option.id !== 'ritual-resolve') return false;
@@ -101,6 +101,7 @@
         if (!option.repeatable && gameState.resolvedOptions.includes(`${roomId}:${option.id}`)) return false;
         if (!isSkillAvailable(option.characterId, option.groupAction ? null : option.skill)) return false;
         if (option.requiresCharacters && !option.requiresCharacters.every(id => isSkillAvailable(id))) return false;
+        if (option.afterOption && !gameState.resolvedOptions.includes(`${roomId}:${option.afterOption}`)) return false;
         if (option.requiresFlag && !flags[option.requiresFlag]) return false;
         if (option.forbiddenFlag && flags[option.forbiddenFlag]) return false;
         if (option.requiresAllFlags && !option.requiresAllFlags.every(flagName => flags[flagName])) return false;

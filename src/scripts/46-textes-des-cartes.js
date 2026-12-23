@@ -158,7 +158,7 @@
       'dragons-ride-selfie': ['Exiger un portrait à dos de dragon', 'Le peintre devra faire vite.'],
       'foret-temple': ['Suivre la piste jusqu’au temple caché', 'Au-delà des toiles, une cascade, et une brume verte.'],
       'foret-affrontement': ['Libérer les elfes et trouver le passage secret', 'Il mène à la tanière du dragon.'],
-      'foret-retour': ['Abattre le dragon vert', 'Neronvein est tombé; la bête cherche à fuir. Darrin ne la lâche pas.'],
+      'foret-retour': ['Abattre le dragon vert', 'Neronvein et la bête gardent la caverne. Aucun des deux ne doit s’échapper.'],
       'thay-conseil': ['Peser l’invitation de Thay', 'Même Szass Tam craint ce qui vient.'],
       'resolve-council-session': ['Compter les alliés du Clan', 'Qui se lèvera, le moment venu ?'],
       'simulate-finale': ['Imaginer la bataille finale', 'Ce qui pourrait arriver.'],

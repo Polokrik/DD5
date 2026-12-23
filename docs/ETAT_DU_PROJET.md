@@ -27,6 +27,10 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 - **Épreuves D20** : personnage, caractéristique, maîtrise, niveau et DD affichés avant le clic;
   un seul tirage conservé. 20 et 1 naturels ne décident que des attaques. Niveaux selon les jalons
   de l'aventure officielle, distincts des valeurs des fiches ([STATISTIQUES_DD5.md](STATISTIQUES_DD5.md)).
+- **Exploits de la chronique** (`src/scripts/47-exploits-de-la-chronique.js`) : 35 épreuves aux actes III
+  et IV, tirées des gestes attribués aux compagnons. L'issue reste celle de la campagne, le dé change la
+  manière et le prix. Un exploit réussi aide l'épreuve finale de la scène (+2, +4 au plus). Les combats
+  finaux (prêtresse, Arauthator, dragon vert) blessent en cas d'échec. Bilan par compagnon à la dernière scène.
 - **Effets chiffrés** : moral ±10 % par point, alerte ±17 % (alerte du château ±20 %), confiance et
   factions ±5 %. Pastilles vertes ou rouges sur les cartes (réussite / échec), dans le compte rendu et
   dans la barre d'état.

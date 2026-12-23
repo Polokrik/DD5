@@ -117,6 +117,7 @@
         const originalModifier = stats.modifiers?.[skill.ability] ?? abilityModifier;
         bonus = Number.isFinite(skill.bonus) ? skill.bonus + abilityModifier - originalModifier : abilityModifier + proficiencyBonus;
       }
+      bonus += supportBonus(option);
       return { actorId, level: stats.level, ...definition, abilityModifier, proficiencyBonus,
         otherBonus: bonus-abilityModifier-proficiencyBonus, bonus };
     }

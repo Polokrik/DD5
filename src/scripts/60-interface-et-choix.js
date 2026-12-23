@@ -255,8 +255,11 @@
           hint.title = `D20 ${preview.bonus < 0 ? '−' : '+'}${Math.abs(preview.bonus)} contre ${preview.kind === 'attack' ? 'CA' : 'DD'} ${preview.dc}`;
           row.appendChild(hint);
         }
+        const support = supportBonus(option), helps = supportedFinal(option.id);
         const fxGroups = effectChips(option), risk = option.failForward && option.resolution?.risk === 'cost' ? null : RISK_TEXT[option.resolution?.risk];
         const failure = [...fxGroups.failure, ...(risk ? [{ label: '', text: risk, tone: 'bad' }] : [])];
+        if (support) fxGroups.always.push({ label: 'Appuis', text: `+${support}`, tone: 'good' });
+        if (helps) fxGroups.success.push({ label: 'Appui', text: '+2 pour la suite', tone: 'good' });
         [['', fxGroups.always], ['Réussite :', fxGroups.success], ['Échec :', failure]].forEach(([title, chips]) => {
           if (!chips.length) return;
           const group = document.createElement('span'); group.className = 'choice-fx-group';
@@ -340,6 +343,10 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         ? 'Aucun dragonnet ne doit être confié à la guilde. Bjolnir voyage avec les autres compagnons; le Clan partage les emplois d’escorte et suit les chariots du Culte vers le nord.' : paragraph)};
       if (room.id === 'act2_confrontation' && flags.WHAT_IF_CYANWRATH_DEAD) return { ...view, hero: 'Le passage\nvers les œufs', heading: 'Le passage gardé dans la grotte', paragraphs: ['Cyanwrath est mort lors du duel de Verdure. Il ne peut donc pas attendre les aventuriers dans la grotte. Le Clan poursuit son exploration au-delà de la salle gardée, en direction des œufs.'], chapterNumber: 4 };
       if (room.id === 'elturel_road' && !flags.eggsStolen) return { heading: room.title, paragraphs: ['Le Clan quitte Verdure après avoir transmis les renseignements trouvés dans la grotte. Un message de Leosin oriente les aventuriers vers Elturel, où ils doivent retrouver le moine et rencontrer Ontharr Frume.', flags.eggsDestroyed ? 'Les œufs ont été détruits. Aucun dragonnet ne naît pendant le voyage.' : 'Les œufs sont restés dans la grotte. Le voyage se poursuit sans les dragonnets Boule et Bill.'], chapterNumber: 5 };
+      if (room.id === 'campaign_frontier') {
+        const legends = companionLegends();
+        if (legends.length) return { ...view, paragraphs: [...(view?.paragraphs ?? room.paragraphs ?? [room.description]), 'Autour du feu, on compte déjà les exploits de chacun.', ...legends] };
+      }
       if (room.id === 'campaign_end') {
         const conclusions = {
           simulated_victory: ['Le Clan et ses alliés parviennent à interrompre le rituel avant que Tiamat puisse franchir le portail. Les forces rassemblées devant le cercle ont donné aux aventuriers le temps d’atteindre les cultistes et de mettre fin à leur invocation.', 'La bataille est gagnée. Les décisions prises pour rassembler les alliés, affaiblir le Culte et protéger les civils ont déterminé cette issue.'],

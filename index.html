@@ -8779,7 +8779,7 @@
       'dragons-ride-selfie': ['Exiger un portrait à dos de dragon', 'Le peintre devra faire vite.'],
       'foret-temple': ['Suivre la piste jusqu’au temple caché', 'Au-delà des toiles, une cascade, et une brume verte.'],
       'foret-affrontement': ['Libérer les elfes et trouver le passage secret', 'Il mène à la tanière du dragon.'],
-      'foret-retour': ['Abattre le dragon vert', 'Neronvein est tombé; la bête cherche à fuir. Darrin ne la lâche pas.'],
+      'foret-retour': ['Abattre le dragon vert', 'Neronvein et la bête gardent la caverne. Aucun des deux ne doit s’échapper.'],
       'thay-conseil': ['Peser l’invitation de Thay', 'Même Szass Tam craint ce qui vient.'],
       'resolve-council-session': ['Compter les alliés du Clan', 'Qui se lèvera, le moment venu ?'],
       'simulate-finale': ['Imaginer la bataille finale', 'Ce qui pourrait arriver.'],
@@ -8793,6 +8793,286 @@
       if (/^repos-/.test(option.id)) return { title: 'Prendre un repos', detail: REST_TEXT };
       if (/^point-/.test(option.id)) return { title: 'Faire le point', detail: 'Se rappeler ce que le Clan a appris ici.' };
       return { title: option.cardTitle ?? title ?? null, detail: option.cardDetail ?? detail ?? null };
+    }
+    // ───────────────────────── Exploits de la chronique ─────────────────────────
+    // Actes III et IV : les gestes que la chronique attribue aux compagnons deviennent des épreuves.
+    // L'issue reste celle de la campagne; le dé dit de quelle manière elle est obtenue.
+    //   actor   : compagnon nommé par la chronique (l'épreuve n'existe pas sans lui)
+    //   prefer  : épreuve de groupe, ce compagnon passe devant s'il est disponible
+    //   gain/cost : effets chiffrés d'une réussite ou d'un échec; injury : un échec blesse
+    //   whatIf  : moment plausible que la chronique ne rapporte pas (pastille « Et si… »)
+    const EXPLOITS = [
+      // ── Chapitre 5
+      { room: 'elturel_road', id: 'ex-ogres-peage', actor: 'bjolnir', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Négocier le péage des ogres', detail: 'Bjolnir pose son marteau et ouvre la bouche. Les ogres n’en ont pas l’habitude.',
+        win: ['Le chemin se paie en paroles', 'Les deux ogres réclament leur dû en travers de la route. Bjolnir discute, plaisante, revient à la charge; le prix baisse à chaque phrase. Les chariots passent, et personne n’a levé la main.'],
+        fail: ['Le péage coûte cher', 'Bjolnir s’emmêle, les ogres s’échauffent, et le Clan finit par payer bien plus que prévu. Les chariots passent, mais les compagnons gardent un œil derrière eux.'] },
+      { room: 'elturel_road', id: 'ex-dragonnets', actor: 'bjolnir', requiresFlag: 'eggsStolen', check: ['wis', 'animalHandling', 10], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Élever Boule et Bill', detail: 'Deux dragonnets noirs ont choisi Bjolnir pour père. Ils ont faim.',
+        win: ['Deux petits dragons au pas', 'Boule attend son tour, Bill presque. Bjolnir partage la viande de la chasse, gronde, félicite. Au soir, les deux dragonnets s’endorment contre son armure.'],
+        fail: ['Une éducation à reprendre', 'Boule vole dans les provisions, Bill poursuit un cheval. Il faut la moitié de la nuit pour les ramener, et leurs cris portent loin sur la plaine.'] },
+      { room: 'elturel_tournament', id: 'ex-gideon', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Finale contre Gideon',
+        title: 'Affronter Gideon en finale', detail: 'Bjolnir contre le champion du tournoi, devant toute la ville.',
+        win: ['Gideon met un genou à terre', 'Les deux adversaires se jaugent, puis se heurtent. Bjolnir tient, avance d’un pas, d’un autre encore. Quand Gideon cède, la foule reprend le nom du nain.'],
+        fail: ['Une victoire au bout du souffle', 'Gideon domine presque toute la finale. Bjolnir l’emporte sur un dernier effort, les bras tremblants, et ne lèvera pas grand-chose le lendemain.'] },
+      { room: 'elturel_tournament', id: 'ex-epreuve-magie', actor: 'darrin', check: ['cha', null, 14, 'attack'], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Épreuve de magie',
+        title: 'Remporter l’épreuve de magie', detail: 'Darrin contre un habitué des victoires. Aucun des deux ne connaît la fin.',
+        win: ['Le favori est éliminé', 'Le vainqueur des années passées lance son plus beau sort. Celui de Darrin arrive avant, dans une couleur que personne n’attendait. Une druidesse tombe ensuite à son tour.'],
+        fail: ['Gagner en roussissant les gradins', 'Darrin gagne, mais sa magie déborde. Les juges mettent un moment à éteindre les bannières, et les gardes de la ville retiennent son visage.'] },
+      { room: 'elturel_tournament', id: 'ex-paris', actor: 'drekthar', check: ['cha', 'deception', 10], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Perdre sans que cela se voie',
+        title: 'Céder la demi-finale et empocher les paris', detail: 'Drek’Thar affronte Bjolnir. Il a misé sur Bjolnir.',
+        win: ['Le perdant le plus heureux d’Elturel', 'Drek’Thar trébuche au bon moment, avec une dignité parfaite. Personne ne soupçonne rien, et sa bourse a doublé de poids avant la fin des applaudissements.'],
+        fail: ['Une chute peu convaincante', 'Drek’Thar tombe un peu trop tôt. Les parieurs grognent, on lui rend sa mise en le regardant de travers. Bjolnir, lui, fait semblant de n’avoir rien vu.'] },
+      { room: 'elturel_tournament', id: 'ex-archerie', actor: 'sislay', whatIf: true, check: ['dex', null, 14, 'attack'], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Concours de tir',
+        title: 'S’aligner au concours d’archerie', detail: 'Sislay n’a rien dit. Elle a seulement tendu son arc au juge des inscriptions.',
+        win: ['Trois flèches dans la même paille', 'Sislay tire sans attendre le silence. Les trois traits se touchent presque au centre de la cible. Elle récupère ses flèches et s’en va avant les félicitations.'],
+        fail: ['Une rafale de trop', 'Le vent se lève sur la dernière flèche. Sislay la regarde passer à côté de la cible, hausse une épaule et range son arc.'] },
+      // ── Chapitre 6
+      { room: 'northern_road', id: 'ex-chevaux', actor: 'ellyjobell', check: ['wis', 'animalHandling', 12], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Défendre les chevaux d’un noble brutal', detail: 'Le fouet claque encore. Ellyjobell a déjà quitté son chariot.',
+        win: ['Les chevaux ont choisi leur camp', 'Ellyjobell se place entre le fouet et les bêtes, et leur parle à mi-voix. Les chevaux se calment; le noble, sous le regard de toute la caravane, range son fouet.'],
+        fail: ['Une querelle au milieu du convoi', 'Le noble crie, les chevaux se cabrent, la moitié du convoi s’arrête. Ellyjobell obtient gain de cause, mais les hommes du Culte ont tourné la tête.'] },
+      { room: 'northern_road', id: 'ex-perytons', prefer: 'sislay', check: ['dex', null, 14, 'attack'], gain: { chaos: -1 }, injury: true, label: 'Repousser les pérytons',
+        title: 'Repousser les pérytons', detail: 'Des ombres à bois de cerf tombent du ciel sur les chariots.',
+        win: ['Le ciel se vide', 'Les pérytons plongent sur le convoi. Les traits du Clan les cueillent avant les chevaux, et les survivants remontent vers les nuages. La caravane repart avant midi.'],
+        fail: ['Des griffes sur les chariots', 'Un péryton passe sous les traits et frappe avant d’être abattu. Le convoi est sauf, mais il faut panser une blessure avant de repartir.'] },
+      // ── Chapitre 7
+      { room: 'carnath_roadhouse', id: 'ex-querelle', actor: 'bjolnir', check: ['cha', 'persuasion', 13], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Calmer la querelle avant qu’elle n’éclate', detail: 'Un cultiste a provoqué Drek’Thar. Toute la salle s’est levée.',
+        win: ['Les tabourets se reposent', 'Bjolnir s’avance entre les deux camps, une chope dans chaque main. Il parle assez longtemps pour que chacun oublie qui a commencé. Drek’Thar se rassoit le dernier.'],
+        fail: ['La paix, après quelques dents', 'Les premiers coups partent avant que Bjolnir ait fini sa phrase. Il parvient à séparer les combattants, mais les cultistes surveillent désormais le Clan.'] },
+      { room: 'carnath_roadhouse', id: 'ex-sous-sol', actor: 'ellyjobell', check: ['wis', 'perception', 12], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Découvrir qui s’active au sous-sol', detail: 'Des pas mouillés, avant l’aube. Ellyjobell descend écouter.',
+        win: ['Des écailles dans la réserve', 'Ellyjobell retient son souffle derrière les tonneaux. Des hommes-lézards chargent le butin par un tunnel. Elle remonte prévenir les autres; Jamna est déjà prête à bondir.'],
+        fail: ['Une marche qui grince', 'Ellyjobell reconnaît des hommes-lézards près des réserves, juste au moment où ils la voient. Jamna se jette dans la mêlée, et tout le relais s’éveille.'] },
+      { room: 'carnath_roadhouse', id: 'ex-interrogatoire', prefer: 'drekthar', check: ['cha', 'intimidation', 12], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Interroger les prisonniers',
+        title: 'Faire parler les quatre prisonniers', detail: 'Ils ont peur du Clan. Ils ont encore plus peur de leurs maîtres.',
+        win: ['Un nom : Naerytar', 'Les captifs échangent un regard, puis l’un d’eux parle. Bog Luck organise les transports; les richesses partent vers le château de Naerytar. Pressegueule accepte même de servir de guide.'],
+        fail: ['Des réponses arrachées une à une', 'Les captifs se taisent longtemps. Quand ils parlent enfin de Bog Luck et de Naerytar, la nuit est passée et plus personne n’est fier des méthodes employées.'] },
+      { room: 'naerytar_swamp', id: 'ex-marais', prefer: 'ellyjobell', check: ['wis', 'survival', 13], gain: { chaos: -1 }, cost: { moraleGroupe: -1 }, label: 'Traverser le marais',
+        title: 'Trouver un sol ferme dans le marais', detail: 'L’eau monte aux genoux, puis à la taille. Il doit y avoir un passage.',
+        win: ['Un chemin sous la surface', 'Les racines, les roseaux, la couleur de l’eau : le Clan apprend à lire le marais. Il atteint les longues-maisons avant la nuit, sans avoir croisé une seule patrouille ennemie.'],
+        fail: ['La boue garde tout', 'Une botte, un sac de vivres, beaucoup de patience : le marais prélève sa part. Le Clan atteint les longues-maisons trempé et de mauvaise humeur.'] },
+      { room: 'portal_chamber', id: 'ex-deux-sorts', actor: 'darrin', check: ['int', 'arcana', 13], gain: { moraleGroupe: 1 }, injury: true,
+        title: 'Récupérer deux sorts dans la chambre dangereuse', detail: 'La pièce est piégée. Les parchemins sont magnifiques. Darrin hésite peu.',
+        win: ['Deux sorts de plus', 'Darrin compte les glyphes, en contourne un, souffle sur le deuxième. Il ressort avec deux sorts roulés sous le bras et l’air de quelqu’un qui n’a jamais douté.'],
+        fail: ['Deux sorts, quelques brûlures', 'Le dernier glyphe s’allume trop tôt. Darrin ressort en courant, les deux sorts serrés contre lui, les manches fumantes.'] },
+      // ── Chapitre 8
+      { room: 'hunting_lodge', id: 'ex-gargouilles', prefer: 'drekthar', check: ['str', null, 15, 'attack'], gain: { moraleGroupe: 1 }, injury: true, label: 'Abattre les gargouilles',
+        title: 'Briser les gargouilles du seuil', detail: 'La pierre a bougé. Une dernière bataille avec toute l’ancienne compagnie.',
+        win: ['La pierre vole en éclats', 'Les gargouilles se détachent du mur. Le Clan les attend, serré comme aux premiers jours. Quand la poussière retombe, le seuil du pavillon est libre.'],
+        fail: ['Des griffes de pierre', 'Une gargouille tombe du toit au mauvais endroit. Il faut la briser au corps à corps, et le seuil se paie d’une blessure.'] },
+      { room: 'hunting_lodge', id: 'ex-talis', actor: 'ellyjobell', check: ['wis', 'insight', 11], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Parler à Talis', detail: 'Ellyjobell cherche ce visage depuis Verdure. Il porte aujourd’hui les couleurs du Culte.',
+        win: ['Un visage retrouvé', 'Ellyjobell parle d’abord du passé, puis du Culte. Talis écoute, se tait longtemps, et choisit enfin : une bannière, deux mots de passe, et des noms que peu de vivants connaissent.'],
+        fail: ['La confiance vient lentement', 'Les premiers mots sonnent faux des deux côtés. Talis finit par trahir le Culte, mais la conversation a duré, et d’autres oreilles l’ont remarquée.'] },
+      { room: 'skyreach_castle', id: 'ex-marchand', actor: 'kairon', check: ['cha', 'persuasion', 13], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Faire parler un marchand hostile au Culte', detail: 'Kairon s’assoit à sa table, capuche baissée. L’homme a envie de se plaindre.',
+        win: ['Une langue qui se délie', 'Kairon écoute plus qu’il ne parle. Le marchand raconte les convois, les gardes, les habitudes du pont-levis. Le Clan sait à quel moment se présenter à la grande porte.'],
+        fail: ['Un marchand trop bavard', 'L’homme déteste le Culte, et il le dit fort. Des têtes se tournent dans la salle. Kairon apprend ce qu’il voulait, et tout Parnast sait qu’il a posé des questions.'] },
+      // ── Chapitre 9
+      { room: 'skyreach_chronicle', id: 'ex-ogres-porte', prefer: 'malar', check: ['wis', 'insight', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Comprendre ce que veulent les ogres',
+        title: 'Convaincre les ogres d’ouvrir la porte', detail: 'Six mètres de haut. Le Clan ne la bougera pas, mais eux, oui.',
+        win: ['Une épaule d’ogre, puis deux', 'Les ogres ne veulent pas d’or, seulement qu’on leur demande. Le Clan le comprend assez vite. La porte gémit, puis s’ouvre sur l’escalier.'],
+        fail: ['Une longue discussion', 'Le Clan offre tout sauf ce que les ogres attendent. Ils finissent par enfoncer la porte, surtout pour qu’on les laisse tranquilles.'] },
+      { room: 'skyreach_cultists', id: 'ex-kobolds-cumulus', actor: 'bjolnir', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Tenir les kobolds à l’écart de la bataille', detail: 'Ils ne se battent pas par haine, mais par peur. Bjolnir le sait depuis Verdure.',
+        win: ['Les couloirs se vident', 'Bjolnir parle aux kobolds comme il l’avait fait dans les rues de Verdure. Ils posent leurs armes et disparaissent dans les cuisines. Le Culte vient de perdre ses sentinelles.'],
+        fail: ['Une promesse à voix trop haute', 'Les kobolds acceptent de partir, mais l’un d’eux court prévenir les mages. Il n’y aura pas de surprise en bas de l’escalier.'] },
+      { room: 'skyreach_cultists', id: 'ex-boules-de-feu', prefer: 'kairon', check: ['cha', null, 16, 'attack'], gain: { chaos: -1 }, injury: true, label: 'Ouvrir le combat',
+        title: 'Ouvrir le combat par le feu', detail: 'Deux boules de feu et un sort fracassant, avant que Rezmir ne lève les yeux.',
+        win: ['Le feu entre le premier', 'Les flammes emplissent la salle, puis un fracas brise les rangs des gardiens. Rezmir se redresse au milieu de la fumée. Autour, il ne reste presque personne.'],
+        fail: ['L’acide répond au feu', 'Les gardiens se dispersent avant l’impact. Rezmir riposte aussitôt, et l’acide touche avant que le Clan ait trouvé un abri.'] },
+      // ── Chapitre 11
+      { room: 'diderius_chronicle', id: 'ex-trolls', actor: 'kairon', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Négocier le passage avec les trolls', detail: 'Kairon rabat sa capuche. Les cornes aident, parfois.',
+        win: ['Les trolls s’écartent', 'Kairon parle bas, sans se presser, comme à de vieux voisins. Les trolls reniflent, grognent, et laissent la compagnie gagner la crypte.'],
+        fail: ['Le prix du passage', 'Les trolls acceptent, mais gardent les provisions et l’une des tentes. La nuit suivante sera froide.'] },
+      { room: 'diderius_chronicle', id: 'ex-spectres', actor: 'darrin', requires: ['darrin', 'kairon'], check: ['int', 'arcana', 14], gain: { chaos: -1 }, cost: { moraleGroupe: -1 },
+        title: 'Bannir les spectres du passage secret', detail: 'Bjolnir a délogé une brique. Derrière, des runes que Darrin et Kairon savent lire.',
+        win: ['Les morts se taisent', 'Darrin lit la première ligne, Kairon la seconde. Les runes s’allument l’une après l’autre, et les spectres se défont comme de la fumée sous une porte.'],
+        fail: ['Une lecture hésitante', 'Une syllabe manque, les spectres se ruent. Darrin et Kairon reprennent depuis le début, dos à dos. Ils les bannissent, mais aucun des deux ne dormira bien.'] },
+      { room: 'diderius_chronicle', id: 'ex-yuan-ti', actor: 'kairon', check: ['cha', 'intimidation', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Obtenir la reddition des Yuan-ti', detail: 'Bjolnir propose la paix. Kairon montre ce qu’il en coûterait de la refuser.',
+        win: ['Les lames tombent à terre', 'Bjolnir tend une main ouverte; derrière lui, l’ombre de Kairon grandit jusqu’au plafond. Les gardes Yuan-ti déposent leurs armes. La voie du repaire est libre.'],
+        fail: ['Une reddition de façade', 'Quelques Yuan-ti se rendent. Les autres reculent dans les couloirs en sifflant l’alerte. La prêtresse sait que le Clan arrive.'] },
+      // ── Chapitre 12
+      { room: 'ice_sea_chronicle', id: 'ex-pieuvres', actor: 'darrin', check: ['cha', null, 15, 'attack'], gain: { moraleGroupe: 1 }, injury: true, label: 'Repousser les pieuvres géantes',
+        title: 'Repousser les pieuvres géantes', detail: 'Un tentacule sur le mât, un autre sur la rambarde. Darrin a le mal de mer et de quoi se défouler.',
+        win: ['La mer lâche prise', 'Les sorts de Kairon et de Darrin éclatent sous la coque. Une pieuvre coule, l’autre s’enfuit dans un nuage d’encre. Lerustah ne dit rien, mais il redresse la barre.'],
+        fail: ['Un bain très froid', 'Un tentacule arrache Darrin au pont. Il lance son sort sous l’eau, ce qu’il ne recommande à personne. Les créatures lâchent le navire, et on le repêche bleu de froid.'] },
+      { room: 'ice_sea_chronicle', id: 'ex-coeur-dorc', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Tenir tête à Cœur-d’Orc',
+        title: 'Accepter le duel de Cœur-d’Orc', detail: 'Le chasseur est plus fort. Bjolnir le sait, et accepte quand même.',
+        win: ['Vaincu, et respecté', 'Cœur-d’Orc l’emporte, mais il lui faut toute sa force et presque toute la matinée. Il relève Bjolnir lui-même et lui tend sa gourde. Au village, les regards changent.'],
+        fail: ['Une défaite rapide', 'Cœur-d’Orc envoie Bjolnir dans la neige trois fois de suite. Le nain se relève trois fois, ce qui finit par lui valoir l’estime du chasseur. Son orgueil met plus longtemps à se remettre.'] },
+      { room: 'ice_sea_chronicle', id: 'ex-tentes', actor: 'kairon', check: ['int', 'investigation', 10], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Fouiller les tentes sous invisibilité', detail: 'Pendant que tout le village regarde le duel, personne ne regarde Kairon.',
+        win: ['Un courant d’air sous les peaux', 'Kairon passe de tente en tente sans déranger un pli. Dans la plus grande, l’air froid monte du sol. Il repart avec l’endroit exact en mémoire.'],
+        fail: ['Des traces dans la neige', 'On ne voit pas Kairon, mais on voit ses pas. Un enfant les suit du doigt. Kairon s’éclipse avec un soupçon sur la grande tente, et le village plus méfiant que jamais.'] },
+      // ── Chapitre 13
+      { room: 'iceberg_rebellion', id: 'ex-kobolds-glace', actor: 'malar', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Rallier les kobolds contre Arauthator', detail: 'Bjolnir a parlé de justice, sans succès. Malar va leur parler de liberté.',
+        win: ['Une rumeur sous la glace', 'Malar s’accroupit à leur hauteur et parle comme on prépare un bon coup. Un kobold rit, puis dix. Avant le soir, toute la galerie sait que le maître peut tomber.'],
+        fail: ['Un ralliement à petits pas', 'Les kobolds veulent bien se révolter, à condition que d’autres commencent. Malar obtient leur accord à force de promesses, et le bruit remonte vers les crapauds des glaces.'] },
+      { room: 'iceberg_rebellion', id: 'ex-mendneth', actor: 'bjolnir', check: ['wis', 'medicine', 10], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Soigner Mend’Neth et gagner les chasseurs', detail: 'Un villageois blessé. S’il rentre debout, son peuple écoutera.',
+        win: ['Mend’Neth marche devant', 'Bjolnir nettoie la plaie, prie Eldath, serre le bandage. Mend’Neth regagne le village sur ses deux jambes, Marfulb à ses côtés. Les chasseurs de glace prennent leurs harpons.'],
+        fail: ['Un blessé porté à bout de bras', 'La plaie se rouvre deux fois. Bjolnir porte Mend’Neth jusqu’au village, et c’est ce geste, plus que ses mots, qui décide les chasseurs. Ils viendront, inquiets.'] },
+      // ── Chapitre 14
+      { room: 'second_council', id: 'ex-taern', prefer: 'darrin', check: ['int', 'arcana', 14], gain: { councilReputation: { lords: 1 } }, cost: { councilReputation: { lords: -1 } }, label: 'Interroger la tête de Varam',
+        title: 'Répondre à Taern au sujet de Varam', detail: 'Le Clan n’a rapporté qu’une tête. Il propose de la faire parler.',
+        win: ['Une proposition que nul n’attendait', 'Une zone de vérité, un sort, une tête posée sur la table. Le Clan explique le procédé sans trembler. Taern Hornblade hoche lentement la tête : l’idée est affreuse, et elle tient.'],
+        fail: ['Un silence autour de la table', 'Le Clan sort la tête un peu trop tôt. On repousse des sièges, quelqu’un tousse. La proposition est retenue, mais Taern se demande tout haut à qui le Conseil confie ses affaires.'] },
+      // ── Chapitre 15
+      { room: 'misty_forest_chronicle', id: 'ex-corbeau', actor: 'ellyjobell', check: ['int', 'nature', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Interroger le corbeau de Galin', detail: 'Le gardien évite les questions. Son corbeau, lui, regarde Ellyjobell avec insistance.',
+        win: ['L’oiseau a tout vu', 'Ellyjobell tend le bras; le corbeau s’y pose. Il raconte à sa façon le grand vert, le masque, et son maître qui parlait. Galin a rencontré le dragon.'],
+        fail: ['Un corbeau difficile à suivre', 'L’oiseau parle par morceaux, et trop fort. Ellyjobell finit par comprendre que Galin a rencontré le dragon. Galin, de loin, a compris aussi.'] },
+      { room: 'misty_forest_chronicle', id: 'ex-galin', actor: 'kairon', after: 'ex-corbeau', check: ['cha', 'intimidation', 14], gain: { councilReputation: { enclave: 1 } }, cost: { moraleGroupe: -1 },
+        title: 'Confronter Galin', detail: 'Kairon ferme la porte derrière lui. Il sait déjà la réponse.',
+        win: ['L’aveu du gardien', 'Kairon ne crie pas. Il répète ce que le corbeau a vu, et attend. Galin s’effondre : il a livré l’emplacement d’autres villages pour sauver le sien.'],
+        fail: ['Un aveu, et des cris', 'Galin nie, s’emporte, puis avoue enfin avoir livré d’autres villages pour sauver le sien. Tout Altorn a entendu. Certains pleurent encore quand le Clan repart.'] },
+      { room: 'misty_forest_chronicle', id: 'ex-vieille-femme', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Soulever le tronc',
+        title: 'Libérer la vieille femme sous l’arbre', detail: 'Un appel dans les bois. Un tronc énorme. Bjolnir crache dans ses mains.',
+        win: ['Le tronc se lève', 'Bjolnir glisse l’épaule sous l’écorce et pousse. L’arbre bascule. La vieille femme se relève, époussette sa robe et remet au Clan des amulettes contre les yeux du dragon.'],
+        fail: ['Un arbre têtu', 'Le tronc retombe une fois, et Bjolnir avec lui. Il faut s’y mettre à plusieurs. La vieille femme donne tout de même ses amulettes, avec un conseil sur la façon de plier les genoux.'] },
+      // ── Chapitre 16
+      { room: 'neronvein_chronicle', id: 'ex-sentinelles', actor: 'malar', check: ['dex', 'stealth', 18], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Neutraliser les sentinelles', detail: 'Elles regardent la cascade. Malar est déjà derrière.',
+        win: ['Aucune n’a crié', 'Une cape traverse la brume. Une sentinelle s’assoit, puis une autre, sans un bruit. Quand le reste du Clan passe la cascade, Malar essuie sa rapière et désigne l’entrée.'],
+        fail: ['Un cri, un seul', 'Malar en couche trois. La quatrième a le temps d’appeler. L’écho se perd dans le bruit de l’eau, peut-être.'] },
+      { room: 'neronvein_chronicle', id: 'ex-eldath', actor: 'bjolnir', check: ['wis', 'religion', 11], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Nettoyer la statue d’Eldath', detail: 'La déesse de Bjolnir, oubliée sous la vase, au milieu d’un temple ennemi.',
+        win: ['Le regard d’Eldath', 'Bjolnir retire la mousse, une poignée après l’autre. Quand le visage apparaît, une paix profonde lui remplit la poitrine. Eldath l’a vu.'],
+        fail: ['Une prière distraite', 'Bjolnir frotte vite, l’oreille tendue vers les pas des gardes. Le visage de la déesse apparaît à demi. Il repart béni, mais avec le sentiment d’avoir bâclé.'] },
+      { room: 'neronvein_chronicle', id: 'ex-ettins', actor: 'darrin', check: ['cha', 'deception', 15], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Une illusion pour six têtes',
+        title: 'Tromper les trois ettins', detail: 'Trois géants, six têtes, et déjà une dispute. Darrin n’a qu’à souffler sur les braises.',
+        win: ['Six têtes, aucun accord', 'L’illusion de Darrin murmure une insulte à l’oreille de la quatrième tête. La dispute devient générale. Le Clan passe derrière, sur la pointe des pieds.'],
+        fail: ['Une illusion un peu pâle', 'La sixième tête trouve la chose bizarre. Le temps qu’elle convainque les cinq autres, le Clan est passé, mais les ettins cherchent maintenant quelqu’un.'] },
+      { room: 'neronvein_chronicle', id: 'ex-souris', actor: 'ellyjobell', check: ['dex', 'stealth', 12], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Devenir une souris pour couvrir le vacarme', detail: 'Bjolnir vient de cogner un lit avec son marteau. Quelqu’un se réveille.',
+        win: ['Ce n’était qu’une souris', 'Kairon imite un plat qui tombe; une petite souris traverse la pièce en courant, l’air coupable. Le cultiste grogne, se retourne et se rendort.'],
+        fail: ['Une souris très poursuivie', 'Le cultiste déteste les souris. Ellyjobell court sous trois lits avant de lui échapper. Le Clan retrouve l’équipement des elfes, mais plus personne ne dort vraiment.'] }
+    ];
+
+    // Épreuves finales des scènes : un seul dé, aidé par les exploits réussis (+2 chacun, +4 au plus).
+    const FINAL_CHECKS = {
+      'diderius-retour': { prefer: 'darrin', check: ['cha', null, 16, 'attack'], label: 'Affronter la prêtresse', supports: ['ex-spectres', 'ex-yuan-ti'],
+        failTitle: 'Varam est mort, la prêtresse s’enfuit',
+        fail: 'Une parole de trop, et la prêtresse frappe. Varam meurt avant que le Clan puisse l’atteindre. Le combat dans le repaire coûte cher, et elle disparaît dans les galeries. Ilda, à qui le Clan rend le livre de Diderius, lui offre une dernière vision : Severin, le masque blanc sur le visage. Il faut repartir vers Waterdeep avec la seule tête de Varam.' },
+      'glace-explorer': { prefer: 'ellyjobell', check: ['dex', 'stealth', 14], label: 'Revenir au village sans être vus', supports: ['ex-tentes', 'ex-coeur-dorc'], cost: { chaos: 1 },
+        failTitle: 'Un retour moins discret que prévu',
+        fail: 'Un chien aboie, une lampe s’allume. Le Clan se glisse sous la grande tente avec le village sur les talons, trouve le tunnel et s’y laisse tomber. Au-dessus, des voix s’appellent. Il n’y a plus qu’à descendre.' },
+      'glace-victoire': { prefer: 'bjolnir', check: ['str', null, 18, 'attack'], label: 'Affronter Arauthator', supports: ['ex-kobolds-glace', 'ex-mendneth'],
+        failTitle: 'Arauthator tombe, et se venge en tombant',
+        fail: 'Le souffle du dragon blanc balaie la salle avant que les alliés aient trouvé leur place. Kobolds, crapauds et chasseurs tiennent bon autour du Clan, et Arauthator finit par s’abattre. La victoire a un prix. Il reste à tenir les promesses : un bateau pour les kobolds, des livres pour Maccath, des archives pour Marfulb.' },
+      'foret-retour': { prefer: 'darrin', check: ['cha', null, 17, 'attack'], label: 'Abattre le dragon en fuite', supports: ['ex-eldath', 'ex-sentinelles', 'ex-ettins', 'ex-souris'],
+        failTitle: 'Le dragon vert tombe sur ses vainqueurs',
+        fail: 'Neronvein succombe à un sort du dragon lui-même. La bête se retourne une dernière fois avant de fuir, et ses griffes trouvent leur cible. Les sorts l’abattent en plein élan. La caverne s’effondre; l’arbre qui reprend vie protège les survivants. Il faut les porter jusqu’au village elfe pour annoncer que la menace est tombée.' },
+      'skyreach-rezmir': { supports: ['ex-kobolds-cumulus', 'ex-boules-de-feu'] },
+      'naerytar-caisses-chronique': { supports: ['ex-marais', 'naerytar-reco', 'naerytar-piste', 'naerytar-heron'] }
+    };
+
+    // Le récit des scènes s'arrête avant l'épreuve : l'exploit n'est plus raconté avant d'être tenté.
+    const PROSE_BEFORE_EXPLOITS = {
+      elturel_road: { 2: 'Au troisième jour, un pont fragile barre le passage au-dessus d’un affluent. Le Clan décharge les chariots et s’engage avec précaution, une personne après l’autre. Bjolnir passe malgré tout au travers des planches, sans dommage majeur. Plus loin, deux ogres se tiennent en travers de la route et réclament un péage. Derrière eux, la lumière d’un second soleil monte à l’horizon : Elturel n’est plus très loin.' },
+      elturel_tournament: {
+        1: 'La ville se presse autour des lices. Bjolnir et Drek’Thar s’inscrivent à l’épreuve de force, dont Gideon est le champion; Darrin se présente à celle de magie, où un habitué l’emporte chaque année. L’épreuve d’arène, elle, réunira toute la compagnie.',
+        2: 'Ontharr Frume et Leosin attendent la fin des jeux pour parler de leur projet : unir le Gantelet, les Ménestrels et l’Enclave d’Émeraude contre le Culte. Une caravane doit bientôt quitter Baldur’s Gate, et le Clan pourrait s’y glisser.' },
+      carnath_roadhouse: {
+        1: 'Les cultistes sont toujours là. L’un d’eux provoque Drek’Thar, et la salle entière menace de basculer dans la bataille. Au point du jour, d’autres bruits éveillent Bjolnir : on s’active au sous-sol, près des réserves.',
+        2: 'Jamna veut descendre et en finir. Si quelqu’un travaille là-dessous pour le Culte, il faudra le prendre vivant : c’est le seul moyen de savoir où partent les richesses volées.' },
+      portal_chamber: { 1: 'Avant de partir, Darrin a repéré une autre chambre, dangereuse, où deux sorts sont à prendre. Le cercle, lui, peut déjà être activé. Traverser permettra de suivre les cultistes, mais quittera les lieux sans avoir retrouvé Dralmorrer.' },
+      hunting_lodge: {
+        0: 'Le portail débouche dans une région froide, devant un pavillon de chasse. Une rune de glace en garde le seuil, et les gargouilles perchées au-dessus ne sont pas tout à fait immobiles. À l’intérieur, des membres du Culte prononcent un nom : Talis.',
+        1: 'Ellyjobell cherche Talis depuis Verdure. La voici enfin toute proche de ce visage d’enfance, qui occupe désormais une place importante auprès des cultistes. Reste à savoir de quel côté penche son cœur.',
+        2: 'Au pavillon, Kairon, un occultiste tieffelin, est prêt à rejoindre la compagnie. Drek’Thar et Sislay parlent de partir vers d’autres horizons. La route du trésor continue, et quelqu’un ici en connaît la prochaine étape.' },
+      skyreach_castle: { 0: 'Après une nuit de voyage, le Clan atteint Parnast. L’auberge et le petit sanctuaire donnent au village une apparence ordinaire, jusqu’à ce que les aventuriers aperçoivent une porte de pierre gigantesque et le pont-levis qui conduit au château. À la taverne, un marchand parle du Culte à voix basse, et sans amitié.' },
+      skyreach_cultists: { 1: 'Des kobolds servent dans ces couloirs. Bjolnir voudrait les tenir à l’écart des combats pour épargner des vies. Il ne sait pas encore quel sort Blagothkus réserve à certains d’entre eux.' },
+      diderius_chronicle: { 2: 'Avant même l’entrée, des trolls barrent le chemin. Des statues vêtues de tuniques antiques gardent la porte, une main levée en avertissement. Au-delà, le tombeau a ses défenseurs et ses occupants, qui n’obéissent pas tous aux mêmes intentions; retrouver le nain ne garantit pas qu’il détiendra encore ce qu’il cherche.' },
+      ice_sea_chronicle: {
+        1: 'Le Frostskimmr conduit les compagnons dans les eaux du nord sous les ordres de Lerustah Half-Face. Deux ombres immenses remontent vers la coque : des pieuvres géantes. Au-delà, l’iceberg attend. Le capitaine accordera au Clan une semaine pour donner des nouvelles. À terre, les os de baleines mordus par un immense prédateur et les cadavres pris dans la glace rappellent que les voyageurs sont loin des routes du commerce.',
+        2: 'Les chasseurs de glace se méfient des étrangers, malgré l’interprète. L’un d’eux, Cœur-d’Orc, veut mesurer Bjolnir en duel. Tout le village ira regarder. Les tentes, pendant ce temps, resteront sans surveillance.' },
+      iceberg_rebellion: {
+        1: 'Dans une salle, dix cadavres de géants du givre portent de profondes lacérations. Les kobolds qui les nettoient obéissent à Arauthator, par l’intermédiaire des crapauds des glaces dirigés par Marfulb. Bjolnir tente de les rallier contre le dragon, sans y parvenir; Malar veut essayer à son tour. Plus loin, le Clan retrouve Maccath, prisonnière qui refuse de partir sans les connaissances volées à sa confrérie.',
+        2: 'Marfulb accepte d’envisager une alliance. Restent les chasseurs de glace : Mend’Neth, un villageois blessé, pourrait plaider pour le Clan s’il rentrait debout. Plus les alliés seront nombreux, moins le combat contre Arauthator sera désespéré.' },
+      second_council: { 1: 'La mort d’Arauthator ne règle pas les questions laissées par Varam. Taern réclame davantage de renseignements, et tous les regards se tournent vers le Clan. Dans le même temps, les attaques de dragons dans la Forêt Brumeuse inquiètent l’Enclave d’Émeraude; le roi Melandrach ne souhaite pourtant plus d’enquête depuis que les assauts ont cessé.' },
+      misty_forest_chronicle: { 2: 'Galin est le premier interlocuteur indiqué aux aventuriers. Il répond peu, et mal; son corbeau, lui, ne quitte pas Ellyjobell des yeux. Plus loin dans les bois, une voix appelle à l’aide.' },
+      neronvein_chronicle: { 0: 'La piste a conduit le Clan à travers une forêt où l’humidité, les odeurs de putréfaction et les toiles ont fini par gêner chaque pas. Les amulettes de la vieille femme cachent les aventuriers aux animaux qui servent le dragon. Derrière une cascade s’ouvre un temple noyé dans une brume verte. Des sentinelles en gardent l’entrée.' }
+    };
+    const NARRATION_AFTER_EXPLOITS = {
+      'tournoi-caravane': ['L’épreuve d’arène réunit toute la compagnie dans une même victoire, et la fête dure jusqu’au matin. Le lendemain, Drek’Thar rejoint le Gantelet et Darrin les Ménestrels; Ellyjobell et Sislay ne s’engagent dans aucun des deux ordres.', null, null],
+      'carnath-marais': ['L’assaut lancé par Jamna a laissé quatre prisonniers, et leurs récits se recoupent : les hommes-lézards transportent les richesses jusqu’à Naerytar pour le compte de Bog Luck. Après la négociation, le Clan laisse le maître du relais sur place et part avec les captifs.', null],
+      'lodge-reunion': ['Talis accepte de trahir le Culte. Severin le Rouge dirige les Dragophones; Galvan, Neronvain, Rezmir et Varram comptent parmi eux. Le butin gagne un château volant, que l’on rejoint depuis le village de Parnast. Des lettres justifieront cette coopération auprès des autorités, et le Clan emporte une bannière à cinq bandes colorées ainsi que deux mots de passe.', null],
+      'glace-explorer': ['Au matin, le chef du village demande au Clan de repartir. Kairon et Ellyjobell mêlent leurs sorts, et la compagnie revient à couvert. Sous la tente principale, un tunnel descend dans la glace.', null, null],
+      'foret-temple': ['Le prince est averti : Galin avait livré l’emplacement d’autres villages pour obtenir la survie du sien, et un individu masqué accompagnait la créature. Le Clan s’enfonce dans les bois, protégé par les amulettes de la vieille femme.', 'Les arbres se resserrent. Des toiles obstruent les passages, et certains fils semblent tendus pour porter une alarme vers le cœur de la forêt.', 'Le Clan atteint enfin une cascade. Derrière elle se cache un temple envahi d’une brume verte. Les amulettes réagissent.'],
+      'foret-affrontement': ['Le Clan rejoint les elfes prisonniers, mais leur équipement manque pour rendre la fuite possible. Les plus discrets du groupe le retrouvent et le leur portent par téléportation. Un mage et un chevalier choisissent de rester avec leurs libérateurs.', null]
+    };
+
+    const checkFrom = ([ability, skillKey, dc, kind = 'ability'], label) => ({ ability, skillKey, dc, kind, ...(label ? { label } : {}) });
+    EXPLOITS.slice().reverse().forEach(exploit => {
+      const delta = change => change ? { ...(change.councilReputation ? { councilReputation: change.councilReputation } : {}), variableDelta: { moraleGroupe: change.moraleGroupe ?? 0, chaos: change.chaos ?? 0 } } : {};
+      const check = checkFrom(exploit.check, exploit.label), risk = exploit.injury ? 'injury' : 'cost';
+      if (!check.label && check.skillKey) check.label = exploit.title;
+      const option = { id: exploit.id, label: `${exploit.whatIf ? 'What If' : 'Chronique'} — ${exploit.title}`, cardTitle: exploit.title, cardDetail: exploit.detail,
+        intent: exploit.detail, riskText: exploit.injury ? 'Un échec blesse le compagnon qui agit.' : 'Un échec coûte au groupe, sans blessure.',
+        ...(exploit.actor ? { characterId: exploit.actor } : { groupAction: true, requiresAnyAvailableCharacter: true, preferredActor: exploit.prefer }),
+        ...(exploit.requires ? { requiresCharacters: exploit.requires } : {}), ...(exploit.requiresFlag ? { requiresFlag: exploit.requiresFlag } : {}), ...(exploit.after ? { afterOption: exploit.after } : {}),
+        failForward: true, resolution: { dc: check.dc, risk }, check, costTitle: exploit.fail[0],
+        onSuccess: { ...delta(exploit.gain), message: exploit.win[1] }, onFailure: { ...delta(exploit.cost), message: exploit.fail[1] } };
+      rooms[exploit.room].options.unshift(option);
+      if (!exploit.whatIf) STORY_CHOICES.add(exploit.id);
+      ACTION_NARRATION[exploit.id] = { successTitle: exploit.win[0], success: [exploit.win[1]], failureTitle: exploit.fail[0], failure: [exploit.fail[1]] };
+    });
+    STORY_CHOICES.add('naerytar-caisses-chronique');
+    Object.values(rooms).forEach(room => room.options.forEach(option => {
+      const final = FINAL_CHECKS[option.id];
+      if (!final) return;
+      option.supports = final.supports;
+      if (!final.check) return;
+      const check = checkFrom(final.check, final.label);
+      Object.assign(option, { groupAction: true, requiresAnyAvailableCharacter: true, preferredActor: final.prefer, failForward: true, repeatable: false,
+        resolution: { dc: check.dc, risk: final.cost ? 'cost' : 'injury' }, check, costTitle: final.failTitle });
+      option.onFailure = { ...safeClone(option.onSuccess), message: final.fail, variableDelta: { moraleGroupe: 0, chaos: 0, ...final.cost } };
+    }));
+    const castleOptions = rooms.castle_naerytar.options, crates = castleOptions.findIndex(option => option.id === 'naerytar-caisses-chronique');
+    if (crates > 0) castleOptions.unshift(...castleOptions.splice(crates, 1));
+    Object.entries(PROSE_BEFORE_EXPLOITS).forEach(([roomId, changes]) => {
+      const view = PRESENTATION.scenes[roomId], paragraphs = [...(view.paragraphs ?? [])];
+      Object.entries(changes).forEach(([index, text]) => { paragraphs[index] = text; });
+      PRESENTATION.scenes[roomId] = { ...view, paragraphs };
+    });
+    // null garde le paragraphe d'origine à cette place; un premier texte s'ajoute quand la liste est plus longue.
+    Object.entries(NARRATION_AFTER_EXPLOITS).forEach(([id, texts]) => {
+      const original = ACTION_NARRATION[id]?.success ?? [], offset = texts.length - original.length;
+      ACTION_NARRATION[id] = { ...ACTION_NARRATION[id], success: texts.map((text, index) => text ?? original[index - Math.max(0, offset)]).filter(Boolean) };
+    });
+
+    // Appuis gagnés : exploits réussis qui aident l'épreuve finale d'une scène.
+    function supportBonus(option) {
+      if (!option?.supports) return 0;
+      const won = new Set((gameState.decisions ?? []).filter(entry => entry.won).map(entry => entry.id));
+      return Math.min(4, 2 * option.supports.filter(id => won.has(id)).length);
+    }
+    function supportedFinal(id) {
+      return Object.entries(FINAL_CHECKS).find(([, final]) => final.supports.includes(id))?.[0] ?? null;
+    }
+
+    // Bilan des compagnons, lu dans la dernière scène.
+    function companionLegends() {
+      const byActor = new Map();
+      (gameState.decisions ?? []).forEach(entry => {
+        if (!entry.actor || typeof entry.won !== 'boolean') return;
+        const record = byActor.get(entry.actor) ?? { tried: 0, won: 0, best: null };
+        record.tried++;
+        if (entry.won) { record.won++; record.best = ACTION_NARRATION[entry.id]?.successTitle ?? record.best; }
+        byActor.set(entry.actor, record);
+      });
+      return [...byActor].filter(([id]) => characters[id]).map(([id, record]) => {
+        const name = PRESENTATION.people[id]?.short ?? characters[id].name;
+        const score = `${record.won} épreuve${record.won > 1 ? 's' : ''} réussie${record.won > 1 ? 's' : ''} sur ${record.tried}`;
+        return `${name} : ${score}.${record.best ? ` On racontera encore « ${record.best} ».` : ''}`;
+      });
     }
     // Instantanés PDF réels; les valeurs calculées ci-dessous sont une projection de jeu explicite.
     const CHARACTER_SHEETS = {
@@ -9414,8 +9694,11 @@
           hint.title = `D20 ${preview.bonus < 0 ? '−' : '+'}${Math.abs(preview.bonus)} contre ${preview.kind === 'attack' ? 'CA' : 'DD'} ${preview.dc}`;
           row.appendChild(hint);
         }
+        const support = supportBonus(option), helps = supportedFinal(option.id);
         const fxGroups = effectChips(option), risk = option.failForward && option.resolution?.risk === 'cost' ? null : RISK_TEXT[option.resolution?.risk];
         const failure = [...fxGroups.failure, ...(risk ? [{ label: '', text: risk, tone: 'bad' }] : [])];
+        if (support) fxGroups.always.push({ label: 'Appuis', text: `+${support}`, tone: 'good' });
+        if (helps) fxGroups.success.push({ label: 'Appui', text: '+2 pour la suite', tone: 'good' });
         [['', fxGroups.always], ['Réussite :', fxGroups.success], ['Échec :', failure]].forEach(([title, chips]) => {
           if (!chips.length) return;
           const group = document.createElement('span'); group.className = 'choice-fx-group';
@@ -9499,6 +9782,10 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         ? 'Aucun dragonnet ne doit être confié à la guilde. Bjolnir voyage avec les autres compagnons; le Clan partage les emplois d’escorte et suit les chariots du Culte vers le nord.' : paragraph)};
       if (room.id === 'act2_confrontation' && flags.WHAT_IF_CYANWRATH_DEAD) return { ...view, hero: 'Le passage\nvers les œufs', heading: 'Le passage gardé dans la grotte', paragraphs: ['Cyanwrath est mort lors du duel de Verdure. Il ne peut donc pas attendre les aventuriers dans la grotte. Le Clan poursuit son exploration au-delà de la salle gardée, en direction des œufs.'], chapterNumber: 4 };
       if (room.id === 'elturel_road' && !flags.eggsStolen) return { heading: room.title, paragraphs: ['Le Clan quitte Verdure après avoir transmis les renseignements trouvés dans la grotte. Un message de Leosin oriente les aventuriers vers Elturel, où ils doivent retrouver le moine et rencontrer Ontharr Frume.', flags.eggsDestroyed ? 'Les œufs ont été détruits. Aucun dragonnet ne naît pendant le voyage.' : 'Les œufs sont restés dans la grotte. Le voyage se poursuit sans les dragonnets Boule et Bill.'], chapterNumber: 5 };
+      if (room.id === 'campaign_frontier') {
+        const legends = companionLegends();
+        if (legends.length) return { ...view, paragraphs: [...(view?.paragraphs ?? room.paragraphs ?? [room.description]), 'Autour du feu, on compte déjà les exploits de chacun.', ...legends] };
+      }
       if (room.id === 'campaign_end') {
         const conclusions = {
           simulated_victory: ['Le Clan et ses alliés parviennent à interrompre le rituel avant que Tiamat puisse franchir le portail. Les forces rassemblées devant le cercle ont donné aux aventuriers le temps d’atteindre les cultistes et de mettre fin à leur invocation.', 'La bataille est gagnée. Les décisions prises pour rassembler les alliés, affaiblir le Culte et protéger les civils ont déterminé cette issue.'],
@@ -9768,6 +10055,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         const originalModifier = stats.modifiers?.[skill.ability] ?? abilityModifier;
         bonus = Number.isFinite(skill.bonus) ? skill.bonus + abilityModifier - originalModifier : abilityModifier + proficiencyBonus;
       }
+      bonus += supportBonus(option);
       return { actorId, level: stats.level, ...definition, abilityModifier, proficiencyBonus,
         otherBonus: bonus-abilityModifier-proficiencyBonus, bonus };
     }
@@ -9935,7 +10223,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         if (!option.groupAction) return option;
         const actors = Object.keys(characters).filter(id => isSkillAvailable(id));
         actors.sort((a,b) => getCheckPreview(option,b).bonus - getCheckPreview(option,a).bonus);
-        return { ...option, characterId: actors[0] };
+        return { ...option, characterId: actors.includes(option.preferredActor) ? option.preferredActor : actors[0] };
       });
       const available = candidates.filter(option => {
         if (!['title_screen', 'credits'].includes(roomId) && !option.onSelect && !canAct && option.id !== 'ritual-resolve') return false;
@@ -9944,6 +10232,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         if (!option.repeatable && gameState.resolvedOptions.includes(`${roomId}:${option.id}`)) return false;
         if (!isSkillAvailable(option.characterId, option.groupAction ? null : option.skill)) return false;
         if (option.requiresCharacters && !option.requiresCharacters.every(id => isSkillAvailable(id))) return false;
+        if (option.afterOption && !gameState.resolvedOptions.includes(`${roomId}:${option.afterOption}`)) return false;
         if (option.requiresFlag && !flags[option.requiresFlag]) return false;
         if (option.forbiddenFlag && flags[option.forbiddenFlag]) return false;
         if (option.requiresAllFlags && !option.requiresAllFlags.every(flagName => flags[flagName])) return false;

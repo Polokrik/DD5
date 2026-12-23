@@ -17,7 +17,7 @@ test('Cumulus compte trois scènes dans l’acte III, avec décor, niveau et obs
     assert.ok(g.run(`rooms[${JSON.stringify(id)}].observations.length >= 2`), `${id}: observations`);
     assert.ok(g.run(`ADVENTURE_LEVELS[${JSON.stringify(id)}] === 7`), `${id}: niveau`);
   }
-  assert.equal(g.run('rooms.skyreach_chronicle.options[0].onSuccess.gotoRoom'), 'skyreach_command');
+  assert.equal(g.run('rooms.skyreach_chronicle.options.find(o => o.id === "skyreach-return").onSuccess.gotoRoom'), 'skyreach_command');
 });
 
 test('le chemin du journal traverse les trois scènes sans relance de dé', () => {
