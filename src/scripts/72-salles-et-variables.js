@@ -6,7 +6,7 @@
       writeContext(restored ? '↩ Retour au dernier checkpoint.' : 'Aucun checkpoint disponible.');
       describeCurrentRoom();
       uiState.feedback = `☠ GAME OVER — ${message} ${restored ? 'Vous retrouvez votre dernière décision.' : 'Aucun checkpoint disponible.'}`;
-      gameState.lastReport = { roomId: gameState.roomId, title: 'Cette tentative a échoué', paragraphs: [message, restored ? 'Le groupe revient à la situation qui précédait ce choix. Vous pouvez reprendre avec une autre approche ou consulter une décision antérieure.' : 'La tentative ne dispose pas de checkpoint. L’écran titre reste accessible pour commencer une nouvelle partie ou charger une sauvegarde.'], changes: [restored ? 'Les effets de cette tentative sont annulés.' : 'Retour à l’accueil; vous pourrez charger une sauvegarde ou commencer une partie.'], failed: true, rolledBack: restored };
+      gameState.lastReport = { roomId: gameState.roomId, title: 'Cette tentative a échoué', paragraphs: [message, restored ? 'Le groupe revient à la situation qui précédait ce choix. Vous pouvez reprendre avec une autre approche ou consulter une décision antérieure.' : 'Aucun retour en arrière n’est possible ici. L’écran titre reste accessible pour commencer une nouvelle partie ou charger une sauvegarde.'], changes: [restored ? 'Les effets de cette tentative sont annulés.' : 'Retour à l’accueil; vous pourrez charger une sauvegarde ou commencer une partie.'], failed: true, rolledBack: restored };
       refreshInterface();
       renderFeedback();
     }
@@ -136,7 +136,7 @@
       }
       if (room.id === 'greenest_keep' && flags.actICompleted) {
         if (variables.moraleGroupe >= 2) writeContext('Les défenseurs reprennent souffle. Une lueur d’espoir parcourt les remparts.');
-        if (variables.chaos >= 6) writeContext('La victoire a un goût de cendre: Greenest survivra, mais marquée à jamais.');
+        if (variables.chaos >= 6) writeContext('La victoire a un goût de cendre: Verdure survivra, mais marquée à jamais.');
       }
       if (room.id === 'castle_naerytar') {
         writeContext(flags.cyanwrathDead

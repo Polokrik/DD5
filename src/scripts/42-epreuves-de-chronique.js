@@ -23,7 +23,7 @@
       if (option.id === 'revanche-drekthar') {
         option.resolution = {dc:17,risk:'injury'};
         option.check = {ability:'str',skillKey:null,kind:'attack',label:'Attaque contre Cyanwrath',dc:17};
-        option.onFailure = {message:'Cyanwrath repousse l’assaut de Drek’Thar, qui reçoit une blessure. Le champion tient encore le passage; le groupe doit changer d’approche ou revenir avant l’affrontement.'};
+        option.onFailure = {message:'Cyanwrath repousse l’assaut de Drek’Thar, qui reçoit une blessure. Le champion tient encore le passage; il faudra le vaincre autrement.'};
         option.intent += ' Attaque contre CA 17. Un échec blesse Drek’Thar sans terminer l’affrontement.';
         option.riskText = 'Un échec blesse Drek’Thar; s’il est déjà blessé, il tombe à terre.';
       }

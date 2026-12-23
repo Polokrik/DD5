@@ -12,9 +12,8 @@
     }
 
     function updateStatusStrip() {
-      const morale = variables.moraleGroupe >= 2 ? 'Le groupe garde confiance' : variables.moraleGroupe < 0 ? 'Le groupe est éprouvé' : 'Le groupe reste uni';
       const moralPct = Math.round((variables.moraleGroupe + 5) * 10), alertPct = Math.round(Math.max(0, Math.min(6, variables.chaos)) / 6 * 100);
-      statusEl.textContent = `Moral ${moralPct} % · Alerte ${alertPct} % · ${morale} · Niveau ${getAdventureLevel()} · ${hasSaveData() ? 'Progression enregistrée localement' : 'Votre aventure vous attend'}`;
+      statusEl.textContent = gameState.roomId === 'title_screen' ? '' : `Niveau ${getAdventureLevel()} · Moral ${moralPct} % · Alerte ${alertPct} %`;
       document.getElementById('undoButton').disabled = !findDecisionCheckpoint();
     }
 
@@ -47,7 +46,7 @@
         const button = document.createElement('button'); button.className = 'party-person'; button.dataset.state = c.state;
         button.setAttribute('aria-label', `${c.name}, ${stateLabel(id, c.state)}. Voir la compagnie`);
         const text = document.createElement('span'), name = document.createElement('strong'), state = document.createElement('small');
-        name.textContent = PRESENTATION.people[id]?.short ?? c.name; state.textContent = `N${getAdventureLevel()} · ${stateLabel(id, c.state)}`;
+        name.textContent = PRESENTATION.people[id]?.short ?? c.name; state.textContent = stateLabel(id, c.state);
         const health = HEALTH_POINTS[c.state] ?? 0, bar = document.createElement('span'), stack = document.createElement('span');
         bar.className = 'health'; bar.dataset.health = String(health); bar.setAttribute('role', 'img');
         const saves = c.state === 'down' ? ` Jets de mort : ${c.deathSaves?.s ?? 0} réussite(s), ${c.deathSaves?.f ?? 0} échec(s).` : '';
@@ -100,8 +99,8 @@
         Object.entries(canTravel ? getCurrentRoom()?.exits ?? {} : {}).forEach(([direction, destination]) => {
           const forward = isForwardRoom(gameState.roomId, destination);
           choices.push({ direction, forward, index: -2,
-            option: { id: `exit-${direction}`, label: EXIT_LABELS[direction] ?? `Aller vers ${direction}`,
-              intent: forward ? 'Quitter la scène et poursuivre le chemin, sans autre épreuve.' : 'Quitter la scène et revenir sur ses pas. Rien n’est perdu.' } });
+            option: { id: `exit-${direction}`, label: `${forward ? 'Avancer' : 'Revenir'} : ${rooms[destination]?.title ?? EXIT_LABELS[direction]}`,
+              intent: forward ? 'Poursuivre le chemin sans autre épreuve.' : 'Revenir sur ses pas. Rien n’est perdu.' } });
         });
         // Le choix joué dans la campagne d'abord, puis la sortie qui fait avancer, puis les autres approches.
         return choices.map((choice, position) => ({ choice, position, group: choiceGroup(choice) }))
@@ -173,8 +172,8 @@
 
     function chipElement(chip) {
       const element = document.createElement('span'); element.className = `fx ${chip.tone}`;
-      const label = document.createElement('small'); label.textContent = chip.label;
-      element.append(label, document.createTextNode ? document.createTextNode(chip.text) : chip.text);
+      if (chip.label) { const label = document.createElement('small'); label.textContent = chip.label; element.append(label); }
+      element.append(document.createTextNode ? document.createTextNode(chip.text) : chip.text);
       return element;
     }
 
@@ -213,6 +212,22 @@
     }
 
 
+    // Chance de réussite affichée : faces du D20 qui suffisent, avec 1 et 20 naturels décisifs pour une attaque.
+    function checkChance(preview) {
+      let wins = 0;
+      for (let face = 1; face <= 20; face++) {
+        if (preview.kind === 'attack' ? face === 20 || (face !== 1 && face + preview.bonus >= preview.dc) : face + preview.bonus >= preview.dc) wins++;
+      }
+      return wins * 5;
+    }
+
+    // Une épreuve porte son nom de compétence sur la carte; l'intitulé complet reste dans le résultat du dé.
+    function checkLabel(preview) {
+      if (preview.kind === 'attack') return 'Attaque';
+      return SKILL_LABELS[preview.skillKey] ?? preview.label;
+    }
+    const SKILL_LABELS = { acrobatics: 'Acrobaties', animalHandling: 'Dressage', arcana: 'Arcanes', athletics: 'Athlétisme', deception: 'Tromperie', history: 'Histoire', insight: 'Perspicacité', intimidation: 'Intimidation', investigation: 'Investigation', medicine: 'Médecine', nature: 'Nature', perception: 'Perception', performance: 'Représentation', persuasion: 'Persuasion', religion: 'Religion', sleightOfHand: 'Escamotage', stealth: 'Discrétion', survival: 'Survie' };
+
     function renderChoices() {
       renderDecisionStrip();
       const list = document.getElementById('choiceList'); list.replaceChildren();
@@ -221,37 +236,34 @@
         const card = document.createElement('button'); card.type = 'button'; card.className = `choice-card${slot === 0 && (gameState.roomId === 'title_screen' || gameState.lastReport) ? ' primary' : ''}${choice.story ? ' story' : ''}`;
         card.dataset.choice = option.id; card.dataset.shortcut = choice.shortcut; card.disabled = choice.index === -1;
         if (choice.direction) card.dataset.direction = choice.direction;
-        const number = document.createElement('span'); number.className = 'choice-number'; number.textContent = String(choice.shortcut).padStart(2, '0');
+        const number = document.createElement('span'); number.className = 'choice-number'; number.textContent = String(choice.shortcut);
         const content = document.createElement('span'), title = document.createElement('span'), detail = document.createElement('span');
         content.className = 'choice-content'; title.className = 'choice-label'; detail.className = 'choice-detail';
-        const rawTitle = PRESENTATION.choices[option.id]?.title ?? option.label, tag = rawTitle.match(CHOICE_TAG);
-        title.textContent = rawTitle.replace(CHOICE_TAG, '').replace(/^(Option|Mission|Décision|Scène \d+)\s*[–—-]\s*/, '');
+        const written = cardText(option), rawTitle = PRESENTATION.choices[option.id]?.title ?? option.label, tag = (option.label ?? '').match(CHOICE_TAG) ?? rawTitle.match(CHOICE_TAG);
+        title.textContent = written.title ?? rawTitle.replace(CHOICE_TAG, '').replace(/^(Option|Mission|Décision|Scène \d+)\s*[–—-]\s*/, '');
         let badge = null;
-        if (tag && CHOICE_BADGES[tag[1]]) { badge = document.createElement('span'); badge.className = 'choice-tag'; badge.textContent = CHOICE_BADGES[tag[1]]; }
-        const skill = PRESENTATION.skills[option.skill] ?? '';
-        detail.textContent = inWorldText(option.intent) ?? PRESENTATION.choices[option.id]?.detail ?? (option.characterId ? `${PRESENTATION.people[option.characterId]?.short ?? ''} · ${skill}`
-          : { 'title-new': 'Commencer avec le groupe à son arrivée à Verdure.', 'title-continue': choice.index === -1 ? 'Aucune sauvegarde disponible.' : 'Reprendre la progression enregistrée.', 'read-chronicle': 'Lire les dix-huit chapitres du récit de campagne.' }[option.id] ?? '');
-        content.append(...(badge ? [badge] : []), title, detail); card.appendChild(number);
+        if (tag && !choice.story && CHOICE_BADGES[tag[1]]) { badge = document.createElement('span'); badge.className = 'choice-tag'; badge.textContent = CHOICE_BADGES[tag[1]]; }
+        detail.textContent = written.detail ?? inWorldText(option.intent) ?? PRESENTATION.choices[option.id]?.detail
+          ?? { 'title-new': 'Cinq compagnons approchent de Verdure. Une fumée monte à l’horizon.', 'title-continue': choice.index === -1 ? 'Aucune partie enregistrée.' : 'Revenir là où le Clan s’est arrêté.', 'read-chronicle': 'Les dix-huit chapitres, de Verdure à l’invitation de Thay.' }[option.id] ?? '';
+        content.append(...(badge ? [badge] : []), title, detail); card.append(number, content);
         if (option.characterId) card.appendChild(portraitImage(option.characterId));
-        card.appendChild(content);
+        const row = document.createElement('span'); row.className = 'choice-fx';
         if (option.resolution && option.characterId) {
           const preview = getCheckPreview(option,option.characterId), hint = document.createElement('span');
           hint.className = 'check-preview';
-          hint.textContent = `${characters[preview.actorId].name} · niveau ${preview.level} · ${preview.label} : D20 ${preview.bonus < 0 ? '−' : '+'}${Math.abs(preview.bonus)} · ${preview.kind === 'attack' ? 'CA' : 'DD'} ${preview.dc}`;
-          content.appendChild(hint);
+          hint.textContent = `${checkLabel(preview)} ${checkChance(preview)} %`;
+          hint.title = `D20 ${preview.bonus < 0 ? '−' : '+'}${Math.abs(preview.bonus)} contre ${preview.kind === 'attack' ? 'CA' : 'DD'} ${preview.dc}`;
+          row.appendChild(hint);
         }
-        if (option.riskText) { const risk = document.createElement('span'); risk.className = 'choice-risk'; risk.textContent = inWorldText(option.riskText); content.appendChild(risk); }
-        const fxGroups = effectChips(option);
-        if (fxGroups.always.length || fxGroups.success.length || fxGroups.failure.length) {
-          const row = document.createElement('span'); row.className = 'choice-fx';
-          [['', fxGroups.always], ['Réussite', fxGroups.success], ['Échec', fxGroups.failure]].forEach(([title, chips]) => {
-            if (!chips.length) return;
-            if (title) { const tag = document.createElement('span'); tag.className = 'choice-fx-label'; tag.textContent = title; row.appendChild(tag); }
-            chips.forEach(chip => row.appendChild(chipElement(chip)));
-          });
-          content.appendChild(row);
-        }
-        const arrow = document.createElement('span'); arrow.className = 'choice-arrow'; arrow.textContent = '→'; arrow.setAttribute('aria-hidden', 'true'); card.appendChild(arrow);
+        const fxGroups = effectChips(option), risk = option.failForward && option.resolution?.risk === 'cost' ? null : RISK_TEXT[option.resolution?.risk];
+        const failure = [...fxGroups.failure, ...(risk ? [{ label: '', text: risk, tone: 'bad' }] : [])];
+        [['', fxGroups.always], ['Réussite :', fxGroups.success], ['Échec :', failure]].forEach(([title, chips]) => {
+          if (!chips.length) return;
+          const group = document.createElement('span'); group.className = 'choice-fx-group';
+          if (title) { const tag = document.createElement('span'); tag.className = 'choice-fx-label'; tag.textContent = title; group.appendChild(tag); }
+          chips.forEach(chip => group.appendChild(chipElement(chip))); row.appendChild(group);
+        });
+        if (row.children.length) content.appendChild(row);
         card.addEventListener('click', () => dispatchCommand(String(choice.shortcut))); list.appendChild(card);
       });
     }
@@ -260,7 +272,8 @@
       const heading = document.getElementById('sceneTitle');
       heading.setAttribute('tabindex', '-1');
       heading.focus?.({ preventScroll: true });
-      document.getElementById('context').scrollIntoView?.({ block: 'start', behavior: 'auto' });
+document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behavior: 'auto' });
+      const list = document.getElementById('decisions'); if (list) list.scrollTop = 0;
     }
 
     function getSceneObservations(roomId = gameState.roomId) {
@@ -329,8 +342,8 @@
       if (room.id === 'elturel_road' && !flags.eggsStolen) return { heading: room.title, paragraphs: ['Le Clan quitte Verdure après avoir transmis les renseignements trouvés dans la grotte. Un message de Leosin oriente les aventuriers vers Elturel, où ils doivent retrouver le moine et rencontrer Ontharr Frume.', flags.eggsDestroyed ? 'Les œufs ont été détruits. Aucun dragonnet ne naît pendant le voyage.' : 'Les œufs sont restés dans la grotte. Le voyage se poursuit sans les dragonnets Boule et Bill.'], chapterNumber: 5 };
       if (room.id === 'campaign_end') {
         const conclusions = {
-          simulated_victory: ['Le Clan et ses alliés parviennent à interrompre le rituel avant que Tiamat puisse franchir le portail. Les forces rassemblées devant le cercle ont donné aux aventuriers le temps d’atteindre les cultistes et de mettre fin à leur invocation.', 'Cette victoire conclut votre bataille hypothétique. Les décisions prises pour rassembler les alliés, affaiblir le Culte et protéger les civils ont déterminé cette issue.'],
-          partial_victory: ['Les aventuriers n’ont pas arrêté le rituel à temps pour empêcher toute manifestation de Tiamat. Ils parviennent cependant à la repousser, au terme d’un affrontement qui laisse les troupes alliées éprouvées.', 'Cette victoire partielle conclut votre bataille hypothétique. Le groupe a contenu la menace, mais le temps accordé au rituel et la dispersion des forces ont rendu la victoire plus coûteuse.'],
+          simulated_victory: ['Le Clan et ses alliés parviennent à interrompre le rituel avant que Tiamat puisse franchir le portail. Les forces rassemblées devant le cercle ont donné aux aventuriers le temps d’atteindre les cultistes et de mettre fin à leur invocation.', 'La bataille est gagnée. Les décisions prises pour rassembler les alliés, affaiblir le Culte et protéger les civils ont déterminé cette issue.'],
+          partial_victory: ['Les aventuriers n’ont pas arrêté le rituel à temps pour empêcher toute manifestation de Tiamat. Ils parviennent cependant à la repousser, au terme d’un affrontement qui laisse les troupes alliées éprouvées.', 'Le groupe a contenu la menace, mais le temps accordé au rituel et la dispersion des forces ont rendu la victoire plus coûteuse.'],
           failure: ['Le rituel atteint son terme avant que le Clan puisse briser le cercle. Tiamat franchit le portail et les alliés ne disposent plus des moyens nécessaires pour contenir son arrivée.', 'Cette défaite clôt une variante de la bataille. Vous pouvez revenir avant la dernière décision pour tenter une autre action, ou remonter aux checkpoints précédents afin de changer le plan du groupe.'],
           what_if: ['Le sabotage du Clan affaiblit le rituel au moment où les forces alliées atteignent le cercle. Les dragons métalliques profitent de cette ouverture pour sceller le portail et empêcher Tiamat de le franchir.', 'Cette fin appartient entièrement aux chemins What If. Elle suppose une alliance et un scellement que la campagne jouée n’a pas encore établis.']
         };
@@ -339,12 +352,19 @@
       if (room.id !== 'greenest_keep') return view;
       const briefings = [
         { until: 'sanctuaireDone', heading: 'Le temple doit être évacué', paragraphs: ['Les réfugiés sont conduits à l’intérieur de la forteresse. Le gouverneur Nighthill, qui porte lui-même les blessures de l’attaque, demande aux aventuriers d’aider les habitants encore pris dans la ville. Escobert leur indique un ancien tunnel qui rejoint la rivière.', 'Un prêtre et des paysans sont enfermés dans le temple. Des pillards en surveillent les accès et cherchent à mettre le feu à la porte sud. Le Clan doit dégager une sortie, couvrir l’évacuation et ramener les occupants derrière les remparts.'] },
-        { until: 'moulinDone', heading: 'Les pillards menacent le moulin', paragraphs: ['Le prêtre et les habitants évacués du temple ont rejoint la forteresse. Un garde apprend alors à Nighthill que les pillards se préparent à incendier le moulin, dont dépendent les réserves de nourriture de la ville.', 'Les aventuriers doivent repartir et empêcher cette destruction. Les récits de la campagne signalent une embuscade près du bâtiment; approcher sans observer les guetteurs peut exposer le groupe aux premiers coups.'] },
+        { until: 'moulinDone', heading: 'Les pillards menacent le moulin', paragraphs: ['Le prêtre et les habitants évacués du temple ont rejoint la forteresse. Un garde apprend alors à Nighthill que les pillards se préparent à incendier le moulin, dont dépendent les réserves de nourriture de la ville.', 'Les aventuriers doivent repartir et empêcher cette destruction. Une embuscade les attend sans doute près du bâtiment; approcher sans observer les guetteurs exposerait le groupe aux premiers coups.'] },
         { until: 'dragonRepelled', heading: 'Les défenseurs appellent le Clan sur les remparts', paragraphs: ['Le moulin a été sécurisé lorsque le dragon revient attaquer la forteresse. Les gardes se préparent à soutenir un nouvel assaut et le Clan les rejoint pour tenter de repousser la créature.', 'La menace concerne maintenant tous ceux qui ont trouvé refuge derrière les murs. Le groupe doit concentrer son intervention sur le dragon pour obtenir un répit.'] },
-        { until: 'duelDone', heading: 'Cyanwrath exige un adversaire', paragraphs: ['Le dragon a été chassé. Au petit matin, Langdedrosa Cyanwrath se présente avec des otages et exige d’affronter un champion. Drek’Thar se porte volontaire dans le récit de la campagne.', 'Le duel doit permettre la libération des prisonniers. Le guerrier peut être vaincu et blessé sans que l’aventure s’arrête; les autres approches proposées ouvrent des variantes de cet événement.'] },
+        { until: 'duelDone', heading: 'Cyanwrath exige un adversaire', paragraphs: ['Le dragon a été chassé. Au petit matin, Langdedrosa Cyanwrath se présente avec des otages et exige d’affronter un champion. Drek’Thar se porte volontaire.', 'Le duel doit permettre la libération des prisonniers. Personne ne sait ce que vaut la parole d’un tel adversaire, ni combien de coups il faudra encaisser pour la mettre à l’épreuve.'] },
         { until: 'actICompleted', heading: 'Retrouver le camp des pillards', paragraphs: ['Le défi de Cyanwrath a pris fin. Nighthill demande au Clan de suivre les assaillants pour découvrir leurs intentions et retrouver les richesses volées à la ville.', 'Un apprenti de Leosin Erlanthar signale également la disparition du moine. La piste des pillards doit conduire les aventuriers à leur camp et aux prisonniers qu’ils y détiennent.'] }
       ];
       return { ...view, ...(briefings.find(b => !flags[b.until]) ?? {heading:'Les instructions sont prises',paragraphs:['Le groupe peut maintenant suivre la piste des pillards et rechercher Leosin. Les habitants secourus restent à l’abri de la forteresse.']}) };
+    }
+
+    // Un sous-titre qui répète le titre de la scène n'est pas affiché deux fois.
+    function sameTitle(a, b) {
+      const words = value => new Set(String(value).toLowerCase().normalize('NFD').replace(/[^a-z ]/g, ' ').split(' ').filter(word => word.length > 3));
+      const first = words(a), second = words(b), shared = [...first].filter(word => second.has(word)).length;
+      return shared > 0 && shared >= Math.min(first.size, second.size);
     }
 
     function refreshInterface() {
@@ -353,16 +373,18 @@
       const report = gameState.lastReport, shownRoom = report ? rooms[report.roomId] : room;
       const view = getScenePresentation(shownRoom);
       const text = (id, value) => { document.getElementById(id).textContent = value; };
-      text('heroTitle', view?.hero ?? shownRoom.title);
-      document.getElementById('heroTitle').classList.toggle('long-title', !view);
+      const heroTitle = (view?.hero ?? shownRoom.title).replace(/\s+/g, ' ');
+      text('heroTitle', heroTitle);
       const sceneAct = Object.keys(DATA.actRooms).find(a => DATA.actRooms[a].includes(shownRoom.id)) ?? acts.current;
-      text('heroEyebrow', view?.eyebrow ?? (sceneAct === 'ACT_V' ? 'What If · Une bataille hypothétique' : `Acte ${sceneAct.slice(4)} · ${shownRoom.title}`));
+      text('heroEyebrow', shownRoom.id === 'title_screen' ? 'Une chronique de la Côte des Épées' : sceneAct === 'ACT_V' ? 'Et si… · Une bataille imaginée' : `Acte ${sceneAct.slice(4)}`);
       text('heroTagline', view?.tagline ?? '');
       document.getElementById('heroTagline').hidden = !view?.tagline;
       text('sceneCoordinate', view?.location ?? shownRoom.title);
-      text('sceneTitle', pending ? 'Le groupe passe à l’action' : report?.title ?? view?.heading ?? room.title);
+      const heading = pending ? 'Le groupe passe à l’action' : report?.title ?? view?.heading ?? room.title;
+      text('sceneTitle', heading);
+      document.getElementById('sceneTitle').hidden = !report && !pending && sameTitle(heading, heroTitle);
       const chapter = view?.chapterNumber ?? shownRoom.chapter;
-      text('chapterLabel', chapter ? `Chapitre ${CHRONICLE_CHAPTERS[chapter - 1].title}` : 'Récit alternatif · La bataille finale');
+      text('chapterLabel', chapter ? `Chapitre ${CHRONICLE_CHAPTERS[chapter - 1].title}` : 'La bataille finale');
       text('pageNumber', chapter ? String(chapter).padStart(2,'0') : '◇');
       text('decisionTitle', pending ? 'Le D20 roule…' : report ? 'La suite' : room.id === 'title_screen' ? 'Ouvrir le récit' : 'Que faites-vous ?');
       const narrative = document.getElementById('sceneNarrative'); narrative.replaceChildren();

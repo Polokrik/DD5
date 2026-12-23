@@ -14,6 +14,14 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 - **Bataille finale hypothétique** (acte V) présente dans le code mais masquée aux joueurs :
   `index.html?whatif=1` pour la tester.
 
+## Présentation
+
+- **Livre ouvert** : l'image entière et le récit à gauche, les décisions à droite, toujours visibles.
+  Sur téléphone, un bouton collé en bas d'écran mène aux choix.
+- **Cartes** : un titre, une phrase d'intention (`src/scripts/46-textes-des-cartes.js`), puis les chances
+  de réussite et les conséquences. Aucun vocabulaire de méthode (« checkpoint », « variante ») à l'écran.
+- **Police** : Alegreya et Alegreya Sans, embarquées (licence OFL, `docs/licences/`).
+
 ## Règles de jeu
 
 - **Épreuves D20** : personnage, caractéristique, maîtrise, niveau et DD affichés avant le clic;

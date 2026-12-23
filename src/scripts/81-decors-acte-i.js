@@ -32,7 +32,7 @@
     }
 
     function drawStreet(g) {
-      drawNightSky(g); paint(g, ART.wallDark, 0, 125, 320, 75);
+      drawNightSky(g); paint(g, ART.ridge, 0, 110, 320, 16); paint(g, ART.wallDark, 0, 125, 320, 75);
       pixelPolygon(g, [[95,200],[145,113],[181,113],[229,200]], ART.path);
       drawTower(g, 151, 123, 34, 15);
       for (let side = 0; side < 2; side++) for (let i = 0; i < 4; i++) {
@@ -53,7 +53,7 @@
     }
 
     function drawKeep(g) {
-      drawNightSky(g); paint(g, ART.soil, 0, 139, 320, 61);
+      drawNightSky(g); paint(g, ART.ridge, 0, 110, 320, 30); paint(g, ART.soil, 0, 139, 320, 61);
       paint(g, ART.stoneDark, 152, 93, 168, 65); paint(g, ART.stone, 160, 100, 160, 48);
       for (let i = 0; i < 40; i++) paint(g, ART.stone, 153 + i * 4, 90, 3, 6);
       for (let row = 0; row < 6; row++) for (let i = 0; i < 15; i++) paint(g, ART.wallDark, 160 + i * 11 + row % 2 * 5, 103 + row * 7, 8, 1);

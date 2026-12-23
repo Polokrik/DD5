@@ -3,7 +3,7 @@
   "hill_overlook": {
     "id": "hill_overlook",
     "title": "Verdure en flammes",
-    "description": "Du promontoire, Greenest n’est qu’un brasier. Lennithon fend le ciel, et les survivants appellent au secours.",
+    "description": "Du promontoire, Verdure n’est qu’un brasier. Lennithon fend le ciel, et les survivants appellent au secours.",
     "objects": [
       "ville en flammes",
       "Lennithon",
@@ -33,7 +33,7 @@
             "scene1Done": true
           },
           "gotoRoom": "swift_street",
-          "checkpoint": "Scène 1 résolue — Approche de Greenest"
+          "checkpoint": "Scène 1 résolue — Approche de Verdure"
         },
         "onFailurePost": {
           "gotoRoom": "swift_street",
@@ -71,14 +71,14 @@
             "scene1Done": true
           },
           "gotoRoom": "swift_street",
-          "checkpoint": "Scène 1 résolue — Approche de Greenest"
+          "checkpoint": "Scène 1 résolue — Approche de Verdure"
         },
         "onFailurePost": {
           "setFlags": {
             "scene1Done": true
           },
           "gotoRoom": "swift_street",
-          "checkpoint": "Scène 1 résolue — Approche de Greenest"
+          "checkpoint": "Scène 1 résolue — Approche de Verdure"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
         "intent": "Ellyjobell cherche un accès à couvert. En cas de repérage, le groupe gagnera la ville avec une blessure et davantage d’alerte."
@@ -584,7 +584,7 @@
       },
       {
         "id": "duel-accept",
-        "label": "What If — Vaincre Cyanwrath dès Greenest (Drek’Thar)",
+        "label": "What If — Vaincre Cyanwrath dès Verdure (Drek’Thar)",
         "characterId": "drekthar",
         "skill": "duel",
         "resolution": {
@@ -624,7 +624,7 @@
         "effects": {
           "chaos": 2,
           "moraleGroupe": -2,
-          "message": "Le refus glace la foule. Cyanwrath ricane et marque Greenest au fer rouge."
+          "message": "Le refus glace la foule. Cyanwrath ricane. Verdure n’oubliera pas ce matin."
         },
         "onSuccess": {
           "setFlags": {
@@ -913,7 +913,7 @@
         "id": "strategy-metallic",
         "label": "Vote — Priorité aux dragons métalliques",
         "effects": {
-          "message": "Vous placez la diplomatie draconique au cœur de la campagne.",
+          "message": "Le Clan place la diplomatie draconique au cœur de la lutte contre le Culte.",
           "councilReputation": {
             "harpers": 1,
             "gauntlet": 0,
@@ -1089,7 +1089,7 @@
           "deathType": "replaceable"
         },
         "effects": {
-          "message": "Votre serment de campagne convainc les dragons de soutenir la coalition.",
+          "message": "Le serment du Clan convainc les dragons de soutenir la coalition.",
           "councilReputation": {
             "harpers": 1,
             "gauntlet": 1,

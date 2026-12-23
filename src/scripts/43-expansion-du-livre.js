@@ -440,7 +440,7 @@
           "id": "portail-sorts",
           "title": "La dernière exploration de Darrin",
           "paragraphs": [
-            "Avant de franchir le cercle, Darrin explore encore une chambre piégée et y récupère deux sorts. Les notes de campagne ne précisent pas leurs noms. Cette découverte lui donne une raison de s’attarder dans les sous-sols, sans attribuer au personnage une formule particulière qui ne figure pas dans ces notes."
+            "Avant de franchir le cercle, Darrin explore encore une chambre piégée et y récupère deux sorts.  Cette découverte lui donne une raison de s’attarder dans les sous-sols, sans attribuer au personnage une formule particulière qui ne figure pas dans ces notes."
           ],
           "source": "JDR DD5 2023.xlsx — Tyranny of dragons!188"
         }
@@ -681,7 +681,7 @@
       "paragraphs": [
         "Les explications du Clan ne suffisent pas à faire disparaître les divergences. Il faut encore convenir de l’emploi des forces et des réseaux que les factions peuvent réunir. Une offensive réclame des combattants; une infiltration dépend de renseignements fiables; le sabotage peut retarder le Culte, sans garantir que ses chefs tomberont avec ses convois.",
         "Les aventuriers peuvent aussi défendre la recherche d’alliés parmi les dragons métalliques. Rien ne permet encore de tenir leur concours pour acquis. Cette proposition engage le Conseil à poursuivre une piste diplomatique, au lieu de transformer d’emblée des puissances indépendantes en troupes disponibles.",
-        "Le vote proposé détermine ici la position que soutient le groupe et ses rapports avec les délégations. Le départ suivant demeure lié à l’enquête confiée au Clan : retrouver Varam le Blanc, qui rechercherait un masque disparu près de Boareskyr. Le choix d’une priorité ne permet pas de sauter cette étape du récit."
+        "Le vote proposé détermine ici la position que soutient le groupe et ses rapports avec les délégations. Le départ suivant demeure lié à l’enquête confiée au Clan : retrouver Varam le Blanc, qui rechercherait un masque disparu près de Boareskyr. Quelle que soit la priorité retenue, il faudra d’abord retrouver Varam."
       ],
       "observations": [
         {
@@ -941,7 +941,7 @@
       "paragraphs": [
         "Les compagnons peuvent désormais mesurer le chemin parcouru depuis Verdure. Le trésor suivi jusqu’à Cumulus, la recherche des masques, le soulèvement contre Arauthator et la délivrance de la Forêt Brumeuse ont fourni au Conseil des renseignements et des occasions de s’unir. Les conditions des dragons et l’invitation de Thay montrent aussi ce qui demande encore une réponse.",
         "Le bilan proposé ici rassemble les appuis obtenus par vos décisions. Il permet de voir si les factions soutiennent le Clan. Rien n’est encore décidé : la suite reste à vivre.",
-        "Le récit de la campagne peut se refermer sur l’invitation à Thay."
+        "L’histoire s’arrête pour l’instant sur l’invitation de Thay."
       ],
       "observations": [
         {
@@ -956,7 +956,7 @@
           "id": "bilan-soutien",
           "title": "Comprendre ce que mesure le bilan des factions",
           "paragraphs": [
-            "Les réputations et la confiance réunies au fil des choix déterminent le soutien militaire dont le Clan disposera. Elles permettent de comparer des parcours alternatifs."
+            "Les réputations et la confiance réunies au fil des choix déterminent le soutien militaire dont le Clan disposera. Chaque voix gagnée ou perdue en chemin compte ici."
           ],
           "source": "Mécanique de jeu existante, distincte du journal de campagne"
         }
@@ -974,7 +974,7 @@
       "failureTitle": "La filature de Sislay est découverte",
       "failure": [
         "Un des pillards se retourne avant que Sislay ait retrouvé son couvert. Les hommes qu’elle suivait referment leur mouvement sur elle et la séparent du reste du groupe. Cette fois, la distance qui devait protéger l’approche ne suffit pas à la mettre hors d’atteinte.",
-        "Sislay est capturée. Les autres compagnons doivent poursuivre avec ceux qui peuvent encore agir ou revenir à la décision précédente pour reprendre la filature."
+        "Sislay est capturée. Les autres compagnons doivent poursuivre la filature avec ceux qui peuvent encore agir."
       ]
     },
     "attaquer-arriere-garde": {
@@ -1034,7 +1034,7 @@
       "failureTitle": "Sislay est arrêtée auprès des captifs",
       "failure": [
         "L’approche discrète échoue avant que Sislay ait pu faire sortir Leosin. Les gardes découvrent sa présence près des prisonniers et l’empêchent de rejoindre ses compagnons.",
-        "Sislay est capturée et le sauvetage n’est pas accompli. Une autre intervention peut encore être menée par les membres capables d’agir; le retour à la décision précédente permet de reprendre avant sa capture."
+        "Sislay est capturée et le sauvetage n’est pas accompli. Une autre intervention peut encore être menée par ceux qui sont encore libres."
       ]
     },
     "observer-leaders": {
@@ -1118,7 +1118,7 @@
       "failureTitle": "Cyanwrath repousse la tentative de revanche",
       "failure": [
         "Drek’Thar engage l’assaut, mais Cyanwrath parvient à reprendre l’avantage et le touche avant qu’il puisse porter le coup décisif. Le guerrier doit céder du terrain au lieu de finir le duel.",
-        "Le demi-dragon tient encore la salle. Selon son état avant le combat, Drek’Thar est blessé ou tombe à terre; le groupe peut tenter une autre approche ou revenir avant cet affrontement."
+        "Le demi-dragon tient encore la salle. Drek’Thar recule sous les coups; le groupe devra trouver une autre façon de passer."
       ]
     },
     "duel-bjolnir": {
@@ -1142,7 +1142,7 @@
       "failureTitle": "Le détour de Sislay est découvert",
       "failure": [
         "L’un des gardiens remarque le mouvement de Sislay avant que les autres puissent la suivre. Les adversaires se rabattent sur elle et coupent le passage qu’elle cherchait à ouvrir au groupe.",
-        "Sislay est capturée et la traversée n’est pas obtenue. Ceux qui peuvent encore agir doivent reprendre la décision ou revenir avant son départ."
+        "Sislay est capturée et la traversée n’est pas obtenue. Ceux qui restent libres doivent trouver un autre passage."
       ]
     },
     "strategie-kairon": {
@@ -1251,7 +1251,7 @@
       "successTitle": "Une approche discrète des chariots suspects",
       "success": [
         "Ellyjobell profite de son travail au sein du convoi pour s’approcher du chargement surveillé. Elle observe les déplacements autour des chariots et revient avec des renseignements sans attirer les gardes jusqu’à ses compagnons.",
-        "Le groupe peut poursuivre son voyage en sachant mieux quels véhicules garder à l’œil. Son enquête reste dissimulée pour cette étape."
+        "Le groupe peut poursuivre son voyage en sachant mieux quels véhicules garder à l’œil. Personne ne soupçonne son enquête."
       ],
       "failureTitle": "Ellyjobell est repérée et capturée",
       "failure": [
@@ -1294,7 +1294,7 @@
       "failureTitle": "La reconnaissance attire les guetteurs",
       "failure": [
         "Un guetteur remarque Ellyjobell avant la fin de sa reconnaissance. La tentative la laisse blessée et les mouvements autour du château deviennent plus méfiants.",
-        "La compagnie peut encore entrer à Naerytar, mais l’alerte a augmenté. Elle devra adapter son approche ou revenir avant cette sortie."
+        "La compagnie peut encore entrer à Naerytar, mais l’alerte a augmenté. Il faudra s’y prendre autrement."
       ]
     },
     "naerytar-entree": {
@@ -1305,7 +1305,7 @@
       ]
     },
     "naerytar-allie": {
-      "successTitle": "La couverture de Bjolnir tient pour cette étape",
+      "successTitle": "La couverture de Bjolnir tient",
       "success": [
         "Bjolnir se présente comme un allié du Culte et soutient sa couverture assez longtemps pour détourner les premiers soupçons. Le groupe évite de provoquer immédiatement l’ensemble des gardes.",
         "Le passage devient moins surveillé, mais entretenir ce mensonge éprouve la compagnie. L’avantage est limité à cette approche : il ne transforme pas les membres du Clan en véritables serviteurs de Tiamat."
@@ -1332,7 +1332,7 @@
       "failureTitle": "Le sabotage attire la garnison",
       "failure": [
         "Darrin ne parvient pas à maîtriser sa tentative comme il l’espérait. L’explosion le blesse et attire l’attention vers la cour avant que le transport du butin soit réellement compromis.",
-        "Le groupe doit poursuivre avec une alerte accrue et davantage de désordre. Revenir à la décision précédente permet de renoncer à cette approche."
+        "Le groupe doit poursuivre avec une alerte accrue et davantage de désordre. Les gardes accourent déjà."
       ]
     },
     "naerytar-prisonniers": {
@@ -1344,7 +1344,7 @@
       "failureTitle": "L’assaut contre les chaînes échoue",
       "failure": [
         "Drek’Thar ne parvient pas à dégager les prisonniers. Le fracas attire les gardes et l’affrontement le laisse grièvement blessé avant que le groupe puisse se retirer.",
-        "Les captifs ne sont pas libérés par cette tentative et l’alerte augmente dans les tours. Le Clan doit choisir une autre voie ou revenir avant l’assaut."
+        "Les captifs ne sont pas libérés par cette tentative et l’alerte augmente dans les tours. Le Clan doit choisir une autre voie."
       ]
     },
     "naerytar-escape": {
@@ -1418,7 +1418,7 @@
       "failureTitle": "Le ralliement est obtenu au terme d’un entretien éprouvant",
       "failure": [
         "Bjolnir doit soutenir plus longtemps son raisonnement pour faire entendre à Blagothkus la contradiction entre la fierté des géants et le service rendu aux dragons. La discussion éprouve la compagnie et ajoute au désordre de ses préparatifs.",
-        "Le géant finit pourtant par accepter d’aller entendre Eskarotha. Après leur conversation, il renonce à soutenir le retour de Tiamat et se retourne contre les cultistes. Le ralliement suit l’issue de la chronique; le coût de cette discussion demeure pour le Clan."
+        "Le géant finit pourtant par accepter d’aller entendre Eskarotha. Après leur conversation, il renonce à soutenir le retour de Tiamat et se retourne contre les cultistes. Le Clan sort éprouvé de cette longue discussion."
       ]
     },
     "skyreach-rezmir": {
@@ -1433,7 +1433,7 @@
       "failure": [
         "Les compagnons peinent à faire agir leurs forces ensemble dans les niveaux inférieurs. Les affrontements éprouvent leur moral et ajoutent au désordre à bord. Ils viennent néanmoins à bout de deux mages rouges et d’une gargouille, en gardant l’un des mages prisonnier.",
         "Le combat contre Rezmir s’ouvre par des boules de feu et un sort fracassant, puis le demi-dragon riposte avec son acide. Il finit inconscient et ligoté. Les renseignements du mage rouge et le livre Derrière la Porte de Fer révèlent le sacrifice d’âmes préparé pour le retour de Tiamat.",
-        "Rezmir se suicide pendant sa captivité sans rien révéler. L’issue rapportée par la chronique est conservée; la coordination difficile a coûté moral et tranquillité au groupe. Le Clan peut encore descendre vers Glazael avant de négocier son départ."
+        "Rezmir se suicide pendant sa captivité sans rien révéler. La victoire est là, mais elle a coûté plus d’efforts que prévu. Le Clan peut encore descendre vers Glazael avant de négocier son départ."
       ]
     },
     "skyreach-proteger": {
@@ -1448,7 +1448,7 @@
       "successTitle": "Le Clan emporte une part du trésor",
       "success": [
         "Les hommes de Blagothkus maîtrisent Glazael et le gardent captif. Le Clan accepte de prélever des richesses et des trophées au lieu de soutenir jusqu’au bout l’opposition de Bjolnir au partage.",
-        "La prise satisfait une partie de la compagnie, mais ce choix pèse sur les relations du Clan avec les Ménestrels. Aucun montant précis n’est ajouté aux ressources : le récit garde la décision, sans inventer un inventaire historique.",
+        "La prise satisfait une partie de la compagnie, mais ce choix pèse sur les relations du Clan avec les Ménestrels. Chacun emporte ce qu’il peut porter. Bjolnir, lui, regarde ailleurs.",
         "Le groupe reprend ensuite la négociation du départ. Blagothkus le dépose près de Secomber, à quelques jours de Waterdeep, en conservant son château et le dragon capturé."
       ]
     },
@@ -1647,10 +1647,10 @@
       ]
     },
     "thay-conseil": {
-      "successTitle": "Le récit rejoint l’invitation de Thay",
+      "successTitle": "L’invitation de Thay",
       "success": [
-        "Les compagnons disposent du message de Thay, de la demande de Lady Silverhand et des explications d’Islabus. Ils doivent encore déterminer la réponse qu’ils souhaitent porter; aucune décision de voyage ni audience n’est ajoutée à la campagne.",
-        "Le Clan peut maintenant faire le bilan des appuis obtenus pendant ce parcours. Le livre s’arrête ensuite à cette frontière, en attendant la suite de la campagne."
+        "Les compagnons disposent du message de Thay, de la demande de Lady Silverhand et des explications d’Islabus. Ils doivent encore décider de la réponse à donner.",
+        "Il est temps de compter ceux qui se tiennent aux côtés du Clan. Les pages suivantes sont encore blanches."
       ]
     }
   },

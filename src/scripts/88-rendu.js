@@ -3,6 +3,7 @@
       const key = PRESENTATION.scenes[gameState.lastReport?.roomId ?? gameState.roomId]?.art ?? 'keep';
       const direction=getActionDirection(), progress=effectProgress();
       ctx.imageSmoothingEnabled=false;
+      paint(ctx, ART.soil, 0, 0, 320, 200);
       const lightning = key === 'verdure' && !uiState.reducedMotion ? lightningLevel(gameState.tick) : 0;
       ctx.drawImage(lightning ? getLitScene(key, lightning) : getSceneArt(key),0,0);
       const shownRoom = gameState.lastReport?.roomId ?? gameState.roomId;

@@ -414,7 +414,7 @@
         },
         "onFailurePost": {
           "gotoRoom": "act2_confrontation",
-          "message": "Le passage reste barré. Le groupe peut tenter une autre approche ou revenir avant cette décision."
+          "message": "Le passage reste barré. Il faut trouver une autre façon de passer."
         },
         "riskText": "L'intervenant risque une blessure grave; s'il est déjà blessé, il peut mourir."
       },
@@ -442,7 +442,7 @@
         },
         "onFailurePost": {
           "gotoRoom": "act2_confrontation",
-          "message": "Le passage reste barré. Le groupe peut tenter une autre approche ou revenir avant cette décision."
+          "message": "Le passage reste barré. Il faut trouver une autre façon de passer."
         },
         "riskText": "Un échec peut entraîner sa capture."
       },

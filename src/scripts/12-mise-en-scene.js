@@ -289,7 +289,7 @@
     "failureTitle": "Les pillards conservent leurs positions",
     "failure": [
       "Bjolnir tente d’attirer les assaillants loin du temple, mais leur ligne tient et sa tentative lui coûte des blessures. Le groupe doit couvrir son repli sans avoir pu rejoindre les occupants.",
-      "Les aventuriers reviennent à la forteresse. Le sauvetage n’est pas accompli; ils peuvent repartir vers le temple avec une autre approche ou revenir avant cette décision."
+      "Les aventuriers reviennent à la forteresse. Le sauvetage n’est pas accompli; il leur faut trouver une autre façon d’atteindre le temple."
     ]
   },
   "moulin-furtif": {
@@ -301,7 +301,7 @@
     "failureTitle": "Les guetteurs prennent l’avantage",
     "failure": [
       "Ellyjobell est repérée pendant sa reconnaissance. Les guetteurs donnent l’alerte et la blessent avant que ses compagnons puissent lui assurer un repli.",
-      "La compagnie revient derrière les remparts sans avoir sécurisé le moulin. Les pillards le menacent toujours: le groupe doit préparer une nouvelle intervention ou revenir avant cette tentative."
+      "La compagnie revient derrière les remparts sans avoir sécurisé le moulin. Les pillards le menacent toujours, et il faut trouver une autre façon d’intervenir."
     ]
   },
   "camp-liberation": {
@@ -322,14 +322,14 @@
     "successTitle": "Le groupe se dirige vers les composants du rituel",
     "success": [
       "Les aventuriers choisissent de frapper les moyens qui alimentent l’invocation. Ils devront reconnaître les composants essentiels dans les lignes de ravitaillement, puis franchir leurs protections pour atteindre le relais.",
-      "Dans cette bataille hypothétique, le sabotage affaiblit le dispositif ennemi avant l’affrontement final. Des erreurs pendant l’approche laisseront cependant le rituel progresser."
+      "Le sabotage affaiblit le dispositif ennemi avant l’affrontement final. Des erreurs pendant l’approche laisseront cependant le rituel progresser."
     ]
   },
   "plan-decapitation": {
     "successTitle": "La troupe cherche le commandement du Culte",
     "success": [
       "Le Clan rassemble ses appuis pour percer jusqu’à la tente de commandement. Neutraliser le lieutenant doit désorganiser les troupes qui protègent le rituel et faciliter l’avance des alliés.",
-      "Le groupe s’engage dans une confrontation directe. Cette variante expose ses combattants aux coups et ne prévoit pas de détour préalable pour évacuer les civils."
+      "Le groupe s’engage dans une confrontation directe. Les combattants s’exposent aux coups, et personne n’a le temps d’évacuer les civils."
     ]
   },
   "plan-evacuation": {
@@ -372,7 +372,7 @@
     "successTitle": "Drek’Thar abat Cyanwrath",
     "success": [
       "Drek’Thar engage le duel et soutient les attaques du demi-dragon sans lui laisser imposer le combat. Le guerrier profite des ouvertures qui se présentent pour riposter, jusqu’à porter les coups qui font tomber Cyanwrath. Son adversaire ne se relève pas.",
-      "Les otages sont libérés et rejoignent les défenseurs de la forteresse. Drek’Thar revient auprès du Clan, vainqueur d’un affrontement qui se terminait autrement dans la campagne. Cyanwrath est mort à Verdure; le groupe ne pourra pas le retrouver vivant dans la grotte des pillards."
+      "Les otages sont libérés et rejoignent les défenseurs de la forteresse. Drek’Thar revient auprès du Clan, vainqueur d’un affrontement que nul ne le croyait capable de gagner. Cyanwrath est mort à Verdure; le groupe ne pourra pas le retrouver vivant dans la grotte des pillards."
     ],
     "failureTitle": "Drek’Thar tombe sous les coups de Cyanwrath",
     "failure": [
@@ -384,7 +384,7 @@
         "title": "Drek’Thar ne survit pas au duel",
         "paragraphs": [
           "Déjà blessé, Drek’Thar s’avance néanmoins contre Cyanwrath. Le guerrier tente de lui tenir tête, mais les coups du demi-dragon aggravent ses blessures jusqu’à l’abattre. Lorsque ses compagnons peuvent enfin le rejoindre, il est mort.",
-          "Cyanwrath ordonne la libération des otages, que le Clan reconduit à la forteresse. Cette variante a coûté la vie à Drek’Thar: il ne pourra plus participer aux décisions suivantes. Le retour au checkpoint permet de reprendre avant le choix qui l’a exposé à ce risque mortel."
+          "Cyanwrath ordonne la libération des otages, que le Clan reconduit à la forteresse. Le duel a coûté la vie à Drek’Thar. Le Clan devra continuer sans lui. "
         ]
       }
     },

@@ -322,9 +322,9 @@
 });
     const SCENE_MEMORIES = [
       {id:'cyanwrath-verdure',rooms:['act2_confrontation'],flags:{WHAT_IF_CYANWRATH_DEAD:true},
-        paragraphs:['Dans votre parcours, Cyanwrath est mort à Verdure. Aucun nouveau duel contre lui ne peut avoir lieu dans cette grotte.']},
+        paragraphs:['Cyanwrath est mort à Verdure, de la main de Drek’Thar. Personne ne défend plus cette salle en son nom.']},
       {id:'cyanwrath-vivant',rooms:['roper_lair','egg_chamber'],flags:{confrontationDone:true,cyanwrathDead:false},
-        paragraphs:['Vous avez obtenu le passage sans tuer Cyanwrath. Le champion demeure vivant derrière le Clan; la revanche de la chronique n’a pas eu lieu dans ce parcours.']},
+        paragraphs:['Vous avez obtenu le passage sans tuer Cyanwrath. Le champion demeure vivant derrière le Clan, et Drek’Thar n’a pas eu sa revanche.']},
       {id:'oeufs-emportes',rooms:['elturel_road'],flags:{eggsStolen:true},
         paragraphs:['Vous avez emporté les deux œufs noirs. Leur transport et la protection des petits dragons feront désormais partie du voyage du Clan.']},
       {id:'oeufs-detruits',rooms:['elturel_road','northern_road'],flags:{eggsDestroyed:true},
@@ -332,13 +332,13 @@
       {id:'oeufs-laisses',rooms:['elturel_road','northern_road'],flags:{eggsLeft:true},
         paragraphs:['Vous avez laissé les œufs dans la grotte. Le Clan poursuit sa route sans dragonnets à protéger ou à confier à la guilde.']},
       {id:'portail-sabote',rooms:['hunting_lodge','skyreach_castle'],flags:{portalDamaged:true},
-        paragraphs:['Vous avez endommagé les glyphes du portail avant de partir. Cette variante conserve la trace du sabotage dans le bilan de votre passage à Naerytar.']},
+        paragraphs:['Vous avez endommagé les glyphes du portail avant de partir. Personne ne vous suivra par ce chemin.']},
       {id:'portail-releve',rooms:['hunting_lodge'],flags:{portalObserved:true},
-        paragraphs:['Vos relevés du cercle sont conservés. Vous avez choisi d’étudier le passage et de le laisser intact.']},
+        paragraphs:['Vous avez gardé vos relevés du cercle. Vous avez choisi d’étudier le passage et de le laisser intact.']},
       {id:'alliance-metallique',rooms:['misty_forest_chronicle','council_resolution'],flags:{metallicAlliance:true},
-        paragraphs:['Dans ce parcours alternatif, votre plaidoyer a obtenu l’alliance des dragons métalliques. Cet appui compte dans le soutien disponible pour la bataille hypothétique.']},
+        paragraphs:['Votre plaidoyer a obtenu l’alliance des dragons métalliques. Le Clan ne se battra pas seul.']},
       {id:'dragon-protege',rooms:['act3_epilogue'],flags:{skyreachDragonProtected:true},
-        paragraphs:['Au trésor de Glazael, vous avez privilégié la protection du captif. Cette décision renforce la confiance des Ménestrels dans votre parcours.']},
+        paragraphs:['Au trésor de Glazael, vous avez privilégié la protection du captif. Les Ménestrels s’en souviendront.']},
       {id:'dragon-butin',rooms:['act3_epilogue'],flags:{dragonTreasureClaimed:true},
         paragraphs:['Vous avez choisi de prélever du butin. Le moral du groupe s’en trouve renforcé, au prix de la confiance des Ménestrels.']}
     ];

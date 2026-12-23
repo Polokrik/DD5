@@ -44,6 +44,7 @@ marqueurs, remplacés à l'assemblage par la feuille de style et par les scripts
 - **Voir un sprite** : `node tools/sprite-lab.cjs planche.png --mode shape drekthar malar`
   (modes `color`, `value`, `shape`). Modèles dans `85-sprites-protagonistes.js`.
 - **Ajouter un test** : un fichier `tests/*.test.cjs`; `tests/support.cjs` démarre le moteur sans navigateur.
+- **Tous les parcours navigateur en parallèle** : `NODE_PATH=$(npm root -g) node tools/tests-navigateur.cjs`.
 - **Tests navigateur** (Chromium via Playwright, hors `node --test`) : `node tests/browser-smoke.cjs`,
   `book-browser.cjs`, `verdure-browser.cjs`, `d20-browser.cjs`. Variable `DD5_CHROMIUM_PATH` pour
   désigner un Chromium précis.
