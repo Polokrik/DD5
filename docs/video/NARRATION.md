@@ -1,33 +1,51 @@
-# Narration — « Le Clan d'Estain »
+# La geste du Clan d'Estain
 
-Texte à lire par le narrateur, posé au montage. Il n'est jamais affiché. 230 mots, environ 77 s de voix pour
-1 min 30 d'image : débit normal de conteur (à peu près 3 mots par seconde), avec un souffle entre deux paragraphes.
-Repères minutés : [narration.srt](rendu/narration.srt). Le texte vit dans `tools/video/titres.js` (`NARRATION`).
+Texte du narrateur, à dire comme un ménestrel devant l'âtre : on raconte une scène, on ne décrit pas une image. Il
+n'est jamais affiché. 221 mots, environ 80 s à un débit posé, pour 1 min 30 de vidéo. Les temps sont dans
+[narration.srt](rendu/narration.srt); la source est `tools/video/titres.js` (`NARRATION`).
 
-| Départ | À l'image | Le narrateur |
-| --- | --- | --- |
-| 0:01 | La fumée, puis **I · Verdure** | Leur guilde les avait envoyés escorter un marchand. Ils trouvèrent Verdure en flammes, sous les ailes d'un dragon bleu. |
-| 0:09 | Ellyjobell et la brume; le tir de Sislay aux remparts | Ellyjobell cacha les réfugiés du temple dans la brume, puis Sislay et le Clan repoussèrent le dragon à coups de flèches. |
-| 0:16 | Le duel de l'aube, les otages | Au matin, Drek'Thar perdit son duel contre Langdedrosa, mais les otages furent libérés. |
-| 0:22 | **II · La piste du trésor**, Sislay montre la cage, puis la revanche | Sislay eut l'idée d'infiltrer le camp des pillards, Darrin y entra déguisé pour libérer le moine Leosin, et c'est sous la montagne que Drek'Thar tint sa revanche. |
-| 0:32 | Naerytar, les caisses, les flèches de Sislay | Ils entrèrent à Naerytar dans des caisses de trésor, et les hommes-lézards se soulevèrent. |
-| 0:37 | **III · Les alliés**, la bannière de Talis | Dans un pavillon perdu sous la neige, Ellyjobell retrouva Talis, qu'elle cherchait depuis Verdure et qui trahit le Culte. |
-| 0:44 | Les départs, puis **Kairon**, puis **Malar** | Drek'Thar et Sislay partirent de leur côté. Kairon se joignit au Clan, puis Malar, rencontré dans un recoin du château volant. |
-| 0:52 | Les runes, le géant | Bjolnir y parla à la morte dont l'esprit portait les murs, et le géant qu'elle avait épousé se retourna contre le Culte. |
-| 1:01 | Fin de **IV · L'appel des dragons**, puis le bassin | Dans la tombe de Diderius, le sang de Kairon réveilla un bassin qui fait comprendre le monde. |
-| 1:07 | L'iceberg | Malar poussa les kobolds d'Arauthator à la révolte, et le dragon blanc périt sous les coups de ceux qu'il avait asservis. |
-| 1:13 | La caverne, puis l'arbre | Le dragon vert s'enfuyait quand Darrin l'abattit. La caverne s'écroula, et c'est un arbre revenu à la vie qui les protégea. |
-| 1:20 | La lettre de Thay | Aujourd'hui, les mages rouges de Thay leur proposent une audience. Ils n'ont pas encore répondu. |
-| 1:26 | Le titre | *(silence)* |
+## Verdure
 
-## D'où viennent les faits
+**0:00** — Approchez, et écoutez la geste du Clan d'Estain. Ils escortaient un marchand vers Verdure, lorsque soudain
+retentit le rugissement d'un dragon.
 
-Tout est dans la [chronique](../CHRONIQUE_CAMPAGNE.md) ou dans le journal du groupe (`sources/JDR DD5 2023.xlsx`).
+**0:10** — Ellyjobell lève un brouillard si épais que les réfugiés s'échappent sous le nez des pillards, et le Clan
+court aux remparts repousser la bête.
 
-- Le bassin de Diderius : « nous offre la compréhension du monde » (*Rise of Tiamat*, ligne 67).
-- Le dragon vert abattu par Darrin, la caverne, l'arbre qui revit : lignes 254 et 255.
-- La révolte des kobolds obtenue par Malar : ligne 143.
-- **Sislay** : le journal ne lui donne aucun exploit individuel. L'idée d'infiltrer le camp pour libérer Leosin et les
-  flèches bien placées viennent du MJ (décembre 2026). Le journal
-  confirme le reste : Darrin part seul, la nuit, déguisé (lignes 45 à 48). Ses tirs sont placés dans deux combats
-  joués, l'assaut du dragon à Verdure et la bataille de Naerytar contre les brutaciens (lignes 180 à 182).
+**0:18** — À l'aube, Drek'Thar affronte Langdedrosa pour sauver les otages, et laisse son honneur dans la poussière.
+
+## La piste du trésor
+
+**0:25** — La nuit venue, sur une idée de Sislay, Darrin se glisse déguisé dans le camp ennemi, et les prisonniers
+s'enfuient entre les tentes en feu.
+
+**0:33** — Et quand Drek'Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.
+
+*(Le narrateur se tait : le Clan jaillit des caisses de Naerytar et tout un peuple se lève.)*
+
+## Les alliés
+
+**0:40** — Au milieu des neiges, Ellyjobell retrouve enfin Talis, qui trahit le Culte. Drek'Thar et Sislay font leurs
+adieux, Kairon l'occultiste se joint au Clan, et Malar le voleur surgit de l'ombre.
+
+**0:53** — Au-dessus des nuages vole un château que porte l'âme d'une morte. Bjolnir lui parle, et le géant, son époux,
+se retourne contre le Culte.
+
+## L'appel des dragons
+
+**1:02** — Kairon verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.
+
+**1:07** — Au cœur d'un iceberg, Malar harangue les kobolds, et le dragon blanc tombe sous les coups de ses propres
+esclaves.
+
+**1:14** — Le dragon vert s'enfuit, Darrin l'abat, la caverne s'écroule, et voilà qu'un vieil arbre reprend vie pour les
+abriter.
+
+**1:22** — Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?
+
+*(Le titre répond : « L'histoire reste à écrire. »)*
+
+---
+
+Le ton vient de l'ouverture de la [chronique](../CHRONIQUE_CAMPAGNE.md), écrite par le MJ. Les faits en viennent aussi;
+l'idée d'infiltrer le camp est attribuée à Sislay par le MJ.

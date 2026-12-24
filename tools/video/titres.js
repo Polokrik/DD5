@@ -3,25 +3,24 @@
 const TITLES = {
   verdure: { chapter: ['I', 'VERDURE'], a: .5, b: 3.2 },
   camp: { chapter: ['II', 'LA PISTE DU TRÉSOR'], a: .15, b: 2.25 },
-  talis: { chapter: ['III', 'LES ALLIÉS'], a: .3, b: 2.7 },
-  kairon: { name: ['KAIRON', 'occultiste tieffelin', 610], a: .75, b: 2.6 },
-  malar: { name: ['MALAR', 'voleur semi-elfe', 1400], a: 2.3, b: 4.1 },
-  cor: { chapter: ['IV', 'L’APPEL DES DRAGONS'], a: .15, b: 2.5 }
+  talis: { chapter: ['III', 'LES ALLIÉS'], a: .3, b: 2.6 },
+  kairon: { name: ['KAIRON', 'occultiste tieffelin', 610], a: .6, b: 2.3 },
+  malar: { name: ['MALAR', 'voleur semi-elfe', 1400], a: 1.9, b: 3.5 },
+  cor: { chapter: ['IV', 'L’APPEL DES DRAGONS'], a: .15, b: 2.3 }
 };
 // La voix du narrateur : [plan, décalage dans le plan, texte]. Jamais affichée ; elle sort en .srt pour le montage.
 const NARRATION = [
-  ['colline', 1.2, 'Leur guilde les avait envoyés escorter un marchand. Ils trouvèrent Verdure en flammes, sous les ailes d’un dragon bleu.', 6.8],
-  ['brume', .2, 'Ellyjobell cacha les réfugiés du temple dans la brume, puis Sislay et le Clan repoussèrent le dragon à coups de flèches.', 6.8],
-  ['duel', .1, 'Au matin, Drek’Thar perdit son duel contre Langdedrosa, mais les otages furent libérés.', 5.2],
-  ['camp', .1, 'Sislay eut l’idée d’infiltrer le camp des pillards, Darrin y entra déguisé pour libérer le moine Leosin, et c’est sous la montagne que Drek’Thar tint sa revanche.', 9],
-  ['naerytar', .3, 'Ils entrèrent à Naerytar dans des caisses de trésor, et les hommes-lézards se soulevèrent.', 5],
-  ['talis', 0, 'Dans un pavillon perdu sous la neige, Ellyjobell retrouva Talis, qu’elle cherchait depuis Verdure et qui trahit le Culte.', 6.9],
-  ['depart', 1.1, 'Drek’Thar et Sislay partirent de leur côté. Kairon se joignit au Clan, puis Malar, rencontré dans un recoin du château volant.', 7.6],
-  ['runes', .1, 'Bjolnir y parla à la morte dont l’esprit portait les murs, et le géant qu’elle avait épousé se retourna contre le Culte.', 6.7],
-  ['cor', 2, 'Dans la tombe de Diderius, le sang de Kairon réveilla un bassin qui fait comprendre le monde.', 5.4],
-  ['iceberg', .1, 'Malar poussa les kobolds d’Arauthator à la révolte, et le dragon blanc périt sous les coups de ceux qu’il avait asservis.', 6.3],
-  ['caverne', 0, 'Le dragon vert s’enfuyait quand Darrin l’abattit. La caverne s’écroula, et c’est un arbre revenu à la vie qui les protégea.', 7],
-  ['thay', 0, 'Aujourd’hui, les mages rouges de Thay leur proposent une audience. Ils n’ont pas encore répondu.', 5.4]
+  ['colline', .4, 'Approchez, et écoutez la geste du Clan d’Estain. Ils escortaient un marchand vers Verdure, lorsque soudain retentit le rugissement d’un dragon.', 8.9],
+  ['brume', .6, 'Ellyjobell lève un brouillard si épais que les réfugiés s’échappent sous le nez des pillards, et le Clan court aux remparts repousser la bête.', 7.7],
+  ['duel', .8, 'À l’aube, Drek’Thar affronte Langdedrosa pour sauver les otages, et laisse son honneur dans la poussière.', 6.8],
+  ['camp', 1.6, 'La nuit venue, sur une idée de Sislay, Darrin se glisse déguisé dans le camp ennemi, et les prisonniers s’enfuient entre les tentes en feu.', 8.1],
+  ['revanche', 3, 'Et quand Drek’Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.', 5.3],
+  ['talis', .3, 'Au milieu des neiges, Ellyjobell retrouve enfin Talis, qui trahit le Culte. Drek’Thar et Sislay font leurs adieux, Kairon l’occultiste se joint au Clan, et Malar le voleur surgit de l’ombre.', 11.9],
+  ['runes', -.2, 'Au-dessus des nuages vole un château que porte l’âme d’une morte. Bjolnir lui parle, et le géant, son époux, se retourne contre le Culte.', 8.9],
+  ['bassin', -.4, 'Kairon verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.', 4.8],
+  ['iceberg', 0, 'Au cœur d’un iceberg, Malar harangue les kobolds, et le dragon blanc tombe sous les coups de ses propres esclaves.', 7],
+  ['caverne', .2, 'Le dragon vert s’enfuit, Darrin l’abat, la caverne s’écroule, et voilà qu’un vieil arbre reprend vie pour les abriter.', 7.6],
+  ['thay', .9, 'Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?', 4.1]
 ].map(([name, offset, text, length]) => { const start = CUTS[NAMES.indexOf(name)] + offset; return { start, end: start + length, text }; });
 
 // Lettres découpées une à une, posées sur l'image avec leur ombre.
