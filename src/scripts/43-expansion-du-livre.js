@@ -3,9 +3,9 @@
   "rooms": {
     "cult_trail": {
       "paragraphs": [
-        "Après la nuit de Verdure, Nighthill demande au Clan de retrouver le camp des pillards et de découvrir ce qu’ils préparent. Les objets dérobés doivent bien avoir été transportés quelque part, avec ceux que les assaillants ont emmenés prisonniers. Un apprenti de Leosin Erlanthar ajoute que son maître a disparu pendant l’attaque du temple, alors qu’il cherchait à en apprendre davantage sur les hommes du Culte.",
-        "Ellyjobell profite de cet échange pour demander des nouvelles de Talis, son ami d’enfance. L’apprenti ne l’a pas vu et ne peut confirmer sa présence parmi les captifs. La compagnie se met donc en route pour retrouver le moine, mais aussi pour comprendre qui dirige ces attaques et ce que les pillards font des richesses de la région.",
-        "Près d’un feu de camp, un premier groupe d’assaillants finit par livrer des renseignements après l’affrontement. L’un des survivants indique un campement situé au sud, près des falaises, et gardé par des sentinelles. Il confirme que le butin est rassemblé pour la Reine des Dragons et que des prisonniers sont détenus sur place. Il reste à approcher assez près pour reconnaître les lieux sans prévenir toute la garnison."
+        "Au lendemain de la nuit de Verdure, le gouverneur Nighthill réunit le Clan. Les pillards sont partis avec l’or de la ville et des prisonniers, et il veut savoir où. Un jeune apprenti s’avance à son tour : son maître, le moine Leosin Erlanthar, enquêtait sur ces hommes, et personne ne l’a revu depuis l’attaque.",
+        "Ellyjobell, elle, a une autre question sur les lèvres. Elle cherche Talis, qu’elle connaît depuis l’enfance, et demande si l’apprenti ne l’aurait pas vu passer parmi les captifs. Il l’ignore. La compagnie prend donc la route avec un moine à sauver, un trésor à suivre, et cette question sans réponse.",
+        "Un soir, une lueur tremble entre les arbres : un feu de camp, et des pillards autour. Le combat est bref. Un survivant finit par parler, et décrit un camp au sud, au pied des falaises, où s’entasse un butin promis à la Reine des Dragons. Il y a des sentinelles, et des prisonniers. Il reste à s’en approcher sans réveiller toute une armée."
       ],
       "observations": [
         {
@@ -28,8 +28,8 @@
     },
     "cult_camp_exterior": {
       "paragraphs": [
-        "La piste conduit les aventuriers vers les falaises qui bordent le camp des pillards. Une nouvelle embuscade dans les montagnes a confirmé que leurs adversaires ne laissent pas les approches sans surveillance. Au-delà des dernières positions de garde, les tentes occupent le fond du canyon; il faut maintenant distinguer les passages utilisables des endroits où une silhouette étrangère serait aussitôt remarquée.",
-        "Les captifs sont quelque part parmi ces hommes qui ont attaqué Verdure. Pour les atteindre, le Clan doit reconnaître les lieux, trouver où les officiers et les prisonniers sont installés et conserver un chemin de retour. Une approche discrète laisse davantage de temps pour observer; une percée contre les gardes peut ouvrir le passage, mais fera connaître la présence du groupe avant même qu’il ait trouvé Leosin."
+        "Les falaises se dressent enfin devant le Clan, qui vient de laisser derrière lui une embuscade de plus. Tout au fond du canyon, des dizaines de tentes se serrent les unes contre les autres, et des feux brillent partout. Des sentinelles vont et viennent sur les hauteurs. Une silhouette étrangère, ici, ne ferait pas dix pas.",
+        "Quelque part là-dessous, Leosin et les captifs de Verdure attendent. Il faut les trouver au milieu de ceux qui ont brûlé leur ville, et garder un chemin pour ressortir. On peut ramper et regarder longtemps. On peut aussi bousculer les gardes et passer en force ; mais alors, le camp entier saura que le Clan est là."
       ],
       "observations": [
         {
@@ -52,9 +52,9 @@
     },
     "cult_camp": {
       "paragraphs": [
-        "Pendant que ses compagnons reprennent des forces, Darrin profite de la nuit pour se glisser parmi les cultistes. Son déguisement lui donne une apparence suffisamment importante pour ne pas être arrêté à chaque passage. Il revient avec deux indications dont dépend toute la suite de l’opération : l’emplacement de la tente des officiers et celui de la tente où sont retenus les prisonniers.",
-        "Le Clan peut désormais préparer l’évasion. Une tentative d’incendie pourrait attirer l’attention sur une autre partie du camp pendant que Darrin et Drek’Thar avanceraient entre les tentes. Ellyjobell peut passer sur le côté, à couvert dans les buissons, pour soutenir leur progression. Les compagnons devront atteindre les captifs, les faire sortir et quitter le camp avant que les gardes comprennent où porte la véritable attaque.",
-        "Observer les meneurs ou emporter leurs documents peut compléter les renseignements de Darrin, mais expose le groupe à rester plus longtemps au milieu de ses ennemis. Libérer les prisonniers demeure une opération distincte : même si un éclaireur revient avec des informations, Leosin et les autres captifs ne seront pas délivrés pour autant."
+        "C’est Sislay qui a eu l’idée : puisqu’on ne peut pas prendre ce camp, il suffit d’y entrer. À la nuit tombée, Darrin endosse la tenue d’un homme important et marche droit entre les tentes, le menton haut. Personne n’ose l’arrêter. Quand il revient, il sait où dorment les officiers, et sous quelle toile on garde les prisonniers.",
+        "Le plan se dessine à voix basse. Un feu, quelque part, pour que tous les regards se tournent du mauvais côté. Darrin et Drek’Thar qui traversent le camp pendant ce temps, Ellyjobell qui rampe dans les buissons pour les couvrir. Et tout le monde dehors avant que l’ennemi ne comprenne ce qu’on lui vole.",
+        "La tentation est grande d’écouter aux tentes des chefs, ou d’y rafler quelques papiers. Mais chaque minute passée ici en est une de trop, et Leosin est toujours attaché."
       ],
       "observations": [
         {
@@ -77,9 +77,9 @@
     },
     "leosin_return": {
       "paragraphs": [
-        "Leosin et les autres prisonniers quittent le camp avec les aventuriers, mais le moine n’accueille pas son sauvetage comme le Clan pouvait s’y attendre. Il explique qu’il s’était laissé capturer volontairement à Verdure pour étudier le Culte de l’intérieur. En lui rendant sa liberté, ses libérateurs ont également interrompu l’enquête qu’il menait au milieu des pillards.",
-        "Leosin transmet néanmoins ce qu’il a appris. Les attaques de la région appartiennent à une organisation plus vaste, et un demi-dragon noir nommé Rezmir se trouve dans les environs. Il demande aux compagnons de surveiller les déplacements des cultistes, puis de rejoindre à Elturel Ontharr Frume, un paladin de Torm. Le butin volé à Verdure n’est donc qu’une partie du problème qu’ils commencent à découvrir.",
-        "Le Clan prépare une nouvelle reconnaissance du canyon. Il ne s’agit plus de retourner dans le camp avec des captifs à libérer, mais de voir ce que les cultistes emportent et ce qu’ils laissent derrière eux. Lorsque les aventuriers retrouvent les hauteurs, une bonne partie du campement a été déplacée vers l’ouest. Quelques chasseurs humains demeurent sur place, avec une grotte que le groupe décide d’examiner."
+        "Les prisonniers courent, le camp s’éloigne, et le Clan s’attend à des remerciements. Il en est pour ses frais. Leosin s’était laissé prendre exprès, pour espionner le Culte de l’intérieur ! En brisant ses liens, ses sauveurs viennent de ruiner toute son enquête.",
+        "Le moine bougonne, mais il parle. Ces pillages ne sont pas l’œuvre d’une bande : une organisation entière accumule l’or de la région, et l’un de ses chefs rôde tout près, Rezmir, au sang de dragon noir. Leosin demande au Clan de garder un œil sur les cultistes, puis de le rejoindre à Elturel, auprès d’Ontharr Frume, paladin de Torm.",
+        "Alors les aventuriers retournent sur les hauteurs, et n’en croient pas leurs yeux. Le canyon s’est vidé. Les tentes, l’or, les soldats, tout est parti vers l’ouest. Il ne reste que quelques chasseurs autour d’un feu et, dans la falaise, la bouche noire d’une grotte."
       ],
       "observations": [
         {
@@ -102,8 +102,8 @@
     },
     "hatchery_entry": {
       "paragraphs": [
-        "Une bonne partie des tentes a disparu du canyon. Les hommes restés sur place sont des chasseurs employés pour nourrir les pillards, et non les troupes qui occupaient encore le camp lors de l’évasion. Le déplacement n’a pourtant pas vidé la grotte ouverte dans la falaise. Drek’Thar s’avance vers son entrée avec l’empressement d’un guerrier qui ne compte pas laisser aux occupants le temps de prendre leurs dispositions.",
-        "Au-delà de l’ouverture, les galeries soustraient rapidement les salles suivantes aux regards. Deux gardes tiennent les premiers passages. Les compagnons peuvent tenter de passer avec discrétion ou soutenir une entrée plus franche, en sachant que le bruit produit ici pourra porter dans les salles encore occupées. Le camp se déplace, mais tout ce qui s’y trouvait n’a manifestement pas pris la route."
+        "Le vent traverse un camp presque désert. Les chasseurs restés là n’ont jamais eu pour métier que de nourrir les pillards, et ne cherchent querelle à personne. Mais on ne garde pas une grotte vide, et celle-ci est gardée. Drek’Thar presse déjà le pas vers l’entrée, avec l’appétit de quelqu’un qui a un compte à régler.",
+        "Passé le seuil, la lumière meurt en quelques mètres. Deux gardes tiennent le premier passage, et derrière eux, les galeries s’enfoncent sous la montagne. On peut se glisser dans leur dos. On peut leur tomber dessus. Mais la pierre porte loin les bruits, et quelqu’un, là-dessous, doit bien tendre l’oreille."
       ],
       "observations": [
         {
@@ -126,9 +126,9 @@
     },
     "fungal_chamber": {
       "paragraphs": [
-        "Après les premiers gardes, la progression conduit le Clan vers un passage encombré de champignons. Le sol et les abords offrent assez peu de place pour avancer tous de front; avant d’y engager le groupe, il faut trouver où poser les pieds et éviter de toucher ce qui pourrait signaler une présence ou déclencher le piège.",
-        "Les salles suivantes demeurent hors de vue et les compagnons ne savent pas encore quels obstacles y attendent. La grotte reste occupée malgré le départ des tentes. Les premiers gardes ont montré qu’il fallait pouvoir interrompre l’avancée sans laisser un membre isolé devant les autres, et conserver derrière soi assez de place pour se replier.",
-        "Une traversée lente peut permettre de conserver la discrétion. Brûler les champignons offre un autre moyen de dégager le passage, mais suppose de maîtriser la propagation du feu et d’accepter le bruit de cette intervention. Le Clan doit décider s’il préfère chercher un chemin entre les fonges ou prendre ce risque pour avancer plus directement."
+        "Les deux gardes ne diront plus rien. Le Clan s’enfonce dans la galerie, et le sol devient mou. Des champignons ont poussé partout, sur la pierre, sur les parois, si serrés qu’on ne sait plus où poser le pied. L’un d’eux frémit au passage d’une botte, et tout le monde se fige.",
+        "Personne n’a planté ce jardin par hasard. Celui qui le frôle réveille sans doute quelque chose, ou quelqu’un. Et de l’autre côté, la grotte est loin d’être vide : il faut pouvoir reculer sans se bousculer, et ne laisser personne seul devant.",
+        "Avancer pas à pas, en retenant son souffle, demande de la patience. Y mettre le feu demande seulement une torche ; mais la fumée et le vacarme courront dans les galeries bien plus vite que le Clan."
       ],
       "observations": [
         {
@@ -151,9 +151,9 @@
     },
     "act2_confrontation": {
       "paragraphs": [
-        "Après les pièges et les salles occupées par les kobolds, le Clan retrouve Langdedrosa Cyanwrath avec deux berserkers. Le demi-dragon qui a vaincu Drek’Thar devant les murs de Verdure se trouve de nouveau à portée du guerrier. Cette fois, les compagnons ne sont plus séparés de l’affrontement par les conditions imposées pour libérer des otages.",
-        "Drek’Thar réclame un nouveau duel tandis que le reste du groupe doit retenir les deux autres adversaires. Les berserkers ne laisseront pas les compagnons observer tranquillement la revanche : Bjolnir et les siens devront tenir assez longtemps pour que le guerrier puisse régler son combat. Il faut ouvrir le passage avant de poursuivre vers les salles où sont gardés les œufs.",
-        "Pour poursuivre l’exploration, les compagnons doivent obtenir assez d’espace pour franchir cette position. Drek’Thar peut chercher à prendre sa revanche pendant que les autres soutiennent le combat contre les berserkers. Le Clan peut aussi tenter de faire céder ses adversaires ou de passer hors de leur portée, au risque de les laisser encore capables de lui barrer la retraite."
+        "Le voilà. Au bout des galeries, après les pièges et les kobolds, Langdedrosa Cyanwrath se tient au milieu de la salle, un berserker à chaque épaule. Drek’Thar reconnaît celui qui l’a jeté dans la poussière devant toute une ville. Cette fois, aucun otage ne retient son bras.",
+        "Il réclame son duel. Les berserkers, eux, ne sont pas venus en spectateurs : ils empoignent leurs armes et marchent sur le reste du Clan. Bjolnir et les siens devront les tenir à distance, le temps que le guerrier règle ses comptes. S’ils cèdent, Drek’Thar se battra contre trois.",
+        "Derrière Cyanwrath s’ouvre le chemin des œufs. On peut le gagner par l’honneur, par la ruse, ou en se faufilant pendant que les lames s’entrechoquent. Mais un ennemi qu’on laisse debout dans son dos, on finit toujours par le recroiser."
       ],
       "observations": [
         {
@@ -176,8 +176,8 @@
     },
     "roper_lair": {
       "paragraphs": [
-        "Au-delà de la salle du demi-dragon, l’exploration conduit le Clan devant des statues draconiques, puis vers un nouvel enclos au fond de la grotte. Les œufs de dragon noir se trouvent à proximité de deux créatures draconiques et d’un tentaculeur. Dans la pénombre, les vrilles de cette masse presque pierreuse rendent le passage dangereux avant même que les compagnons puissent s’approcher du nid.",
-        "Le Clan doit tenir ces appendices à distance ou profiter d’un mouvement de la créature pour atteindre la salle suivante. S’avancer seul permet de couvrir les autres, mais expose celui qui attire les vrilles. Une traversée menée ensemble peut également réussir, au prix d’un détour et d’une plus grande agitation dans la grotte si le groupe peine à se dégager."
+        "Le Clan passe entre deux statues de dragons, et le plafond s’élève. Au fond de l’enclos, dans la pénombre, des œufs noirs luisent doucement. Deux bêtes écailleuses veillent sur eux. Puis l’un des rochers ouvre un œil, et ses longues vrilles se déroulent sur le sol.",
+        "C’est un tentaculeur, et tout ce qu’il attrape, il le tire jusqu’à sa gueule, sans se presser. Quelqu’un peut s’avancer seul et occuper les vrilles pendant que les autres filent, à condition d’avoir le cœur solide. Tous peuvent aussi passer ensemble par le détour, en priant pour que personne ne trébuche."
       ],
       "observations": [
         {
@@ -200,8 +200,8 @@
     },
     "egg_chamber": {
       "paragraphs": [
-        "Les gardiens laissés derrière eux, les compagnons peuvent enfin s’approcher des œufs de dragon noir. Deux coquilles entières sont à leur portée. Les aventuriers doivent décider ce qu’ils feront de ce qu’ils viennent de trouver, alors qu’une partie de la grotte reste encore à explorer.",
-        "Les prendre avec soi oblige à les protéger pendant la sortie et à préparer leur transport sur la route. Les détruire empêcherait leur éclosion. Les laisser permettrait de poursuivre l’enquête sur le Culte sans emmener les petits dragons à naître. Il faut choisir avant de quitter le nid et de chercher les appartements de Frulam Mondath."
+        "Les gardiens ne bougent plus, et le silence retombe sur le nid. Deux œufs de dragon noir sont intacts. Ils sont tièdes. Les compagnons se regardent, car aucun d’eux n’avait prévu ce qu’il convient de faire quand on tient un dragon à naître entre ses mains.",
+        "Les emporter, c’est veiller sur eux tout le long du chemin, et accepter ce qui en sortira. Les briser, c’est en finir ici, avant le premier souffle. On peut aussi leur tourner le dos et poursuivre la chasse. Mais il faut choisir maintenant : plus loin dans la montagne, Frulam Mondath a ses appartements, et elle finira par s’inquiéter du bruit."
       ],
       "observations": [
         {
@@ -224,9 +224,9 @@
     },
     "mondath_chamber": {
       "paragraphs": [
-        "Sur le chemin du retour, des gardes et des occultistes viennent reconnaître les tunnels. Ils ont été envoyés par Frulam Mondath pour comprendre ce qui se passe dans la grotte. Le Clan les affronte, puis se fraie un passage dans les escaliers avant de découvrir un accès secret vers les appartements de leur maîtresse.",
-        "Une nouvelle bataille éclate dans les pièces ainsi atteintes. Elle coûte de sérieuses blessures aux aventuriers, mais leur permet finalement de fouiller les lieux. Parmi les papiers, une carte désigne les villages de la région et les attaques déjà commises; Beregost paraît devoir être visé à son tour. Une note apporte surtout une destination au trésor dont le Clan suit la trace depuis Verdure.",
-        "L’ordre exige que tout soit acheminé au nord, vers Naerytar. Le nom donne aux richesses volées une destination que le groupe ne connaissait pas encore, sans révéler comment l’atteindre. Les compagnons peuvent désormais rapporter ces renseignements à Nighthill, après avoir terminé leur exploration et rassemblé ce qu’ils ont choisi d’emporter."
+        "Le bruit a fini par monter jusqu’à Frulam Mondath, qui envoie ses gardes et ses occultistes voir ce qui se passe dans sa grotte. Ils trouvent le Clan. La bataille se poursuit de marche en marche dans les escaliers, jusqu’à ce qu’un pan de mur révèle un passage secret, droit vers les appartements de leur maîtresse.",
+        "On s’y bat encore, au milieu des meubles renversés, et les aventuriers y laissent du sang. Quand le calme revient, ils fouillent. Sur une carte, quelqu’un a marqué un à un les villages attaqués ; Beregost paraît être le prochain. Et sous la carte, il y a une note.",
+        "Elle ordonne que tout l’or parte au nord, vers Naerytar. Personne n’a jamais entendu ce nom. Mais depuis Verdure, le Clan suivait un trésor à l’aveugle, et voilà qu’il sait enfin où il va. Il est temps de rassembler ce qu’on emporte et de prévenir Nighthill."
       ],
       "observations": [
         {
@@ -249,8 +249,8 @@
     },
     "hatchery_exit": {
       "paragraphs": [
-        "Le Clan rentre à Verdure après les combats de la grotte et la fouille des appartements de Mondath. La carte des villages attaqués et l’ordre de transport sont remis à Nighthill. Le gouverneur ne connaît pas Naerytar et ne peut indiquer aux aventuriers où se trouve cette destination; Leosin, qui aurait peut-être pu les renseigner, est déjà parti faire son rapport à Elturel.",
-        "La compagnie prépare la suite du voyage. Beregost semble devoir être menacée, mais la route envisagée est bloquée et oblige les aventuriers à revoir leur départ. Un nouveau message de Leosin leur demande de se diriger vers Elturel pour retrouver la piste de la caravane ennemie. C’est là qu’ils pourront rencontrer Ontharr Frume et comprendre quelle aide réunir contre le Culte."
+        "Verdure a cessé de brûler quand le Clan repasse ses portes. Nighthill déroule la carte, lit l’ordre, et secoue la tête : Naerytar ne lui dit rien. Leosin aurait peut-être su, mais le moine est déjà reparti pour Elturel.",
+        "On charge les chariots pour Beregost, puisque la carte la désigne. La route est barrée. Et tandis que l’on cherche un autre chemin, arrive un message de Leosin : la caravane du Culte passe au nord, et il attend le Clan à Elturel, auprès d’Ontharr Frume. Voilà qui règle la question de la route."
       ],
       "observations": [
         {
@@ -273,9 +273,9 @@
     },
     "elturel_road": {
       "paragraphs": [
-        "Les chariots sont prêts à quitter Verdure, mais le chemin de Beregost est barré. Alors que le Clan cherche une autre route, un message de Leosin lui demande de rejoindre Elturel pour poursuivre l’enquête sur les déplacements du Culte. Les aventuriers remontent vers le nord, emportant les renseignements trouvés dans les appartements de Mondath.",
-        "Le voyage ne leur accorde guère de répit. Une araignée démoniaque trompe Bjolnir, puis des orcs attaquent le camp pendant la nuit. Leur capture fait naître un désaccord au sein de la compagnie sur le sort à réserver aux prisonniers, avant qu’une rencontre avec un marchand permette de repartir avec des chevaux.",
-        "Au troisième jour, un pont fragile barre le passage au-dessus d’un affluent. Le Clan décharge les chariots et s’engage avec précaution, une personne après l’autre. Bjolnir passe malgré tout au travers des planches, sans dommage majeur. Plus loin, il faut encore négocier avec deux ogres qui réclament un péage. Lorsque la lumière d’un second soleil apparaît enfin à l’horizon, Elturel n’est plus très loin."
+        "Les roues grincent, les chariots s’ébranlent, et Verdure disparaît derrière la colline. Le Clan remonte vers Elturel, avec dans ses bagages les secrets de Mondath et l’espoir de quelques jours paisibles. Il sera vite déçu.",
+        "Une araignée démoniaque se joue de Bjolnir. Puis des orcs attaquent le camp en pleine nuit, sont battus, et voilà la compagnie qui se dispute jusqu’au matin sur le sort des prisonniers. L’affaire se règle avec un marchand de passage : il repart avec les orcs, et le Clan avec des chevaux.",
+        "Au troisième jour, un pont tremble au-dessus d’un affluent. On décharge tout, on passe un par un, sur la pointe des pieds, et Bjolnir traverse quand même les planches. Il en sort secoué, mais entier. Plus loin, deux ogres se plantent au milieu de la route et réclament un péage. Et là-bas, derrière leurs larges épaules, un second soleil se lève sur Elturel."
       ],
       "observations": [
         {
@@ -298,9 +298,9 @@
     },
     "elturel_tournament": {
       "paragraphs": [
-        "À la taverne des Black Antlers, Leosin cherche à réunir des soutiens contre les pillards qui remontent vers Baldur’s Gate. Les aventuriers apprennent qu’un tournoi doit désigner le meilleur guerrier de l’Ordre du Gantelet. Après leurs emplettes, ils se rendent aux inscriptions pour prendre part aux différentes épreuves.",
-        "Bjolnir et Drek’Thar atteignent la demi-finale de force et se retrouvent face à face. Drek’Thar préfère les gains des paris à la victoire de son propre nom; Bjolnir poursuit jusqu’à la finale et vient à bout de Gideon. Darrin connaît davantage de succès en magie qu’en précision : après avoir éliminé le vainqueur des quatre années précédentes, il remporte son duel contre une druidesse. L’épreuve d’arène réunit ensuite la compagnie dans une même victoire, célébrée par une grande fête.",
-        "Le lendemain, Ontharr et Leosin présentent leur projet. Le Gantelet, les Ménestrels et l’Enclave d’Émeraude cherchent à unir leurs forces contre le Culte. Pour le Clan, la prochaine étape consiste à gagner Baldur’s Gate et à se faire engager dans une caravane qui remontera vers Waterdeep. Drek’Thar rejoint le Gantelet et Darrin les Ménestrels; Ellyjobell et Sislay ne s’engagent dans aucun des deux ordres."
+        "Leosin attend le Clan à la taverne des Black Antlers. Il cherche des alliés contre le Culte, mais ce soir, Elturel n’a qu’un mot à la bouche : le tournoi. L’Ordre du Gantelet y couronnera son meilleur guerrier. Les compagnons échangent un regard, et vont s’inscrire.",
+        "Toute la ville se presse autour des lices. Bjolnir et Drek’Thar visent l’épreuve de force, où règne Gideon, le champion. Darrin entre dans celle de magie, qu’un habitué remporte chaque année sans se fatiguer. Et pour finir, l’arène attend toute la compagnie d’un seul bloc.",
+        "Dans les gradins, Leosin et Ontharr Frume observent. Ils rêvent d’unir le Gantelet, les Ménestrels et l’Enclave d’Émeraude, et ils ont une mission toute prête : une caravane du Culte quittera bientôt Baldur’s Gate, et quelqu’un devrait s’y glisser. Encore faut-il que le Clan montre ce qu’il vaut."
       ],
       "observations": [
         {
@@ -323,9 +323,9 @@
     },
     "northern_road": {
       "paragraphs": [
-        "À Baldur’s Gate, Ackyn Sélébon aide les aventuriers à se préparer au départ. Onze chariots composent la caravane. Ellyjobell se fait engager auprès d’Enom Tobun, tandis que Drek’Thar prend du service chez Achreny Ulyetin. Les hommes du Culte restent à l’écart des autres voyageurs et surveillent leur cargaison, ce qui oblige le Clan à tenir sa place dans l’escorte tout en observant leurs habitudes.",
-        "Les premières approches font déjà apparaître leurs limites. Darrin se montre trop près des chariots suspects et attire l’attention. Drek’Thar se lie plus facilement avec les gardes. Ellyjobell confirme la présence de biens cachés dans les véhicules surveillés et entend les inquiétudes que suscitent les allées et venues de l’ensorceleur. Bjolnir rejoint la caravane au septième jour, après s’être occupé de mettre les dragonnets à l’abri auprès de la guilde.",
-        "Les étapes se succèdent au rythme des roues, des attaques et des haltes dans les auberges. Hobgobelins, araignées puis pérytons menacent le convoi; ailleurs, les conflits viennent des voyageurs eux-mêmes. Au vingt-sixième jour arrivent Azbara Jos, un mage rouge, et la gnome Jamna Gleamsilver. Pour poursuivre l’enquête, les compagnons doivent choisir jusqu’où ils peuvent s’approcher des cultistes sans compromettre leur couverture."
+        "Onze chariots s’alignent aux portes de Baldur’s Gate. Ackyn Sélébon a équipé la compagnie, et chacun s’est trouvé un maître : Ellyjobell voyage avec Enom Tobun, Drek’Thar garde les biens d’Achreny Ulyetin. Un peu à l’écart, certains chariots ne se mêlent à personne. Le Culte est là, et surveille ses bâches.",
+        "Darrin s’en approche d’un peu trop près, et des regards se posent sur lui. Drek’Thar, lui, trinque avec les gardes et s’en fait des amis. Ellyjobell découvre que l’on cache bien quelque chose sous les toiles, et que l’on commence à parler de l’ensorceleur. Au septième jour, Bjolnir rattrape le convoi : il a confié les dragonnets Boule et Bill à la guilde.",
+        "Les jours passent au rythme des roues. Il y a des hobgobelins, puis des araignées, puis des pérytons qui fondent du ciel, et dans les auberges, des querelles qui n’ont rien à leur envier. Au vingt-sixième jour montent à bord Azbara Jos, un mage rouge, et la gnome Jamna Gleamsilver. Le trésor est à portée de main ; un geste de trop, et tout le convoi saura qui le suit."
       ],
       "observations": [
         {
@@ -348,9 +348,9 @@
     },
     "carnath_roadhouse": {
       "paragraphs": [
-        "Après Waterdeep, les chariots suspects ont continué vers le nord sous couvert du chantier de reconstruction de la route. Ardred Briferhew recrute des gardes pour ce trajet, ce qui permet au Clan de rester auprès du chargement. Dix jours plus tard, le convoi atteint le relais Carnath, tenu par le demi-orc Bog Luck, à proximité du marais des Morts.",
-        "Les cultistes sont toujours là. Une provocation contre Drek’Thar manque de déclencher une bataille générale, que Bjolnir parvient à calmer. Au point du jour, le paladin entend des mouvements dans le sous-sol et réveille ses compagnons. Ellyjobell reconnaît des hommes-lézards près des réserves; l’assaut lancé par Jamna entraîne le groupe dans un nouveau combat.",
-        "Quatre prisonniers survivent. Leur interrogatoire révèle que Bog Luck organise le transport des richesses pillées jusqu’à Naerytar. Le Clan négocie son départ, laisse le maître du relais sur place et emmène les hommes-lézards. Pressegueule accepte de guider la compagnie par le tunnel de la taverne jusqu’aux marais."
+        "Waterdeep est derrière eux, et l’or du Culte roule toujours vers le nord, caché dans les convois qui rebâtissent la route. Le commandant Ardred Briferhew cherche des gardes ? Le Clan s’engage. Dix jours plus tard, au bord du marais des Morts, les chariots s’arrêtent au relais Carnath, chez un demi-orc nommé Bog Luck.",
+        "Les cultistes y ont leurs habitudes, et l’un d’eux cherche Drek’Thar du regard, puis de la voix. Les bancs raclent le sol, les mains descendent vers les armes. La nuit passe pourtant. Mais au point du jour, Bjolnir ouvre l’œil : on s’agite, là-dessous, du côté des réserves.",
+        "Jamna veut descendre l’épée au poing, et tout de suite. Quelqu’un la retient par la manche. Ceux qui travaillent dans cette cave savent où part le trésor, et un mort n’a jamais indiqué la route à personne."
       ],
       "observations": [
         {
@@ -373,9 +373,9 @@
     },
     "naerytar_swamp": {
       "paragraphs": [
-        "À la sortie du tunnel, les compagnons s’engagent dans un marais où l’eau et la boue ralentissent chaque étape. L’humidité éprouve leur équipement autant que leur patience. Pressegueule et les autres hommes-lézards les conduisent jusqu’à un relais où ils peuvent passer la nuit, puis rapportent de la nourriture pendant la halte.",
-        "Leurs guides parlent de Naerytar. Les brutaciens s’en prennent à leur peuple, et les maîtres draconiques du château ne leur apportent pas l’aide espérée. Leur chaman est mort; Voaraghamanthar, le dragon noir qu’ils vénèrent, leur paraît les avoir abandonnés. Le Clan décide de les aider à se libérer de cette domination.",
-        "Une patrouille les mène bientôt aux longues-maisons des hommes-lézards. Des armes et des armures prises aux brutaciens y sont rassemblées. Les alliés possibles connaissent les accès du château, mais leurs adversaires sont nombreux : il faut préparer une entrée qui permette aux aventuriers d’agir avant que toute la garnison ne se retourne contre eux."
+        "Le tunnel recrache le Clan au milieu d’un marais. L’eau monte aux genoux, la boue avale les bottes, et plus rien n’est sec. Devant, Pressegueule et les siens avancent comme chez eux. À la halte, ces hommes-lézards que l’on tenait hier pour des ennemis rapportent de quoi manger, et partagent leur repas.",
+        "Alors, autour du feu, ils racontent leurs morts. Les brutaciens les massacrent, et les maîtres dragons du château regardent ailleurs. Leur chaman n’est plus. Voaraghamanthar, le dragon noir que leur peuple vénère, ne répond plus à leurs prières. Le Clan écoute jusqu’au bout, puis il souffle sur cette colère comme on souffle sur des braises.",
+        "Une patrouille les mène aux longues-maisons, et là, sous les nattes, il y a des armes. Des lances, des armures, prises une à une aux brutaciens. Ce peuple n’attendait qu’une raison de s’en servir. Mais en face, le château est plein, et il faudra frapper avant que toute la garnison ne soit debout."
       ],
       "observations": [
         {
@@ -398,9 +398,9 @@
     },
     "castle_naerytar": {
       "paragraphs": [
-        "Le château concentre les richesses que le Clan suit depuis la caravane. Les longues-maisons des hommes-lézards se trouvent à proximité, tandis que les brutaciens tiennent une part importante des forces présentes. Les guides connaissent le transport du butin et proposent l’appui de leur peuple. Les caisses offrent au groupe un moyen de gagner l’intérieur sans s’annoncer aux portes.",
-        "Farblaix Crache-Mépris commande les brutaciens. Au-dessus de lui se trouve Dralmorrer Grisborgne, l’elfe que les compagnons cherchent à retrouver. Le Clan devra progresser dans les bâtiments en tenant compte des gardes et des cultistes qui les occupent, même si les hommes-lézards l’aident à franchir les premiers accès.",
-        "L’enquête mène des étages aux sous-sols. Les renseignements rassemblés au château pourront ouvrir la suite de la route du Culte, mais les détours donnent aussi le temps à la garnison de réagir. Le groupe doit choisir son approche en mesurant ce qu’il risque de révéler de sa présence."
+        "Naerytar se dresse dans la brume, au bord de l’eau noire. Tout l’or volé depuis Verdure finit ici, et ce sont les hommes-lézards qui le portent, caisse après caisse, sous les yeux des gardes. Personne ne regarde plus ces caisses. Voilà qui donne une idée au Clan.",
+        "À l’intérieur commande Farblaix Crache-Mépris, chef des brutaciens. Au-dessus de lui, un elfe, Dralmorrer Grisborgne, tient le château pour le Culte, et c’est lui que le Clan veut trouver. Entre la porte et lui, il y a des cours, des étages, des gardes, et dehors, tout un peuple qui attend le signal.",
+        "Des toits jusqu’aux caves, ces murs cachent la suite de la route. Mais plus on s’attarde à les fouiller, plus on laisse à la garnison le temps de comprendre. Il faut choisir comment entrer, et ce qu’on est prêt à montrer."
       ],
       "observations": [
         {
@@ -423,9 +423,9 @@
     },
     "portal_chamber": {
       "paragraphs": [
-        "Dans les sous-sols de Naerytar, le Clan découvre un cercle de téléportation. Il lui manque d’abord le mot qui permettra de l’activer. Les papiers récupérés dans la chambre piégée des étages apportent finalement la réponse : la route du butin se prolonge au-delà du château, par ce passage magique.",
-        "Avant de partir, Darrin explore encore une chambre dangereuse et y récupère deux sorts. Le groupe peut ensuite gagner le cercle avec les renseignements nécessaires. Traverser permettra de suivre les cultistes, mais quittera les lieux sans avoir retrouvé Dralmorrer.",
-        "Le cercle peut maintenant être activé. Les compagnons doivent décider s’ils quittent Naerytar au plus vite, s’ils prennent le temps de relever ses signes ou s’ils tentent de l’endommager avant de s’en servir. Toute intervention sur ce passage doit leur laisser le moyen de poursuivre : la destination du butin se trouve encore au-delà."
+        "Tout en bas du château, dans une cave où l’eau suinte, un grand cercle est gravé dans la pierre. C’est par là que s’en va le trésor. Le Clan a retourné les étages, forcé une chambre piégée, soutenu le regard d’une statue de Tiamat, et tout cela pour un mot griffonné sur un papier : celui qui réveille le cercle.",
+        "Dralmorrer, lui, reste introuvable. Darrin a flairé autre chose avant de partir : une chambre dangereuse, et dedans, deux sorts qui ne demandent qu’à changer de propriétaire.",
+        "Il suffit de prononcer le mot. On peut s’élancer tout de suite derrière le butin, prendre le temps de recopier les signes, ou abîmer le cercle pour que nul ne suive. Mais qu’on ne le brise pas trop tôt : le trésor est de l’autre côté."
       ],
       "observations": [
         {
@@ -448,9 +448,9 @@
     },
     "hunting_lodge": {
       "paragraphs": [
-        "Le portail débouche dans une région froide, devant un pavillon de chasse. Une rune de glace puis des gargouilles défendent les premiers accès. Après les avoir franchis, les aventuriers atteignent les cuisines, où quatre membres du Culte leur parlent de Talis.",
-        "À l’étage, Ellyjobell retrouve enfin la personne qu’elle cherchait depuis Verdure. Talis occupe une place importante auprès des cultistes, mais se montre disposée à les trahir. Severin le Rouge dirige les Dragophones; Galvan, Neronvain, Rezmir et Varram font partie des chefs qu’elle nomme. Le butin gagne un château volant, utilisé comme base mobile avant de rejoindre le quartier général du Culte.",
-        "Talis désigne Parnast comme point d’embarquement et remet au Clan une bannière à cinq bandes colorées ainsi que deux mots de passe. Des lettres doivent justifier sa coopération auprès des autorités. Au pavillon, Kairon rejoint la compagnie, tandis que Drek’Thar et Sislay partent vers d’autres horizons. L’enquête se poursuivra avec ce nouvel allié."
+        "D’un pas à l’autre, la cave humide devient une nuit de neige. Le froid mord les joues. Devant le Clan se dresse un pavillon de chasse, avec une rune de glace sur le seuil, et des gargouilles qui, là-haut, viennent de tourner la tête. Derrière la porte, des cultistes bavardent, et l’un d’eux prononce un nom : Talis.",
+        "Ellyjobell s’arrête net. Ce nom, elle le cherche depuis Verdure. Et voici Talis à quelques pas, au service de ceux qui ont brûlé la ville. Que reste-t-il, là-dedans, de leur enfance ?",
+        "Un tieffelin attend près de la porte, le bâton à la main : Kairon, occultiste, est prêt à suivre la compagnie. Drek’Thar et Sislay, eux, parlent d’autres horizons, et chacun comprend que l’heure des adieux approche. Le trésor, pendant ce temps, continue sa route, et quelqu’un ici sait où elle mène."
       ],
       "observations": [
         {
@@ -473,9 +473,9 @@
     },
     "skyreach_castle": {
       "paragraphs": [
-        "Après une nuit de voyage, le Clan atteint Parnast. L’auberge et le petit sanctuaire donnent au village une apparence ordinaire, jusqu’à ce que les aventuriers aperçoivent une porte de pierre gigantesque et le pont-levis qui conduit au château. Kairon s’entretient avec un marchand hostile au Culte, pendant que ses compagnons prennent place à la taverne.",
-        "Une rencontre avec le capitaine Othelstan précède leur entrée dans Cumulus, qui se prépare déjà au départ. À l’intérieur, la glace et les dimensions des bâtiments retiennent l’attention. Les chambres sont faites pour des occupants bien plus grands que les compagnons. Darrin reconnaît une œuvre magique construite par des géants.",
-        "Les ouvertures du château offrent bientôt une vue dégagée sur le ciel et le paysage. Le Clan se trouve à bord de la base mobile vers laquelle converge le trésor pillé. Dans une partie retirée des lieux, les aventuriers rencontrent Malar, un voleur demi-elfe, qui se joint à leur compagnie."
+        "Après une nuit de voyage, Parnast a tout du village sans histoire : une auberge, un petit sanctuaire, quelques toits. Puis le Clan lève les yeux, et découvre une porte de pierre assez haute pour un géant, et un pont-levis à sa mesure. À la taverne, un marchand parle du Culte tout bas, et sans tendresse.",
+        "Il faut faire vite, car le château se prépare à partir. Un mot échangé avec le capitaine Othelstan, et les voilà à l’intérieur, minuscules au milieu de salles de glace où chaque marche leur arrive à la taille. Darrin promène la main sur un mur et n’a plus aucun doute : des géants ont bâti Cumulus, et leur magie y bat encore.",
+        "Alors le sol tremble, et par les fenêtres, la terre s’éloigne. Le trésor du Culte vole, et le Clan vole avec lui ! Dans un recoin où personne ne vient, une ombre se détache du mur. C’est Malar, un voleur semi-elfe, et il cherche justement de la compagnie."
       ],
       "observations": [
         {
@@ -498,9 +498,9 @@
     },
     "skyreach_chronicle": {
       "paragraphs": [
-        "Blagothkus, le maître de Cumulus, explique que le château vole grâce à l’esprit de sa femme défunte, Eskarotha. Le géant des nuages soutient la résurrection de Tiamat parce qu’il espère ensuite la vaincre et rendre sa grandeur à son peuple. La compagnie cherche comment l’amener à renoncer à un projet qui sert déjà les intérêts du Culte.",
-        "Pour comprendre ce qui maintient le château dans les airs, les aventuriers gagnent la salle de ses commandes. Une porte haute de six mètres leur barre la route. Des ogres se trouvent à portée; le Clan peut chercher à obtenir leur aide plutôt que s’épuiser devant un obstacle fait à l’échelle des géants.",
-        "Au-delà de la porte, les compagnons espèrent rejoindre celle dont Blagothkus a évoqué la présence dans Cumulus. Eskarotha pourrait encore être entendue de son mari, à condition de parvenir jusqu’à elle."
+        "Le maître de Cumulus s’appelle Blagothkus, et c’est un géant des nuages. Il raconte sans détour que sa femme est morte, et que c’est son âme, l’âme d’Eskarotha, qui porte le château au-dessus du monde. S’il aide le Culte à ramener Tiamat, c’est pour la terrasser ensuite, et rendre aux géants leur grandeur perdue.",
+        "Le Clan se tait, parce qu’on ne sait pas quoi répondre à un veuf de cette taille. Puis il cherche la salle d’où l’on commande le château. Une porte de six mètres la ferme, et personne n’a l’épaule assez large. Des ogres traînent dans le couloir : eux, peut-être.",
+        "De l’autre côté, il y a un escalier, et au bout de l’escalier, celle que Blagothkus croit avoir perdue. Si elle peut encore se faire entendre, elle dira peut-être à son mari ce qu’aucun de ces petits êtres n’oserait lui dire."
       ],
       "observations": [
         {
@@ -524,9 +524,9 @@
     },
     "skyreach_command": {
       "paragraphs": [
-        "Les runes se déplacent dans la chambre. Bjolnir en reconnaît la langue et peut s’adresser à l’esprit d’Eskarotha, qui habite les commandes de Cumulus. Le château répond à des signes d’altitude, de direction, d’ancrage et de défense; derrière cette puissance, il y a toujours celle que Blagothkus a perdue.",
-        "Pour le paladin, la décision du géant porte une contradiction dont il faut se servir. Blagothkus prétend rendre leur grandeur aux siens en dominant les dragons, mais il a pour l’instant mis son château au service de ceux qui veulent rappeler Tiamat. Bjolnir entend aussi lui faire considérer qu’Eskarotha n’approuverait probablement pas ce ralliement.",
-        "La compagnie peut retourner auprès du maître de Cumulus et chercher à l’amener devant les runes. Il ne s’agit pas de prendre possession du château ni de soumettre le géant par la magie : le Clan veut qu’il entende sa femme et renonce à soutenir le Culte."
+        "Dans la chambre, les murs bougent. Des runes glissent sur la pierre, se rassemblent, se défont, et Bjolnir sent les poils de sa barbe se hérisser : il sait les lire. Elles sont naines. Celle-ci commande la hauteur, celle-là le cap, d’autres l’ancre et les défenses. Et derrière toutes, quelqu’un écoute.",
+        "Bjolnir pose son marteau et parle à Eskarotha dans la langue de ses pères. Les runes accourent vers lui. Le paladin songe alors au géant, là-bas, si fier et si seul. Il prétend dominer les dragons, et il a mis son château à leur service ! Que dirait-elle, si on lui demandait son avis ?",
+        "Personne ici ne veut voler Cumulus, ni forcer la main de son maître. Il s’agit seulement de convaincre un mari de monter un escalier, et d’écouter sa femme."
       ],
       "observations": [
         {
@@ -550,9 +550,9 @@
     },
     "skyreach_cultists": {
       "paragraphs": [
-        "Blagothkus a renoncé à soutenir le retour de Tiamat. Avec le géant retourné contre eux, les cultistes ne disposent plus du même appui à bord de Cumulus. Le Clan doit maintenant descendre dans les niveaux qu’ils occupent et les empêcher de poursuivre leur projet depuis le château.",
-        "Avant l’affrontement, Bjolnir cherche à tenir les kobolds à l’écart des combats. Il les convainc de ne pas y prendre part, espérant ainsi épargner des vies. Il ne sait pas encore quel sort Blagothkus réserve à certains d’entre eux.",
-        "La compagnie s’organise pour affronter les mages rouges et atteindre Rezmir. Les couloirs du château ne laissent plus la même place aux détours qu’au début de l’exploration; il faut faire agir les compagnons ensemble et conserver ce qui pourra révéler les desseins du Culte."
+        "Blagothkus a parlé avec Eskarotha, et le géant qui redescend l’escalier n’est plus le même. Il a renoncé à Tiamat. Dans les étages du bas, les cultistes ne savent pas encore que leur hôte vient de changer de camp. Le Clan se charge d’aller le leur apprendre.",
+        "Des kobolds courent dans les couloirs, les bras chargés. Bjolnir voudrait les écarter avant que les lames ne sortent, car il ne voit pas là des ennemis, mais des serviteurs que l’on n’a jamais écoutés. Il ignore encore quel sort Blagothkus réserve à certains d’entre eux.",
+        "En bas, des mages rouges gardent le passage, et derrière eux, Rezmir attend. Il n’y a plus de détour possible. Il faut entrer ensemble, frapper ensemble, et garder intact ce qui pourrait raconter les projets du Culte."
       ],
       "observations": [
         {
@@ -576,9 +576,9 @@
     },
     "skyreach_dragon": {
       "paragraphs": [
-        "Le Clan descend vers la caverne où se tient Glazael. Dans les parois gelées, des objets et des restes rappellent que le dragon est nourri par les occupants du château. Au centre, une masse de richesses s’amoncelle sous la créature, repue, tandis que des traces de fourrure de kobolds demeurent alentour.",
-        "Les hommes de Blagothkus viennent maîtriser le dragon pour leur maître. Le changement d’alliance du géant ne l’a pas détourné de l’idée de posséder des dragons. Pour Bjolnir, les kobolds qu’il espérait protéger et la captivité qui se prépare donnent à la victoire un autre visage.",
-        "Les compagnons s’intéressent aux trophées et aux objets du trésor. Bjolnir cherche, lui, à empêcher qu’on touche au dragon et à ses richesses. Avant de négocier le départ vers Waterdeep, le Clan doit décider de la place qu’il prendra dans ce partage."
+        "Le froid s’épaissit à mesure que l’on descend. Au fond de Cumulus, sur une montagne d’or, Glazael digère. Dans la glace des parois, des objets et des restes sont pris comme des mouches dans l’ambre, et par terre traînent des touffes de fourrure de kobold. Bjolnir comprend à quoi servaient ceux qu’il espérait sauver.",
+        "Les hommes du géant arrivent avec des chaînes. Blagothkus a tourné le dos au Culte, mais il veut toujours des dragons à lui. Sous les yeux du Clan, la bête se débat, puis ploie. La victoire est là, et elle a un drôle de goût.",
+        "Déjà, des compagnons font briller des pièces entre leurs doigts et lorgnent les trophées. Bjolnir, lui, se place entre eux et le dragon captif. Avant de demander au géant la route de Waterdeep, il va falloir s’entendre, et ce ne sera pas simple."
       ],
       "observations": [
         {
@@ -602,9 +602,9 @@
     },
     "act3_epilogue": {
       "paragraphs": [
-        "Blagothkus dépose finalement les aventuriers près de Secomber, après qu’ils ont cherché à être rapprochés de Waterdeep. Les derniers jours de voyage se feront à pied. Derrière eux, Cumulus emporte le dragon capturé et les désaccords que le Clan n’a pas entièrement résolus avec son maître.",
-        "La compagnie revient avec des renseignements sur les chefs du Culte, les mages rouges et le projet de retour de Tiamat. Le livre intitulé Derrière la Porte de Fer décrit le sacrifice de centaines d’âmes pour rappeler la déesse hors des Neuf Enfers. Le trajet du trésor ne suffit plus à mesurer ce qui se prépare.",
-        "À Waterdeep, il faudra transmettre ces découvertes à ceux qui cherchent à réunir une résistance. La prochaine étape sera celle du Conseil, où les événements vécus par le Clan pourront peser sur les décisions des factions."
+        "Le château descend des nuages et pose le Clan près de Secomber, dans l’herbe, comme on dépose des voyageurs au bord d’un chemin. Puis Cumulus reprend le ciel, avec son géant, son dragon enchaîné, et des reproches que personne n’a eu le temps de vider.",
+        "Il reste à marcher, et l’on parle peu. Dans un sac, un livre pèse plus lourd que l’or : Derrière la Porte de Fer raconte comment sacrifier des centaines d’âmes pour arracher Tiamat aux Neuf Enfers. Depuis Verdure, le Clan croyait poursuivre des voleurs.",
+        "Waterdeep est à quelques jours. Là-bas, des puissants cherchent à s’unir sans y parvenir. Ils vont avoir besoin que quelqu’un leur raconte ce qui se prépare, et ceux qui l’ont vu de leurs yeux marchent justement vers eux."
       ],
       "observations": [
         {
@@ -627,9 +627,9 @@
     },
     "waterdeep_council_hall": {
       "paragraphs": [
-        "Aux abords de Waterdeep, un corbeau messager de Leosin a trouvé le Clan et lui a remis le moyen de rejoindre le moine par un portail. Les aventuriers arrivent dans une cité ébranlée par l’assassinat d’Arthagast Ulbrinter, l’un de ses seigneurs masqués. Sa veuve, Remalia Haventree, cherche à réunir contre le Culte les puissances qui hésitent encore à agir ensemble.",
-        "Pendant les jours qui précèdent la réunion, une pression étrange s’étend sur la ville. Les habitants deviennent nerveux et les animaux s’enfuient, comme s’ils percevaient un danger auquel personne ne sait encore donner un nom. Dala Silmerhelve explique au Clan que le Draakhorn a retenti : son appel doit attirer les dragons.",
-        "Devant la salle du Conseil, Leosin laisse les compagnons entrer sans lui. Les Ménestrels, le Gantelet, l’Enclave d’Émeraude, le Zhentarim et l’Alliance des Seigneurs y sont représentés. Le Clan a suivi le trésor depuis Verdure et vu ce que le Culte prépare; il lui faut maintenant exposer ces découvertes devant des alliés qui ne s’accordent ni sur la manière de combattre, ni sur les concessions qu’ils sont prêts à faire."
+        "Sur la route, un corbeau de Leosin s’est posé devant le Clan, avec de quoi ouvrir un portail. D’un pas, voilà les compagnons à Waterdeep, dans une ville en deuil : on a tué Arthagast Ulbrinter, l’un des seigneurs masqués. Sa veuve, Remalia Haventree, veut réunir contre le Culte des puissances qui ne se parlent pas.",
+        "En attendant le jour dit, quelque chose pèse sur la ville. Les gens s’emportent pour un rien, et les bêtes s’enfuient les unes après les autres. Dala Silmerhelve finit par mettre un nom sur ce malaise : le Draakhorn a sonné. C’est le cor qui appelle les dragons.",
+        "Devant la porte du Conseil, Leosin s’efface ; il n’ira pas plus loin. À l’intérieur attendent les Ménestrels, le Gantelet, l’Enclave d’Émeraude, le Zhentarim et l’Alliance des Seigneurs, qui ne sont d’accord sur rien. Le Clan, lui, suit ce trésor depuis Verdure, et il a vu où il mène. C’est à lui de parler."
       ],
       "observations": [
         {
@@ -653,9 +653,9 @@
     },
     "council_defense_floor": {
       "paragraphs": [
-        "La parole est donnée aux aventuriers. Depuis Verdure, ils ont traversé les camps du Culte, suivi ses richesses jusqu’aux marais et pénétré dans Cumulus. Leurs découvertes peuvent éclairer le Conseil, mais les représentants ne leur accordent pas tous le même crédit. Les questions se croisent et les désaccords reprennent dès qu’il faut décider ce que ces informations imposent de faire.",
-        "Le groupe doit choisir comment présenter son action. Reconnaître ses hésitations et ses conséquences donnera un autre poids au récit que d’en défendre uniquement l’efficacité. Orienter les preuves ou exiger une confiance sans réserve serait une autre voie, avec le risque de perdre ceux dont le Clan cherche précisément le concours.",
-        "Les compagnons ne peuvent pas modifier ce qu’ils ont déjà fait. Ils peuvent en revanche choisir ce qu’ils assument devant les délégations et la place qu’ils accordent aux objections. Leurs réponses pèseront sur les appuis disponibles lorsque le Conseil discutera de la suite."
+        "Le silence se fait, et tous les visages se tournent vers les aventuriers. Ils racontent Verdure, la caravane, les marais, le château dans les nuages. À mesure qu’ils parlent, des sourcils se froncent. On les interrompt, on doute, on s’accuse d’un bout à l’autre de la table.",
+        "Tout n’a pas été glorieux, et certains ici le savent. Le Clan peut le reconnaître, erreurs comprises. Il peut n’en montrer que le meilleur, arranger une preuve, ou exiger qu’on le croie sur parole. Mais ceux que l’on trompe aujourd’hui, il faudra leur demander des soldats demain.",
+        "Ce qui est fait est fait. Reste à choisir ce que l’on assume, à voix haute, devant des gens qui ont toutes les raisons de se méfier."
       ],
       "observations": [
         {
@@ -679,9 +679,9 @@
     },
     "council_strategy_floor": {
       "paragraphs": [
-        "Les explications du Clan ne suffisent pas à faire disparaître les divergences. Il faut encore convenir de l’emploi des forces et des réseaux que les factions peuvent réunir. Une offensive réclame des combattants; une infiltration dépend de renseignements fiables; le sabotage peut retarder le Culte, sans garantir que ses chefs tomberont avec ses convois.",
-        "Les aventuriers peuvent aussi défendre la recherche d’alliés parmi les dragons métalliques. Rien ne permet encore de tenir leur concours pour acquis. Cette proposition engage le Conseil à poursuivre une piste diplomatique, au lieu de transformer d’emblée des puissances indépendantes en troupes disponibles.",
-        "Le vote proposé détermine ici la position que soutient le groupe et ses rapports avec les délégations. Le départ suivant demeure lié à l’enquête confiée au Clan : retrouver Varam le Blanc, qui rechercherait un masque disparu près de Boareskyr. Quelle que soit la priorité retenue, il faudra d’abord retrouver Varam."
+        "Le récit est fini, et personne n’est d’accord sur la suite. Les uns veulent marcher sur le Culte sans attendre, et comptent leurs combattants. D’autres préfèrent glisser des espions dans ses rangs, ou brûler ses convois. Chacun a raison, et chacun parle plus fort que son voisin.",
+        "Quelqu’un pose alors une idée folle sur la table : demander l’aide des dragons métalliques. La salle se tait un instant. On n’enrôle pas un dragon ; on va le voir, on lui parle, et l’on prie pour qu’il écoute.",
+        "Le Clan doit dire de quel côté il penche, et les délégations s’en souviendront. Quoi qu’il arrive, une affaire ne peut pas attendre : Varam le Blanc, l’un des chefs du Culte, cherche un masque perdu du côté de Boareskyr. Il faut le trouver avant qu’il ne le trouve."
       ],
       "observations": [
         {
@@ -705,9 +705,9 @@
     },
     "diderius_chronicle": {
       "paragraphs": [
-        "La piste de Varam mène le Clan jusqu’au comptoir de Boareskyr. Les récits recueillis sur place parlent d’un tombeau ancien et des Yuan-ti qui occupent les environs. Diderius aurait su lire l’avenir dans l’eau; si le Dragophone recherche réellement son masque auprès d’un bassin de divination, les aventuriers doivent apprendre ce qui subsiste de ce pouvoir.",
-        "Après le sanctuaire abandonné, ils découvrent une crypte près de laquelle un feu de camp et trois sacs de couchage témoignent d’un passage récent. La terre a été retournée et des traces indiquent que quelque chose a été traîné. Les lieux ne livrent ni l’identité de ceux qui se sont arrêtés ici, ni le sort de Varam.",
-        "Des statues vêtues de tuniques antiques gardent l’entrée, une main levée en avertissement. Les portes portent des scènes gravées de mondes imaginaires. Pour poursuivre, le Clan devra explorer un tombeau dont les défenseurs et les occupants n’obéissent pas tous aux mêmes intentions; retrouver le nain ne garantit pas qu’il détiendra encore ce qu’il cherche."
+        "Au comptoir de Boareskyr, on parle à voix basse d’un tombeau et des Yuan-ti qui rôdent autour. C’est là que repose Diderius, un mage qui lisait l’avenir dans l’eau. Si Varam a perdu son masque, on devine ce qu’il est venu demander à un mort pareil.",
+        "Passé un sanctuaire abandonné, le Clan trouve un feu éteint et trois couchages vides. La terre est retournée. Quelque chose de lourd, ou quelqu’un, a été traîné vers la crypte. Les cendres ne disent pas qui dormait là.",
+        "À l’entrée, des trolls se lèvent et barrent le chemin. Derrière eux, des statues en longues tuniques tendent une main ouverte : n’avancez pas. Il faudrait être fou pour continuer. Le Clan rajuste ses sacs, et cherche comment passer."
       ],
       "observations": [
         {
@@ -731,9 +731,9 @@
     },
     "ice_sea_chronicle": {
       "paragraphs": [
-        "À Waterdeep, Remalia accueille le rapport des aventuriers avec reconnaissance, mais les autres conseillers conservent leurs réserves. Une nouvelle recherche conduit le Clan vers Luskan : Maccath l’Écarlate, membre de la Confrérie de l’Arcane, a disparu depuis trois ans. Sa fascination pour la magie draconique l’aurait menée sur l’île d’Oyaviggaton, et les recherches entreprises pour la retrouver n’ont pas abouti.",
-        "Le Frostskimmr conduit les compagnons dans les eaux du nord sous les ordres de Lerustah Half-Face. Après l’assaut de deux pieuvres géantes, repoussé par la magie de Darrin et Kairon, le bateau atteint l’iceberg. Le capitaine accorde au Clan une semaine pour donner des nouvelles. À terre, les os de baleines mordus par un immense prédateur et les cadavres pris dans la glace rappellent que les voyageurs sont loin des routes du commerce.",
-        "La rencontre avec les chasseurs de glace demeure difficile malgré l’interprète. Bjolnir perd un duel contre Cœur-d’Orc, dont il gagne néanmoins l’estime. Après une nuit passée au village, le chef demande au groupe de repartir. Les compagnons retournent vers le bateau, puis combinent la discrétion d’Ellyjobell et l’invisibilité de Kairon pour revenir à couvert. Sous la tente principale, un tunnel descend dans la glace : la recherche peut se poursuivre sous leurs pieds."
+        "Remalia remercie le Clan, d’autres font la moue, et déjà une nouvelle énigme les appelle au nord, vers Luskan. Maccath l’Écarlate, magicienne de la Confrérie de l’Arcane, a disparu il y a trois ans. Elle était folle de magie draconique, et cette folie l’aurait conduite sur l’île d’Oyaviggaton. Nul ne l’a retrouvée, pas même par la magie.",
+        "Alors les compagnons embarquent sur le Frostskimmr, derrière Lerustah Half-Face, un capitaine à qui le froid a pris la moitié du visage. Bjolnir et Darrin sont malades à en mourir. Et voilà que deux ombres immenses remontent sous la coque : des pieuvres géantes ! Au-delà, l’iceberg attend, avec ses os de baleine broyés par une mâchoire énorme, et ses cadavres pris dans la glace. Le capitaine leur laisse une semaine.",
+        "Au village, les chasseurs de glace dévisagent ces étrangers sans un sourire. L’un d’eux, Cœur-d’Orc, toise Bjolnir et veut se mesurer à lui. Tout le monde ira voir le duel. Et pendant ce temps, personne ne gardera les tentes."
       ],
       "observations": [
         {
@@ -757,9 +757,9 @@
     },
     "iceberg_rebellion": {
       "paragraphs": [
-        "Les aventuriers chaussent des crampons pour avancer dans les galeries de glace. Des kobolds y travaillent en grand nombre; ailleurs, un navire installé au cœur de l’iceberg les laisse perplexes. Les combats contre les trolls obligent le Clan à trouver un recoin où reprendre souffle avant de poursuivre l’exploration.",
-        "Dans une salle, dix cadavres de géants du givre portent de profondes lacérations. Les kobolds qui les nettoient obéissent à Arauthator, par l’intermédiaire des crapauds des glaces dirigés par Marfulb. Bjolnir tente de les rallier contre le dragon; Malar obtient finalement leur adhésion. Le Clan va ensuite chercher l’aide des crapauds et retrouve Maccath, prisonnière qui refuse de partir sans les connaissances volées à sa confrérie.",
-        "Les appuis se rassemblent lorsque Bjolnir, accompagné de Mend’Neth et de Marfulb, revient auprès des chasseurs de glace. Kobolds, crapauds et villageois peuvent désormais agir avec les aventuriers contre le maître de l’iceberg. Il reste à affronter Arauthator, puis à tenir les engagements pris envers ceux qui ont accepté de risquer leur vie."
+        "Crampons aux pieds, le Clan descend dans le ventre de l’iceberg. Les galeries grouillent de kobolds au travail. Au détour d’un tunnel, un navire entier repose dans la glace, sans que personne puisse dire comment il est arrivé là. Des trolls surgissent, on se bat, on glisse, et l’on se cache dans un recoin pour reprendre haleine.",
+        "Plus bas, dix géants du givre gisent côte à côte, lacérés. Des kobolds les nettoient pour leur maître, le dragon blanc Arauthator, sous les ordres de Marfulb, chef des crapauds des glaces. Bjolnir leur parle de révolte ; ils baissent les yeux. Malar s’avance alors, car il a son idée sur la manière de s’y prendre. Et derrière une porte, le Clan retrouve Maccath, qui refuse de partir sans le savoir qu’on lui a volé.",
+        "Marfulb écoute, et ne dit pas non. Il manque encore les chasseurs du village. Mend’Neth, l’un des leurs, est blessé ; s’il rentrait chez lui debout, on croirait peut-être ceux qui l’ont relevé. Contre un dragon, dans sa propre tanière, le Clan n’aura jamais trop d’amis."
       ],
       "observations": [
         {
@@ -783,9 +783,9 @@
     },
     "second_council": {
       "paragraphs": [
-        "Le retour à Waterdeep conduit le Clan devant une nouvelle session du Conseil. Laeral Silverhand dirige désormais la cité à la place de Dagult Neverember. Remalia, Ontharr Frume, Delaan Winterhound, Isteval et Taern Hornblade reprennent les discussions avec les aventuriers, tandis que Maccath confirme que la Confrérie de l’Arcane rejoindra l’alliance.",
-        "La mort d’Arauthator ne règle pas les questions laissées par Varam. Taern réclame davantage de renseignements, et le groupe propose d’interroger sa tête par magie sous une zone de vérité. Dans le même temps, les attaques de dragons dans la Forêt Brumeuse inquiètent l’Enclave d’Émeraude; le roi Melandrach ne souhaite pourtant plus d’enquête depuis que les assauts ont cessé.",
-        "Elia prend également part à la réunion. Derrière cette apparence se trouve Otaaryliakkarnos, représentante des dragons métalliques. Les siens rassemblent leur propre conseil et invitent le Clan à y être entendu. Avant d’enquêter dans la forêt, les compagnons doivent donc rencontrer des alliés possibles dont les exigences restent à découvrir."
+        "Le Clan rentre à Waterdeep avec la mort d’un dragon à raconter. Autour de la table, les visages ont changé : Laeral Silverhand dirige maintenant la cité, à la place de Dagult Neverember. Remalia est là, et Ontharr Frume, Delaan Winterhound, Isteval, Taern Hornblade. Maccath se lève et tient parole : sa confrérie rejoint l’alliance.",
+        "Mais Taern revient à la charge. Que savait Varam ? Que cache-t-on au Conseil ? Les regards pèsent de nouveau sur les aventuriers. Et tandis que l’on se dispute, une autre nouvelle circule : un dragon a ravagé les villages de la Forêt Brumeuse, et le roi Melandrach, étrangement, ne veut plus que l’on enquête.",
+        "Une femme s’est jointe aux débats. On l’appelle Elia. Sous ses traits se cache Otaaryliakkarnos, envoyée des dragons métalliques, et ce qu’elle apporte vaut toutes les armées de la salle : les siens tiennent conseil, et ils veulent entendre le Clan."
       ],
       "observations": [
         {
@@ -809,9 +809,9 @@
     },
     "metallic_dragon_audience": {
       "paragraphs": [
-        "Le vol sur le dos d’Elia a permis aux aventuriers de voir l’agitation qui gagne les environs. À leur arrivée, ils sont reçus dans une salle où les anciens dragons ont choisi des formes humaines. Protanther, Ileuthra, Otaaryliakkarnos, Nymmurh et Tazmikella composent ce conseil; aucun ne représente une armée dont Waterdeep pourrait disposer par simple décision.",
-        "Le Clan est venu leur demander de prendre part à la lutte contre le Culte. Les dragons ont eux aussi des griefs et des intérêts qu’ils ne laisseront pas disparaître derrière l’urgence invoquée par les mortels. Pour obtenir une alliance, les aventuriers doivent d’abord entendre ce qui est exigé et distinguer les engagements qu’ils peuvent porter de ceux qu’ils n’ont pas autorité à promettre.",
-        "Les aventuriers peuvent entendre les conditions avant de porter la demande aux souverains, ou tenter d’obtenir dès maintenant un engagement. Dans ce second cas, leurs arguments devront convaincre les anciens d’aller au-delà des assurances qu’ils sont encore prêts à donner."
+        "Le vent siffle, la terre défile, et le Clan s’agrippe aux écailles d’Elia. Puis une salle s’ouvre devant eux, où cinq anciens attendent sous des visages d’hommes et de femmes : Protanther, Ileuthra, Otaaryliakkarnos, Nymmurh, Tazmikella. Ils ont vu passer des royaumes. Ils regardent entrer quelques aventuriers.",
+        "Le Clan demande leur aide contre le Culte. Les dragons, eux, ont la mémoire longue : ils parlent de vieilles blessures, et d’excuses que nul n’a jamais prononcées. Ils n’iront pas mourir pour ceux qui ont oublié. Ils ont des conditions, et il faudra les écouter jusqu’à la dernière.",
+        "On peut repartir avec ces exigences et les porter aux rois. On peut aussi tenter de leur arracher une promesse, ici, maintenant. Mais que l’on y songe à deux fois avant de promettre à un dragon ce qui appartient à un autre."
       ],
       "observations": [
         {
@@ -835,9 +835,9 @@
     },
     "misty_forest_chronicle": {
       "paragraphs": [
-        "À la demande d’Alagardas, fils de Melandrach, le Clan gagne la Forêt Brumeuse pour rencontrer Galin, gardien d’Altorn. La route n’offre aucun répit : les compagnons affrontent des cultistes et un jeune dragon bleu, au cours d’une bataille qui les laisse presque tous à la limite de leurs forces. Ellyjobell compte parmi ceux qui s’en sortent le mieux.",
-        "Altorn se déploie sur deux niveaux parmi les arbres, mais la vie du village a été brisée par l’attaque d’un dragon vert. La femme de Galin, le prêtre et de nombreux habitants sont morts. Les assaillants n’ont pourtant pas emporté de trésor. Les autres villages ont eux aussi subi des destructions, alors que les grandes cités semblent avoir été épargnées.",
-        "Le gardien est le premier interlocuteur indiqué aux aventuriers. Pour comprendre pourquoi certains lieux ont été frappés et trouver la piste du dragon, le groupe doit écouter les survivants et examiner ce que Galin peut lui apprendre. La fin récente des assauts ne suffit pas à expliquer les ruines qu’il a devant lui."
+        "C’est Alagardas, le propre fils de Melandrach, qui appelle le Clan à l’aide. La route de la Forêt Brumeuse manque pourtant d’être la dernière : des cultistes fondent sur le camp avec un jeune dragon bleu, et l’on se bat jusqu’à ne plus tenir debout. Quand le silence revient, tous respirent encore, mais certains de justesse.",
+        "Puis vient Altorn, bâti sur deux étages dans les arbres, et brisé. Un dragon vert est passé. Il a tué le prêtre, il a tué la femme de Galin, le gardien du village, et tant d’autres avec eux. Il n’a rien volé. Les hameaux d’alentour ont connu le même sort, et les grandes cités, pas une égratignure.",
+        "Galin répond à peine aux questions, et regarde ailleurs. Son corbeau, lui, ne quitte pas Ellyjobell des yeux, comme s’il attendait qu’elle l’interroge. Et plus loin sous les arbres, une voix appelle au secours."
       ],
       "observations": [
         {
@@ -861,9 +861,9 @@
     },
     "neronvein_chronicle": {
       "paragraphs": [
-        "La piste a conduit le Clan à travers une forêt où l’humidité, les odeurs de putréfaction et les toiles ont fini par gêner chaque pas. Après avoir secouru une vieille femme sous un arbre, les aventuriers ont reçu des amulettes destinées à les dissimuler aux animaux qui servent le dragon. Derrière une cascade, ils ont découvert l’entrée d’un temple noyé dans une brume verte, puis neutralisé les sentinelles.",
-        "L’un des hommes interrogés est un botaniste. Il ne peut combattre aux côtés des compagnons, mais propose de contribuer à soigner la forêt lorsqu’elle sera délivrée. Il leur apprend que Neronvein commande les lieux et que d’autres elfes sont retenus à l’intérieur, parmi les cultistes et les géants.",
-        "Le Clan laisse repartir le prisonnier et avance vers les captifs. Près du lac, une masse sombre trouble l’eau. La statue d’Eldath se dresse au centre et attire l’attention de Bjolnir et de Darrin, tandis que Malar a repéré trois géants vers le sud-ouest. La compagnie doit encore rejoindre les prisonniers et trouver les moyens de les faire sortir du temple."
+        "La forêt pourrit sur pied. L’air colle à la peau, des toiles se tendent d’un arbre à l’autre, et les bêtes qui servent le dragon passent tout près sans voir le Clan, que les amulettes d’une vieille femme dérobent à leurs yeux. Une cascade gronde. Derrière le rideau d’eau, un temple baigne dans une brume verte, et des sentinelles montent la garde.",
+        "Un prisonnier parle volontiers : il est botaniste, et ne demande qu’à soigner ces bois le jour où ils seront libres. Le maître des lieux, dit-il, se nomme Neronvein. Des elfes sont enfermés là-dedans, au milieu des cultistes et des géants.",
+        "Le Clan le laisse partir et s’avance vers le lac. Quelque chose de sombre passe sous l’eau. Au milieu se dresse une statue d’Eldath, couverte de crasse, et ni Bjolnir ni Darrin ne parviennent à en détacher les yeux. Au sud-ouest, Malar a compté trois géants. Il faudra passer sous leur nez, trouver les prisonniers, et surtout les faire sortir."
       ],
       "observations": [
         {
@@ -887,9 +887,9 @@
     },
     "neronvein_battle": {
       "paragraphs": [
-        "Le passage secret s’ouvre au-delà d’un petit autel de Fenmarel Mestarine. Les aventuriers pénètrent dans une vaste salle où Neronvein les attend, avec le trésor visible au fond de la caverne. Les captifs ont été délivrés et les documents du Dragophone ont appris au Clan que le masque a déjà été envoyé à Severin. Ce dernier affrontement ne permettra donc pas de le reprendre ici.",
-        "Le dragon apparaît derrière Neronvein et engage le combat avec ses serviteurs. Les compagnons ont atteint ceux qui portent la menace sur la forêt, mais se trouvent maintenant réunis face à eux dans les profondeurs du temple. Il faut tenir l’assaut, empêcher la créature de reprendre sa liberté et garder une issue pour ceux qui sortiront vivants de la caverne.",
-        "Le secours apporté aux prisonniers laisse au groupe des alliés hors de la caverne, mais il ne retire rien à la puissance du dragon qui s’avance. Les compagnons doivent unir leurs moyens contre lui pour permettre à ceux qu’ils ont délivrés de quitter définitivement son domaine."
+        "Derrière un petit autel de Fenmarel Mestarine, le passage secret débouche dans une caverne immense. Neronvein attend, son trésor dans le dos. Les captifs sont loin, le masque aussi : son journal l’a dit, il l’a envoyé à Severin. On ne se bat plus ici pour un masque, on se bat pour une forêt.",
+        "Alors l’obscurité remue derrière lui, et le dragon vert déplie ses ailes. Ses serviteurs surgissent des deux côtés. Le Clan a cherché cette bête de village en village ; la voilà enfin, et elle est immense.",
+        "Dehors, des elfes courent vers les leurs. S’ils doivent rester libres, il faut que la créature ne quitte jamais cette caverne. Les compagnons se serrent les uns contre les autres, et chacun cherche ce qu’il lui reste de force."
       ],
       "observations": [
         {
@@ -913,9 +913,9 @@
     },
     "thay_invitation": {
       "paragraphs": [
-        "À Waterdeep, les aventuriers apprennent que Talis s’est rendue et attend son jugement. Melandrach remercie le Clan d’avoir délivré ses terres : les troupes mobilisées pour les protéger pourront désormais être engagées sur d’autres fronts. Le roi accepte également de s’incliner devant les dragons métalliques, à condition que le souverain des nains fasse de même. Il prend en charge l’épée de Neronvein.",
-        "Leosin vient ensuite chercher les compagnons pour une nouvelle réunion. Thay propose une audience par l’intermédiaire de Nyh Ilmichh, représentante de Szass Tam. Une faction des mages rouges menée par Rath Modar combat auprès du Culte; Lady Silverhand demande au Clan de représenter le Conseil, ou au moins d’escorter ses délégués jusqu’au plateau où la rencontre doit avoir lieu.",
-        "La demande suscite des réticences. Islabus Gloomward d’Athkatla, le maître de Darrin devenu mage rouge, explique pourtant que Szass Tam s’inquiète lui aussi de Tiamat et des puissances qui pourraient se trouver derrière elle. Les aventuriers connaissent maintenant l’invitation et ce qu’on attend d’eux. Leur réponse, le voyage et l’audience restent à écrire."
+        "La forêt respire de nouveau, et Waterdeep a des nouvelles. Talis a rendu les armes et attend son jugement. Melandrach remercie le Clan : ses troupes, libérées de leur garde, marcheront ailleurs. Le roi des elfes accepte même de s’incliner devant les dragons métalliques, pourvu que celui des nains en fasse autant. Et il emporte l’épée de Neronvein.",
+        "On croit pouvoir souffler, mais Leosin vient chercher les compagnons. Thay leur écrit. Les mages rouges se déchirent : une faction, menée par Rath Modar, combat pour le Culte, et voici que Nyh Ilmichh, au nom de Szass Tam, propose une rencontre. Lady Silverhand voudrait que le Clan parle pour le Conseil, ou du moins qu’il escorte ceux qui parleront.",
+        "Personne ne se bouscule pour accepter. Islabus Gloomward d’Athkatla, le maître de Darrin devenu mage rouge, leur confie alors ceci : Szass Tam a peur, lui aussi, de Tiamat, et de ce qui pourrait se cacher derrière elle. Iront-ils ? Leur réponse et leur voyage restent à écrire."
       ],
       "observations": [
         {
@@ -939,9 +939,9 @@
     },
     "council_resolution": {
       "paragraphs": [
-        "Les compagnons peuvent désormais mesurer le chemin parcouru depuis Verdure. Le trésor suivi jusqu’à Cumulus, la recherche des masques, le soulèvement contre Arauthator et la délivrance de la Forêt Brumeuse ont fourni au Conseil des renseignements et des occasions de s’unir. Les conditions des dragons et l’invitation de Thay montrent aussi ce qui demande encore une réponse.",
-        "Le bilan proposé ici rassemble les appuis obtenus par vos décisions. Il permet de voir si les factions soutiennent le Clan. Rien n’est encore décidé : la suite reste à vivre.",
-        "L’histoire s’arrête pour l’instant sur l’invitation de Thay."
+        "Le Clan s’arrête un instant et se retourne sur le chemin parcouru. Il y a eu Verdure en flammes, l’or suivi jusque dans les nuages, un peuple d’esclaves dressé contre Arauthator, une forêt rendue à ses arbres. Quelques aventuriers partis escorter un marchand siègent maintenant parmi les puissants.",
+        "Tout ce qu’ils ont promis, refusé ou pardonné pèse dans la balance, et l’on peut compter ceux qui se tiennent à leurs côtés. Rien n’est encore décidé, et le plus dur est sans doute devant eux.",
+        "Mais l’histoire, pour l’instant, s’arrête ici, sur une invitation venue de Thay."
       ],
       "observations": [
         {
@@ -968,689 +968,690 @@
     "suivre-discretement": {
       "successTitle": "Sislay conserve la piste sans se montrer",
       "success": [
-        "Sislay ralentit l’approche du groupe et garde suffisamment de distance pour ne pas se confondre avec les pillards qu’elle suit. Les compagnons conservent leurs adversaires en vue et retrouvent la direction du camp sans annoncer leur présence par une attaque.",
-        "Le Clan dispose d’une approche plus calme. Les captifs n’ont pas encore été atteints : il reste à franchir les sentinelles et à reconnaître leur emplacement dans le camp."
+        "Sislay laisse la colonne prendre de l’avance, assez pour qu’on l’oublie. Elle lit la boue, les branches cassées, les feux mal éteints, et le Clan marche dans ses pas. Pas un pillard ne se retourne.",
+        "Au bout de la piste, il y a des falaises, et de la fumée derrière. Le camp est là, et personne ne les attend. Reste à passer les sentinelles."
       ],
       "failureTitle": "La filature de Sislay est découverte",
       "failure": [
-        "Un des pillards se retourne avant que Sislay ait retrouvé son couvert. Les hommes qu’elle suivait referment leur mouvement sur elle et la séparent du reste du groupe. Cette fois, la distance qui devait protéger l’approche ne suffit pas à la mettre hors d’atteinte.",
-        "Sislay est capturée. Les autres compagnons doivent poursuivre la filature avec ceux qui peuvent encore agir."
+        "Un pillard s’arrête pour rajuster sa botte, lève les yeux, et croise ceux de Sislay. Le temps d’un cri, dix hommes sont sur elle, et le Clan est trop loin.",
+        "Quand ses compagnons arrivent, il ne reste que des traces de lutte. Sislay est prisonnière. Il faut continuer sans elle, et vers elle."
       ]
     },
     "attaquer-arriere-garde": {
       "successTitle": "L’arrière-garde cède devant Bjolnir",
       "success": [
-        "Bjolnir conduit l’assaut contre les pillards restés en arrière. Ses compagnons soutiennent son avancée et empêchent leurs adversaires de tenir leur position. Les coups ouvrent finalement le passage que le groupe cherchait à gagner.",
-        "Le succès redonne confiance au Clan, mais l’intervention a été bruyante. Les hommes qui occupent les collines ont davantage de raisons de surveiller leur arrière; le groupe n’arrivera pas avec la même discrétion qu’après une filature réussie."
+        "Les traînards de la colonne n’ont pas le temps de former les rangs : Bjolnir est déjà au milieu d’eux. Le Clan se bat derrière lui, au coude à coude, et le passage s’ouvre.",
+        "Cela fait du bien de gagner. Mais on a dû entendre ce combat jusque dans les collines, et le camp doublera sans doute ses sentinelles."
       ],
       "failureTitle": "L’arrière-garde contient l’assaut",
       "failure": [
-        "Les pillards tiennent assez longtemps pour empêcher Bjolnir d’ouvrir le passage. Le paladin doit rompre son avancée sous leurs coups, tandis que ses compagnons l’aident à se dégager. L’assaut n’a pas donné au groupe la position espérée.",
-        "Les coups reçus laissent Bjolnir en difficulté et empêchent le Clan de poursuivre comme il l’avait prévu. Les compagnons doivent lui venir en aide avant de chercher une autre approche."
+        "Ces traînards-là savaient se battre. Bjolnir s’enfonce dans leur ligne, s’y retrouve seul, et prend de mauvais coups avant que ses compagnons ne le tirent en arrière.",
+        "Les pillards s’éloignent en se moquant. Le paladin saigne, et il va falloir trouver un autre moyen de les suivre."
       ]
     },
     "sonder-patrouilles": {
       "successTitle": "Le groupe trouve un moment pour approcher",
       "success": [
-        "Bjolnir demeure à couvert le temps de suivre les déplacements des sentinelles. Il attend qu’un passage se dégage avant de faire avancer les compagnons, sans les engager dans une course où le dernier serait abandonné derrière les autres.",
-        "La reconnaissance réduit l’agitation autour de l’approche. Elle ouvre une occasion de gagner le camp; elle n’a encore ni libéré les captifs ni remplacé les renseignements qu’il faudra y recueillir."
+        "Bjolnir s’aplatit derrière un rocher, ce qui n’est pas une mince affaire, et compte les pas des sentinelles. Un tour, deux tours, trois. À chaque passage, il y a un trou de quelques secondes. Au quatrième, il fait signe.",
+        "Le Clan se coule dans l’ombre, l’un derrière l’autre, et personne n’appelle. Les tentes sont toutes proches. Quelque part au milieu, il y a Leosin."
       ],
       "failureTitle": "La reconnaissance conduit Bjolnir trop près des gardes",
       "failure": [
-        "Bjolnir cherche à voir plus loin entre les positions de garde, mais une sentinelle l’aperçoit avant qu’il puisse revenir auprès des autres. Les hommes du Culte se rabattent sur lui et coupent sa retraite.",
-        "Le paladin est capturé. Les compagnons restés à l’écart doivent chercher une autre manière de poursuivre sans l’appui de celui qui conduisait leur reconnaissance."
+        "Il voulait voir un peu mieux, alors il s’est avancé un peu trop. Une sentinelle pousse un cri, et la retraite de Bjolnir se ferme derrière lui.",
+        "De leur cachette, ses compagnons regardent le paladin disparaître entre les tentes, les mains liées. Il y avait des captifs à sauver dans ce camp. Il y en a un de plus."
       ]
     },
     "briser-ligne-garde": {
       "successTitle": "Bjolnir ouvre une brèche vers le camp",
       "success": [
-        "Bjolnir prend la tête de l’attaque et presse les sentinelles pendant que ses compagnons couvrent ses flancs. Les gardes doivent céder le terrain dont le Clan a besoin pour avancer entre leurs positions.",
-        "Le passage s’ouvre, mais les appels des défenseurs portent vers le camp. Les aventuriers ont gagné du terrain en s’exposant davantage; ils devront encore trouver les captifs au milieu d’adversaires avertis."
+        "Bjolnir en a assez de ramper. Il se lève et charge, le Clan sur ses talons, et la ligne des sentinelles vole en éclats.",
+        "La voie est ouverte jusqu’aux premières tentes. Derrière eux, pourtant, les appels se répondent déjà de feu en feu. Il faudra trouver les captifs avant que le camp n’ait fini de se réveiller."
       ],
       "failureTitle": "Les sentinelles repoussent la percée",
       "failure": [
-        "La ligne tient au moment où Bjolnir pensait pouvoir la rompre. Ses adversaires concentrent leurs coups sur lui et obligent le groupe à couvrir sa retraite au lieu de poursuivre vers les tentes.",
-        "Le paladin revient touché par les coups des gardes. La percée n’est pas obtenue; le Clan doit reprendre son approche au lieu de s’engager dans l’ouverture qu’il espérait avoir créée."
+        "Bjolnir charge, et la ligne tient. Les gardes se serrent, visent le nain, et il faut battre en retraite sous les pierres et les flèches.",
+        "Le paladin revient en boitant. Les tentes n’ont jamais paru si loin, et l’on cherche déjà un autre chemin."
       ]
     },
     "camp-liberation": {
       "successTitle": "La diversion ouvre le chemin des captifs",
       "success": [
-        "La tentative d’incendie attire l’attention sur une partie du camp pendant que Darrin et Drek’Thar avancent parmi les tentes. Ellyjobell progresse sur le côté, à couvert dans les buissons, et accompagne leur mouvement sans se jeter au milieu des gardes. Les compagnons atteignent les captifs avant que la diversion ait perdu son effet.",
-        "Leosin et les autres prisonniers peuvent quitter le camp avec le Clan. Le moine recouvre sa liberté, mais la manière dont il accueille ses libérateurs révèle bientôt que sa présence chez les cultistes n’avait rien d’un simple accident."
+        "Une tente s’embrase, puis une autre, et tout le camp court vers les flammes. Tout le camp, sauf un officier au menton haut, qui marche tranquillement dans l’autre sens avec un guerrier à ses côtés. Dans les buissons, Ellyjobell les suit pas à pas, prête à tout. Darrin soulève la toile. Des visages hagards se tournent vers lui.",
+        "Les prisonniers s’enfuient entre les tentes en feu, Leosin au milieu d’eux, et quand les gardes reviennent, ils ne trouvent que des cordes coupées. Le Clan a volé au Culte ce qu’il gardait de plus précieux. Du moins, c’est ce qu’il croit ; car le moine n’a pas l’air si content."
       ],
       "failureTitle": "L’évasion réussit dans un camp alerté",
       "failure": [
-        "La diversion ne détourne pas tous les regards. Darrin et Drek’Thar doivent accélérer leur passage et faire avancer les captifs pendant que leurs compagnons couvrent le retrait. Les cris et les mouvements désordonnés attirent davantage l’attention sur la fuite.",
-        "Leosin et les prisonniers sont libérés malgré cette difficulté. Le Clan quitte le camp avec une alerte accrue et le moral éprouvé, sans nouvelle blessure imposée par cette épreuve."
+        "Le feu prend mal, et tout le monde ne se laisse pas berner. Darrin et Drek’Thar pressent le pas, puis se mettent à courir, les captifs trébuchant derrière eux, pendant que les cris montent de partout.",
+        "Ils sortent, de justesse, et Leosin avec eux. Personne n’est resté en arrière. Mais le camp entier est debout, et ceux qui dormiront cette nuit ne dormiront pas longtemps."
       ]
     },
     "liberer-leosin": {
       "successTitle": "Sislay fait sortir Leosin sans donner l’alerte",
       "success": [
-        "Sislay s’approche des prisonniers en utilisant les couverts du camp. Elle attend de pouvoir les faire bouger sans les exposer aussitôt aux sentinelles, puis les conduit hors de leur lieu de détention vers les compagnons restés en soutien.",
-        "Leosin est libre et le groupe accueille les captifs avec une confiance retrouvée. Il reste à organiser le retour à Verdure pour entendre ce que le moine a appris pendant sa captivité."
+        "Sislay se faufile de tente en tente, s’immobilise quand un garde bâille, repart quand il se détourne. Elle tranche les liens de Leosin, pose un doigt sur ses lèvres, et ouvre le chemin.",
+        "Un à un, les captifs disparaissent dans la nuit. Au matin, les pillards se demanderont longtemps comment. Le moine, lui, a beaucoup à dire, et pas forcément ce que l’on attendait."
       ],
       "failureTitle": "Sislay est arrêtée auprès des captifs",
       "failure": [
-        "L’approche discrète échoue avant que Sislay ait pu faire sortir Leosin. Les gardes découvrent sa présence près des prisonniers et l’empêchent de rejoindre ses compagnons.",
-        "Sislay est capturée et le sauvetage n’est pas accompli. Une autre intervention peut encore être menée par ceux qui sont encore libres."
+        "Elle y était presque. La main sur la toile, Sislay entend un pas derrière elle, puis un autre devant.",
+        "Les gardes l’enchaînent à côté de ceux qu’elle venait délivrer. Dehors, ses compagnons ont compris. Il faut tout recommencer, avec une raison de plus."
       ]
     },
     "observer-leaders": {
       "successTitle": "Les ordres des meneurs deviennent plus clairs",
       "success": [
-        "Bjolnir s’approche suffisamment de la tente des officiers pour suivre une partie des échanges et relever ce qui distingue les meneurs des simples exécutants. Il transmet ensuite ses observations à ses compagnons sans les engager tous dans cette reconnaissance.",
-        "Le groupe dispose d’une meilleure lecture de l’organisation du camp et peut circuler avec davantage de prudence. Les captifs attendent encore sous leur tente; il faut maintenant préparer l’intervention qui les fera sortir."
+        "Bjolnir s’approche de la grande tente et tend l’oreille. Il apprend à reconnaître ceux qui commandent de ceux qui obéissent, et ceux qui obéissent de ceux qui ont peur.",
+        "Il rapporte tout cela à voix basse, et le camp devient plus facile à lire. Les captifs, eux, attendent toujours sous leur toile. Il est temps d’aller les chercher."
       ],
       "failureTitle": "Bjolnir doit rompre son observation",
       "failure": [
-        "Un mouvement près de la tente des officiers révèle l’observateur avant qu’il ait réuni ce qu’il cherchait. Bjolnir doit se dégager sous les coups pour ne pas laisser les gardes l’isoler du groupe.",
-        "Les compagnons le récupèrent touché par cette intervention. Ils doivent reprendre leurs dispositions sans les renseignements espérés, alors que Leosin demeure prisonnier dans le camp."
+        "Un officier sort prendre l’air et se retrouve nez à nez avec un nain. Bjolnir se dégage à coups d’épaule, mais on le touche avant qu’il ne rejoigne les siens.",
+        "Il n’a rien appris, sinon que les officiers du Culte ont le sommeil léger. Leosin est toujours prisonnier."
       ]
     },
     "voler-informations": {
       "successTitle": "Darrin emporte des documents du camp",
       "success": [
-        "Darrin profite des allées et venues pour atteindre les papiers qu’il veut dérober. Il les rassemble rapidement et les dissimule avant de quitter les lieux, tandis que ses compagnons lui ménagent une possibilité de retour.",
-        "Le Clan possède désormais des informations supplémentaires, mais le vol a suscité de l’agitation. Les prisonniers demeurent sous la surveillance du Culte et les compagnons doivent encore leur ouvrir un chemin de fuite."
+        "Darrin entre dans la tente comme s’il y habitait, rafle les papiers, les glisse sous sa tunique et ressort en bâillant. Il a déjà tourné le coin quand quelqu’un s’écrie qu’il manque quelque chose.",
+        "Le Clan a de quoi lire. Le camp, lui, commence à s’agiter, et les prisonniers sont encore à l’intérieur."
       ],
       "failureTitle": "Darrin est surpris pendant le vol",
       "failure": [
-        "Darrin manque le moment où il aurait pu repartir sans être vu. Les gardes s’approchent avant qu’il ait terminé et l’obligent à abandonner sa tentative pour rejoindre ses compagnons.",
-        "Les coups reçus interrompent son entreprise et les papiers recherchés restent dans le camp. Le Clan doit soutenir l’ensorceleur puis reprendre la préparation du sauvetage."
+        "Un parchemin de trop, et la toile se soulève. Darrin lâche tout, plonge entre deux gardes et prend un mauvais coup au passage.",
+        "Il revient les mains vides et l’épaule en sang. Les papiers sont restés sur la table, et Leosin dans ses chaînes."
       ]
     },
     "descendre-discretement": {
       "successTitle": "Sislay guide l’entrée dans la grotte",
       "success": [
-        "Sislay examine les premiers passages avant d’y engager tous les compagnons. Elle ralentit leur progression lorsqu’un déplacement risquerait de les révéler et leur indique où se placer pour ne pas encombrer l’entrée.",
-        "Le Clan gagne les galeries avec une présence plus discrète. Les salles occupées et leurs pièges restent encore devant lui; cette approche prépare l’exploration sans les faire disparaître."
+        "Sislay passe la première. Elle lève une main : on s’arrête. Elle l’abaisse : on avance. Ainsi, de geste en geste, le Clan se glisse derrière les gardes sans que leur conversation s’interrompe.",
+        "Les galeries s’ouvrent devant eux, noires et tièdes. Personne ne sait qu’ils sont là. C’est un avantage, tant qu’on ne marche sur rien."
       ],
       "failureTitle": "L’approche de Sislay est interrompue",
       "failure": [
-        "La progression attire l’attention des occupants avant que Sislay ait pu faire passer le groupe dans de bonnes conditions. Elle doit se replier à portée de ses compagnons, exposée aux coups dans l’entrée.",
-        "Sislay est touchée avant de retrouver les autres. Les compagnons interrompent l’avancée pour la soutenir et cherchent une autre manière de franchir les premiers passages."
+        "Un caillou roule. Il n’en fallait pas plus. Les gardes se retournent, et Sislay, la première, reçoit le coup.",
+        "On la tire à l’abri. L’entrée est toujours gardée, et ceux qui la gardent sont maintenant bien réveillés."
       ]
     },
     "forcer-entree": {
       "successTitle": "Les premiers gardes cèdent devant le Clan",
       "success": [
-        "Bjolnir mène l’avancée contre les occupants de l’entrée. Ses compagnons soutiennent son mouvement et empêchent les gardes de les retenir dans le premier passage. Le groupe peut enfin gagner les galeries qui s’enfoncent dans la falaise.",
-        "L’intervention renforce la confiance des aventuriers, mais son bruit porte dans la grotte. Les compagnons ont ouvert leur route en avertissant davantage ceux qui occupent encore les salles suivantes."
+        "Bjolnir baisse la tête et fonce. Les deux gardes reculent d’un pas, ce qui est un pas de trop, et le Clan passe par-dessus eux.",
+        "La grotte leur appartient jusqu’au premier tournant. Au-delà, l’écho de la bataille court déjà dans les galeries, et des voix s’appellent dans le noir."
       ],
       "failureTitle": "L’entrée ne cède pas à l’assaut",
       "failure": [
-        "Les gardes parviennent à contenir Bjolnir dans le passage. Le paladin ne peut obtenir l’espace nécessaire pour faire avancer ses compagnons et doit se dégager sous leurs coups.",
-        "Les compagnons retrouvent Bjolnir touché par l’affrontement. L’entrée reste défendue et ils doivent reprendre leur approche avant de pouvoir s’enfoncer dans les galeries."
+        "Le passage est étroit, et deux hommes décidés y valent une armée. Bjolnir s’y casse les dents, au point qu’il faut le tirer en arrière.",
+        "Le Clan se regroupe dehors. Le paladin compte ses bleus, et les gardes ont l’air très contents d’eux."
       ]
     },
     "traversee-prudente": {
       "successTitle": "Le Clan évite le piège des champignons",
       "success": [
-        "Bjolnir ralentit le groupe devant les champignons et prend le temps de reconnaître un passage avant d’y faire avancer les autres. Les compagnons suivent ce chemin en gardant suffisamment de place pour ne pas bousculer celui qui les précède.",
-        "Le piège ne se déclenche pas pendant leur traversée et l’alerte diminue. Le Clan peut poursuivre son exploration vers les salles gardées et les escaliers qui conduisent au repaire du demi-dragon."
+        "Bjolnir avance un pied, attend, puis l’autre. Derrière lui, chacun pose sa botte exactement dans la trace du précédent. Un chapeau pâle frémit. Personne ne bouge. Il se calme.",
+        "De l’autre côté, on se remet à respirer. La grotte ne les a pas entendus, et plus bas, un certain demi-dragon ne se doute de rien."
       ],
       "failureTitle": "La traversée prudente ne suffit pas",
       "failure": [
-        "Le passage choisi ne permet pas à tous les compagnons d’éviter le danger. Bjolnir doit interrompre leur avancée et aider le groupe à se dégager au lieu de conduire une traversée silencieuse.",
-        "Le paladin se blesse en rompant la progression. Le Clan se rassemble avant la zone qu’il voulait franchir et doit chercher un trajet plus sûr pour atteindre les salles suivantes."
+        "Un manche accroche une tige. Le jardin tout entier se réveille, et Bjolnir se jette en avant pour repousser ses compagnons hors de portée.",
+        "Il en sort blessé. On est revenu au point de départ, et les champignons frémissent encore."
       ]
     },
     "bruler-fonges": {
       "successTitle": "Darrin ouvre le passage par le feu",
       "success": [
-        "Darrin concentre sa magie sur la végétation qui gêne l’avancée et retient son effet à l’endroit où les compagnons ont besoin de passer. Les champignons brûlent suffisamment pour dégager un couloir utilisable.",
-        "Cette méthode laisse une trace impossible à dissimuler. Le passage est praticable, mais le feu et l’agitation avertissent les occupants de la grotte; la discrétion du groupe en souffre."
+        "Darrin claque des doigts, et une langue de feu lèche le passage. Il la tient en laisse, juste là où il faut, pendant que les champignons se recroquevillent en sifflant.",
+        "Le chemin est libre. Il est aussi noir de fumée, et il sent très fort. Dans les salles voisines, des kobolds ont dû lever le nez."
       ],
       "failureTitle": "La magie de Darrin ne dégage pas un passage sûr",
       "failure": [
-        "Darrin ne parvient pas à contenir l’intervention comme il l’avait prévu. Le feu n’offre pas aux autres un trajet qu’ils puissent emprunter sans risque et l’ensorceleur doit rompre sa tentative pour se mettre à couvert.",
-        "Darrin est touché pendant ce retrait. Ses compagnons le soutiennent sans pouvoir avancer dans le couloir qu’ils espéraient dégager; il faut reprendre la traversée avec les moyens encore disponibles."
+        "Le feu ne reste pas où on le pose. Il court au plafond, revient, et Darrin recule en battant ses manches.",
+        "Le voilà brûlé, le passage est bouché par la fumée, et le Clan tousse. Il va falloir s’y prendre autrement."
       ]
     },
     "revanche-drekthar": {
       "successTitle": "Drek’Thar prend sa revanche sur Cyanwrath",
       "success": [
-        "Drek’Thar soutient le duel pendant que ses compagnons affrontent les deux berserkers. Les coups se succèdent dans la salle et Bjolnir finit par être assommé par l’un des adversaires. Le guerrier poursuit son combat contre Langdedrosa, porté par la colère et la nécessité de rejoindre ceux qui se battent encore derrière lui.",
-        "Il décapite enfin le demi-dragon, puis se retourne pour prêter main-forte au groupe. Les berserkers tombent à leur tour. Le Clan a ouvert le passage, mais Bjolnir demeure éprouvé par les coups reçus; la victoire du duel n’a pas épargné les autres compagnons."
+        "Les lames se croisent, et la salle disparaît. Il n’y a plus que ces deux-là. Autour d’eux, les berserkers hurlent, un coup terrible étend Bjolnir pour le compte, et la bataille penche du mauvais côté. Drek’Thar le voit, et quelque chose en lui se brise, ou se répare.",
+        "Il frappe une dernière fois, de toute sa colère, et décapite Langdedrosa. Sans un regard en arrière, le guerrier se retourne et tombe sur les berserkers. Quand tout s’arrête, Bjolnir ouvre un œil. Drek’Thar est debout, au milieu de la salle, et il a repris son honneur."
       ],
       "failureTitle": "Cyanwrath repousse la tentative de revanche",
       "failure": [
-        "Drek’Thar engage l’assaut, mais Cyanwrath parvient à reprendre l’avantage et le touche avant qu’il puisse porter le coup décisif. Le guerrier doit céder du terrain au lieu de finir le duel.",
-        "Le demi-dragon tient encore la salle. Drek’Thar recule sous les coups; le groupe devra trouver une autre façon de passer."
+        "Drek’Thar attaque trop tôt, trop fort. Cyanwrath l’attendait, pare, et rend le coup. Le guerrier recule, blessé, les dents serrées.",
+        "Le demi-dragon n’a pas bougé de sa place. Pour la deuxième fois, il regarde Drek’Thar céder, et ce regard-là fait plus mal que la lame."
       ]
     },
     "duel-bjolnir": {
       "successTitle": "Bjolnir obtient un passage sans tuer Cyanwrath",
       "success": [
-        "Bjolnir soutient l’échange assez longtemps pour faire accepter un mouvement de retrait aux adversaires. Ses compagnons restent prêts à le couvrir et profitent de l’ouverture dès qu’elle devient suffisante pour franchir la salle.",
-        "Le Clan peut poursuivre son exploration, mais Cyanwrath reste vivant derrière lui. Drek’Thar quitte la salle avec les autres sans avoir obtenu la revanche qu’il était venu réclamer."
+        "Bjolnir pare, encaisse, et parle entre deux coups. À force, on l’écoute. Cyanwrath baisse sa lame, d’un pouce, puis d’un pied, et le Clan traverse la salle sans tourner le dos.",
+        "Personne n’est mort. Mais Drek’Thar passe le dernier, et son regard ne quitte pas celui du demi-dragon. Il était venu chercher quelque chose, et il repart sans."
       ],
       "failureTitle": "Cyanwrath rejette l’intervention de Bjolnir",
       "failure": [
-        "Bjolnir ne parvient pas à faire reculer les gardiens par ses paroles. Le demi-dragon reprend l’affrontement et oblige le paladin à soutenir des coups qui interrompent la tentative de passage négocié.",
-        "La violence de l’attaque met Bjolnir en difficulté avant que les compagnons aient obtenu une ouverture. Le Clan doit lui venir en aide, sans pouvoir compter sur le passage qu’il cherchait à négocier."
+        "Bjolnir ouvre la bouche, et Cyanwrath répond avec sa lame. Le paladin tient quelques échanges, puis plie sous les coups.",
+        "On ne passera pas en parlant. Ses compagnons le tirent en arrière, et le demi-dragon les attend, tranquille, devant la porte des œufs."
       ]
     },
     "repli-furtif": {
       "successTitle": "Sislay trouve un passage hors de portée",
       "success": [
-        "Sislay attend que l’attention des adversaires porte sur le centre de la salle, puis conduit ses compagnons le long d’un passage où ils peuvent avancer sans s’exposer au duel. Le groupe se rassemble de l’autre côté avant que les gardiens aient pu refermer ce détour.",
-        "Les compagnons peuvent poursuivre vers le fond de la grotte. Cyanwrath reste vivant dans la salle qu’ils viennent de contourner, tandis que Drek’Thar doit quitter les lieux sans avoir réglé son duel."
+        "Tous les regards sont fixés sur le centre de la salle. Sislay en profite, longe le mur, et fait signe aux autres. Ils passent un par un, dans un souffle.",
+        "Quand Cyanwrath tourne la tête, il n’y a plus personne. Drek’Thar, lui, serre le poing sur la garde de son épée. Sa revanche est restée de l’autre côté."
       ],
       "failureTitle": "Le détour de Sislay est découvert",
       "failure": [
-        "L’un des gardiens remarque le mouvement de Sislay avant que les autres puissent la suivre. Les adversaires se rabattent sur elle et coupent le passage qu’elle cherchait à ouvrir au groupe.",
-        "Sislay est capturée et la traversée n’est pas obtenue. Ceux qui restent libres doivent trouver un autre passage."
+        "Un berserker tourne la tête. Un seul, mais il suffit. Ils se jettent sur Sislay avant que les autres n’aient pu la suivre.",
+        "On l’emmène, et le passage se referme. Il faudra affronter cette salle, d’une manière ou d’une autre."
       ]
     },
     "strategie-kairon": {
       "successTitle": "Bjolnir trouve le rythme des vrilles",
       "success": [
-        "Bjolnir observe les mouvements de la créature et fait avancer le groupe lorsque les vrilles ne couvrent plus le même espace. Les compagnons passent par étapes, prêts à aider celui qui serait retenu derrière eux.",
-        "Le tentaculeur doit réorienter ses attaques et cède au groupe l’ouverture nécessaire. La traversée renforce le moral des aventuriers, qui peuvent poursuivre vers le nid."
+        "Bjolnir observe la bête, longtemps. Les vrilles vont, viennent, se croisent, et laissent chaque fois le même espace. Au moment voulu, il pousse le premier compagnon dans le dos. Puis le deuxième.",
+        "Le tentaculeur claque dans le vide. Quand il comprend qu’on se joue de lui, tout le monde est passé, et l’on se surprend à rire nerveusement devant le nid."
       ],
       "failureTitle": "Les vrilles empêchent la traversée calculée",
       "failure": [
-        "La créature ramène ses appendices sur le passage avant que Bjolnir ait pu faire avancer tous les compagnons. Le paladin doit interrompre le mouvement et se dégager au lieu de conduire le groupe à couvert.",
-        "Les vrilles le touchent avant qu’il ait rejoint les autres. Le Clan doit reprendre la traversée en soutenant Bjolnir, dont l’intervention n’a pas obtenu l’ouverture espérée."
+        "Il avait bien compté, mais la bête aussi. Une vrille revient plus tôt que prévu et s’enroule autour de Bjolnir.",
+        "On l’arrache à cette étreinte en le tirant par les bottes. Il y laisse de la peau, et le passage reste fermé."
       ]
     },
     "force-brute-roper": {
       "successTitle": "Bjolnir ouvre le passage au milieu des vrilles",
       "success": [
-        "Bjolnir s’engage au plus près des appendices et les repousse assez longtemps pour que ses compagnons avancent derrière lui. Le groupe soutient son effort au lieu de laisser le paladin isolé devant la créature.",
-        "La percée donne accès au passage recherché, mais le combat résonne dans la grotte. Le Clan gagne du terrain en augmentant l’agitation autour de lui."
+        "Bjolnir empoigne une vrille à pleines mains, puis une autre, et tire. La bête tire aussi. Pendant qu’ils se mesurent, le Clan passe en courant derrière le nain.",
+        "Il lâche tout d’un coup et file à leur suite, rouge comme une forge. On a dû entendre le rugissement du tentaculeur jusqu’en haut de la grotte."
       ],
       "failureTitle": "Les vrilles referment la percée",
       "failure": [
-        "La créature prend Bjolnir à contretemps et l’empêche d’obtenir la brèche qu’il voulait ouvrir. Le groupe doit tenter de le dégager au lieu de poursuivre son avancée.",
-        "La violence des coups subis interrompt la percée. Les compagnons se regroupent autour du paladin, sans avoir pu gagner le passage qui conduit aux œufs."
+        "La bête est plus forte. Elle soulève Bjolnir, le secoue et le projette contre la paroi.",
+        "Ses compagnons se massent autour de lui. Les vrilles, elles, reprennent leur place, sans se presser."
       ]
     },
     "sacrifice-calculé": {
       "successTitle": "Sislay détourne les vrilles du passage",
       "success": [
-        "Sislay se montre à un endroit où la créature doit tourner ses appendices pour la poursuivre. Pendant qu’elle conserve leur attention, les compagnons gagnent le passage et se tiennent prêts à couvrir son retour.",
-        "Dès que les autres ont franchi l’obstacle, Sislay rompt son mouvement et les rejoint. La traversée réussit sans abandonner celle qui a pris le risque d’attirer les vrilles."
+        "Sislay siffle, bondit d’une pierre à l’autre, et toutes les vrilles se tournent vers elle. Elle danse au milieu, un pas devant, toujours un pas devant, pendant que le Clan traverse derrière la bête.",
+        "Le dernier est passé. Alors elle plonge, roule sous un tentacule et les rejoint, à peine essoufflée. On n’a laissé personne."
       ],
       "failureTitle": "Sislay ne parvient pas à se dégager des vrilles",
       "failure": [
-        "La diversion attire bien les appendices, mais Sislay n’obtient pas le temps de revenir vers ses compagnons. La créature la frappe avant qu’elle ait gagné le couvert qu’elle visait.",
-        "La traversée s’interrompt tandis que les autres tentent de la rejoindre. Le Clan doit secourir Sislay avant de décider comment reprendre le passage sous les attaques de la créature."
+        "Elle les attire bien, mais elles sont trop nombreuses. La première la frôle, la deuxième la fauche en plein saut.",
+        "Le Clan rebrousse chemin pour l’arracher à la bête. On la ramène blessée, et les œufs sont toujours de l’autre côté."
       ]
     },
     "detruire-oeufs": {
       "successTitle": "Les œufs sont détruits",
       "success": [
-        "Bjolnir et les compagnons engagés dans cette décision brisent les coquilles au lieu de préparer leur transport. Le bruit se répercute dans le nid et annonce une intervention que les autres occupants pourront entendre.",
-        "Les œufs ne pourront plus éclore. Le groupe reprend l’exploration sans rien charger, tandis que le bruit de leur destruction ajoute à l’alerte dans la grotte."
+        "Bjolnir lève son marteau, et hésite. Puis il frappe. Le bruit résonne dans tout le nid, une fois, deux fois, et personne ne parle.",
+        "Il n’y aura pas de dragons ici. Le Clan reprend sa route sans rien emporter, et sans se regarder. Au loin, quelqu’un a entendu."
       ],
       "failureTitle": "La destruction des œufs n’aboutit pas",
       "failure": [
-        "Bjolnir ne parvient pas à mener cette tentative jusqu’à son terme sans s’exposer au danger du nid. Il doit interrompre son action et se dégager avant que le groupe ait obtenu la destruction recherchée.",
-        "Le paladin revient touché auprès des compagnons. Les coquilles n’ont pas été détruites; il reste à décider si le Clan les emportera ou quittera le nid sans elles."
+        "Le marteau s’abat, glisse sur la coquille, et le nid se défend. Bjolnir recule, touché, avant d’avoir pu frapper de nouveau.",
+        "Les deux œufs sont intacts. Il faudra encore décider de leur sort."
       ]
     },
     "voler-oeufs": {
       "successTitle": "Le Clan emporte les deux œufs noirs",
       "success": [
-        "Les aventuriers récupèrent deux œufs de dragon noir et prennent le temps de les protéger avant de les déplacer. Il faut pouvoir les porter à travers les passages déjà parcourus sans briser leurs coquilles ni empêcher ceux qui les escortent de réagir aux occupants encore présents.",
-        "Le groupe quitte le nid avec sa charge. Il doit encore examiner les appartements de Frulam Mondath avant de retourner à Verdure; le transport des œufs fera désormais partie des préparatifs du voyage."
+        "On déroule des couvertures, on y couche les œufs comme des nouveau-nés, et l’on se découvre une délicatesse insoupçonnée. Ils sont lourds. Par moments, on jurerait que quelque chose bouge, là-dedans.",
+        "Le Clan quitte le nid à petits pas, avec deux dragons à naître dans les bras. Personne n’a demandé ce que l’on en ferait. Et il reste encore à rendre visite à Frulam Mondath."
       ]
     },
     "laisser-oeufs": {
       "successTitle": "Le groupe quitte le nid sans emporter les œufs",
       "success": [
-        "Bjolnir rassemble les compagnons avant qu’ils ne chargent les œufs. Le Clan laisse les coquilles à l’endroit où il les a trouvées et reprend sa recherche des appartements de Mondath sans ajouter ce transport à sa sortie de la grotte.",
-        "Les œufs demeurent intacts dans le nid. Les compagnons peuvent concentrer leur recherche sur les documents et les responsables du Culte, sans ramener de dragon à naître à Verdure."
+        "Bjolnir pose la main sur une coquille, la retire, et secoue la tête. On ne touche à rien. Le Clan recule à pas lents et laisse les œufs dans la tiédeur de leur nid.",
+        "Ce qui en sortira un jour appartient au hasard. Eux ont une maîtresse des lieux à trouver."
       ],
       "failureTitle": "Le retrait doit être repris",
       "failure": [
-        "La tentative de retrait ne se déroule pas comme Bjolnir l’espérait et l’expose au danger avant que le groupe puisse quitter le nid dans les conditions choisies.",
-        "Les compagnons interrompent leur départ pour le soutenir. Les œufs restent à portée et le groupe n’a pas encore décidé de les emporter ou de les laisser."
+        "Même partir n’est pas simple. Un faux pas, un éboulis, et Bjolnir se retrouve blessé au bord du nid.",
+        "On le relève. Les œufs sont toujours là, et la question aussi."
       ]
     },
     "mondath-retour": {
       "successTitle": "Le Clan rapporte la destination du trésor",
       "success": [
-        "Les compagnons rassemblent la carte et la note trouvées dans les appartements de Mondath, puis quittent la grotte pour retourner à Verdure. Ils peuvent désormais expliquer que les richesses pillées doivent partir au nord vers Naerytar, et que Beregost figure parmi les localités encore menacées.",
-        "Nighthill reçoit ces renseignements, mais le nom de Naerytar ne lui permet pas de leur donner une route. Leosin est déjà parti pour Elturel; c’est auprès de lui et d’Ontharr Frume que le Clan devra poursuivre ses démarches."
+        "Le Clan roule la carte, empoche la note et ressort enfin à l’air libre. À Verdure, on se presse autour de la table du gouverneur. Beregost est menacée, et l’or part au nord, vers un lieu nommé Naerytar.",
+        "Nighthill répète ce nom, et secoue la tête. Il n’en a jamais entendu parler. Leosin pourrait savoir, mais il est déjà loin, sur la route d’Elturel. Il va donc falloir le rattraper."
       ]
     },
     "act2-end": {
       "successTitle": "La compagnie prend la route d’Elturel",
       "success": [
-        "Les renseignements de la grotte ont été remis à Nighthill et le Clan prépare son départ. La route envisagée vers Beregost ne peut pas être suivie comme prévu; le message de Leosin désigne désormais Elturel comme le prochain lieu où retrouver l’enquête sur la caravane.",
-        "La compagnie se met en route pour rejoindre le moine et Ontharr Frume. Les rencontres et les difficultés du voyage restent devant elle; Naerytar demeure la destination annoncée du trésor, pas encore un lieu que les aventuriers sachent atteindre directement."
+        "On a tout dit à Nighthill, on a chargé les chariots, et l’on comptait partir pour Beregost ; mais la route est coupée. Le message de Leosin arrive à point nommé. C’est à Elturel que l’on retrouvera la trace de la caravane.",
+        "Les habitants de Verdure agitent la main tant que l’on voit encore les remparts. Puis il n’y a plus que la plaine, le grincement des roues, et sept jours de voyage."
       ]
     },
     "elturel-arrivee": {
       "successTitle": "Le Clan atteint Elturel",
       "success": [
-        "Après les dangers de la route, les aventuriers gagnent enfin Elturel. La lumière aperçue au loin annonçait bien la ville où Leosin leur a demandé de venir. Ils rejoignent le moine à la taverne des Black Antlers pour apprendre comment poursuivre l’enquête sur le Culte.",
-        "Leosin travaille à réunir l’appui de l’Ordre du Gantelet. Un tournoi se prépare en ville; avant le prochain départ, les compagnons auront l’occasion d’y défendre les couleurs du Clan."
+        "Le second soleil grossit de jour en jour, jusqu’à éclairer les murailles d’une ville : c’est Elturel. Les compagnons poussent la porte de la taverne des Black Antlers, couverts de poussière, et trouvent Leosin déjà attablé.",
+        "Le moine cherche des alliés, et l’Ordre du Gantelet serait un bel atout. Or l’Ordre organise justement un tournoi. Le Clan pose ses sacs. Avant de repartir, il y a peut-être un nom à se faire."
       ]
     },
     "tournoi-caravane": {
       "successTitle": "Une place à prendre dans la caravane",
       "success": [
-        "Après les épreuves et la fête, Ontharr et Leosin exposent le travail qui attend la compagnie. Les pillards transportent leurs richesses vers le nord; pour découvrir leur destination, les aventuriers devront voyager auprès d’eux sans annoncer leurs intentions.",
-        "Le Clan gagne Baldur’s Gate et rencontre Ackyn Sélébon. Les préparatifs lui permettent de chercher du travail dans le convoi. Drek’Thar rejoint le chariot d’Achreny Ulyetin et Ellyjobell celui d’Enom Tobun, tandis que d’autres places se présentent dans l’escorte."
+        "Dans l’arène, le Clan se bat comme il a appris à le faire à Verdure, tous ensemble, et rien ne lui résiste. La ville entière fête sa victoire jusqu’au matin. Le lendemain, la tête un peu lourde, Drek’Thar rejoint le Gantelet et Darrin les Ménestrels ; Ellyjobell et Sislay préfèrent ne servir qu’elles-mêmes.",
+        "Alors Ontharr et Leosin en viennent au fait. L’or des pillards remonte vers le nord dans une caravane, et quelqu’un doit voyager avec lui, sans se trahir, jusqu’au bout de la route. Ils n’ont pas besoin de demander qui.",
+        "À Baldur’s Gate, Ackyn Sélébon équipe tout ce monde, et chacun se cherche un emploi. Drek’Thar gardera les biens d’Achreny Ulyetin, Ellyjobell ceux d’Enom Tobun. Pour les marchands, ce ne sont que des gardes de plus."
       ]
     },
     "caravane-marchands": {
       "successTitle": "Le Clan prend sa place parmi les voyageurs",
       "success": [
-        "Les compagnons s’appuient sur le travail pour lequel ils ont été engagés. Les conversations avec les marchands et les gardes leur permettent de mieux comprendre le convoi sans multiplier les visites près des chariots suspects. Drek’Thar y trouve des occasions de nouer des liens avec les autres membres de l’escorte.",
-        "Cette manière prudente de mener l’enquête laisse au Clan le temps de suivre le chargement jusqu’à Waterdeep. Les cultistes conservent leur butin, mais le groupe ne perd pas leur trace."
+        "Le Clan fait ce que l’on attend de lui : il garde, il porte, il pousse les roues embourbées. Le soir, Drek’Thar partage le vin des autres gardes, et à force de rire avec eux, il apprend tout ce qu’ils savent.",
+        "Les cultistes finissent par ne plus voir ces compagnons si ordinaires. Ils gardent leur trésor, et le Clan garde un œil dessus. Au bout de la route se dessinent les tours de Waterdeep."
       ]
     },
     "caravane-espionner": {
       "successTitle": "Une approche discrète des chariots suspects",
       "success": [
-        "Ellyjobell profite de son travail au sein du convoi pour s’approcher du chargement surveillé. Elle observe les déplacements autour des chariots et revient avec des renseignements sans attirer les gardes jusqu’à ses compagnons.",
-        "Le groupe peut poursuivre son voyage en sachant mieux quels véhicules garder à l’œil. Personne ne soupçonne son enquête."
+        "Ellyjobell a toujours quelque chose à porter d’un chariot à l’autre, et toujours un prétexte pour passer devant les mêmes. Personne ne se méfie d’elle. Elle compte les gardes, retient les heures, et repère ceux qui ne dorment jamais.",
+        "Le soir, elle raconte tout aux siens, à voix basse. Le convoi roule, et le Clan sait maintenant exactement où regarder."
       ],
       "failureTitle": "Ellyjobell est repérée et capturée",
       "failure": [
-        "Ellyjobell ne peut approcher des chariots sans être vue. Un guetteur la repère avant qu’elle ne regagne les siens, et les cultistes la capturent. Le reste du Clan sait que sa couverture est désormais fragilisée.",
-        "Le convoi poursuit néanmoins sa route. Ellyjobell reste mobilisée par cette tâche et ne pourra pas agir lors des prochaines actions."
+        "Elle soulève un coin de bâche. Une main se referme sur son poignet. Les cultistes ne crient pas, ils l’emmènent, et le chariot repart comme si de rien n’était.",
+        "Au matin, la place d’Ellyjobell est vide. Le Clan a compris, et ne peut rien dire sans se trahir à son tour."
       ]
     },
     "caravane-confronter": {
       "successTitle": "Le suspect cède devant Bjolnir",
       "success": [
-        "Bjolnir choisit d’aborder directement un agent suspect. Il maintient la pression jusqu’à obtenir que l’homme recule, sans entraîner tout le convoi dans un affrontement ouvert.",
-        "Cette intervention marque les esprits. Le Clan peut poursuivre son enquête, mais l’agent et ses soutiens savent désormais qui s’intéresse à eux; l’alerte augmente autour du chargement."
+        "Bjolnir coince l’homme contre une roue et lui parle, tout près, très calmement. L’autre blêmit, bredouille, et recule. Il n’y a pas eu un coup.",
+        "Mais les siens ont tout vu, et ils savent désormais quel nain leur veut du mal. Autour des chariots, on double la garde."
       ],
       "failureTitle": "La confrontation compromet la couverture du Clan",
       "failure": [
-        "L’entretien tourne à l’affrontement. Bjolnir ne parvient pas à faire céder son interlocuteur et reçoit des coups tandis que les voyageurs s’attroupent. Le groupe doit interrompre la tentative.",
-        "Le convoi continue, mais les cultistes ont eu le temps d’observer les compagnons. La surveillance se resserre et l’enquête devra se poursuivre avec les conséquences de cette exposition."
+        "Le ton monte, une bousculade éclate, et l’homme avait des amis. Bjolnir prend des coups pendant que toute la caravane fait cercle pour regarder.",
+        "On les sépare. Le convoi repart, mais les cultistes ont eu tout le temps de graver ces visages dans leur mémoire."
       ]
     },
     "caravane-arrivee": {
       "successTitle": "Le chargement poursuit sa route après Waterdeep",
       "success": [
-        "Les marchands remettent des lettres de recommandation aux aventuriers avant de se disperser dans les quartiers de Waterdeep. Jamna reste avec le Clan. Les chariots surveillés poursuivent vers le nord de la ville et s’arrêtent dans le Field Ward, où le groupe continue de les observer.",
-        "Le chantier de reconstruction de la route offre un nouveau moyen de rester auprès du butin. Ardred Briferhew recrute des gardes; la compagnie accepte le travail et repart avec les véhicules suspects, jusqu’au relais Carnath."
+        "Waterdeep avale la caravane. Les marchands serrent des mains, remettent des lettres de recommandation, et se perdent dans la foule. Jamna, elle, reste avec le Clan. Au loin, certains chariots ne se sont pas arrêtés : ils traversent la ville et vont se ranger au nord, dans le Field Ward.",
+        "On reconstruit la route au-delà, et Ardred Briferhew embauche des gardes. L’or du Culte part avec les pierres du chantier. Le Clan signe, reprend la route, et dix jours plus tard, le relais Carnath apparaît au bord des marais."
       ]
     },
     "carnath-marais": {
       "successTitle": "Pressegueule conduit le Clan dans les marais",
       "success": [
-        "Les interrogatoires ont révélé la destination des richesses : les hommes-lézards les transportent jusqu’à Naerytar pour le compte de Bog Luck. Après la négociation, le Clan laisse le maître du relais sur place et part avec les captifs.",
-        "Pressegueule mène les compagnons dans le tunnel de la taverne. Au-delà, la piste quitte les chemins des chariots pour s’enfoncer dans l’eau et la boue du marais. Le guide permettra de poursuivre jusqu’au château."
+        "Jamna a frappé la première, et quand la poussière retombe dans la cave, il reste quatre hommes-lézards en vie. Leurs récits se recoupent : pour Bog Luck, ils portent l’or jusqu’au château de Naerytar. On négocie, longuement. Le maître du relais gardera son auberge, et les captifs partiront avec le Clan.",
+        "L’un d’eux, Pressegueule, connaît le chemin. Il soulève une trappe, s’enfonce dans un tunnel, et les compagnons le suivent, courbés en deux. À l’autre bout, il n’y a plus de route. Il n’y a plus que l’eau, et la brume."
       ]
     },
     "naerytar-reco": {
       "successTitle": "Ellyjobell repère une approche moins exposée",
       "success": [
-        "Ellyjobell prend le temps d’observer les abords de Naerytar sans se montrer. Elle distingue les déplacements des gardes et rapporte les moments où le groupe pourra progresser plus discrètement.",
-        "Ces renseignements réduisent l’alerte avant l’entrée. Ils donnent au Clan une meilleure approche, sans supprimer la présence des adversaires à l’intérieur du château."
+        "Ellyjobell se fond dans les roseaux et ne bouge plus. Elle regarde les gardes passer, repasser, s’ennuyer, et note l’heure à laquelle ils s’ennuient le plus.",
+        "Quand elle revient, elle connaît le château mieux que certains de ceux qui y dorment. Le Clan saura quand avancer."
       ],
       "failureTitle": "La reconnaissance attire les guetteurs",
       "failure": [
-        "Un guetteur remarque Ellyjobell avant la fin de sa reconnaissance. La tentative la laisse blessée et les mouvements autour du château deviennent plus méfiants.",
-        "La compagnie peut encore entrer à Naerytar, mais l’alerte a augmenté. Il faudra s’y prendre autrement."
+        "Un oiseau s’envole, un guetteur tourne la tête, et une flèche trouve Ellyjobell dans les roseaux.",
+        "Elle s’échappe, blessée. Sur les murs, on allume des torches. Le château n’attendait personne ; à présent, il attend quelqu’un."
       ]
     },
     "naerytar-entree": {
       "successTitle": "La compagnie gagne Naerytar",
       "success": [
-        "Guidé jusqu’aux abords du château, le Clan peut maintenant chercher à poursuivre la route du trésor dans les bâtiments. Les hommes-lézards lui ont décrit leurs ennemis et les forces qui occupent les lieux.",
-        "L’entrée s’est faite en se cachant dans des caisses du butin."
+        "Les hommes-lézards apportent de grandes caisses, comme chaque semaine. On retire l’or, on entasse des héros à la place, et l’on referme les couvercles. Dans le noir, quelqu’un a le genou de Bjolnir dans les côtes. On entend des pas, des voix, le grincement d’une herse.",
+        "Puis les caisses touchent le sol, et tout se tait. Le Clan est dans Naerytar, et les gardes viennent de lui en ouvrir la porte."
       ]
     },
     "naerytar-allie": {
       "successTitle": "La couverture de Bjolnir tient",
       "success": [
-        "Bjolnir se présente comme un allié du Culte et soutient sa couverture assez longtemps pour détourner les premiers soupçons. Le groupe évite de provoquer immédiatement l’ensemble des gardes.",
-        "Le passage devient moins surveillé, mais entretenir ce mensonge éprouve la compagnie. L’avantage est limité à cette approche : il ne transforme pas les membres du Clan en véritables serviteurs de Tiamat."
+        "Bjolnir bombe le torse et salue les gardes comme de vieux camarades. Il se plaint de la route, de l’humidité, des chefs. C’est ce dernier point qui les convainc.",
+        "On les laisse passer. Mentir ainsi lui pèse, et ses compagnons évitent son regard ; mais les couloirs sont ouverts."
       ],
       "failureTitle": "La couverture ne trompe pas les gardes",
       "failure": [
-        "Les réponses de Bjolnir ne suffisent pas à dissiper les soupçons. La surveillance se resserre, puis la tentative dégénère en heurts dont le paladin ressort blessé.",
-        "Le Clan peut encore chercher une autre voie vers les sous-sols. L’alerte autour de lui a toutefois augmenté."
+        "On lui demande un nom, il en donne un, et ce n’est pas le bon. Les sourires s’effacent, les lances s’abaissent, et Bjolnir s’en tire avec une vilaine entaille.",
+        "Le Clan s’échappe par une cour. Derrière lui, on ferme des portes."
       ]
     },
     "naerytar-factions": {
       "successTitle": "L’appui des Ménestrels facilite le passage",
       "success": [
-        "Les relations entretenues avec les Ménestrels permettent au Clan d’obtenir un appui pour son approche du château. Les compagnons profitent de cette aide pour réduire la pression des gardes autour de leur progression.",
-        "L’aide obtenue réduit l’alerte autour de leur progression. Les compagnons conservent ce lien avec les Ménestrels pour la suite de leur lutte contre le Culte."
+        "Le Clan compte des amis parmi les Ménestrels, et l’un d’eux connaît du monde par ici. Une patrouille s’éloigne au bon moment. Une porte, qui devait être fermée, ne l’est plus.",
+        "On ne saura jamais le nom de cet allié-là. Mais les Ménestrels se souviendront qu’on leur a fait confiance."
       ]
     },
     "naerytar-saboter": {
       "successTitle": "Le transport du butin est retardé",
       "success": [
-        "Darrin dirige sa magie contre les moyens de transport du trésor. Les essieux se fendent et les convois ne peuvent plus repartir dans les mêmes conditions.",
-        "Le sabotage relève le moral du groupe, mais sa violence donne l’alerte dans le château. Les compagnons ont retardé l’ennemi au prix d’une présence désormais plus difficile à dissimuler."
+        "Darrin vise les essieux. Le bois éclate, les chariots s’affaissent l’un après l’autre, et l’or se répand dans la boue avec un joli bruit.",
+        "Voilà qui retardera les convois, et l’on se retient d’applaudir. Mais tout le château se demande déjà d’où est venu ce vacarme."
       ],
       "failureTitle": "Le sabotage attire la garnison",
       "failure": [
-        "Darrin ne parvient pas à maîtriser sa tentative comme il l’espérait. L’explosion le blesse et attire l’attention vers la cour avant que le transport du butin soit réellement compromis.",
-        "Le groupe doit poursuivre avec une alerte accrue et davantage de désordre. Les gardes accourent déjà."
+        "Le sort part trop tôt, trop près. La cour s’illumine, et Darrin est jeté en arrière, roussi de la tête aux pieds.",
+        "Les essieux ont tenu bon. Les gardes, eux, accourent."
       ]
     },
     "naerytar-prisonniers": {
       "successTitle": "Drek’Thar ouvre les chaînes des captifs",
       "success": [
-        "Drek’Thar force le passage jusqu’aux prisonniers et brise leurs entraves. Les captifs peuvent quitter leur détention, tandis que le Clan prépare sa propre poursuite vers les sous-sols.",
-        "La libération renforce le moral des compagnons, mais le bruit de l’intervention donne l’alerte dans les tours. Il faut désormais agir en sachant que les gardes se mobilisent."
+        "Drek’Thar enfonce la grille d’un coup d’épaule, puis brise les chaînes, une à une. Des gens qui n’espéraient plus rien se mettent à courir.",
+        "Leurs pas résonnent dans la cour, et une cloche leur répond. C’est bruyant, une bonne action. Il faut filer vers les sous-sols."
       ],
       "failureTitle": "L’assaut contre les chaînes échoue",
       "failure": [
-        "Drek’Thar ne parvient pas à dégager les prisonniers. Le fracas attire les gardes et l’affrontement le laisse grièvement blessé avant que le groupe puisse se retirer.",
-        "Les captifs ne sont pas libérés par cette tentative et l’alerte augmente dans les tours. Le Clan doit choisir une autre voie."
+        "Les chaînes tiennent, et le fracas réveille toute l’aile. Drek’Thar se bat, dos à la grille, jusqu’à ce que ses jambes le lâchent.",
+        "On le traîne à l’abri, gravement blessé. Derrière les barreaux, les captifs regardent s’éloigner leur seul espoir."
       ]
     },
     "naerytar-escape": {
       "successTitle": "Le Clan se replie vers les sous-sols",
       "success": [
-        "L’alerte est devenue trop forte pour continuer à parcourir le château sans réaction. Les compagnons abandonnent leurs détours et gagnent le passage vers les sous-sols.",
-        "Ils atteignent la chambre du cercle de téléportation. La poursuite de l’enquête passe désormais par le portail, plutôt que par de nouvelles tentatives dans les étages."
+        "Des cloches, des bottes, des ordres criés d’une tour à l’autre : cette fois, c’est tout le château qui les cherche. Le Clan renonce aux étages et dévale les escaliers quatre à quatre.",
+        "Une dernière porte claque derrière lui. Au milieu d’une cave humide, un grand cercle est gravé dans la pierre. Il n’y a pas d’autre sortie, et c’est tant mieux, car c’est par là qu’il faut passer."
       ]
     },
     "naerytar-portal": {
       "successTitle": "Les recherches conduisent au cercle de téléportation",
       "success": [
-        "Le Clan poursuit ses recherches vers les sous-sols, après avoir échoué à retrouver Dralmorrer dans les étages. Un cercle de téléportation y ouvre une nouvelle piste.",
-        "Les papiers de la chambre piégée contiennent le mot-clé nécessaire à son activation. La compagnie peut examiner le passage puis décider comment le franchir."
+        "Les couvercles sautent, et le château s’enflamme. Dehors, les hommes-lézards se soulèvent ; dedans, le chef des brutaciens tombe. Le Clan court d’étage en étage à la recherche de Dralmorrer, et ne trouve que ses chambres vides, un piège, une statue de Tiamat, et des papiers oubliés dans la hâte.",
+        "Sur l’un d’eux, il y a un mot tout seul. En bas, dans les caves, un cercle de téléportation attend justement qu’on le prononce."
       ]
     },
     "portal-traverse": {
       "successTitle": "Le portail conduit au pavillon de chasse",
       "success": [
-        "Les renseignements récupérés dans le château permettent d’activer le cercle. Les compagnons franchissent le seuil et quittent les sous-sols de Naerytar.",
-        "L’humidité des marais cède la place à un froid mordant. Le Clan se retrouve devant un pavillon de chasse, dont les occupants pourraient expliquer comment le butin poursuit sa route."
+        "On se donne la main, on dit le mot, et le cercle s’allume sous leurs pieds. La cave, l’eau, l’odeur de vase, tout disparaît.",
+        "Le froid les saisit à la gorge. Il neige. Le marais est à des lieues d’ici, et devant eux, une fumée monte d’un pavillon de chasse. Le trésor est passé par là."
       ]
     },
     "portal-saboter": {
       "successTitle": "Le groupe endommage le portail avant de passer",
       "success": [
-        "Darrin s’attaque aux glyphes du cercle sans détruire le passage dont le Clan a encore besoin. La magie résiste, puis une partie de ses protections se fissure.",
-        "Les compagnons traversent et atteignent le pavillon de chasse. Le portail reste endommagé derrière eux; ce dégât restera pour la suite du voyage."
+        "Darrin gratte, fissure, dérègle, mais avec la délicatesse d’un voleur, car il faut encore que le cercle fonctionne une fois. Les signes grésillent, et l’on prie pour que cette fois-là suffise.",
+        "Le Clan passe d’un bond, et la lumière s’éteint derrière lui avec un craquement. Personne ne les suivra par ici."
       ],
       "failureTitle": "Le passage reste intact après la tentative",
       "failure": [
-        "Darrin ne parvient pas à endommager le cercle comme il le souhaitait. La réaction magique le blesse et attire l’attention dans le château.",
-        "Le Clan franchit néanmoins le portail et atteint le pavillon de chasse. Le passage est toujours intact : la tentative n’a pas obtenu le sabotage annoncé."
+        "Le cercle n’aime pas qu’on le touche. Il mord, et Darrin tombe à la renverse, les mains brûlées. Là-haut, des voix s’inquiètent.",
+        "On passe quand même, en le portant à moitié. Le portail, lui, n’a pas une égratignure."
       ]
     },
     "portal-observer": {
       "successTitle": "Les compagnons consignent le cercle avant de traverser",
       "success": [
-        "Le Clan prend le temps de relever les signes du cercle avant son départ. Les compagnons conservent ce qu’ils ont pu observer de sa structure, sans prétendre connaître tous les passages auxquels il pourrait donner accès.",
-        "Ils utilisent ensuite le mot-clé trouvé dans les papiers et franchissent le portail. Le groupe atteint le pavillon de chasse en laissant le cercle intact."
+        "On sort du papier, on s’agenouille, et l’on recopie les signes un par un. Personne ici ne prétend tout comprendre. Mais un jour, quelqu’un saura lire cela.",
+        "Alors seulement, on prononce le mot. La cave s’efface, et la neige se met à tomber."
       ]
     },
     "lodge-reunion": {
       "successTitle": "Kairon rejoint le Clan sur la route de Parnast",
       "success": [
-        "Les renseignements de Talis donnent une destination précise à la compagnie : le village de Parnast, d’où l’on peut embarquer à bord de Cumulus. Le Clan emporte la bannière et les deux mots de passe qu’elle lui a confiés.",
-        "Kairon rejoint les aventuriers au pavillon. Drek’Thar et Sislay, eux, partent vers d’autres horizons. Le nouveau groupe entreprend le trajet de nuit jusqu’au village, puis gagne le château qui se prépare au départ."
+        "Talis parle, longtemps. Les cinq chefs du Culte portent un nom, et le premier de tous est Severin le Rouge. Viennent ensuite Galvan, Neronvain, Rezmir et Varram. L’or s’envole dans un château qui flotte au-dessus des nuages, et l’on y monte depuis un village, Parnast. En échange de quelques lettres qui plaideront sa cause, Talis remet au Clan deux mots de passe et une bannière à cinq bandes.",
+        "Puis vient l’heure que l’on repoussait. Drek’Thar et Sislay font leurs adieux et partent vers d’autres horizons, après tant de nuits à veiller les uns sur les autres. Kairon ajuste sa capuche et prend la place laissée vide près du feu. Avant l’aube, le Clan marche vers Parnast."
       ]
     },
     "skyreach-reunion": {
       "successTitle": "Malar entre dans la compagnie",
       "success": [
-        "Dans une partie retirée de Cumulus, les aventuriers rencontrent Malar, un voleur demi-elfe. Il se joint au Clan tandis que la compagnie poursuit son exploration du château volant.",
-        "Les connaissances de Kairon, la magie de Darrin et les ressources de Malar pourront désormais compléter les forces de Bjolnir et d’Ellyjobell. Drek’Thar et Sislay ne sont pas revenus avec cette rencontre."
+        "Malar a eu tout le temps d’étudier le château, ses gardes et ses serrures, et il se joint au Clan. Un voleur de plus dans la maison des voleurs : personne ne trouve rien à y redire.",
+        "Bjolnir apporte son marteau, Ellyjobell ses bêtes, Darrin ses étincelles, Kairon ses ombres, et voilà maintenant une rapière. Quelque part au-dessus d’eux, quelqu’un tient la barre de Cumulus. Il est temps d’aller le voir."
       ]
     },
     "skyreach-return": {
       "successTitle": "Les runes naines répondent à Bjolnir",
       "success": [
-        "Après des négociations avec les ogres, la porte est enfoncée et les aventuriers peuvent monter vers la salle des commandes. Au sommet de l’escalier, des runes apparaissent et scintillent dans une chambre. Bjolnir en reconnaît la langue : elles sont naines.",
-        "Le paladin distingue les commandes qui gouvernent l’altitude, la direction, l’ancrage et les défenses de Cumulus. L’âme d’Eskarotha habite ces signes. Lorsqu’il s’adresse à elle, certaines runes avancent pour aider la compagnie.",
-        "Le Clan dispose désormais d’un moyen de parler à celle qui fait voler le château. Il reste à retourner auprès de Blagothkus pour chercher à lui faire entendre ce qu’Eskarotha pense de son ralliement."
+        "Les ogres s’y mettent à plusieurs, la porte de six mètres gémit, craque, et tombe. De l’autre côté, un escalier grimpe dans la glace. Et tout en haut, dans une chambre silencieuse, des runes s’allument sur les murs et se mettent à bouger.",
+        "Bjolnir s’arrête sur le seuil. Il sait lire ces signes : ils sont nains. L’un commande la hauteur, un autre le cap, un autre encore l’ancre et les défenses. Et quand il murmure quelques mots dans sa langue, les runes glissent vers lui, comme on tend la main à quelqu’un dans le noir.",
+        "C’est Eskarotha. C’est l’âme d’une morte qui porte ce château, et elle écoute. Il ne manque plus que son mari."
       ]
     },
     "skyreach-convaincre": {
       "successTitle": "Blagothkus renonce à soutenir le Culte",
       "success": [
-        "Bjolnir ramène l’entretien à l’orgueil des géants. Blagothkus prétend dominer les dragons et rendre sa grandeur à son peuple; le paladin cherche à lui faire mesurer ce que son alliance leur livre déjà. Il fait aussi valoir qu’Eskarotha n’approuverait probablement pas cette décision.",
-        "Le maître de Cumulus accepte d’aller entendre sa femme. Leur conversation obtient le retournement que la compagnie recherchait : Blagothkus renonce à soutenir le retour de Tiamat et se prépare à combattre les cultistes. Le Clan peut agir dans les niveaux inférieurs avec cet allié, sans avoir pris le contrôle du château."
+        "Bjolnir se plante devant le géant et lève la tête, très haut. Il lui parle des siens, de leur grandeur, de ces dragons qu’ils auraient dû dominer, et que Blagothkus sert aujourd’hui comme un valet. Puis il lui demande, plus doucement, ce qu’Eskarotha en penserait. Et il ajoute qu’on peut encore le lui demander.",
+        "Le géant monte l’escalier. Nul ne sait ce que se sont dit ces deux-là, dans la chambre des runes. Mais celui qui redescend n’a plus rien à faire de Tiamat. Le Culte dort dans les étages du bas, chez un hôte qui vient de changer de camp."
       ],
       "failureTitle": "Le ralliement est obtenu au terme d’un entretien éprouvant",
       "failure": [
-        "Bjolnir doit soutenir plus longtemps son raisonnement pour faire entendre à Blagothkus la contradiction entre la fierté des géants et le service rendu aux dragons. La discussion éprouve la compagnie et ajoute au désordre de ses préparatifs.",
-        "Le géant finit pourtant par accepter d’aller entendre Eskarotha. Après leur conversation, il renonce à soutenir le retour de Tiamat et se retourne contre les cultistes. Le Clan sort éprouvé de cette longue discussion."
+        "Blagothkus gronde, s’emporte, tourne le dos. Bjolnir recommence, encore et encore, jusqu’à en perdre la voix, et les autres sentent leur courage s’user avec la sienne.",
+        "À la fin, le géant se lève sans un mot et monte voir sa femme. Quand il revient, il a renoncé à Tiamat. Le Clan a gagné, mais il s’assoit par terre, là où il se trouve, épuisé."
       ]
     },
     "skyreach-rezmir": {
       "successTitle": "Les captifs et le livre révèlent le projet du Culte",
       "success": [
-        "Le Clan descend dans le château et affronte deux mages rouges ainsi qu’une gargouille. Un mage et la créature sont tués; l’autre mage devient prisonnier. La progression conduit ensuite les aventuriers jusqu’à Rezmir et à ses gardiens.",
-        "Des boules de feu et un sort fracassant ouvrent l’assaut. Rezmir riposte avec son acide, mais les attaques du groupe finissent par le faire tomber inconscient. Les compagnons le ligotent et fouillent les lieux, tandis que le mage rouge survivant révèle les divisions de son ordre, ses liens avec Severin et son hostilité envers Szass Tam.",
-        "Un livre, Derrière la Porte de Fer, décrit le sacrifice de centaines d’âmes pour ramener Tiamat hors des Neuf Enfers. Rezmir ne livre aucune information et se suicide pendant sa captivité. Le mage rouge, lui, manifeste un repentir que la compagnie tient pour sincère.",
-        "Les aventuriers peuvent maintenant rejoindre la caverne de Glazael. Le projet du Culte est mieux connu, mais le sort du dragon et du trésor reste à considérer avant le départ."
+        "Le Clan dévale les étages. Deux mages rouges l’attendent, avec une gargouille. L’un des mages meurt, la gargouille aussi, et l’autre mage est fait prisonnier. Plus loin, une grande salle, et Rezmir au milieu de ses gardiens.",
+        "Deux boules de feu ouvrent le bal, un fracas de tonnerre les suit, et l’acide de Rezmir leur répond. On se bat dans la fumée, à tâtons. Enfin, le demi-dragon s’écroule, inconscient, et l’on serre les cordes autour de ses poignets.",
+        "Dans ses affaires, un livre : Derrière la Porte de Fer. Des centaines d’âmes à sacrifier pour que Tiamat sorte des Neuf Enfers. Le mage prisonnier tremble, se repent, et raconte les querelles de son ordre et sa haine de Szass Tam. Rezmir ne dira jamais rien, et mourra en captivité, de sa propre main.",
+        "On a voulu savoir ce que préparait le Culte. On le sait, et l’on dormait mieux avant. Il reste encore un dragon, au fond du château."
       ],
       "failureTitle": "L’assaut aboutit malgré une coordination difficile",
       "failure": [
-        "Les compagnons peinent à faire agir leurs forces ensemble dans les niveaux inférieurs. Les affrontements éprouvent leur moral et ajoutent au désordre à bord. Ils viennent néanmoins à bout de deux mages rouges et d’une gargouille, en gardant l’un des mages prisonnier.",
-        "Le combat contre Rezmir s’ouvre par des boules de feu et un sort fracassant, puis le demi-dragon riposte avec son acide. Il finit inconscient et ligoté. Les renseignements du mage rouge et le livre Derrière la Porte de Fer révèlent le sacrifice d’âmes préparé pour le retour de Tiamat.",
-        "Rezmir se suicide pendant sa captivité sans rien révéler. La victoire est là, mais elle a coûté plus d’efforts que prévu. Le Clan peut encore descendre vers Glazael avant de négocier son départ."
+        "Rien ne se passe comme prévu. On se gêne, on s’appelle, on se cherche dans les couloirs, et les deux mages rouges font payer chaque pas. Leur gargouille s’effondre enfin, l’un d’eux avec elle, et l’autre se rend.",
+        "Rezmir attend plus loin. Le feu éclate, l’acide répond, et ce n’est qu’au bout d’une longue mêlée que le demi-dragon tombe, inconscient et bientôt ligoté. Dans ses affaires, Derrière la Porte de Fer raconte des centaines d’âmes sacrifiées pour le retour de Tiamat.",
+        "Rezmir choisit la mort plutôt que les aveux. La victoire est là, mais on la regarde avec des yeux fatigués. Et plus bas, un dragon attend."
       ]
     },
     "skyreach-proteger": {
       "successTitle": "Bjolnir défend Glazael, sans obtenir sa liberté",
       "success": [
-        "Les hommes de Blagothkus maîtrisent Glazael et le capturent. Bjolnir cherche à convaincre le géant qu’une autre relation avec les dragons serait possible, mais son raisonnement ne le détourne pas de son désir d’en capturer davantage.",
-        "Tandis que ses compagnons s’intéressent aux trophées et aux richesses, le paladin tente d’empêcher qu’ils touchent au dragon et à son trésor. Son opposition reste nette, même si elle ne résout pas le désaccord avec le maître de Cumulus. Glazael demeure captif.",
-        "Le Clan négocie finalement son départ. Blagothkus accepte de déposer la compagnie près de Secomber; les derniers jours de voyage jusqu’à Waterdeep se feront hors du château."
+        "Les chaînes se referment sur Glazael. Bjolnir va trouver le géant et plaide encore : il existe une autre façon de vivre avec les dragons, il en est certain. Blagothkus l’écoute, mais il a déjà les yeux ailleurs. Il en veut d’autres.",
+        "Alors le paladin se retourne vers ses propres amis, qui remplissaient leurs poches, et se met en travers. On ne touchera pas à ce trésor. Des mots volent, qu’on regrettera. Glazael reste enchaîné, et personne n’a vraiment gagné.",
+        "Le géant accepte au moins de les déposer près de Secomber. Pendant que le château descend, on regarde le paysage, et l’on évite de se parler."
       ]
     },
     "skyreach-partage": {
       "successTitle": "Le Clan emporte une part du trésor",
       "success": [
-        "Les hommes de Blagothkus maîtrisent Glazael et le gardent captif. Le Clan accepte de prélever des richesses et des trophées au lieu de soutenir jusqu’au bout l’opposition de Bjolnir au partage.",
-        "La prise satisfait une partie de la compagnie, mais ce choix pèse sur les relations du Clan avec les Ménestrels. Chacun emporte ce qu’il peut porter. Bjolnir, lui, regarde ailleurs.",
-        "Le groupe reprend ensuite la négociation du départ. Blagothkus le dépose près de Secomber, à quelques jours de Waterdeep, en conservant son château et le dragon capturé."
+        "Les chaînes se referment sur Glazael, et le Clan se sert. Des pièces, des bijoux, une dent en souvenir. Bjolnir a protesté, puis il s’est tu.",
+        "Les sacs sont lourds et les cœurs légers, ou presque. Les Ménestrels finiront bien par l’apprendre. Le nain, lui, regarde ailleurs.",
+        "Blagothkus les dépose près de Secomber, à quelques jours de Waterdeep. Puis le château remonte, avec un dragon captif dans son ventre."
       ]
     },
     "act3-end": {
       "successTitle": "Les renseignements du Clan sont rassemblés",
       "success": [
-        "La compagnie rassemble les renseignements rapportés de Cumulus : les responsables du Culte, la route du trésor, les mages rouges et le projet décrit dans Derrière la Porte de Fer. Depuis les premiers interrogatoires à Verdure, l’enquête a donné des noms, des lieux et une mesure plus précise de ce que prépare l’ennemi.",
-        "Le Clan peut maintenant rejoindre le Conseil de Waterdeep. Les factions qui cherchent à réunir une résistance devront entendre ce que les aventuriers ont découvert et ce qu’ils peuvent encore faire ensemble."
+        "Le soir, autour du feu, on étale tout sur une couverture : les noms des chefs, la route de l’or, les secrets des mages rouges, et ce livre que personne n’aime toucher. À Verdure, on n’avait qu’un prisonnier terrifié et un seul mot, le Culte. On mesure soudain le chemin parcouru.",
+        "On replie la couverture. Demain, il faudra convaincre des seigneurs qui ne s’aiment pas de se battre ensemble. Certains, autour du feu, auraient préféré un autre dragon."
       ]
     },
     "act5-muster": {
       "successTitle": "Le Clan rejoint le Conseil de Waterdeep",
       "success": [
-        "Les derniers jours de marche conduisent les compagnons jusqu’à Waterdeep. Leur enquête a dépassé les pillages de Verdure : elle touche désormais les chefs du Culte et un projet de retour de Tiamat.",
-        "Le Conseil doit entendre ce qu’ils ont découvert et décider des forces qu’il pourra réunir. Les aventuriers entrent dans une nouvelle étape de la lutte."
+        "Les pieds en feu, les compagnons franchissent les portes de Waterdeep. Ils étaient partis escorter un marchand. Ils reviennent avec le nom de ceux qui veulent réveiller Tiamat.",
+        "Une grande porte se dresse devant eux, et derrière elle, le Conseil. Il paraît que l’on s’y dispute déjà."
       ]
     },
     "council-open-session": {
       "successTitle": "Le Clan prend la parole devant le Conseil",
       "success": [
-        "Les compagnons exposent le chemin qui les a menés des rues de Verdure aux opérations du Culte dans le nord. Leurs renseignements donnent aux représentants une matière commune, mais ne font pas taire les objections : chacun les rapporte aux pertes subies et aux moyens qu’il pourrait engager.",
-        "Le Conseil écoute désormais la défense du groupe. La convocation ouvre un premier espace de confiance; il reste à choisir comment répondre aux questions qui lui sont adressées."
+        "Le Clan raconte. Il parle de la fumée sur Verdure, du camp dans le canyon, de l’or sous les bâches. Peu à peu, on se penche vers lui. Mais chacun compte ses morts et ses coffres, et les objections tombent, l’une après l’autre.",
+        "Au moins, on les écoute. Reste à répondre à cette question que tout le monde a sur les lèvres : et vous, qu’avez-vous fait ?"
       ]
     },
     "defense-honnete": {
       "successTitle": "La franchise du groupe trouve des appuis",
       "success": [
-        "Bjolnir reprend les décisions du Clan sans chercher à en dissimuler les conséquences. Les réussites sont exposées avec les difficultés qui les ont accompagnées, afin que les représentants puissent juger ce que le groupe sait réellement et ce qu’il lui reste à découvrir.",
-        "Les Ménestrels, le Gantelet, l’Enclave d’Émeraude et l’Alliance des Seigneurs accordent davantage de crédit au Clan. Le Zhentarim apprécie moins cette manière de tout porter à la connaissance de la salle. Les discussions peuvent avancer vers les propositions stratégiques."
+        "Bjolnir se lève et dit tout, les victoires et le reste. Il raconte ce qu’ils ont réussi, ce qu’ils ont raté, et ce qu’ils ignorent encore. On n’entend plus une chaise grincer.",
+        "Quand il se rassoit, Remalia incline la tête. Les Ménestrels, le Gantelet, l’Enclave d’Émeraude et l’Alliance des Seigneurs ont trouvé des gens à qui parler. Le Zhentarim, lui, trouve que l’on dit décidément beaucoup de choses à voix haute."
       ],
       "failureTitle": "La franchise ne suffit pas à convaincre la salle",
       "failure": [
-        "Bjolnir assume les actes de la compagnie, mais les objections se succèdent et son rapport ne parvient pas à réunir les délégations. Les Ménestrels reconnaissent néanmoins la valeur de cette franchise; les autres factions maintiennent leurs réserves.",
-        "Le Conseil poursuit la réunion et demande au groupe de défendre une priorité stratégique. L’échec du plaidoyer ne blesse personne et n’empêche pas de continuer : son coût porte sur les appuis qui n’ont pas été gagnés."
+        "Bjolnir dit tout, et c’est peut-être un peu trop. À chaque aveu, quelqu’un hausse un sourcil, et les questions reprennent de plus belle.",
+        "Les Ménestrels saluent son courage. Les autres croisent les bras. Il faudra pourtant leur proposer un plan."
       ]
     },
     "defense-pragmatique": {
       "successTitle": "L’efficacité du Clan convainc certains représentants",
       "success": [
-        "Bjolnir reprend les renseignements obtenus, les moyens employés et les menaces écartées. Il organise son rapport autour de ce que les opérations ont rendu possible contre le Culte, plutôt que de demander l’approbation de chaque décision prise en chemin.",
-        "Le Gantelet, l’Alliance des Seigneurs et le Zhentarim se montrent plus favorables à cette argumentation. Les Ménestrels s’en détournent davantage. Les appuis se répartissent autrement, tandis que la réunion se poursuit."
+        "Bjolnir ne s’excuse de rien. Il aligne les faits : tant de prisonniers libérés, tant de cultistes en fuite, voici les noms, voici la route. Que l’on juge là-dessus.",
+        "Le Gantelet, l’Alliance des Seigneurs et le Zhentarim approuvent ; voilà des gens qui obtiennent des résultats. Les Ménestrels, eux, auraient aimé entendre parler du prix."
       ],
       "failureTitle": "Les objections résistent à l’argument d’efficacité",
       "failure": [
-        "Le compte rendu de Bjolnir ne répond pas aux réserves d’une partie des conseillers. Les résultats exposés ne suffisent pas à justifier à leurs yeux les moyens employés, et le groupe perd du crédit auprès des Ménestrels ainsi qu’une part de la confiance générale.",
-        "Le Gantelet reconnaît encore certains arguments. Aucun affrontement n’éclate à la tribune : le Clan doit porter ses propositions avec moins d’appuis, sans blessure causée par ce désaccord."
+        "Bjolnir aligne ses victoires, et une voix demande ce qu’elles ont coûté. Il répond à côté. On le remarque.",
+        "Seul le Gantelet hoche encore la tête. Les Ménestrels chuchotent entre eux, et le Clan sent la salle lui échapper."
       ]
     },
     "defense-manipulateur": {
       "successTitle": "Les preuves orientées déplacent les appuis",
       "success": [
-        "Darrin choisit avec soin les éléments qu’il présente et la manière dont ils se répondent. Le rapport reste assez construit pour écarter certaines objections, tout en donnant davantage de poids aux conclusions que le groupe souhaite faire accepter.",
-        "L’Enclave d’Émeraude et surtout le Zhentarim accordent davantage d’appui au Clan. Les Ménestrels et l’Alliance des Seigneurs restent méfiants; la confiance générale diminue. La manœuvre obtient des soutiens, mais laisse une dette de crédibilité."
+        "Darrin a l’art de poser une carte sur la table en couvrant l’autre de sa manche. Son récit coule, brillant, et l’on arrive tout naturellement là où il voulait qu’on arrive.",
+        "L’Enclave est séduite, et le Zhentarim, qui a tout compris, l’est encore davantage. Les Ménestrels et l’Alliance des Seigneurs échangent un regard. Ils n’ont pas de preuve. Ils n’oublieront pas."
       ],
       "failureTitle": "Les preuves orientées sont contestées",
       "failure": [
-        "Les représentants confrontent les éléments présentés et relèvent ce que Darrin a tenté de faire passer au second plan. La discussion quitte le terrain des seules découvertes pour porter sur la fiabilité du rapport lui-même.",
-        "Le Clan perd de la confiance et des appuis auprès de plusieurs délégations; le Zhentarim demeure le seul à y trouver un intérêt supplémentaire. Le Conseil continue pourtant sa séance. Ce désaveu a un coût politique, sans blessure physique."
+        "Quelqu’un demande à revoir le deuxième papier. Puis le premier. Darrin sourit, et transpire.",
+        "On ne parle plus du Culte, on parle de lui. Les délégations se ferment les unes après les autres, et le seul à sourire, au bout de la table, est l’envoyé du Zhentarim."
       ]
     },
     "defense-arrogant": {
       "successTitle": "L’assurance du Clan divise davantage la salle",
       "success": [
-        "Bjolnir exige que les représentants accordent au Clan le poids de ses succès. Il porte son récit sans laisser de place aux hésitations qui pourraient être retournées contre lui, mais cette assurance éloigne ceux qui attendaient des réponses à leurs objections.",
-        "Le Zhentarim gagne en considération pour le groupe. Les Ménestrels, l’Enclave et l’Alliance des Seigneurs se montrent moins disposés à le soutenir, et la confiance générale recule. Une épreuve réussie ne rend pas cette attitude favorable à toutes les factions."
+        "Bjolnir abat le poing sur la table. Ils ont affronté des dragons, eux, pendant que l’on discutait ici ! Alors, qu’on les suive, ou qu’on se taise.",
+        "Un silence glacé tombe sur la salle. Le Zhentarim a l’air ravi. Les Ménestrels, l’Enclave et l’Alliance des Seigneurs, beaucoup moins, et l’on vient de perdre des amis sans même s’en faire tous comprendre."
       ],
       "failureTitle": "Le Conseil refuse d’accorder un blanc-seing au Clan",
       "failure": [
-        "L’assurance de Bjolnir ferme la discussion au lieu de la rallier. Les délégations n’acceptent pas que les faits d’armes des compagnons dispensent leur rapport d’être examiné; plusieurs représentants cessent de soutenir leur position.",
-        "Les réputations et la confiance diminuent avant le vote stratégique. Le coût reste celui d’un désaccord au Conseil, sans blessure ni mise à terre de l’orateur."
+        "Bjolnir abat le poing sur la table, et la table n’est pas impressionnée. On lui rappelle, poliment, qu’on ne donne pas d’armée à quelqu’un qui crie.",
+        "Plusieurs représentants repoussent leur siège. Le Clan devra défendre son plan devant des visages fermés."
       ]
     },
     "strategy-metallic": {
       "successTitle": "Le Clan défend la recherche d’une alliance draconique",
       "success": [
-        "Le groupe propose de chercher l’appui des dragons métalliques et de ménager les relations qui pourraient rendre cette rencontre possible. Il n’annonce ni leur accord, ni la présence de leurs forces dans une future bataille.",
-        "Cette priorité renforce les appuis des Ménestrels, de l’Enclave et de l’Alliance des Seigneurs, au détriment du Zhentarim. L’enquête sur Varam reste le prochain départ du Clan."
+        "Le Clan le dit tout net : contre une reine des dragons, il faut des dragons. On rit un peu, puis on ne rit plus. Rien ne dit qu’ils accepteront. Mais personne n’avait encore osé leur demander.",
+        "Les Ménestrels, l’Enclave et l’Alliance des Seigneurs se rallient à cette folie ; le Zhentarim lève les yeux au ciel. Avant cela, pourtant, il y a un nain à retrouver : Varam le Blanc, quelque part près de Boareskyr."
       ]
     },
     "strategy-assault": {
       "successTitle": "Le Clan propose une pression militaire directe",
       "success": [
-        "Les aventuriers soutiennent l’idée de coordonner les forces disponibles contre le Culte. La proposition donne une place centrale aux armées et aux moyens de porter la bataille, au lieu d’attendre que les autres pistes livrent toutes leurs réponses.",
-        "Le Gantelet et l’Alliance des Seigneurs approuvent davantage cette orientation. Les Ménestrels et l’Enclave y perdent de la confiance envers le groupe. Ce vote ne déclenche pas de bataille et ne remplace pas l’enquête sur Varam."
+        "Assez parlé, dit le Clan. Que l’on rassemble les armées, et que l’on frappe. Dans la salle, des mains se posent sur des pommeaux.",
+        "Le Gantelet et l’Alliance des Seigneurs applaudissent ; les Ménestrels et l’Enclave pensent déjà aux tombes. Mais une armée ne se lève pas en un jour, et la piste de Varam, elle, refroidit."
       ]
     },
     "strategy-espionnage": {
       "successTitle": "Les réseaux de renseignement prennent la priorité",
       "success": [
-        "Le Clan demande que les réseaux des factions servent à identifier les chefs du Culte, leurs soutiens et leurs déplacements. Les infiltrations menées jusque-là ont montré l’intérêt de suivre les richesses et les messages avant de choisir où frapper.",
-        "Les Ménestrels et le Zhentarim gagnent en appui pour cette position; le Gantelet s’en détourne légèrement. Les aventuriers partent ensuite sur la piste de Varam, dont le masque disparu pourrait éclairer les plans adverses."
+        "Le Clan sait ce que vaut un bon déguisement, et le dit. Que chacun envoie ses oreilles et ses yeux dans les rangs du Culte ; on frappera quand on saura où.",
+        "Les Ménestrels et le Zhentarim, pour une fois, sont du même avis, ce qui inquiète tout le monde. Le Gantelet fait la moue. Et le premier que l’on cherchera, ce sera Varam."
       ]
     },
     "strategy-sabotage": {
       "successTitle": "Le groupe veut ralentir les moyens du Culte",
       "success": [
-        "Les aventuriers proposent de viser les transports et les approvisionnements qui permettent au Culte de réunir ses richesses. Cette orientation privilégie l’entrave et la préparation d’un affrontement ultérieur.",
-        "Le Gantelet, l’Enclave et le Zhentarim soutiennent davantage le groupe. L’Alliance des Seigneurs se montre moins favorable, tandis que la confiance générale recule légèrement. La recherche de Varam demeure la prochaine enquête."
+        "Sans or, pas de rituel. Le Clan propose de brûler les convois, de couper les routes, et d’affamer le Culte avant de l’affronter.",
+        "Le Gantelet, l’Enclave et le Zhentarim hochent la tête. L’Alliance des Seigneurs, qui possède beaucoup de routes, un peu moins. Et en attendant, il faut retrouver Varam."
       ]
     },
     "diderius-retour": {
       "successTitle": "Le Clan revient avec la tête de Varam",
       "success": [
-        "La traversée du tombeau conduit les compagnons auprès d’Ilda, puis du bassin de divination. Les avertissements des statues, la chimère de mosaïque et les autres gardiens rendent chaque détour dangereux. Les Yuan-ti ont emmené Varam dans leur repaire; le Clan les rejoint après des redditions et de nouveaux combats.",
-        "Devant la prêtresse, la négociation échoue lorsqu’un membre du groupe vante les massacres commis. Elle tue Varam et s’échappe pendant l’affrontement qui suit. Kairon dresse les ténèbres et Darrin répond par le feu, sans permettre au Clan de reprendre le nain vivant.",
-        "Les aventuriers rendent son livre à Ilda et obtiennent une vision de Severin portant le masque blanc. L’objet a donc échappé à leur recherche. Ils repartent vers Waterdeep avec la tête de Varam et présentent au Conseil ces renseignements, avant qu’une autre mission les conduise vers Maccath."
+        "On passe les statues en baissant les yeux. Une mosaïque se détache du sol et se fait chimère ; on l’abat. Dans une bibliothèque oubliée, Ilda, ancienne élève de Diderius, demande qu’on lui rapporte un livre. Puis vient une salle, et un bassin à sec. Kairon s’entaille la paume et laisse couler son sang.",
+        "Les Yuan-ti tiennent Varam. Le Clan s’enfonce dans leur repaire, arrache une reddition, se bat encore, et parvient enfin devant la prêtresse. On négocie. On y est presque. Alors quelqu’un, dans le groupe, se vante des massacres commis en chemin. Le silence tombe, une lame brille, et Varam s’effondre. Kairon appelle les ténèbres, Darrin le feu, mais la prêtresse a disparu.",
+        "Ilda retrouve son livre, et en échange, une vision s’ouvre : Severin, en pleine incantation, le masque blanc entre les mains. On est arrivé trop tard. Le Clan reprend la route de Waterdeep avec, dans un sac, la tête de Varam, et personne ne veut porter le sac."
       ]
     },
     "glace-explorer": {
       "successTitle": "Le Clan descend dans les galeries de l’iceberg",
       "success": [
-        "Les compagnons s’équipent pour ne pas glisser, puis s’engagent dans les passages taillés au cœur de la glace. La présence de nombreux kobolds et d’un navire installé dans une salle montre que l’intérieur abrite une population organisée, dont ils ignorent encore les intentions.",
-        "La recherche de Maccath se poursuit loin du regard des chasseurs du village. Le Clan devra distinguer ceux qui servent volontairement le maître des lieux de ceux dont il pourrait obtenir l’aide."
+        "Au matin, le chef du village montre la mer aux étrangers. On s’en va, bien poliment. Et l’on revient, invisible et sans bruit, car Kairon et Ellyjobell ont mêlé leurs sorts. Sous la grande tente, un trou s’ouvre dans la glace.",
+        "Crampons aux pieds, le Clan descend. Des voix montent, des coups de pioche, des centaines de petites pattes. Il y a là-dessous tout un peuple au travail, et un navire entier pris dans le cœur de l’iceberg.",
+        "Maccath est quelque part au milieu. Mais à regarder ces kobolds courber l’échine, on se demande si tous servent leur maître de bon cœur."
       ]
     },
     "glace-victoire": {
       "successTitle": "Arauthator tombe et les promesses restent à tenir",
       "success": [
-        "Le soulèvement réunit les kobolds, les crapauds des glaces et les habitants du village autour du Clan. Avec ces alliés, les aventuriers affrontent Arauthator et tuent le dragon blanc dans son domaine. La victoire les laisse à la tête de ceux qu’ils ont convaincus de ne plus servir leur maître.",
-        "Les kobolds demandent un bateau pour repartir. Maccath veut récupérer les connaissances de sa confrérie, tandis que Marfulb souhaite conserver les archives. Le groupe trouve un accord en proposant au chef des crapauds de rejoindre l’organisation de la magicienne, afin que ce savoir soit conservé et étudié ensemble.",
-        "Le retour vers Waterdeep se déroule sans difficulté. Maccath peut rejoindre la Confrérie de l’Arcane, et les peuples de l’iceberg ne sont plus contraints de servir Arauthator. Le Clan doit désormais porter au Conseil le récit de la victoire et des accords conclus."
+        "Arauthator s’éveille au milieu d’un vacarme qu’il ne comprend pas. Ses kobolds lèvent leurs lances, et elles sont tournées vers lui. Les crapauds de Marfulb leur emboîtent le pas, les chasseurs de glace dévalent les tunnels, et le Clan se bat au milieu d’eux. Le grand dragon blanc tombe chez lui, sous les coups de ceux qu’il croyait posséder.",
+        "On a crié, on a dansé, et maintenant il faut tenir ses promesses. Les kobolds veulent un bateau. Maccath réclame le savoir de sa confrérie, que Marfulb refuse de lâcher. Le Clan se gratte la tête, puis trouve : que le crapaud s’engage chez la magicienne ! Ils garderont ces livres ensemble.",
+        "Le retour se fait sur une mer enfin calme. Derrière lui, il n’y a plus de maître sous la glace. À Waterdeep, on aura du mal à les croire."
       ]
     },
     "conseil-dragons": {
       "successTitle": "Elia conduit le Clan auprès des dragons métalliques",
       "success": [
-        "Les compagnons quittent Waterdeep sur le dos d’Elia. Le vol leur laisse voir les désordres qui gagnent la région avant qu’ils atteignent le lieu où les anciens dragons ont réuni leur propre conseil.",
-        "Protanther, Ileuthra, Otaaryliakkarnos, Nymmurh et Tazmikella les y attendent sous des formes humaines. L’audience peut commencer; la présence des dragons ne constitue pas encore une promesse d’alliance."
+        "Hors de la ville, Elia reprend sa vraie forme, et n’en finit plus de grandir. L’instant d’après, les compagnons s’agrippent à des écailles, et Waterdeep n’est plus qu’un jouet au bord de la mer. D’en haut, on voit toute la région s’agiter, comme une fourmilière que l’on aurait frappée du pied.",
+        "Elle les dépose devant une salle où cinq personnes les attendent. Elles ont des visages ordinaires, et des yeux qui ne le sont pas. Personne n’a encore rien promis."
       ]
     },
     "dragons-conditions": {
       "successTitle": "Le Clan recueille les exigences des dragons",
       "success": [
-        "Les anciens expliquent le rôle des masques, qui servent de catalyseurs à la puissance de Tiamat. Pour obtenir leur alliance, les mortels devront récupérer ces objets et les détruire. Les seules victoires déjà remportées ne suffisent pas à écarter cette condition.",
-        "Otaaryliakkarnos demande également que Connerad Brawnanvil transmette les excuses des nains pour les massacres de dragons et restitue la dépouille de sa nièce. Melandrach devra s’incliner au nom des elfes pour le Dracorage. Le Clan repart avec des demandes précises à porter aux souverains, sans annoncer à leur place qu’elles seront acceptées."
+        "Les anciens parlent, et le Clan se tait. Les masques nourrissent la puissance de Tiamat : il faudra les reprendre, et les détruire. Ce n’est pas une faveur que l’on demande, c’est le prix de l’alliance.",
+        "Et puis il y a les vieilles blessures. Otaaryliakkarnos veut des excuses de Connerad Brawnanvil, au nom des nains, pour les dragons massacrés, et la dépouille de sa nièce. Melandrach devra s’incliner, au nom des elfes, pour le Dracorage. Demander à deux rois de courber la tête : voilà une mission que l’on n’avait encore jamais confiée à des gardes de caravane."
       ]
     },
     "dragons-persuade": {
       "successTitle": "Le plaidoyer obtient une alliance",
       "success": [
-        "Bjolnir expose aux anciens ce que le Clan a découvert et l’intérêt de combattre ensemble avant que le Culte mène son projet à terme. Ses arguments obtiennent immédiatement l’engagement des dragons; les appuis de plusieurs factions et la confiance générale augmentent.",
-        "Le Clan poursuit ensuite vers la Forêt Brumeuse."
+        "Bjolnir parle de Verdure, de ces familles qui couraient sous les flammes, et de ce qui viendra si l’on attend. Il ne cherche pas ses mots. Quand il a fini, l’un des anciens ferme les yeux, et dit oui.",
+        "La nouvelle courra vite jusqu’au Conseil. Les dragons métalliques se battront. Et déjà, la Forêt Brumeuse appelle."
       ],
       "failureTitle": "Les dragons diffèrent leur engagement",
       "failure": [
-        "Bjolnir expose la menace et demande aux anciens de s’engager sans attendre. Son plaidoyer ne suffit pas à lever leurs réserves. L’alliance immédiate n’est pas obtenue et les appuis de l’Enclave ainsi que de l’Alliance des Seigneurs diminuent.",
-        "Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur."
+        "Bjolnir parle bien, mais que sont dix minutes d’un nain pour ceux qui ont mille ans de rancune ? Les anciens le remercient. Ils réfléchiront.",
+        "Au Conseil, l’Enclave et l’Alliance des Seigneurs espéraient mieux. Le Clan repart vers la Forêt Brumeuse sans promesse."
       ]
     },
     "dragons-offer-alliance": {
       "successTitle": "Les dragons acceptent le pacte proposé",
       "success": [
-        "Bjolnir propose de coordonner l’action du Clan et des dragons dans la lutte contre le Culte. Les anciens acceptent cet engagement militaire immédiat. Les Ménestrels, le Gantelet, l’Enclave et l’Alliance des Seigneurs accordent davantage d’appui au groupe.",
-        "Le Clan poursuit ensuite vers la Forêt Brumeuse."
+        "Bjolnir ne demande pas l’aumône, il propose un pacte : nous marcherons devant, vous frapperez d’en haut. Les anciens se consultent du regard. Voilà longtemps qu’un mortel ne leur avait parlé d’égal à égal.",
+        "Ils acceptent. Au Conseil, on en reste bouche bée, du Gantelet aux Ménestrels. Le Clan, lui, est déjà en route pour la Forêt Brumeuse."
       ],
       "failureTitle": "Les dragons diffèrent leur engagement",
       "failure": [
-        "Les anciens examinent la proposition de Bjolnir, mais jugent l’engagement prématuré. Le Clan n’obtient pas l’alliance immédiate espérée; son appui auprès de l’Alliance des Seigneurs diminue légèrement.",
-        "Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur."
+        "Un pacte, répète l’un des anciens, comme s’il goûtait le mot. C’est trop tôt. Bjolnir insiste, et ce n’était pas une bonne idée.",
+        "L’Alliance des Seigneurs en sera déçue. Il faut repartir les mains vides, vers la Forêt Brumeuse."
       ]
     },
     "dragons-threaten-cult": {
       "successTitle": "Le plan d’encerclement convainc les anciens",
       "success": [
-        "Bjolnir défend un plan destiné à isoler le Culte et à réduire le coût d’un engagement des dragons. Les anciens acceptent de soutenir la coalition. Le Gantelet, l’Enclave, le Zhentarim et l’Alliance des Seigneurs accordent davantage d’appui au Clan.",
-        "Le Clan poursuit ensuite vers la Forêt Brumeuse."
+        "Bjolnir s’accroupit et dessine sur le sol. Ici le Culte, là ses routes, et là, là et là, nos forces. Les anciens s’approchent, se penchent, corrigent un trait. Ils sont déjà en train de se battre.",
+        "Quand on se relève, l’alliance est conclue. Au Conseil, on demandera une copie du dessin. Le Clan file vers la Forêt Brumeuse."
       ],
       "failureTitle": "Les dragons diffèrent leur engagement",
       "failure": [
-        "Le plan présenté par Bjolnir ne convainc pas les anciens de s’engager. Leur décision demeure différée; l’Enclave et l’Alliance des Seigneurs accordent moins de soutien au groupe.",
-        "Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur."
+        "Le plan est beau, mais un ancien pose le doigt au milieu et demande ce qui se passe si l’ennemi ne vient pas. Bjolnir n’avait pas prévu cela.",
+        "On en reparlera, disent-ils. L’Enclave et l’Alliance des Seigneurs perdent un peu de leur entrain, et la Forêt Brumeuse attend toujours."
       ]
     },
     "foret-temple": {
       "successTitle": "Le Clan découvre l’entrée du temple derrière la cascade",
       "success": [
-        "Ellyjobell interroge le corbeau de Galin, dont les réponses révèlent une rencontre entre son maître et le dragon. Kairon confronte le gardien jusqu’à obtenir son aveu : il a donné l’emplacement d’autres villages pour obtenir la survie du sien. Un individu masqué accompagnait la créature. Le prince est averti de cette trahison.",
-        "Les aventuriers suivent la piste dans les bois et répondent aux appels d’une vieille femme. Bjolnir soulève l’arbre sous lequel elle est prise; elle leur remet des amulettes qui les protégeront du regard des animaux au service du dragon. Plus loin, les toiles et l’humidité rendent l’approche difficile, certains fils servant à transmettre une alarme.",
-        "Le Clan atteint une cascade derrière laquelle se trouve un temple envahi de brume verte. Les amulettes réagissent. Malar neutralise une partie des sentinelles et interroge un prisonnier, qui révèle le nom de Neronvein ainsi que la présence d’elfes captifs à l’intérieur."
+        "Il faut dire la vérité au prince, et elle est cruelle : pour sauver Altorn, Galin a livré les autres villages au dragon, et un inconnu masqué marchait à ses côtés. Puis le Clan passe à son cou les amulettes de la vieille femme et s’enfonce dans les bois.",
+        "Les arbres se serrent, l’air empeste. Des toiles barrent le chemin, et certains fils filent si droit vers le cœur de la forêt qu’on devine qu’une oreille est posée à l’autre bout. On les enjambe, un par un.",
+        "L’eau gronde quelque part devant eux. Derrière la cascade, un temple respire une brume verte. Sur les poitrines, les amulettes se mettent à frémir."
       ]
     },
     "foret-affrontement": {
       "successTitle": "Les captifs s’échappent et le Clan atteint la tanière",
       "success": [
-        "Bjolnir nettoie la statue d’Eldath et ressent sa bénédiction, tandis que Darrin apprend son rôle dans un sceau lié à un autre plan. Une illusion détourne les ettins et permet aux compagnons de rejoindre les elfes prisonniers. Il faut encore reprendre leur équipement pour rendre la fuite possible.",
-        "Le bruit du marteau de Bjolnir contre un lit menace de réveiller les cultistes. Kairon imite une chute de vaisselle et Ellyjobell passe sous forme de souris pour donner une autre explication au vacarme. Le matériel est finalement retrouvé, puis porté aux captifs par les plus discrets du groupe grâce à une téléportation. Un mage et un chevalier restent avec leurs libérateurs.",
-        "Une nouvelle bataille et la fouille des appartements révèlent que Neronvein est un fils de Melandrach et que son masque a été envoyé à Severin. Ellyjobell découvre son journal; les autres objets comprennent une pierre de communication et une amulette aux symboles du clan de Khyber. Le passage secret conduit enfin les aventuriers à une vaste salle où Neronvein les attend. Le dragon apparaît au fond de la caverne."
+        "Les elfes sont là, et lèvent des yeux incrédules. Bjolnir les presse de fuir, mais sans leurs armes, ils n’iraient pas loin. Alors on part les chercher, chez l’ennemi, en pleine nuit. Les plus discrets les trouvent, disparaissent avec, et reparaissent au milieu des prisonniers. L’instant d’après, les elfes courent vers les arbres. Un mage et un chevalier restent, car ils ont un compte à régler ici.",
+        "Traverser les rangs du Culte échoue, et l’on se bat. Un prisonnier finit par parler : Neronvein est un prince elfe, le propre fils du roi Melandrach. Dans ses appartements, Ellyjobell ouvre un journal, et y apprend que le masque est parti chez Severin. Derrière un mur, un passage descend vers la tanière du dragon."
       ]
     },
     "foret-retour": {
       "successTitle": "Le dragon meurt et les survivants quittent les décombres",
       "success": [
-        "Le Clan affronte le dragon, Neronvein et leurs serviteurs. Au cours de la bataille, le Dragophone succombe à un sort du dragon lui-même. Lorsque la créature tente de fuir, Darrin poursuit ses attaques et l’abat avant qu’elle puisse échapper aux compagnons.",
-        "La chute du dragon entraîne l’effondrement de la caverne. L’arbre qui reprend vie protège les survivants de la pierre; les aventuriers récupèrent ensuite ce qu’ils peuvent, dont l’épée de Neronvein, liée au pouvoir de la créature.",
-        "Le Clan repasse par le village elfe pour annoncer que la menace est tombée, puis regagne Waterdeep. La forêt a subi des blessures qui ne disparaîtront pas avec le dragon, mais ses habitants peuvent désormais commencer à la soigner."
+        "La caverne s’emplit de brume et de cris. Neronvein tombe, frappé par le sort de son propre dragon. Alors la bête comprend que la partie est perdue, et déploie ses ailes pour fuir. Darrin ne l’entend pas ainsi. Il lance un sort, puis un autre, puis tout ce qui lui reste, et le grand dragon vert s’abat dans un fracas de fin du monde.",
+        "La voûte se fend. Des blocs entiers se détachent, et l’on n’a plus le temps de courir. C’est alors qu’un vieil arbre, que l’on croyait mort, se redresse, étend ses branches au-dessus d’eux et retient la montagne.",
+        "On ressort au jour, blanc de poussière, l’épée de Neronvein sous le bras. Au village elfe, on annonce que c’est fini. La forêt mettra longtemps à guérir, mais elle peut enfin commencer."
       ]
     },
     "thay-conseil": {
       "successTitle": "L’invitation de Thay",
       "success": [
-        "Les compagnons disposent du message de Thay, de la demande de Lady Silverhand et des explications d’Islabus. Ils doivent encore décider de la réponse à donner.",
-        "Il est temps de compter ceux qui se tiennent aux côtés du Clan. Les pages suivantes sont encore blanches."
+        "Une lettre de Thay, une demande de Lady Silverhand, et les craintes de Szass Tam. Le Clan pose tout cela sur la table et se tait.",
+        "Avant de répondre, il est bon de regarder autour de soi, et de compter ses amis. La suite tient sur des pages que personne n’a encore écrites."
       ]
     }
   },
@@ -2126,7 +2127,7 @@
           "variableDelta": {
             "chaos": 1
           },
-          "message": "Les compagnons se répartissent la conduite des prisonniers et la protection du retrait. Leurs mouvements attirent l’attention des gardes, mais le groupe parvient à quitter le camp avant qu’ils puissent couper la fuite. Leosin et les captifs sont libres; l’alerte augmente de 1."
+          "message": "Les uns guident les prisonniers, les autres marchent à reculons, l’arme levée. On les voit, on crie, on court vers eux ; trop tard. Leosin et les captifs sont dehors, et le camp n’a plus qu’à compter ses cordes coupées."
         },
         "onFailure": {
           "gotoRoom": "leosin_return",
@@ -2137,7 +2138,7 @@
             "chaos": 2,
             "moraleGroupe": -1
           },
-          "message": "L’évacuation exige plusieurs reprises et les ordres criés attirent l’attention sur les captifs. Les compagnons doivent se regrouper pour ouvrir leur retraite. Tous ceux qu’ils sont venus libérer quittent le camp, mais la difficulté du retrait augmente l’alerte de 2 et éprouve le moral du groupe de 1."
+          "message": "On part, on revient, on repart par un autre côté. Les ordres se croisent, et tout le camp les entend. Il faut se battre pour ouvrir la dernière brèche. Pourtant, quand on se compte enfin sous les arbres, il ne manque personne. On est seulement à bout de souffle, et le camp est en rage."
         },
         "source": "Variante collective de jeu; le sauvetage attesté suit Tyranny of dragons!45:48, cette autre répartition n’est pas rapportée."
       }
@@ -2166,7 +2167,7 @@
         "riskText": "Les deux résultats permettent de poursuivre. Cette variante ne prétend pas remplacer les étapes exactes de l’exploration jouée.",
         "onSuccess": {
           "gotoRoom": "act2_confrontation",
-          "message": "Les compagnons avancent en s’indiquant les dangers du passage et en attendant que chacun puisse rejoindre le couvert suivant. Ils franchissent les abords des champignons puis poursuivent vers les salles encore gardées, sans ajouter d’alerte ni de blessure à cette traversée."
+          "message": "On se guide à voix basse, on se tend la main, et personne ne repart avant que le suivant ne soit arrivé. Les champignons restent derrière. Devant, il y a des salles, et des gens qui les gardent."
         },
         "onFailure": {
           "gotoRoom": "act2_confrontation",
@@ -2174,7 +2175,7 @@
             "chaos": 1,
             "moraleGroupe": -1
           },
-          "message": "Le groupe doit reprendre plusieurs fois sa progression avant de trouver une traversée utilisable par tous. Les hésitations et les appels rendent l’approche plus bruyante, mais les compagnons finissent par gagner les salles gardées. L’alerte augmente de 1 et le moral baisse de 1; aucune blessure supplémentaire n’est imposée."
+          "message": "On avance, on se trompe, on recule, on s’appelle un peu trop fort. Il faut s’y reprendre bien des fois. Le Clan finit par passer, sans une égratignure, mais d’humeur sombre, et plus bas, on l’a entendu venir."
         },
         "source": "Variante collective proposée à partir des obstacles de Tyranny of dragons!59:68; aucune nouvelle manœuvre canonique affirmée."
       }
@@ -2206,7 +2207,7 @@
         "onSuccess": {
           "gotoRoom": "portal_chamber",
           "setFlags": {},
-          "message": "Les hommes-lézards font entrer les caisses du trésor avec les aventuriers dissimulés à l’intérieur. L’assaut qui suit emporte Farblaix; le Clan épargne des brutaciens faits prisonniers et poursuit sa recherche de Dralmorrer. Les papiers de la pièce piégée donnent finalement le mot-clé du portail des sous-sols."
+          "message": "Les hommes-lézards posent les caisses au milieu de la cour, comme chaque semaine. Puis les couvercles sautent. Farblaix tombe dans l’assaut, ses derniers brutaciens se rendent, et le Clan leur laisse la vie. Dralmorrer, lui, a disparu. Dans une pièce piégée, il a oublié des papiers, et sur l’un d’eux, un mot que l’on prononce devant les portails."
         },
         "onFailure": {
           "gotoRoom": "portal_chamber",
@@ -2215,7 +2216,7 @@
             "castleAlertLevel": 1,
             "moraleGroupe": -1
           },
-          "message": "L’entrée dans les caisses se révèle plus difficile à tenir sans bruit. Le Clan atteint néanmoins l’intérieur et mène l’assaut contre les brutaciens, mais l’alerte augmente et la tension éprouve les compagnons. Les recherches conduisent ensuite aux papiers de la pièce piégée et au portail des sous-sols."
+          "message": "Dans une caisse, on a beau retenir son souffle, on finit par cogner un couvercle. Des gardes s’approchent, et il faut jaillir plus tôt que prévu. L’assaut est rude, le château entier s’éveille. On trouve pourtant les papiers de la pièce piégée et, tout en bas, le portail."
         }
       }
     }

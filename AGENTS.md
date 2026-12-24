@@ -24,7 +24,10 @@ Le public est **les joueurs de cette campagne** : fidélité au récit vécu, pa
 - La campagne réelle s'arrête à **l'invitation à Thay** : rien après ne doit être écrit comme joué.
 - Le texte vu par le joueur reste immersif : pas de « fiche », « MJ », « journal », « variante »,
   « dans le jeu » dans la narration (les sources restent dans les champs `source`).
-- Français, ton épique et sérieux, humour réservé aux provocations. Accorder au féminin
+- **Voix du conteur** (validée par le MJ) : le récit se dit comme un ménestrel devant l'âtre. Au présent, on raconte une
+  scène avec de vraies phrases à verbe, on ne liste pas des faits (« Le Clan doit… », « L'échec a un coût… » sont
+  proscrits). Le style ne donne aucun droit d'inventer un fait ou une réplique. Modèle : `docs/video/NARRATION.md`.
+- Français, ton épique et sérieux, humour léger permis au conteur. Accorder au féminin
   Ellyjobell et Sislay (`agree`, `stateLabel`).
 
 ### Architecture

@@ -52,7 +52,7 @@
         "variableDelta": {
           "chaos": 1
         },
-        "message": "Les compagnons coordonnent l’intervention avec les gardes. Les défenseurs tiennent les abords pendant que les pillards sont repoussés. Le moulin et ses réserves sont sécurisés, mais cette mobilisation donne l’alerte dans le quartier."
+        "message": "Les gardes tiennent la rue, le Clan tient la porte, et les pillards ne tiennent pas longtemps. Le moulin est sauf, et tout le grain avec lui. Bien sûr, une telle troupe ne passe pas inaperçue, et l’on s’appelle déjà d’un bout à l’autre du quartier."
       },
       "onFailure": {
         "gotoRoom": "greenest_keep",
@@ -64,7 +64,7 @@
           "chaos": 2,
           "moraleGroupe": -1
         },
-        "message": "La coordination est plus lente que prévu et les gardes doivent tenir le passage plus longtemps. Le Clan finit par sécuriser le moulin et ses réserves; les ordres criés augmentent l’alerte et l’effort éprouve le moral du groupe."
+        "message": "On se cherche, on s’attend, on crie des ordres que personne ne comprend. Les gardes tiennent plus longtemps qu’ils ne l’auraient voulu. Le moulin est sauvé, pourtant, et le grain aussi ; mais on rentre fourbu, et tout Verdure a entendu."
       },
       "source": "Variante de jeu proposée; événement non attesté dans la campagne jouée.",
       "check": {
@@ -103,7 +103,7 @@
         "variableDelta": {
           "chaos": 1
         },
-        "message": "Le groupe organise avec les défenseurs une sortie couverte. Les habitants quittent le temple pendant que leurs protecteurs retiennent les pillards, puis rejoignent la forteresse. Leur déplacement attire l’attention des assaillants."
+        "message": "Les défenseurs lèvent leurs boucliers, et les familles sortent derrière ce mur d’hommes, pas à pas. On les insulte, on leur jette des pierres. Elles atteignent la forteresse. Les pillards, eux, ont bien vu par où."
       },
       "onFailure": {
         "gotoRoom": "greenest_keep",
@@ -115,7 +115,7 @@
           "chaos": 2,
           "moraleGroupe": -1
         },
-        "message": "Les pillards réagissent avant que la sortie soit entièrement dégagée. Les compagnons et les défenseurs prolongent leur couverture jusqu’au passage des derniers habitants. Tous rejoignent la forteresse, au prix d’une alerte accrue et d’un moral éprouvé."
+        "message": "Les pillards ont réagi trop vite. Il faut tenir la porte, encore un peu, encore une famille, encore une. Quand la dernière franchit enfin les remparts, les bras tremblent, et personne n’a envie de fêter cela."
       },
       "source": "Variante de jeu proposée; événement non attesté dans la campagne jouée.",
       "check": {
@@ -153,7 +153,7 @@
         "variableDelta": {
           "chaos": 1
         },
-        "message": "Le groupe attire l’attention des gardes vers une autre partie de la salle et profite de leur déplacement pour passer. Cyanwrath demeure vivant derrière lui; le Clan peut poursuivre l’exploration, désormais attendu par les occupants de la grotte."
+        "message": "Du bruit d’un côté, des bottes qui y courent, et le Clan passe de l’autre. Cyanwrath est toujours vivant derrière eux. La grotte sait qu’elle a des visiteurs, et Drek’Thar sait qu’il n’a pas eu sa revanche."
       },
       "onFailure": {
         "gotoRoom": "roper_lair",
@@ -164,7 +164,7 @@
           "chaos": 2,
           "moraleGroupe": -1
         },
-        "message": "La diversion est remarquée et les adversaires cherchent à refermer le passage. Les compagnons doivent céder du terrain avant de trouver leur détour. Ils finissent par gagner la salle suivante, avec une alerte accrue et le moral éprouvé; Cyanwrath n’a pas été tué."
+        "message": "Les gardes ne sont pas dupes. Ils reviennent, ils barrent le passage, et il faut céder du terrain, chercher ailleurs, se faufiler par un détour. Le Clan passe tout de même, la tête basse. Cyanwrath, lui, n’a pas bougé."
       },
       "source": "Variante de jeu proposée; événement non attesté dans la campagne jouée.",
       "forbiddenFlag": "cyanwrathDead",
@@ -201,7 +201,7 @@
         "variableDelta": {
           "chaos": 1
         },
-        "message": "Les compagnons soutiennent leur progression et retiennent les vrilles le temps que chacun trouve un passage. Ils rejoignent la chambre voisine sans avoir à vaincre le tentaculeur. Le bruit de leur traversée résonne dans la grotte."
+        "message": "Chacun attrape la vrille la plus proche et tient bon pendant que les autres se faufilent. On change de place, on recommence, et le dernier passe en courant. La bête est toujours là, furieuse, et toute la grotte l’entend."
       },
       "onFailure": {
         "gotoRoom": "egg_chamber",
@@ -210,7 +210,7 @@
           "chaos": 2,
           "moraleGroupe": -1
         },
-        "message": "Les vrilles obligent les compagnons à abandonner leur premier passage et à longer plus lentement l’enclos. Ils parviennent finalement à gagner la chambre des œufs. Le temps et les efforts dépensés augmentent l’alerte et éprouvent le moral du groupe."
+        "message": "Le premier passage se referme sous leur nez. On en cherche un autre, plus long, collés à la paroi, avec ces vrilles qui tâtonnent dans le noir. Ils atteignent enfin la chambre des œufs, épuisés, et loin d’avoir été discrets."
       },
       "source": "Variante de jeu proposée; événement non attesté dans la campagne jouée.",
       "check": {

@@ -429,9 +429,9 @@
     ],
     "chapter": 2,
     "paragraphs": [
-      "Un garde a rejoint Nighthill pour lui annoncer que les pillards tentent maintenant de mettre le feu au moulin. Les habitants du temple viennent à peine de retrouver la sécurité des remparts et le Clan doit déjà repartir. Si le bâtiment est détruit, Verdure perdra une part des réserves de nourriture dont elle aura besoin au lendemain de l’attaque.",
-      "Les aventuriers approchent du moulin en cherchant les assaillants parmi ses abords. Une troupe qui vient secourir le bâtiment peut elle-même être prise au piège; avant d’engager le combat, le groupe doit choisir entre reconnaître les positions des guetteurs et forcer le passage. Ellyjobell peut ouvrir la marche à couvert, tandis que Drek’Thar peut mener l’assaut avec le soutien de ses compagnons.",
-      "L’objectif est de chasser les pillards et de sécuriser le moulin. Un repli préserverait les aventuriers d’un combat devenu trop dangereux, mais laisserait le bâtiment menacé et obligerait la compagnie à préparer une nouvelle intervention."
+      "Les rescapés du temple ont à peine passé la porte de la forteresse qu’un garde accourt, hors d’haleine : les pillards s’en prennent au moulin. S’il brûle, le grain de Verdure brûle avec lui, et ceux qui auront survécu aux flammes mourront de faim. Le Clan repart en courant.",
+      "Autour du moulin, tout est calme. Beaucoup trop calme, pour un bâtiment qu’on veut incendier. Quelqu’un attend, caché dans l’ombre, que des sauveurs trop pressés s’avancent. Ellyjobell peut ramper jusqu’aux guetteurs et compter les lames ; Drek’Thar, lui, a déjà la main sur la sienne et ne demande qu’à charger.",
+      "Reculer sauverait la peau de tous, pour cette nuit. Mais le moulin resterait à la merci des torches, et il faudrait revenir."
     ],
     "source": "JDR DD5 2023.xlsx — Tyranny of dragons!A29:A30; le choix de méthode et ses risques sont l’adaptation interactive"
   },
@@ -543,9 +543,9 @@
     ],
     "chapter": 2,
     "paragraphs": [
-      "À l’approche du temple, les aventuriers découvrent les groupes de pillards qui en surveillent les accès. Près de la porte sud, certains se préparent à mettre le feu au bâtiment. Le prêtre et les paysans réfugiés à l’intérieur ne pourront pas attendre que les assaillants se lassent; leur abri risque de brûler avant qu’ils puissent rejoindre la forteresse.",
-      "Le Clan doit dégager une sortie et la maintenir ouverte pendant que les occupants quittent le sanctuaire. Une illusion pourrait détourner les incendiaires et laisser à Bjolnir le temps de convaincre les habitants de sortir. Ellyjobell dispose du brouillard nécessaire pour dissimuler leur fuite. Une approche discrète ou une attaque de diversion pourrait aussi ouvrir un passage, mais ferait courir un autre risque à celui qui s’en charge.",
-      "Le chemin du tunnel est reconnu. Une fois les habitants hors du temple, les aventuriers devront les y conduire ensemble et les accompagner jusqu’aux remparts. Tant que les pillards conservent leurs positions, personne n’est encore à l’abri."
+      "Les pillards ont encerclé le temple. Près de la porte sud, plusieurs entassent de quoi y mettre le feu, et ils rient. À l’intérieur, un prêtre et des paysans retiennent leur souffle. Dans quelques instants, leur refuge deviendra leur bûcher.",
+      "Il faut ouvrir une sortie, et la tenir assez longtemps pour que tous s’échappent. Une illusion pourrait détourner les incendiaires pendant que Bjolnir décide le prêtre à quitter son abri. Ellyjobell, elle, sait lever un brouillard à ne plus voir sa propre main. D’autres préféreraient se faufiler, ou frapper fort ailleurs pour attirer les pillards.",
+      "Le chemin du retour, au moins, est connu : le tunnel, puis les remparts. Encore faut-il y conduire des familles entières, dans le noir, sans en perdre une seule."
     ],
     "source": "JDR DD5 2023.xlsx — Tyranny of dragons!A23:A28; les approches discrète et d’assaut restent des variantes du jeu"
   },
@@ -624,7 +624,7 @@
         "effects": {
           "chaos": 2,
           "moraleGroupe": -2,
-          "message": "Le refus glace la foule. Cyanwrath ricane. Verdure n’oubliera pas ce matin."
+          "message": "Personne ne descend. Un silence de glace tombe sur les remparts, et Cyanwrath éclate de rire. Les otages, en bas, ont compris les premiers. Verdure se souviendra de ce matin."
         },
         "onSuccess": {
           "setFlags": {
@@ -643,8 +643,8 @@
     ],
     "chapter": 2,
     "paragraphs": [
-      "Au petit matin, alors que Verdure porte encore les traces des combats de la nuit, Langdedrosa Cyanwrath se présente avec des otages. La créature draconique réclame un adversaire pour un duel. Les prisonniers demeurent sous sa garde pendant que le défi est adressé aux défenseurs de la ville.",
-      "Le Clan a combattu jusqu’ici en réunissant les forces de ses membres. Cyanwrath demande maintenant qu’un seul adversaire s’avance pour obtenir la libération des captifs. Drek’Thar sait se battre et peut représenter la compagnie, mais il devra affronter la créature qui les attend au-dehors. Le groupe doit décider s’il relève le défi ou refuse les conditions imposées, sans garantie pour les prisonniers."
+      "À l’aube, Verdure fume encore quand une silhouette d’écailles se dresse devant les murs. Langdedrosa Cyanwrath, demi-dragon et champion des pillards, pousse des otages devant lui. Il réclame un duel : un adversaire, un seul, contre la vie de ses prisonniers.",
+      "Toute la nuit, le Clan s’est battu coude à coude. Cette fois, celui qui franchira la porte sera seul. Drek’Thar s’est déjà avancé d’un pas. Sur les remparts, plus personne ne parle, car nul ne sait ce que vaut la parole de Cyanwrath. Mais si personne ne descend, tout le monde sait ce qui arrivera aux otages."
     ],
     "source": "JDR DD5 2023.xlsx — Tyranny of dragons!A33:A35; conditions détaillées d’intervention du groupe encore à confirmer par le MJ"
   },
@@ -2304,8 +2304,8 @@
     "chapter": 2,
     "description": "Escobert a indiqué aux aventuriers un ancien tunnel qui relie la forteresse à la rivière. Après un court repos, le Clan s’y engage pour gagner les abords du temple sans traverser les rues occupées par les pillards. Derrière les murs qu’ils viennent de quitter, les habitants secourus attendent avec les défenseurs; d’autres sont encore enfermés dans le sanctuaire.\n\nDes rats encombrent le passage et obligent la compagnie à interrompre son avancée. Ellyjobell peut tenter de les éloigner en leur parlant et en s’aidant d’une illusion, avant que Darrin s’occupe de la porte rouillée qui ferme l’autre extrémité du tunnel. Il faut dégager ce chemin pour rejoindre la rivière, puis reconnaître les accès du temple.",
     "paragraphs": [
-      "Escobert a indiqué aux aventuriers un ancien tunnel qui relie la forteresse à la rivière. Après un court repos, le Clan s’y engage pour gagner les abords du temple sans traverser les rues occupées par les pillards. Derrière les murs qu’ils viennent de quitter, les habitants secourus attendent avec les défenseurs; d’autres sont encore enfermés dans le sanctuaire.",
-      "Des rats encombrent le passage et obligent la compagnie à interrompre son avancée. Ellyjobell peut tenter de les éloigner en leur parlant et en s’aidant d’une illusion, avant que Darrin s’occupe de la porte rouillée qui ferme l’autre extrémité du tunnel. Il faut dégager ce chemin pour rejoindre la rivière, puis reconnaître les accès du temple."
+      "Sous la forteresse, Escobert a montré au Clan un tunnel que tout le monde avait oublié, et qui file jusqu’à la rivière. À peine reposés, les compagnons s’y glissent l’un derrière l’autre. Au-dessus de leurs têtes, Verdure brûle encore ; devant eux, des gens attendent dans un temple encerclé.",
+      "Un grattement monte de l’obscurité, puis mille. Le sol se met à bouger : des rats encombrent le passage d’un mur à l’autre, une vraie marée. Ellyjobell connaît la langue des bêtes et s’accroupit déjà pour leur parler. Au bout du tunnel, une porte rongée par la rouille attend Darrin."
     ],
     "objects": [],
     "exits": {},
@@ -2332,8 +2332,8 @@
     "chapter": 2,
     "description": "Le temple a été évacué et le moulin sécurisé. Les aventuriers regagnent la forteresse en espérant pouvoir enfin s’y reposer, lorsque le dragon qui survolait Verdure revient attaquer. Les défenseurs sont rappelés sur les remparts, au-dessus des habitants qu’ils ont rassemblés derrière les murs.\n\nLe Clan doit les rejoindre et concentrer ses efforts contre la créature. Les assauts menés dans les rues n’ont pas suffi à mettre fin au siège: tant que le dragon maintient sa pression sur la place forte, les réfugiés restent menacés dans leur dernier abri. Les compagnons disposent de leurs armes, de leurs sorts et de l’appui des gardes pour tenter de le contraindre à s’éloigner.",
     "paragraphs": [
-      "Le temple a été évacué et le moulin sécurisé. Les aventuriers regagnent la forteresse en espérant pouvoir enfin s’y reposer, lorsque le dragon qui survolait Verdure revient attaquer. Les défenseurs sont rappelés sur les remparts, au-dessus des habitants qu’ils ont rassemblés derrière les murs.",
-      "Le Clan doit les rejoindre et concentrer ses efforts contre la créature. Les assauts menés dans les rues n’ont pas suffi à mettre fin au siège: tant que le dragon maintient sa pression sur la place forte, les réfugiés restent menacés dans leur dernier abri. Les compagnons disposent de leurs armes, de leurs sorts et de l’appui des gardes pour tenter de le contraindre à s’éloigner."
+      "Le temple est vide, le moulin tient debout, et le Clan regagne la forteresse avec un seul désir : s’asseoir. C’est alors qu’un battement d’ailes couvre toutes les voix. Le dragon revient. Les défenseurs courent aux remparts, et dans la cour, les familles lèvent la tête vers le ciel.",
+      "Il n’y a plus d’autre abri derrière celui-ci. Si les murs cèdent, tous ceux que le Clan a sauvés cette nuit périront ensemble. Alors les compagnons grimpent les marches, prennent place entre les gardes, épaule contre épaule, et regardent la bête bleue fondre sur eux."
     ],
     "objects": [],
     "exits": {},

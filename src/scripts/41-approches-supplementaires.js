@@ -5,8 +5,8 @@
         id: 'piste-betes', label: 'Option – Ellyjobell: Interroger les bêtes du sentier sur la colonne',
         characterId: 'ellyjobell', skill: 'nature',
         resolution: { difficulty: 2, skill: 'nature', risk: 'cost', deathType: 'replaceable' },
-        onFailure: { variableDelta: { chaos: 1 }, message: 'Les bêtes s’égaillent à l’approche d’Ellyjobell et leur envol signale la présence du groupe.' },
-        effects: { chaos: -1, message: 'Les bêtes ne disent pas tout, mais Ellyjobell comprend par où la colonne est passée et comment la suivre à distance sans éveiller les sentinelles.' },
+        onFailure: { variableDelta: { chaos: 1 }, message: 'Ellyjobell s’approche, et tout ce qui a des ailes s’envole d’un coup. Au loin, un pillard lève la tête et se demande ce qui a bien pu effrayer ces oiseaux.' },
+        effects: { chaos: -1, message: 'Un écureuil, deux corneilles, un vieux blaireau de mauvaise humeur : tous ont vu passer la colonne. Ellyjobell les remercie, se relève, et montre du doigt par où la suivre sans croiser une seule sentinelle.' },
         intent: 'Ellyjobell se fie aux oiseaux et aux renards du sentier pour reconstituer le trajet de la colonne. Réussite: la piste se précise sans alerter le Culte. Échec: les bêtes s’enfuient et l’alerte monte, sans blessure.',
         riskText: 'Approche prudente : un échec augmente seulement l’alerte.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -14,8 +14,8 @@
         id: 'suivre-a-distance', label: 'Option – Sislay: Suivre la piste à distance',
         characterId: 'sislay', skill: 'tracking',
         resolution: { difficulty: 3, skill: 'tracking', risk: 'cost', deathType: 'replaceable' },
-        effects: { chaos: -1, message: 'Sislay garde la colonne à la limite de la vue, note les fumées du camp au sud et ramène le groupe sans quitter le couvert.' },
-        onFailure: { variableDelta: { chaos: 1 }, message: 'Sislay perd la trace un moment. Le groupe rattrape son retard en hâte et fait assez de bruit pour que des pillards se retournent.' },
+        effects: { chaos: -1, message: 'Sislay garde la colonne au bord du regard, ni plus près, ni plus loin. Vers le sud, des fumées montent. Elle les note, revient sur ses pas, et ramène le Clan sans avoir quitté l’ombre des arbres.' },
+        onFailure: { variableDelta: { chaos: 1 }, message: 'La trace s’efface, reparaît, s’efface encore. Quand Sislay la retrouve, il faut courir pour rattraper le retard, et une troupe qui court s’entend. Devant, des pillards se retournent.' },
         intent: 'Sislay suit les traces sans se montrer, loin derrière la colonne. Réussite: le groupe approche du camp sans éveiller de soupçon. Échec: la piste est perdue un moment et l’alerte monte, sans que personne soit blessé ni capturé.',
         riskText: 'Approche prudente : un échec augmente seulement l’alerte.',
         source: 'Variante de jeu proposée; le survivant interrogé (Tyranny of dragons!42:43) situe le camp au sud, près des falaises.' } },
@@ -23,8 +23,8 @@
         id: 'observer-crete', label: 'Option – Bjolnir: Observer la colonne depuis une crête',
         characterId: 'bjolnir', skill: 'strategy',
         resolution: { difficulty: 3, skill: 'strategy', risk: 'cost', deathType: 'replaceable' },
-        effects: { moraleGroupe: 1, message: 'Depuis la crête, Bjolnir compte les hommes et l’ordre de marche, puis redescend avant que le soleil ne le trahisse.' },
-        onFailure: { variableDelta: { chaos: 1 }, message: 'La silhouette de Bjolnir se découpe un instant sur le ciel. Personne ne donne l’alerte, mais la colonne accélère.' },
+        effects: { moraleGroupe: 1, message: 'Couché sur la crête, Bjolnir compte les hommes, les chariots, et retient qui marche devant. Puis il redescend, juste avant que le soleil ne vienne lui chatouiller le casque.' },
+        onFailure: { variableDelta: { chaos: 1 }, message: 'Un instant, un seul, la silhouette d’un nain se découpe sur le ciel. Personne ne crie. Mais en bas, la colonne presse soudain le pas.' },
         intent: 'Bjolnir étudie la colonne depuis les hauteurs, puis rejoint ses compagnons. Réussite: le Clan sait à quoi s’attendre et son moral se renforce. Échec: il est aperçu et l’alerte monte, sans blessure.',
         riskText: 'Approche prudente : un échec augmente seulement l’alerte.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -32,7 +32,7 @@
         id: 'glisser-entre-rondes', label: 'Option – Sislay: Se glisser entre deux rondes',
         characterId: 'sislay', skill: 'stealth',
         resolution: { difficulty: 5, skill: 'stealth', risk: 'capture', deathType: 'replaceable' },
-        effects: { chaos: -2, message: 'Entre deux passages de sentinelles, Sislay repère une brèche dans la ligne des feux et y guide le groupe.' },
+        effects: { chaos: -2, message: 'Un garde passe, un autre tarde. Entre les deux, il y a un morceau de nuit que personne ne surveille, et Sislay y fait entrer tout le Clan.' },
         intent: 'Sislay attend le changement de garde pour trouver la brèche. Réussite: le groupe approche sans bruit et l’alerte baisse nettement. Échec: elle peut être capturée par les sentinelles. Épreuve plus difficile que les autres approches.',
         riskText: 'Un échec peut entraîner sa capture.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -40,7 +40,7 @@
         id: 'couvert-vegetal', label: 'Option – Ellyjobell: Mener le groupe par le couvert des pins',
         characterId: 'ellyjobell', skill: 'nature',
         resolution: { difficulty: 4, skill: 'nature', risk: 'injury', deathType: 'replaceable' },
-        effects: { chaos: -1, message: 'Ellyjobell conduit le groupe de fossé en taillis, là où la lueur des feux de garde ne porte pas.' },
+        effects: { chaos: -1, message: 'Ellyjobell avance de fossé en taillis, là où la lueur des feux ne va jamais, et les autres suivent en se griffant aux branches. Pas une sentinelle ne tourne la tête.' },
         intent: 'Ellyjobell choisit un chemin sous les branches, loin des feux. Réussite: le groupe se rapproche du camp à couvert. Échec: elle se blesse dans l’obscurité et fait du bruit.',
         riskText: 'Un échec peut blesser l’intervenante.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -48,7 +48,7 @@
         id: 'entree-magie', label: 'Option – Darrin: Faire sauter le verrou d’un trait de magie',
         characterId: 'darrin', skill: 'wild_magic',
         resolution: { difficulty: 6, skill: 'wild_magic', risk: 'injury', deathType: 'replaceable' },
-        effects: { chaos: 1, message: 'Un trait de magie fait sauter le verrou. L’éclat résonne dans la grotte, mais la voie est ouverte.' },
+        effects: { chaos: 1, message: 'Darrin tend un doigt, et le verrou saute dans une gerbe d’étincelles. La voie est ouverte. L’éclat, lui, descend déjà de galerie en galerie annoncer leur arrivée.' },
         intent: 'Darrin libère l’entrée par la magie sauvage. Réussite: la porte s’ouvre, au prix d’un vacarme qui accroît l’alerte. Échec: le sort lui échappe et le blesse.',
         riskText: 'Un échec peut blesser l’intervenant.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -56,7 +56,7 @@
         id: 'entree-epaule', label: 'Option – Drek’Thar: Enfoncer l’entrée à l’épaule',
         characterId: 'drekthar', skill: 'might',
         resolution: { difficulty: 4, skill: 'might', risk: 'injury', deathType: 'replaceable' },
-        effects: { chaos: 1, message: 'La porte cède sous l’épaule de Drek’Thar. Le fracas se répercute dans les galeries.' },
+        effects: { chaos: 1, message: 'Drek’Thar recule de trois pas, puis d’un quatrième, et la porte cède. Le fracas roule longtemps dans les profondeurs. On ne pourra pas dire qu’ils n’ont pas frappé.' },
         intent: 'Drek’Thar force le passage sans attendre. Réussite: la voie est ouverte, mais l’alerte monte. Épreuve plus facile que les autres approches. Échec: il se blesse contre le battant.',
         riskText: 'Un échec peut blesser l’intervenant.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -64,7 +64,7 @@
         id: 'fonges-reconnaitre', label: 'Option – Ellyjobell: Reconnaître les nappes dangereuses',
         characterId: 'ellyjobell', skill: 'nature',
         resolution: { difficulty: 4, skill: 'nature', risk: 'injury', deathType: 'replaceable' },
-        effects: { chaos: -1, message: 'Ellyjobell distingue les nappes inoffensives de celles qui libèrent des spores et indique où poser le pied.' },
+        effects: { chaos: -1, message: 'Celui-ci est bon à manger, celui-là pique un peu, et cet autre, là, vous tuerait un bœuf. Ellyjobell montre où poser le pied, et l’on obéit très exactement.' },
         intent: 'Ellyjobell se fie à sa connaissance des plantes et des champignons pour tracer un passage. Réussite: le groupe traverse sans réveiller la salle. Échec: elle inhale des spores et se blesse.',
         riskText: 'Un échec peut blesser l’intervenante.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -72,7 +72,7 @@
         id: 'fonges-eclaireur', label: 'Option – Sislay: Ouvrir la marche entre les spores',
         characterId: 'sislay', skill: 'tracking',
         resolution: { difficulty: 6, skill: 'tracking', risk: 'injury', deathType: 'replaceable' },
-        effects: { moraleGroupe: 1, message: 'Sislay avance la première, éprouve chaque appui et le groupe suit ses pas sans soulever de nuage.' },
+        effects: { moraleGroupe: 1, message: 'Sislay s’avance seule, éprouve la pierre du bout de la botte, puis fait un pas. Les autres la suivent, empreinte après empreinte, et pas un grain de spore ne s’envole.' },
         intent: 'Sislay éclaire la route en testant le sol avant chaque pas. Réussite: le groupe passe en silence et prend confiance. Échec: elle dérange les spores et se blesse.',
         riskText: 'Un échec peut blesser l’intervenante.',
         source: 'Variante de jeu proposée; événement non attesté dans la campagne jouée.' } },
@@ -80,7 +80,7 @@
         id: 'detruire-oeufs-drekthar', label: 'What If — Drek’Thar: Détruire les œufs',
         forbiddenFlag: 'eggsDecided', characterId: 'drekthar', skill: 'might',
         resolution: { difficulty: 7, skill: 'might', risk: 'injury', deathType: 'replaceable' },
-        effects: { moraleGroupe: 1, chaos: 1, message: 'Drek’Thar brise les coquilles d’un coup d’épée; un cri rituel résonne dans tout le repaire.' },
+        effects: { moraleGroupe: 1, chaos: 1, message: 'Drek’Thar ne pose pas de question. L’épée se lève, retombe, et les coquilles éclatent. Un cri monte alors des profondeurs, qui n’a rien d’humain, et tout le repaire le reprend.' },
         onSuccess: { setFlags: { eggsDecided: true, eggsDestroyed: true, eggsStolen: false, eggsLeft: false }, gotoRoom: 'mondath_chamber' },
         riskText: 'Un échec peut blesser l’intervenant.',
         intent: 'Variante: Drek’Thar brise les œufs pour empêcher leur éclosion. Boule et Bill ne rejoindront pas le groupe dans ce parcours.',
@@ -89,7 +89,7 @@
         id: 'laisser-oeufs-ellyjobell', label: 'What If — Ellyjobell: Laisser les œufs',
         forbiddenFlag: 'eggsDecided', characterId: 'ellyjobell', skill: 'nature',
         resolution: { difficulty: 6, skill: 'nature', risk: 'injury', deathType: 'replaceable' },
-        effects: { chaos: -1, message: 'Ellyjobell referme le nid comme elle l’a trouvé et ramène le groupe dehors sans laisser de trace.' },
+        effects: { chaos: -1, message: 'Ellyjobell remet chaque brindille à sa place, comme si personne n’était jamais venu. Puis elle recule, et ramène ses compagnons sans laisser une trace.' },
         onSuccess: { setFlags: { eggsDecided: true, eggsLeft: true, eggsStolen: false, eggsDestroyed: false }, gotoRoom: 'mondath_chamber' },
         riskText: 'Un échec peut blesser l’intervenante.',
         intent: 'Variante: poursuivre sans emporter les œufs. Boule et Bill ne rejoindront pas le groupe dans ce parcours.',
@@ -98,9 +98,9 @@
         id: 'naerytar-piste', label: 'Option – Sislay: Repérer le sentier des relèves',
         characterId: 'sislay', skill: 'tracking',
         resolution: { difficulty: 3, skill: 'tracking', risk: 'injury', deathType: 'replaceable' },
-        effects: { message: 'Sislay relève les traces des gardes dans la vase et en déduit l’heure des relèves.' },
+        effects: { message: 'La vase garde tout. Sislay y lit les pas des gardes, ceux du matin, ceux du soir, et finit par savoir l’heure des relèves mieux que les gardes eux-mêmes.' },
         onSuccess: { variableDelta: { castleAlertLevel: -1 }, checkpoint: 'Repérage de Naerytar' },
-        onFailure: { variableDelta: { castleAlertLevel: 1 }, message: 'Une branche casse sous la botte de Sislay. Un guetteur lève sa lanterne et la paranoïa grimpe.' },
+        onFailure: { variableDelta: { castleAlertLevel: 1 }, message: 'Une branche casse sous sa botte. Sislay se fige. Là-haut, une lanterne se lève, balaie les roseaux, et ne s’éteint plus.' },
         onFailurePost: { checkpoint: 'Repérage de Naerytar' },
         intent: 'Sislay étudie les empreintes pour comprendre les rondes. Réussite: l’alerte du château diminue. Échec: elle est repérée, elle se blesse et l’alerte monte.',
         riskText: 'Un échec peut blesser l’intervenante.',
@@ -112,8 +112,8 @@
         check: { ability: 'str', skillKey: 'athletics', kind: 'ability', label: 'Athlétisme', dc: 12 },
         intent: 'Sans attendre qu’Ellyjobell et Darrin soient prêts, Drek’Thar avance en tête, repousse les rats et enfonce la porte. Réussite: le passage s’ouvre sans bruit inutile. Échec: le vacarme porte jusqu’aux pillards et l’alerte monte, mais le Clan atteint tout de même la rivière.',
         riskText: 'Le Clan avance dans les deux cas. Le D20 fixe seulement le coût annoncé.',
-        onSuccess: { gotoRoom: 'sanctuary_approach', message: 'Drek’Thar dégage le tunnel et la porte cède. Le Clan rejoint la rivière.' },
-        onFailure: { gotoRoom: 'sanctuary_approach', variableDelta: { chaos: 1 }, message: 'La porte cède dans un fracas qui résonne sous la forteresse. Le Clan rejoint la rivière, mais les pillards ont pu l’entendre.' },
+        onSuccess: { gotoRoom: 'sanctuary_approach', message: 'Drek’Thar tape du pied, et les rats se le tiennent pour dit. Puis il s’occupe de la porte. L’air frais de la rivière entre d’un seul coup dans le tunnel.' },
+        onFailure: { gotoRoom: 'sanctuary_approach', variableDelta: { chaos: 1 }, message: 'La porte cède, mais dans un tel fracas que toute la forteresse a dû trembler. Le Clan se retrouve au bord de la rivière. Les pillards ne sont pas sourds, et l’on s’attend à en voir surgir un.' },
         source: 'Variante de jeu proposée; le journal (Tyranny of dragons!24:25) rapporte une autre méthode.' } }
       ,{ roomId: 'old_tunnel', option: {
         id: 'tunnel-crochetage', label: 'What If — Sislay: Crocheter la porte rouillée',
@@ -122,8 +122,8 @@
         check: { ability: 'dex', skillKey: null, kind: 'ability', label: 'Outils de voleur', dc: 12 },
         intent: 'Sislay prend ses outils de voleur et s’attaque à la serrure pendant que les autres tiennent les rats à distance. Réussite: la porte s’ouvre sans un bruit. Échec: la serrure cède après de longs essais et le groupe perd du temps.',
         riskText: 'Le Clan avance dans les deux cas. Le D20 fixe seulement le coût annoncé.',
-        onSuccess: { gotoRoom: 'sanctuary_approach', message: 'La serrure cède sous les outils de Sislay. Le Clan rejoint la rivière.' },
-        onFailure: { gotoRoom: 'sanctuary_approach', variableDelta: { chaos: 1 }, message: 'La serrure résiste longtemps avant de céder. Le Clan rejoint la rivière après un délai qui laisse aux pillards le temps de resserrer leurs lignes.' },
+        onSuccess: { gotoRoom: 'sanctuary_approach', message: 'Sislay souffle sur la rouille, glisse un outil dans la serrure et l’écoute, jusqu’au petit déclic. La rivière est là, juste derrière.' },
+        onFailure: { gotoRoom: 'sanctuary_approach', variableDelta: { chaos: 1 }, message: 'La rouille tient bon. Sislay s’acharne, change d’outil, recommence, et le temps passe. Quand la porte s’ouvre enfin, les pillards ont resserré leurs lignes autour du temple.' },
         source: 'Variante de jeu proposée; le journal (Tyranny of dragons!24:25) rapporte une autre méthode.' } }
       ,{ roomId: 'dragon_assault', option: {
         id: 'dragon-brouillard', label: 'What If — Ellyjobell: Voiler les remparts pour désorienter le dragon',
@@ -132,8 +132,8 @@
         check: { ability: 'int', skillKey: 'arcana', kind: 'ability', label: 'Arcanes', dc: 12 },
         intent: 'Ellyjobell étend un brouillard sur les remparts pendant que les gardes tirent à couvert. Réussite: le dragon perd ses cibles et s’éloigne. Échec: le brouillard gêne aussi les défenseurs; le dragon est chassé, mais le moral du groupe en souffre.',
         riskText: 'Le dragon est repoussé dans les deux cas, comme dans le journal. Le D20 fixe seulement le coût annoncé.',
-        onSuccess: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, message: 'Le brouillard d’Ellyjobell égare le dragon, qui s’éloigne sous les tirs des défenseurs.' },
-        onFailure: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, variableDelta: { moraleGroupe: -1 }, message: 'Le brouillard gêne autant les défenseurs que le dragon. L’assaut est repoussé, mais au prix d’une défense confuse qui éprouve le groupe.' },
+        onSuccess: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, message: 'Un brouillard monte des remparts et engloutit la forteresse. Là-haut, le dragon tourne, cherche, et n’attaque plus que des ombres. Les flèches, elles, savent où il est. Il finit par s’éloigner.' },
+        onFailure: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, variableDelta: { moraleGroupe: -1 }, message: 'Le brouillard monte, et plus personne n’y voit rien, ni le dragon, ni les archers. On se bat à l’aveugle, on se bouscule, on crie. La bête s’en va, mais nul ne saurait dire comment, et l’on en tremble encore.' },
         source: 'Variante de jeu proposée; le journal (Tyranny of dragons!32) ne détaille pas la méthode.' } }
       ,{ roomId: 'dragon_assault', option: {
         id: 'dragon-magie', label: 'What If — Darrin: Frapper le dragon de magie sauvage depuis les remparts',
@@ -142,8 +142,8 @@
         check: { ability: 'cha', skillKey: null, kind: 'attack', label: 'Attaque de sort', dc: 14 },
         intent: 'Darrin concentre ses sorts sur le dragon pendant que les gardes tirent. Réussite: l’assaut contraint la créature à s’éloigner. Échec: la magie sauvage dévie sur les remparts; le dragon est tout de même chassé, mais l’alerte monte.',
         riskText: 'Le dragon est repoussé dans les deux cas, comme dans le journal. Le D20 fixe seulement le coût annoncé.',
-        onSuccess: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, message: 'Les sorts de Darrin frappent le dragon, qui renonce à son assaut.' },
-        onFailure: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, variableDelta: { chaos: 1 }, message: 'Un sort dévie et frappe les remparts. Les défenseurs finissent pourtant par chasser le dragon, mais le désordre laisse des traces.' },
+        onSuccess: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, message: 'Darrin lève les deux mains, et le ciel lui répond. Un éclair, un autre, une gerbe de feu froid, et le dragon décide que cette proie-là ne vaut pas tant de peine.' },
+        onFailure: { gotoRoom: 'greenest_keep', setFlags: { dragonRepelled: true }, variableDelta: { chaos: 1 }, message: 'L’un des sorts n’en fait qu’à sa tête et frappe les remparts. Des pierres volent, des gardes se couchent. Le dragon s’en va pourtant, et chacun regarde Darrin, puis le trou dans le mur, puis Darrin.' },
         source: 'Variante de jeu proposée; le journal (Tyranny of dragons!32) ne détaille pas la méthode.' } },
       { roomId: 'cult_camp_exterior', option: { id: 'chaos-mot-de-passe', label: 'Option absurde — Bjolnir: Réclamer poliment le mot de passe', onSelect: 'silly_cult_password',
         intent: 'Aborder les sentinelles comme si l’on était attendu.', riskText: 'Choix chaotique : sans gravité, mais il peut attirer l’attention.' } },
@@ -177,13 +177,13 @@
           "effects": {
             "chaos": -1,
             "moraleGroupe": 1,
-            "message": "Darrin fait naître un feu de camp qui n’existe pas. Deux traînards s’y précipitent, et le Clan avance sans bruit pendant qu’ils cherchent la braise."
+            "message": "Un feu de camp s’allume dans la nuit, là où il n’y a jamais eu de feu de camp. Deux traînards s’y précipitent pour se chauffer les mains. Pendant qu’ils cherchent la braise, le Clan est déjà loin."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "L’illusion crépite beaucoup trop fort. Une sentinelle se retourne, perplexe, puis hausse les épaules; la tension monte quand même."
+            "message": "Darrin voulait un petit feu discret. Le sien crépite comme une forêt entière. Une sentinelle se retourne, fronce les sourcils, puis hausse les épaules ; mais elle garde désormais la main sur son arme."
           },
           "intent": "Darrin crée l’illusion d’un feu de camp loin de la piste. Réussite: les traînards s’y précipitent et le Clan passe sans bruit. Échec: l’illusion crépite trop fort et attire l’attention.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte.",
@@ -206,13 +206,13 @@
           "effects": {
             "chaos": -1,
             "moraleGroupe": 1,
-            "message": "Surpris par tant de douceur, le pillard blessé confirme que le camp est au sud, près des falaises, puis s’endort sans résister. Le Clan repart plus léger."
+            "message": "Le pillard attendait un coup de grâce, et c’est une gourde qu’on lui tend. Il boit, regarde Bjolnir sans comprendre, et murmure que le camp est au sud, près des falaises. Puis il s’endort. Le Clan repart, le cœur un peu plus léger."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "Le blessé crie au secours avant que Bjolnir ait pu le calmer. L’alerte se répand dans les collines."
+            "message": "Bjolnir s’approche, sa gourde à la main. L’homme voit surtout le marteau, et hurle de toutes ses forces. Le cri court de colline en colline."
           },
           "intent": "Bjolnir refuse de laisser un blessé sans soin et lui tend sa gourde. Réussite: le pillard confirme le camp au sud, près des falaises, et le Clan reprend confiance. Échec: le blessé appelle à l’aide.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte.",
@@ -234,13 +234,13 @@
           },
           "effects": {
             "chaos": -1,
-            "message": "Une relève fantôme s’éloigne au fond du chemin. Les sentinelles quittent leur poste pour l’inspecter, et le Clan se rapproche à couvert."
+            "message": "Au fond du chemin, une relève s’éloigne d’un pas tranquille. Elle n’existe pas, mais les sentinelles l’ignorent, et vont voir de plus près. Le Clan prend leur place dans l’ombre."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "L’image se déchire au milieu du chemin. Les sentinelles se regardent, resserrent leur garde et font signe aux autres."
+            "message": "La relève marche fort bien, jusqu’au moment où elle se déchire en deux au milieu du chemin. Les sentinelles se regardent, se rapprochent, et appellent les autres."
           },
           "intent": "Darrin projette une relève fantôme au fond du chemin. Réussite: les sentinelles quittent leur poste pour l’inspecter. Échec: l’image vacille et les rend méfiantes.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte.",
@@ -263,13 +263,13 @@
           "effects": {
             "moraleGroupe": 1,
             "chaos": 1,
-            "message": "Sur un tronc couché, Drek’Thar plaque le bras de la sentinelle sans que personne prononce un mot. Elle s’incline, beau joueur, et les compagnons reprennent confiance."
+            "message": "Drek’Thar pose le coude sur un tronc couché et attend. La sentinelle hésite, sourit, s’assoit, et la lutte commence sans un mot. Puis son bras touche le bois, elle s’incline, belle joueuse, et regarde ailleurs pendant que les compagnons retiennent un fou rire."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "Le tronc craque et Drek’Thar se tord l’épaule en perdant. La sentinelle ricane trop fort : l’alerte monte."
+            "message": "Le tronc craque, le bras aussi, ou presque, et Drek’Thar se relève en se tenant l’épaule. La sentinelle rit. Elle rit même beaucoup trop fort."
           },
           "intent": "Drek’Thar défie une sentinelle à un bras de fer, sans un mot. Réussite: il l’emporte et le Clan reprend confiance, au prix d’un peu de bruit. Échec: il se blesse.",
           "riskText": "Un échec peut blesser l’intervenant.",
@@ -291,13 +291,13 @@
           },
           "effects": {
             "chaos": -1,
-            "message": "Ellyjobell siffle, et les chauves-souris s’envolent en une spirale qui masque l’ouverture. Le Clan se glisse dans leur ombre."
+            "message": "Ellyjobell siffle tout bas. Des centaines d’ailes se décrochent de la voûte et tournoient devant l’ouverture, si serrées que l’on n’y voit plus rien. Le Clan entre dans leur ombre."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "Les chauves-souris s’égaillent en criant, et leur envol trahit la présence du groupe à l’entrée."
+            "message": "Ellyjobell siffle, et les chauves-souris le prennent mal. Elles s’enfuient en criant, toutes ensemble, et dans la grotte, quelqu’un lève les yeux."
           },
           "intent": "Ellyjobell siffle aux chauves-souris du seuil. Réussite: elles s’envolent en spirale et masquent l’entrée du Clan. Échec: elles s’égaillent en criant.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte.",
@@ -319,13 +319,13 @@
           },
           "effects": {
             "moraleGroupe": 1,
-            "message": "Bjolnir s’agenouille et prie Eldath pour que la paix accompagne ceux qui descendent. Le Clan avance, plus serein."
+            "message": "Bjolnir s’agenouille devant ce trou noir et prie Eldath, qui aime l’eau calme et les cœurs en paix. Quand il se relève, chacun respire un peu mieux, et l’on descend."
           },
           "onFailure": {
             "variableDelta": {
               "moraleGroupe": -1
             },
-            "message": "Sa prière résonne trop fort dans la grotte. Chacun se demande qui d’autre l’a entendue."
+            "message": "La prière de Bjolnir s’enfonce dans la grotte, rebondit, et revient plus grave qu’elle n’était partie. On se regarde. Qui d’autre l’a entendue ?"
           },
           "intent": "Bjolnir s’agenouille devant l’entrée et prie Eldath pour que la paix accompagne ceux qui descendent. Réussite: le moral du Clan se renforce. Échec: la prière résonne trop fort dans la grotte.",
           "riskText": "Approche prudente : un échec n’affecte que le moral.",
@@ -348,13 +348,13 @@
           "effects": {
             "moraleGroupe": 1,
             "chaos": 1,
-            "message": "Les fonges tombent sous l’épée de Drek’Thar dans un nuage de spores violettes. Le couloir s’ouvre, et le Clan avance en toussant."
+            "message": "Drek’Thar moissonne. Les chapeaux tombent, un nuage violet monte, et quand il retombe, il y a un couloir là où il y avait un jardin. Le Clan s’y engage en toussant."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "Un nuage de spores lui saute au visage. Drek’Thar titube, et le bruit de sa quinte résonne dans la salle."
+            "message": "Le premier coup d’épée libère un nuage, et Drek’Thar est dedans. Il titube, il éternue, et sa quinte de toux fait le tour de la caverne."
           },
           "intent": "Drek’Thar tranche les fonges à grands coups d’épée. Réussite: un couloir s’ouvre et le Clan reprend confiance, mais les spores donnent l’alerte. Échec: il se blesse dans le nuage.",
           "riskText": "Un échec peut blesser l’intervenant.",
@@ -376,13 +376,13 @@
           },
           "effects": {
             "chaos": -1,
-            "message": "Une lueur froide jaillit du focalisateur de Darrin. Les nappes de spores reculent d’un pas, et le passage se dégage sans un bruit."
+            "message": "Une lumière froide naît dans la main de Darrin. Les spores reculent devant elle, comme la brume devant le matin, et le passage se dégage sans un bruit."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "La lueur fait gonfler les champignons au lieu de les repousser. Un grondement sourd court sous la voûte."
+            "message": "Les champignons adorent la lumière, voilà ce que Darrin vient d’apprendre. Ils se gonflent, se redressent, et un grondement sourd court sous la voûte."
           },
           "intent": "Darrin allume une lueur froide au bout de son focalisateur. Réussite: les nappes de spores reculent et le passage se dégage sans bruit. Échec: la lueur attire les champignons.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte.",
@@ -404,13 +404,13 @@
           },
           "effects": {
             "castleAlertLevel": -1,
-            "message": "Le héron, perché sur une souche, bat des ailes à l’approche de chaque patrouille. Ellyjobell n’a plus qu’à regarder l’oiseau."
+            "message": "Un héron vient se percher sur une souche et prend son rôle très au sérieux. À chaque patrouille, il bat des ailes. Ellyjobell n’a plus qu’à regarder l’oiseau."
           },
           "onFailure": {
             "variableDelta": {
               "castleAlertLevel": 1
             },
-            "message": "Le héron s’envole en criant. Une lanterne se tourne lentement vers les roseaux."
+            "message": "Le héron n’aime pas qu’on lui donne des ordres. Il s’envole en criant, et une lanterne se tourne lentement vers les roseaux."
           },
           "intent": "Ellyjobell charme un héron pour qu’il guette les rondes. Réussite: il bat des ailes dès qu’une patrouille approche, l’alerte du château baisse. Échec: il s’envole en criant.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte du château.",
@@ -432,14 +432,14 @@
           },
           "effects": {
             "castleAlertLevel": -1,
-            "message": "Bjolnir bénit les gardes d’un geste large et les remercie de leur accueil. Gênés, ils détournent le regard et laissent passer le groupe."
+            "message": "Bjolnir bénit les gardes d’un geste large, les remercie de leur accueil, et leur demande s’ils ont bien prié ce matin. Les gardes regardent leurs bottes. Le Clan passe."
           },
           "onFailure": {
             "variableDelta": {
               "castleAlertLevel": 2,
               "moraleGroupe": -1
             },
-            "message": "Personne n’est dupe : la bénédiction sonne faux dans une cour de brutes. Les gardes se resserrent et le Clan perd de sa superbe."
+            "message": "Une bénédiction, dans cette cour de brutes ? On ricane, puis on ne ricane plus, et le cercle se resserre. Le paladin ravale son sermon, et le Clan sa fierté."
           },
           "intent": "Bjolnir présente le Clan comme des pèlerins égarés de la déesse de la paix. Réussite: les gardes détournent le regard et l’alerte baisse. Échec: personne n’est dupe, l’alerte monte et le moral souffre.",
           "riskText": "Le Clan avance dans les deux cas; un échec coûte de l’alerte et du moral.",
@@ -462,13 +462,13 @@
           "effects": {
             "castleAlertLevel": 1,
             "moraleGroupe": 1,
-            "message": "La cour se remplit de cris, de poussière et de bêtes affolées. Le Clan se faufile dans le tumulte, avec le sourire."
+            "message": "Ellyjobell ouvre l’enclos et chuchote quelques mots. L’instant d’après, la cour n’est plus que cris, poussière et bêtes affolées. Le Clan la traverse en souriant."
           },
           "onFailure": {
             "variableDelta": {
               "castleAlertLevel": 2
             },
-            "message": "Les bêtes affolées se ruent droit sur le Clan. Les gardes accourent, et l’alerte grimpe d’un cran de plus."
+            "message": "Les bêtes s’enfuient, comme prévu, mais droit sur le Clan. On plonge, on roule, on s’étale dans la boue, et les gardes accourent voir ce qui se passe."
           },
           "intent": "Ellyjobell ouvre les enclos des bêtes de somme. Réussite: la cour se remplit de cris et de poussière, le Clan rit sous cape, mais l’alerte monte un peu. Échec: les bêtes se ruent vers le Clan.",
           "riskText": "Désordre assumé : même en cas de succès, l’alerte du château monte.",
@@ -491,13 +491,13 @@
           "effects": {
             "moraleGroupe": 1,
             "chaos": -1,
-            "message": "Darrin tire de ses doigts des gerbes d’étincelles colorées. Les marchands applaudissent, parlent à voix haute, et le Clan glane quelques ragots."
+            "message": "Des gerbes rouges, bleues, dorées jaillissent des doigts de Darrin, et toute la caravane fait cercle. On applaudit, on boit, on parle trop. Le Clan, assis au milieu, n’a plus qu’à écouter."
           },
           "onFailure": {
             "variableDelta": {
               "chaos": 1
             },
-            "message": "Une étincelle égarée met le feu à une bâche. On l’éteint à grands cris, et plusieurs regards se tournent vers le groupe."
+            "message": "Le final était splendide, jusqu’à ce qu’une bâche prenne feu. On l’éteint à grands cris. Darrin salue, mais dans la foule, certains ne regardent plus les étincelles : ils le regardent, lui."
           },
           "intent": "Darrin amuse les marchands d’étincelles colorées pendant que les autres écoutent. Réussite: on parle volontiers et la route paraît plus légère. Échec: une étincelle met le feu à une bâche.",
           "riskText": "Approche prudente : un échec augmente seulement l’alerte.",

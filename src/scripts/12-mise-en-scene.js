@@ -178,51 +178,51 @@
   "swift-diplomatie": {
     "successTitle": "Les kobolds déposent leurs armes",
     "success": [
-      "Après les premiers échanges de coups, Bjolnir avance entre les kobolds et la famille. Le paladin abat son marteau contre le sol pour attirer leurs regards, puis élève la voix: « Assez! Déposez vos armes. » Ses compagnons tiennent le passage pendant qu’il leur laisse le temps de comprendre qu’une reddition leur permettra de quitter le combat vivants.",
-      "Les survivants hésitent, regardent leurs adversaires, puis finissent par renoncer. Bjolnir les laisse s’écarter et fait signe à Linan de rassembler sa famille. Le Clan peut reprendre la marche vers la forteresse avec les personnes qu’il vient de secourir."
+      "Les premiers coups sont déjà partis quand Bjolnir s’avance entre les lances et la famille. Il abat son marteau sur le pavé, si fort que la rue entière sursaute : « Assez ! Déposez vos armes. » Et comme on l’écoute, il continue, plus bas, et leur explique qu’ils peuvent encore rentrer chez eux vivants.",
+      "Les kobolds se regardent. Une lance tombe, puis une autre, puis toutes. Bjolnir les laisse filer et tend la main à Linan. Au milieu d’une ville en flammes, personne n’est mort dans cette rue, et le Clan reprend sa course vers la forteresse avec une famille de plus."
     ],
     "failureTitle": "La reddition n’est pas obtenue",
     "failure": [
-      "Bjolnir s’avance pour faire cesser le combat, mais les kobolds ne lâchent pas leurs armes. Le paladin doit encaisser leur riposte tandis que ses compagnons dégagent un passage pour Linan et les siens.",
-      "La famille parvient à suivre le Clan jusqu’à la forteresse. L’évacuation a réussi au prix d’une blessure pour Bjolnir; les assaillants n’ont pas été convaincus de se rendre."
+      "Bjolnir parle, mais l’incendie rugit plus fort que lui, et les kobolds n’entendent qu’un ennemi qui s’approche. Une lance le touche. Ses compagnons se jettent dans la mêlée et arrachent Linan et les siens au cercle.",
+      "La famille atteint la forteresse, saine et sauve. Bjolnir y arrive en se tenant le flanc, avec ses belles paroles restées dans la gorge."
     ]
   },
   "charge-civils": {
     "successTitle": "Le Clan rejoint les premiers habitants",
     "success": [
-      "Bjolnir et Drek’Thar dévalent les derniers pas qui les séparent des rues, suivis de leurs compagnons. Leur intervention ouvre une trouée parmi les assaillants et permet aux civils les plus proches de se replier derrière eux.",
-      "Un autre groupe de kobolds retient encore une famille près d’une maison. Les aventuriers se dirigent vers elle avant de chercher à gagner la forteresse."
+      "Bjolnir et Drek’Thar déboulent dans la rue comme deux rochers lâchés du haut de la pente, et les pillards s’écartent ou tombent. Dans la trouée, des habitants se relèvent et courent se mettre à l’abri derrière eux.",
+      "Le répit ne dure pas. Un peu plus loin, des kobolds encerclent toute une famille contre une porte. Le Clan ne discute même pas : il y va."
     ],
     "failureTitle": "L’entrée dans la ville se paie de blessures",
     "failure": [
-      "Bjolnir et Drek’Thar s’élancent vers les premières maisons avec leurs compagnons, mais les assaillants les attendent au débouché de la rue. Le paladin reçoit des coups avant que le groupe parvienne à dégager un passage pour les habitants.",
-      "La compagnie a rejoint la ville et peut avancer avec les civils. Une famille reste encerclée un peu plus loin; les aventuriers doivent encore la secourir pour gagner la forteresse."
+      "Les pillards les ont entendus venir. À l’angle de la première maison, les coups pleuvent, et Bjolnir en encaisse plus que sa part avant que ses compagnons n’ouvrent enfin le passage.",
+      "Les habitants fuient derrière eux, et c’est ce qui compte. Mais on crie encore, tout près : une famille est prise au piège, et la forteresse est loin."
     ]
   },
   "temple-evacuation": {
     "successTitle": "Les occupants du temple atteignent le tunnel",
     "success": [
-      "Une illusion détourne les pillards qui préparaient l’incendie de la porte sud. Profitant de ce répit, Bjolnir persuade le prêtre et les paysans de quitter le bâtiment. Ellyjobell étend une nappe de brouillard pour dissimuler leur sortie et couvrir le passage du groupe.",
-      "Les aventuriers ramènent tous les occupants à la forteresse par le chemin qu’ils ont reconnu. Les défenseurs peuvent accueillir ces nouveaux réfugiés, mais un garde vient déjà les avertir de la menace qui pèse sur le moulin."
+      "Près de la porte sud, les incendiaires tournent la tête : ils viennent de voir quelque chose qui n’existe pas. Bjolnir se glisse dans le temple et trouve les mots pour décider un prêtre terrifié et des paysans qui le sont plus encore. Alors Ellyjobell lève les mains, et un brouillard épais avale la cour, les murs et les torches.",
+      "Les familles s’échappent là-dedans, main dans la main, sous le nez des pillards. Quand la brume se dissipe, le temple est vide. À la forteresse, on compte les rescapés : ils sont tous là. Mais un garde accourt déjà, et il parle du moulin."
     ]
   },
   "moulin-assaut": {
     "successTitle": "Les pillards sont repoussés du moulin",
     "success": [
-      "Drek’Thar engage les assaillants pendant que le reste du Clan prend part au combat autour du bâtiment. L’embuscade est déjouée et les pillards sont repoussés avant de pouvoir détruire les réserves.",
-      "Le moulin est sécurisé. Le groupe regagne la forteresse, où les défenseurs doivent bientôt faire face au retour du dragon."
+      "Drek’Thar n’attend pas la fin du plan. Il charge, et les pillards embusqués, qui comptaient surprendre quelqu’un, se retrouvent avec un guerrier au milieu d’eux. Le reste du Clan arrive juste derrière. En quelques instants, l’embuscade a changé de camp.",
+      "Les torches s’éteignent dans la poussière. Verdure aura du pain. Les compagnons reprennent le chemin de la forteresse, fourbus, sans savoir que le ciel n’en a pas fini avec eux."
     ],
     "failureTitle": "L’assaut ne suffit pas à sécuriser le moulin",
     "failure": [
-      "Drek’Thar engage les pillards, mais ceux-ci résistent et le blessent. Le reste du Clan doit le dégager avant de se retrouver enfermé dans leur embuscade.",
-      "Le groupe regagne la forteresse pour se réorganiser. Le moulin reste menacé et ne compte pas parmi les objectifs accomplis; une nouvelle approche demeure possible."
+      "Ils sont plus nombreux que prévu, et Drek’Thar est déjà trop loin devant. Les lames se referment sur lui. Ses compagnons doivent se frayer un chemin jusqu’à lui, et le ramener avant que le piège ne se referme tout à fait.",
+      "On panse ses plaies à la forteresse. Par la meurtrière, on voit le moulin, et les torches qui tournent autour. Il faudra y retourner."
     ]
   },
   "duel-campagne": {
     "successTitle": "Drek’Thar survit au duel",
     "success": [
-      "Drek’Thar s’avance pour affronter Langdedrosa Cyanwrath sous les regards des prisonniers et de ses compagnons. Le guerrier tient tête au demi-dragon, mais les coups de son adversaire finissent par l’emporter et le laissent à terre.",
-      "Cyanwrath libère les otages. Les compagnons de Drek’Thar peuvent le récupérer vivant, blessé par l’affrontement, puis regagner la forteresse avec les rescapés."
+      "Drek’Thar descend seul. Sous les yeux des otages et de toute une ville, il croise le fer avec le demi-dragon, encaisse, riposte, se relève, encaisse encore. Il tient bien plus longtemps qu’on n’osait l’espérer. Puis un dernier coup le couche dans la poussière, et il n’en bouge plus.",
+      "Cyanwrath regarde ce corps étendu, et ordonne qu’on libère les prisonniers. Il a tenu parole. Les compagnons se précipitent : Drek’Thar respire. Il a sauvé tous ceux pour qui il était descendu, mais il laisse là son honneur, et il compte bien venir le rechercher."
     ]
   },
   "revanche-drekthar": {
@@ -235,73 +235,73 @@
   "approche-riviere": {
     "successTitle": "La rivière permet de gagner les rues",
     "success": [
-      "Ellyjobell guide ses compagnons le long de la rivière, où les berges les dissimulent aux regards des pillards. Le groupe laisse passer les silhouettes qui parcourent les rues avant de quitter son couvert.",
-      "Les aventuriers atteignent les maisons sans attirer une nouvelle troupe à leur poursuite. Des cris leur signalent une famille retenue par des kobolds, qu’ils doivent encore dégager du passage vers la forteresse."
+      "Ellyjobell ouvre la marche le long de la berge, là où les roseaux cachent un homme jusqu’aux épaules. Des torches passent au-dessus d’eux. Personne ne respire. Puis les torches s’éloignent.",
+      "Le Clan se glisse entre les premières maisons sans qu’une seule lame ait quitté son fourreau. C’est alors qu’un cri s’élève : des kobolds tiennent une famille, et ils ne la lâcheront pas de bon gré."
     ],
     "failureTitle": "Les pillards repèrent le passage",
     "failure": [
-      "Une torche se tourne vers la berge au moment où Ellyjobell cherche à faire avancer ses compagnons. Les assaillants donnent l’alerte et la blessent avant que le Clan parvienne à rompre le contact.",
-      "Le groupe gagne néanmoins les premières rues avec les civils. L’approche discrète a échoué et les pillards sont prévenus de sa présence; une famille encerclée demande encore son aide."
+      "Une torche s’abaisse vers l’eau au plus mauvais moment. On hurle, on accourt, et Ellyjobell est touchée avant que ses compagnons ne la tirent hors de portée.",
+      "Le Clan entre tout de même dans Verdure, trempé et poursuivi. Les pillards savent maintenant qu’il est là. Et plus loin, une famille encerclée appelle à l’aide."
     ]
   },
   "swift-magie": {
     "successTitle": "Darrin ouvre une brèche dans l’encerclement",
     "success": [
-      "Darrin prépare son sort tandis que Bjolnir et Drek’Thar retiennent les kobolds loin de la famille. La décharge frappe la ligne des assaillants et les force à s’écarter, donnant aux aventuriers le passage qu’ils cherchaient.",
-      "Le Clan se rassemble autour de Linan et des siens, puis les accompagne jusqu’à la forteresse. La famille est sauvée par la magie."
+      "Bjolnir et Drek’Thar tiennent les lances à distance, le temps que Darrin rassemble ce qui crépite au bout de ses doigts. La décharge part, balaie la rue, et les kobolds roulent les uns sur les autres.",
+      "Linan et les siens s’engouffrent dans la brèche. Le Clan les entoure et court avec eux jusqu’aux portes de la forteresse, pendant que la magie grésille encore sur les pavés."
     ],
     "failureTitle": "Le sort complique l’évacuation",
     "failure": [
-      "Darrin tente de disperser les kobolds, mais son sort se propage mal dans l’espace étroit de la rue. L’ensorceleur est blessé et le désordre donne aux assaillants le temps de se rapprocher.",
-      "Ses compagnons interviennent pour couvrir la famille et lui ouvrir un passage. Linan et les siens parviennent à la forteresse avec le Clan; le groupe doit désormais compter avec la blessure de Darrin et une alerte accrue."
+      "La rue est trop étroite, et la magie de Darrin n’aime pas les murs. Elle rebondit, éclate au mauvais endroit, et c’est lui qu’elle jette à terre. Les kobolds en profitent pour resserrer le cercle.",
+      "Il faut toute la hargne de ses compagnons pour dégager la famille. Linan et les siens gagnent la forteresse, Darrin aussi, brûlé et vexé. Quant au vacarme, tout Verdure l’a entendu."
     ]
   },
   "swift-force": {
     "successTitle": "Drek’Thar dégage le passage",
     "success": [
-      "Drek’Thar s’interpose entre la famille et les kobolds, puis engage ceux qui lui barrent la route. Ses compagnons profitent de la pression qu’il exerce pour se rapprocher de Linan et former une escorte autour des siens.",
-      "Lorsque le passage est suffisamment dégagé, le guerrier rejoint le repli du groupe vers la forteresse. La famille est sauvée par la force des armes."
+      "Drek’Thar se plante devant la famille et fait tourner sa lame. Le premier kobold recule, le deuxième aussi, et ceux qui ne reculent pas le regrettent. Derrière lui, le Clan relève Linan et forme un cercle autour des siens.",
+      "Le guerrier ferme la marche jusqu’à la forteresse, en se retournant de temps à autre. Personne n’a envie de les suivre."
     ],
     "failureTitle": "Drek’Thar couvre un repli difficile",
     "failure": [
-      "Les kobolds résistent à l’attaque de Drek’Thar et le blessent avant qu’il puisse rompre leur ligne. Ses compagnons entrent à leur tour dans le combat pour empêcher les assaillants de rejoindre la famille.",
-      "Linan et les siens finissent par être dégagés et gagnent la forteresse avec le Clan. Les compagnons doivent s’occuper des blessures de Drek’Thar et tenir compte de son état avant de le solliciter de nouveau."
+      "Ils sont petits, mais ils sont huit, et Drek’Thar ne peut pas regarder partout. Une lance trouve le défaut de son armure. Ses compagnons plongent dans la mêlée avant que les autres ne suivent.",
+      "Linan et les siens sont tirés de là et courent jusqu’à la forteresse. Drek’Thar y arrive le dernier, en laissant des gouttes rouges sur les pavés."
     ]
   },
   "sanctuaire-tunnel": {
     "successTitle": "Une sortie discrète est ouverte",
     "success": [
-      "Sislay examine les abords et s’approche d’un accès en profitant des déplacements des pillards. Elle parvient à ouvrir un passage sans entraîner la troupe qui surveille la porte principale.",
-      "Ses compagnons conduisent les occupants hors du bâtiment, puis les ramènent à la forteresse. Le temple est évacué."
+      "Sislay longe le mur, attend qu’une patrouille tourne le coin, et se glisse jusqu’à une petite porte que personne ne surveille. La serrure cède avec un petit déclic, tandis que devant l’entrée principale, les pillards continuent de rire.",
+      "Le prêtre et les paysans sortent un à un, sans un mot, et suivent le Clan jusqu’à la forteresse. Les incendiaires brûleront peut-être ce temple, mais il n’y aura plus personne dedans."
     ],
     "failureTitle": "La sortie ne peut pas être dégagée",
     "failure": [
-      "Sislay est repérée avant d’avoir pu rendre le passage praticable. Blessée dans la tentative, elle doit rejoindre ses compagnons et abandonner cette approche.",
-      "Le Clan revient à la forteresse pour se réorganiser. Les occupants attendent toujours dans le temple; le sauvetage reste disponible et peut être repris autrement."
+      "La main de Sislay est déjà sur le loquet quand une voix l’interpelle. Une lame siffle, elle roule sur le côté, blessée, et n’a plus d’autre choix que de courir.",
+      "Le Clan se replie vers la forteresse. Derrière eux, dans le temple, le prêtre et les paysans attendent toujours, et les fagots s’entassent devant la porte."
     ]
   },
   "sanctuaire-assaut": {
     "successTitle": "La diversion éloigne les assaillants",
     "success": [
-      "Bjolnir engage les pillards qui menacent la porte et les contraint à se tourner vers lui. Ses compagnons profitent de cette diversion pour rejoindre le prêtre et les habitants enfermés dans le bâtiment.",
-      "Le groupe rassemble les occupants et les ramène derrière les remparts. L’attaque de diversion a permis d’évacuer le temple."
+      "Bjolnir charge droit sur la porte en faisant autant de bruit que possible, ce pour quoi il est très doué. Tous les pillards se tournent vers lui. Pendant ce temps, ses compagnons entrent par-derrière.",
+      "Le prêtre rassemble les siens, le Clan les encadre, et tous courent vers les remparts. Quand les pillards comprennent, le temple est vide."
     ],
     "failureTitle": "Les pillards conservent leurs positions",
     "failure": [
-      "Bjolnir tente d’attirer les assaillants loin du temple, mais leur ligne tient et sa tentative lui coûte des blessures. Le groupe doit couvrir son repli sans avoir pu rejoindre les occupants.",
-      "Les aventuriers reviennent à la forteresse. Le sauvetage n’est pas accompli; il leur faut trouver une autre façon d’atteindre le temple."
+      "Bjolnir charge, mais la ligne des pillards plie sans rompre, puis se referme sur lui. Il faut l’arracher de là, couvert de coups, sans avoir pu approcher de la porte.",
+      "La forteresse se referme sur le Clan, et sur son échec. Dans le temple, des gens attendent encore. Il faudra trouver autre chose, et vite."
     ]
   },
   "moulin-furtif": {
     "successTitle": "L’embuscade est déjouée",
     "success": [
-      "Ellyjobell observe les abords du moulin et repère les guetteurs avant que les aventuriers s’engagent entre les bâtiments. Prévenus, ses compagnons se déploient pour surprendre les pillards qui comptaient les prendre au piège.",
-      "Le combat permet de sécuriser le moulin et ses réserves. Les aventuriers regagnent la forteresse, où la menace du dragon les rappelle bientôt auprès des défenseurs."
+      "Ellyjobell rampe dans l’herbe et compte. Un guetteur derrière le muret, deux sous la charrette, un autre là-haut. Elle revient comme elle est partie, et le Clan sait désormais où dorment les pièges.",
+      "Ceux qui attendaient une proie la voient surgir dans leur dos. Le combat est rapide. Le moulin est sauf, le grain aussi, et l’on rentre à la forteresse presque en riant, jusqu’à ce qu’une grande ombre passe sur la lune."
     ],
     "failureTitle": "Les guetteurs prennent l’avantage",
     "failure": [
-      "Ellyjobell est repérée pendant sa reconnaissance. Les guetteurs donnent l’alerte et la blessent avant que ses compagnons puissent lui assurer un repli.",
-      "La compagnie revient derrière les remparts sans avoir sécurisé le moulin. Les pillards le menacent toujours, et il faut trouver une autre façon d’intervenir."
+      "Une branche craque. Le guetteur le plus proche se retourne, donne l’alerte, et Ellyjobell est blessée avant d’avoir pu rejoindre les siens.",
+      "Le Clan la ramène derrière les remparts. Le moulin est toujours debout, mais les pillards aussi, et ils savent maintenant qu’on viendra."
     ]
   },
   "camp-liberation": {
@@ -314,8 +314,8 @@
   "dragon-defendre": {
     "successTitle": "Le dragon abandonne son assaut",
     "success": [
-      "Le Clan rejoint les gardes sur les remparts et concentre ses attaques contre le dragon. Les défenseurs tiennent leurs positions pendant que les aventuriers unissent leurs efforts pour contraindre la créature à s’éloigner.",
-      "L’assaut est repoussé et la forteresse demeure aux mains de ses défenseurs. Le répit permet de s’occuper des blessés avant qu’au matin Cyanwrath ne se présente avec ses otages."
+      "Le dragon plonge, et les remparts tremblent. Personne ne lâche. Les gardes tirent, Bjolnir tient la ligne, et chaque compagnon frappe quand la bête passe à sa portée, encore, et encore, jusqu’à ce qu’elle doute.",
+      "Alors elle vire, bat lourdement des ailes et s’enfonce dans la fumée. Le silence dure un instant, puis une clameur monte de la cour, et des inconnus se tombent dans les bras. On soigne les blessés, on ferme les yeux une heure. À l’aube, quelqu’un frappera à la porte."
     ]
   },
   "plan-sabotage": {
@@ -363,21 +363,21 @@
   "tunnel-temple": {
     "successTitle": "Le passage vers la rivière est dégagé",
     "success": [
-      "Ellyjobell s’adresse aux rats qui encombrent le tunnel et accompagne ses paroles d’une illusion. Les bêtes finissent par s’écarter, laissant aux aventuriers la place de poursuivre sans avoir à les combattre. Le Clan avance alors jusqu’à la porte rouillée qui ferme l’autre extrémité du passage.",
-      "Darrin vient à bout de la porte et l’ouvre pour ses compagnons. Le groupe rejoint la rivière, puis gagne les abords du temple. Les pillards y occupent encore les accès; la compagnie doit maintenant reconnaître leurs positions et préparer la sortie des habitants."
+      "Ellyjobell s’accroupit au bord de cette marée grise et se met à lui parler. Une illusion danse un peu plus loin et appuie ses propos. Les rats lèvent le museau, hésitent, puis s’ouvrent en deux comme un rideau. Le Clan passe, sur la pointe des pieds.",
+      "Au bout, la porte est si rouillée qu’elle ne se souvient plus d’avoir été ouverte. Darrin s’acharne, elle gémit, elle cède, et l’air frais de la rivière leur saute au visage. Le temple est tout près, et les pillards aussi."
     ],
     "source": "JDR DD5 2023.xlsx — Tyranny of dragons!A24:A26"
   },
   "duel-accept": {
     "successTitle": "Drek’Thar abat Cyanwrath",
     "success": [
-      "Drek’Thar engage le duel et soutient les attaques du demi-dragon sans lui laisser imposer le combat. Le guerrier profite des ouvertures qui se présentent pour riposter, jusqu’à porter les coups qui font tomber Cyanwrath. Son adversaire ne se relève pas.",
-      "Les otages sont libérés et rejoignent les défenseurs de la forteresse. Drek’Thar revient auprès du Clan, vainqueur d’un affrontement que nul ne le croyait capable de gagner. Cyanwrath est mort à Verdure; le groupe ne pourra pas le retrouver vivant dans la grotte des pillards."
+      "Dès le premier échange, quelque chose cloche dans le duel de Cyanwrath : son adversaire ne recule pas. Drek’Thar laisse passer les coups, attend, et frappe à chaque ouverture. Le demi-dragon met un genou à terre. Il ne se relèvera pas.",
+      "Les otages courent vers la forteresse, et le guerrier revient à pas lents, au milieu des cris de joie. Nul ne l’en croyait capable, et lui-même a du mal à y croire. Cyanwrath est mort à Verdure ; aucune grotte ne le rendra."
     ],
     "failureTitle": "Drek’Thar tombe sous les coups de Cyanwrath",
     "failure": [
-      "Drek’Thar tente de prendre l’avantage sur le demi-dragon, mais Cyanwrath reprend l’initiative et finit par le jeter à terre. Le guerrier ne peut plus poursuivre le duel. Ses compagnons attendent que l’affrontement soit terminé pour venir le dégager.",
-      "Cyanwrath ordonne la libération des otages. Le Clan ramène Drek’Thar vivant et blessé derrière les remparts, avec ceux pour lesquels il s’était avancé. Le groupe devra tenir compte de son état avant de l’exposer à un nouveau combat."
+      "Drek’Thar ouvre bien le combat, mais Cyanwrath le lui reprend. Un coup le déséquilibre, un autre le jette à terre. Sur les remparts, ses compagnons serrent les poings : ils ont promis de ne pas intervenir.",
+      "Le demi-dragon tient sa parole et relâche les otages. On ramène Drek’Thar vivant, au milieu de ceux qu’il vient de sauver, et il faudra du temps avant qu’il puisse reprendre les armes."
     ],
     "failureByState": {
       "dead": {

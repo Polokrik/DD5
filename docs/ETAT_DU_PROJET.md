@@ -55,6 +55,8 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 - **Personnages** (onglet du journal) : la compagnie, puis les personnages rencontrés (`NPC_SHEETS`, faits de
   la chronique uniquement), débloqués au chapitre où ils entrent dans l'histoire. Noms, lieux et éléments
   clés en gras dans le récit (`HIGHLIGHT_TERMS`, première occurrence par paragraphe).
+- **Voix du conteur** : le texte des scènes, les suites de tous les choix (réussite et échec), les instructions de Nighthill
+  et les variantes sont réécrits dans le ton du prologue vidéo. Restent dans l'ancien ton : la bataille finale masquée.
 
 ## Rendu
 
