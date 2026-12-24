@@ -89,7 +89,7 @@
         const pending = getD20AnimationPending(), back = findDecisionCheckpoint(), restart = !back && gameState.roomId === 'title_screen';
         return [
           { option: { id: pending ? 'dice-skip' : 'report-continue', label: pending ? 'Afficher le résultat maintenant' : gameState.lastReport.rolledBack ? 'Reprendre avant cette décision' : `Poursuivre : ${getCurrentRoom().title}` }, continuation: !pending, skipDice: pending, shortcut: 1 },
-          { option: { id: back ? 'report-back' : restart ? 'report-restart' : 'report-home', label: back ? 'Revenir avant une décision' : restart ? 'Commencer une nouvelle partie' : 'Revenir à l’accueil', intent: back ? 'Annule les conséquences de cette tentative en restaurant une décision praticable.' : restart ? 'Repartir à Verdure avec tous les compagnons du début.' : 'Conserver la sauvegarde et quitter la scène.' }, decisionBack: Boolean(back), restart, home: !back && !restart, shortcut: 2 }
+          { option: { id: back ? 'report-back' : restart ? 'report-restart' : 'report-home', label: back ? 'Revenir avant une décision' : restart ? 'Commencer une nouvelle partie' : 'Revenir à l’accueil', intent: back ? 'Le conteur reprend son récit juste avant ce choix.' : restart ? 'Repartir à Verdure avec tous les compagnons du début.' : 'Conserver la sauvegarde et quitter la scène.' }, decisionBack: Boolean(back), restart, home: !back && !restart, shortcut: 2 }
         ];
       }
       const options = getAvailableOptions(gameState.roomId);
@@ -100,7 +100,7 @@
           const forward = isForwardRoom(gameState.roomId, destination);
           choices.push({ direction, forward, index: -2,
             option: { id: `exit-${direction}`, label: `${forward ? 'Avancer' : 'Revenir'} : ${rooms[destination]?.title ?? EXIT_LABELS[direction]}`,
-              intent: forward ? 'Poursuivre le chemin sans autre épreuve.' : 'Revenir sur ses pas. Rien n’est perdu.' } });
+              intent: forward ? 'Le Clan reprend la route, sans chercher d’autre épreuve.' : 'Le Clan revient sur ses pas. Rien n’est perdu.' } });
         });
         // Le choix joué dans la campagne d'abord, puis la sortie qui fait avancer, puis les autres approches.
         return choices.map((choice, position) => ({ choice, position, group: choiceGroup(choice) }))
@@ -338,7 +338,8 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     }
 
     function getScenePresentation(room) {
-      const view = PRESENTATION.scenes[room.id];
+      const view = PRESENTATION.scenes[room.id], reprise = sceneReprise(room.id);
+      if (reprise) return { ...view, paragraphs: reprise };
       if (room.id === 'northern_road' && !flags.eggsStolen) return {...view,paragraphs:view.paragraphs.map(paragraph => /Boule|Bill|dragonnet/i.test(paragraph)
         ? 'Il n’y a pas de dragonnets à confier à la guilde, et Bjolnir prend la route avec les autres. Chacun trouve à se faire embaucher comme garde, et le Clan suit les chariots du Culte vers le nord.' : paragraph)};
       if (room.id === 'act2_confrontation' && flags.WHAT_IF_CYANWRATH_DEAD) return { ...view, hero: 'Le passage\nvers les œufs', heading: 'Le passage gardé dans la grotte', paragraphs: ['Quelqu’un aurait dû les attendre ici, la lame à la main. Mais Cyanwrath est mort lors du duel de Verdure, et la salle a perdu son maître. Le Clan la traverse sans s’attarder. Plus bas, dans la tiédeur de la grotte, il y a des œufs.'], chapterNumber: 4 };
@@ -404,7 +405,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       (report?.changes ?? []).forEach(change => { const li = document.createElement('li'); li.textContent = change; changes.appendChild(li); });
       document.getElementById('undoButton').hidden = ['title_screen', 'credits'].includes(room.id);
       canvas.setAttribute('aria-label', view?.location ? `Illustration en pixel art: ${view.location}` : `Illustration d’ambiance: ${shownRoom.title}`);
-      canvas.dataset.scene = PRESENTATION.scenes[shownRoom.id]?.art ?? 'keep';
+      canvas.dataset.scene = sceneArtKey(shownRoom.id);
       const direction = getActionDirection();
       document.getElementById('actionScene').hidden = pending || !direction || !uiState.preferences.effects;
       text('actionCaption', pending ? '' : direction?.caption ?? '');

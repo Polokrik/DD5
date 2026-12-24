@@ -71,7 +71,7 @@
       const add = option => { if (!result.some(existing => existing.id === option.id)) result.push(option); };
       if (usefulCount() < 2 && findDecisionCheckpoint() && !result.some(option => option.onSelect === 'decision_back')) {
         add({ id: 'navigation-back', label: 'Reconsidérer la dernière décision', onSelect: 'decision_back',
-          intent: 'Rétablit les états et les ressources d’avant la dernière épreuve ou décision praticable.' });
+          intent: 'Le conteur reprend son récit un peu plus haut, juste avant le dernier choix.' });
       }
       if (usefulCount() < 2 && roomId !== 'title_screen' && !result.some(option => option.onSelect === 'return_title')) {
         add({ id: 'navigation-home', label: 'Revenir à l’accueil', onSelect: 'return_title',

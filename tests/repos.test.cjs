@@ -64,11 +64,11 @@ test('game over seulement quand tous les compagnons sont morts', () => {
   const g = at('greenest_keep', `Object.values(characters).forEach(c => { if (c.state === 'active') c.state = 'dead'; });
     characters.bjolnir.state = 'down'; characters.bjolnir.deathSaves = {s:0,f:2}; createCheckpoint('Avant décision: test')`);
   rest(g, 3, 12);
-  assert.equal(g.run('gameState.lastReport.title'), 'Cette tentative a échoué');
+  assert.equal(g.run('gameState.lastReport.title'), 'L’histoire ne pouvait pas finir ainsi');
   // un survivant à terre ne provoque pas de game over
   const h = at('greenest_keep', `Object.values(characters).forEach(c => { if (c.state === 'active') c.state = 'dead'; }); characters.bjolnir.state = 'down'`);
   rest(h, 12, 12);
-  assert.notEqual(h.run('gameState.lastReport.title'), 'Cette tentative a échoué');
+  assert.notEqual(h.run('gameState.lastReport.title'), 'L’histoire ne pouvait pas finir ainsi');
 });
 
 test('un repos reste possible quand personne ne peut agir', () => {
@@ -96,7 +96,7 @@ test('une provocation est un choix chaotique sans game over, jouable une seule f
   const morale = g.run('variables.moraleGroupe'), chaos = g.run('variables.chaos');
   choose(g, 'deguisement-kobold'); settle(g);
   assert.equal(g.run('gameState.lastReport.title'), 'Un choix pour le moins inattendu');
-  assert.notEqual(g.run('gameState.lastReport.title'), 'Cette tentative a échoué');
+  assert.notEqual(g.run('gameState.lastReport.title'), 'L’histoire ne pouvait pas finir ainsi');
   assert.equal(g.run('variables.moraleGroupe'), morale + 1);
   assert.equal(g.run('variables.chaos'), chaos + 1);
   assert.equal(g.run('gameState.roomId'), 'cult_trail');

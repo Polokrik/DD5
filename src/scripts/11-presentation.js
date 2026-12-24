@@ -41,7 +41,7 @@
     ]
   },
   "greenest_keep": {
-    "art": "keep",
+    "art": "courtyard",
     "hero": "La forteresse\nde Verdure",
     "eyebrow": "Acte I · L’attaque de Verdure",
     "tagline": "",

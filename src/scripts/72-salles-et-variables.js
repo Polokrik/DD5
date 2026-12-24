@@ -6,7 +6,7 @@
       writeContext(restored ? '↩ Retour au dernier checkpoint.' : 'Aucun checkpoint disponible.');
       describeCurrentRoom();
       uiState.feedback = `☠ GAME OVER — ${message} ${restored ? 'Vous retrouvez votre dernière décision.' : 'Aucun checkpoint disponible.'}`;
-      gameState.lastReport = { roomId: gameState.roomId, title: 'Cette tentative a échoué', paragraphs: [message, restored ? 'Le groupe revient à la situation qui précédait ce choix. Vous pouvez reprendre avec une autre approche ou consulter une décision antérieure.' : 'Aucun retour en arrière n’est possible ici. L’écran titre reste accessible pour commencer une nouvelle partie ou charger une sauvegarde.'], changes: [restored ? 'Les effets de cette tentative sont annulés.' : 'Retour à l’accueil; vous pourrez charger une sauvegarde ou commencer une partie.'], failed: true, rolledBack: restored };
+      gameState.lastReport = { roomId: gameState.roomId, title: 'L’histoire ne pouvait pas finir ainsi', paragraphs: [message, restored ? 'Le conteur lève la main, et remonte un peu plus haut dans son récit, juste avant ce choix. Cette fois, le Clan peut s’y prendre autrement.' : 'Aucun retour en arrière n’est possible ici. L’écran titre reste accessible pour commencer une nouvelle partie ou charger une sauvegarde.'], changes: [restored ? 'Les effets de cette tentative sont annulés.' : 'Retour à l’accueil; vous pourrez charger une sauvegarde ou commencer une partie.'], failed: true, rolledBack: restored };
       refreshInterface();
       renderFeedback();
     }

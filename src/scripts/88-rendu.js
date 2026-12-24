@@ -1,6 +1,6 @@
     function render() {
       renderD20();
-      const key = PRESENTATION.scenes[gameState.lastReport?.roomId ?? gameState.roomId]?.art ?? 'keep';
+      const key = sceneArtKey(gameState.lastReport?.roomId ?? gameState.roomId);
       const direction=getActionDirection(), progress=effectProgress();
       ctx.imageSmoothingEnabled=false;
       paint(ctx, ART.soil, 0, 0, 320, 200);

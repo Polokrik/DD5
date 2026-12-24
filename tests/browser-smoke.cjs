@@ -79,7 +79,7 @@ const html = fs.readFileSync(require('node:path').join(__dirname, '../index.html
     assert.equal(await page.evaluate(() => gameState.roomId), 'hill_overlook');
     await command('go dragon');
     assert.equal(await page.evaluate(() => gameState.roomId), 'hill_overlook');
-    assert.match(await page.locator('#sceneTitle').innerText(), /tentative a échoué/);
+    assert.match(await page.locator('#sceneTitle').innerText(), /pouvait pas finir ainsi/);
     assert.equal(await page.locator('[data-choice="report-continue"]').isVisible(), true);
     await choose('charge-civils'); await command('undo');
     assert.equal(await page.evaluate(() => gameState.roomId), 'hill_overlook');

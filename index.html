@@ -597,7 +597,7 @@
     ]
   },
   "greenest_keep": {
-    "art": "keep",
+    "art": "courtyard",
     "hero": "La forteresse\nde Verdure",
     "eyebrow": "Acte I · L’attaque de Verdure",
     "tagline": "",
@@ -8327,13 +8327,13 @@
   "cult_trail": "cult_camp",
   "cult_camp_exterior": "cult_camp",
   "cult_camp": "cult_camp",
-  "leosin_return": "keep",
+  "leosin_return": "empty_camp",
   "hatchery_entry": "hatchery",
-  "fungal_chamber": "hatchery",
-  "roper_lair": "hatchery",
+  "fungal_chamber": "fungus",
+  "roper_lair": "roper",
   "egg_chamber": "hatchery",
   "mondath_chamber": "mondath",
-  "hatchery_exit": "keep",
+  "hatchery_exit": "departure",
   "elturel_road": "caravan",
   "elturel_tournament": "arena",
   "northern_road": "caravan",
@@ -8346,7 +8346,7 @@
   "skyreach_chronicle": "giant_gate",
   "skyreach_command": "rune_chamber",
   "skyreach_cultists": "cumulus_assault",
-  "skyreach_dragon": "ice_cave",
+  "skyreach_dragon": "hoard",
   "act3_epilogue": "waterdeep",
   "waterdeep_council_hall": "council",
   "council_defense_floor": "council",
@@ -8636,37 +8636,37 @@
     const CARD_TEXT = {
       // Acte I
       'charge-civils': [null, 'Bjolnir et Drek’Thar ouvrent la marche, au contact des assaillants.'],
-      'approche-riviere': [null, 'Ellyjobell guide le groupe à couvert, le long de l’eau.'],
-      'signe-dragon': [null, 'Vraiment ?'],
+      'approche-riviere': [null, 'Ellyjobell guide le groupe le long de l’eau, là où les roseaux cachent les têtes.'],
+      'signe-dragon': [null, 'Quelqu’un propose de faire de grands signes. Vraiment ?'],
       'swift-diplomatie': [null, 'Après les premiers coups, Bjolnir demande aux survivants de déposer les armes.'],
       'swift-magie': [null, 'Darrin disperse les kobolds d’un sort dont lui-même ne connaît pas la fin.'],
       'swift-force': [null, 'Drek’Thar se jette dans la mêlée pour dégager la famille.'],
-      'swift-culte': [null, 'Une offre dont les kobolds pourraient se réjouir…'],
+      'swift-culte': [null, 'Darrin leur tend la main et leur parle d’embauche. Qui sait, les kobolds seraient ravis.'],
       'mission-moulin': [null, 'Sans ses réserves, Verdure ne passera pas l’hiver.'],
-      'mission-sanctuaire': ['Gagner le temple par le vieux tunnel', 'Un prêtre et des habitants y sont encerclés.'],
+      'mission-sanctuaire': ['Gagner le temple par le vieux tunnel', 'Un prêtre et des habitants s’y sont enfermés, et l’ennemi frappe à la porte.'],
       'vers-duel': [null, 'Le champion du Culte attend devant les murs, ses prisonniers à ses pieds.'],
       'fin-acte': ['Écouter les instructions de Nighthill', 'Le gouverneur veut savoir où sont partis les pillards.'],
-      'vers-conseil-waterdeep': ['Répondre à la convocation de Waterdeep', 'Rejoindre directement le Conseil.'],
-      'depart-camp': ['Suivre la piste des pillards', 'Retrouver leur camp, et peut-être Leosin.'],
-      'depart-nord': ['Rejoindre la caravane du Nord', 'Reprendre la filature du trésor.'],
+      'vers-conseil-waterdeep': ['Répondre à la convocation de Waterdeep', 'Les puissants de la Côte veulent entendre le Clan.'],
+      'depart-camp': ['Suivre la piste des pillards', 'Leur camp n’est pas loin, et Leosin s’y trouve peut-être.'],
+      'depart-nord': ['Rejoindre la caravane du Nord', 'Le trésor roule toujours, et le Clan le suit.'],
       'repousser-dragon': [null, 'Les gardes appellent sur les remparts : la créature revient.'],
       'tunnel-temple': ['Écarter les rats et ouvrir la porte vers la rivière', 'Ellyjobell parle aux bêtes, Darrin s’attaque à la rouille.'],
       'tunnel-epaule': ['Forcer la porte à l’épaule', 'Drek’Thar n’attend pas : les rats s’écarteront ou non.'],
       'tunnel-crochetage': ['Crocheter la porte rouillée', 'Sislay travaille la serrure pendant que les autres tiennent les rats à distance.'],
-      'chaos-rat': ['Nommer un rat éclaireur officiel', 'Les rats méritent des égards.'],
+      'chaos-rat': ['Nommer un rat éclaireur officiel', 'Les rats connaissent le tunnel mieux que personne. Cela mérite un titre.'],
       'moulin-furtif': ['Repérer les guetteurs et approcher à couvert', 'Ellyjobell cherche l’embuscade avant qu’elle ne se referme.'],
       'moulin-assaut': ['Charger les pillards devant le moulin', 'Drek’Thar mène l’assaut, le Clan derrière lui.'],
-      'moulin-garde-groupe': ['Protéger le moulin avec les gardes', 'Moins de gloire, plus de bras. Le quartier entier entendra.'],
-      'chaos-farine': ['Charger en criant « Pour la farine ! »', 'Un cri de guerre inattendu.'],
+      'moulin-garde-groupe': ['Protéger le moulin avec les gardes', 'On y gagne des bras, on y perd le silence : tout le quartier entendra.'],
+      'chaos-farine': ['Charger en criant « Pour la farine ! »', 'Aucun pillard ne s’attend à ce cri de guerre. Aucun allié non plus.'],
       'temple-evacuation': ['Évacuer les habitants sous le brouillard', 'Une illusion attire les incendiaires, la brume d’Ellyjobell couvre la fuite.'],
       'sanctuaire-tunnel': ['Ouvrir une sortie discrète', 'Sislay cherche un passage que personne ne surveille.'],
       'sanctuaire-assaut': ['Attirer les assaillants loin de la porte', 'Bjolnir s’expose pour que les autres passent.'],
-      'temple-garde-groupe': ['Couvrir l’évacuation avec les défenseurs', 'Une sortie en force, tous ensemble. Elle ne passera pas inaperçue.'],
+      'temple-garde-groupe': ['Couvrir l’évacuation avec les défenseurs', 'Tous sortent ensemble, en force, et tant pis si l’on ne voit qu’eux.'],
       'dragon-defendre': ['Soutenir les gardes et concentrer les attaques', 'Bjolnir donne les ordres; chaque trait doit viser le même endroit.'],
       'dragon-brouillard': ['Voiler les remparts pour l’égarer', 'Ellyjobell étend sa brume pendant que les gardes tirent à couvert.'],
       'dragon-magie': ['Le frapper de magie sauvage', 'Darrin vise la créature. La magie, elle, choisira.'],
-      'duel-campagne': ['Drek’Thar relève le défi pour libérer les otages', 'Tenir debout assez longtemps pour que les prisonniers rejoignent les murs.'],
-      'duel-accept': ['Drek’Thar se bat pour le tuer', 'Ne pas seulement tenir : vaincre Cyanwrath, ici et maintenant.'],
+      'duel-campagne': ['Drek’Thar relève le défi pour libérer les otages', 'Il lui suffit de tenir debout, le temps que les prisonniers rejoignent les murs.'],
+      'duel-accept': ['Drek’Thar se bat pour le tuer', 'Tenir ne lui suffit pas : il veut vaincre Cyanwrath, ici, devant tous.'],
       'duel-refus': ['Refuser le duel', 'Les otages resteront aux mains du champion.'],
       'duel-danse': ['Proposer une danse', 'Cyanwrath n’a pas l’air d’un danseur.'],
       // Acte II
@@ -8677,7 +8677,7 @@
       'suivre-a-distance': ['Suivre la piste de loin', 'Sislay lit les traces sans jamais se montrer.'],
       'observer-crete': ['Observer la colonne depuis une crête', 'Bjolnir compte les hommes et les chariots.'],
       'piste-faux-feu': ['Allumer un faux feu de camp', 'Darrin crée une illusion à l’écart pour attirer les traînards.'],
-      'piste-eau-blesse': ['Donner à boire à un pillard blessé', 'Bjolnir refuse de le laisser là. Peut-être parlera-t-il.'],
+      'piste-eau-blesse': ['Donner à boire à un pillard blessé', 'Bjolnir refuse de le laisser là. L’homme, en échange, parlera peut-être.'],
       'sonder-patrouilles': ['Lire la cadence des patrouilles', 'Bjolnir s’approche assez pour compter les pas des sentinelles.'],
       'briser-ligne-garde': ['Briser une ligne de garde', 'Bjolnir ouvre une brèche au marteau.'],
       'glisser-entre-rondes': ['Se glisser entre deux rondes', 'Sislay attend le changement de garde. Une seule erreur suffirait.'],
@@ -8685,18 +8685,18 @@
       'chaos-mot-de-passe': ['Réclamer poliment le mot de passe', 'Bjolnir aborde les sentinelles comme s’il était attendu.'],
       'camp-mirage-releve': ['Faire apparaître une relève', 'Darrin projette des gardes fantômes au bout du chemin.'],
       'camp-bras-de-fer': ['Défier une sentinelle au bras de fer', 'Drek’Thar s’assoit en face d’elle, sans un mot.'],
-      'camp-liberation': ['Darrin et Drek’Thar entrent dans le camp', 'Un déguisement, un incendie pour faire diversion, et Ellyjobell dans les buissons.'],
-      'liberer-leosin': ['Libérer Leosin en silence', 'Sislay y va seule. Si elle est vue, elle y reste.'],
+      'camp-liberation': ['Darrin et Drek’Thar entrent dans le camp', 'Darrin se déguise, Drek’Thar met le feu, et Ellyjobell attend dans les buissons.'],
+      'liberer-leosin': ['Libérer Leosin en silence', 'Sislay y va seule. Si on la voit, elle y reste.'],
       'observer-leaders': ['Épier la tente des officiers', 'Bjolnir cherche à entendre les ordres. Leosin devra attendre.'],
       'voler-informations': ['Voler les papiers du rituel', 'Darrin fouille sous le nez des gardes. Leosin devra attendre.'],
       'tiamat-reincarnee': ['Se proclamer Tiamat réincarnée', 'Darrin n’a que deux bras et une seule tête.'],
       'camp-retour': ['Ramener Leosin à Verdure', 'Les captifs sont libres; il faut les mettre à l’abri.'],
-      'camp-evasion-groupe': ['Couvrir ensemble la sortie des prisonniers', 'Chacun prend un captif en charge. L’évasion sera bruyante.'],
+      'camp-evasion-groupe': ['Couvrir ensemble la sortie des prisonniers', 'Chacun prend un captif par le bras, et l’on court. On entendra, c’est certain.'],
       'retour-grotte': ['Revenir au camp évacué et entrer dans la grotte', 'Les tentes ont disparu; quelque chose est resté sous la falaise.'],
       'descendre-discretement': ['Descendre sans bruit', 'Sislay ouvre la marche dans les galeries.'],
       'forcer-entree': ['Forcer l’entrée', 'Bjolnir charge les premiers gardes.'],
-      'entree-magie': ['Faire sauter le verrou d’un sort', 'Darrin promet que ce sera rapide. Pas silencieux.'],
-      'entree-epaule': ['Enfoncer l’entrée à l’épaule', 'Drek’Thar connaît une méthode simple.'],
+      'entree-magie': ['Faire sauter le verrou d’un sort', 'Darrin promet que ce sera rapide. Il ne promet pas le silence.'],
+      'entree-epaule': ['Enfoncer l’entrée à l’épaule', 'Drek’Thar connaît une méthode simple, et recule déjà de trois pas.'],
       'chaos-frapper': ['Frapper à la porte et attendre', 'Drek’Thar respecte les usages, même ici.'],
       'entree-chauves-souris': ['Demander leur chemin aux chauves-souris', 'Ellyjobell siffle doucement vers le plafond.'],
       'entree-priere': ['Prier Eldath avant de descendre', 'Bjolnir s’agenouille pour que la paix accompagne ceux qui entrent.'],
@@ -8706,102 +8706,102 @@
       'fonges-reconnaitre': ['Reconnaître les nappes dangereuses', 'Ellyjobell sait lesquels dorment et lesquels guettent.'],
       'fonges-eclaireur': ['Ouvrir la marche entre les spores', 'Sislay pose le pied là où rien ne bouge.'],
       'chaos-champignon': ['Goûter un champignon luminescent', 'La curiosité de Darrin l’emporte sur la prudence.'],
-      'fonges-epee': ['Tailler la voie à l’épée', 'Drek’Thar préfère les choses coupées.'],
+      'fonges-epee': ['Tailler la voie à l’épée', 'Drek’Thar préfère les choses coupées, et le jardin en est plein.'],
       'fonges-lueur': ['Faire reculer les spores d’une lueur froide', 'Darrin allume une clarté bleue au bout de ses doigts.'],
       'grotte-progression-groupe': ['Avancer ensemble en se guidant', 'Chacun signale au suivant ce qu’il faut éviter.'],
       'revanche-drekthar': ['Drek’Thar réclame sa revanche', 'Il affronte Cyanwrath seul pendant que le groupe retient les deux berserkers.'],
-      'duel-bjolnir': ['Bjolnir demande le passage sans tuer', 'Convaincre un champion qui n’a jamais cédé. Cyanwrath vivra.'],
-      'repli-furtif': ['Contourner Cyanwrath', 'Sislay cherche un détour dans l’ombre. Cyanwrath vivra.'],
+      'duel-bjolnir': ['Bjolnir demande le passage sans tuer', 'Il parle de paix à un champion qui n’a jamais cédé. S’il réussit, Cyanwrath vivra.'],
+      'repli-furtif': ['Contourner Cyanwrath', 'Sislay cherche un détour dans l’ombre, et laisse Cyanwrath en vie derrière elle.'],
       'confrontation-passee': ['Traverser la salle', 'Le champion n’est plus; rien ne garde le passage.'],
-      'cyanwrath-diversion-groupe': ['Attirer les gardes ailleurs et passer ensemble', 'Laisser le champion derrière soi, vivant et prévenu.'],
+      'cyanwrath-diversion-groupe': ['Attirer les gardes ailleurs et passer ensemble', 'Le Clan se faufile derrière le vacarme. Le champion restera vivant, et prévenu.'],
       'strategie-kairon': ['Se faufiler entre les vrilles', 'Bjolnir observe leur rythme et donne le signal.'],
       'force-brute-roper': ['Repousser les vrilles de force', 'Bjolnir ouvre une brèche au marteau.'],
       'sacrifice-calculé': ['Sislay attire les vrilles sur elle', 'Elle court loin du passage pour laisser passer les autres.'],
-      'roper-contournement-groupe': ['Contenir la créature et contourner l’enclos', 'Un long détour, tous ensemble.'],
-      'chaos-nommer': ['Donner un nom à la créature', 'Ellyjobell préfère parler d’abord.'],
-      'detruire-oeufs': ['Bjolnir détruit les œufs', 'Aucun dragon n’en sortira. Aucun compagnon non plus.'],
-      'detruire-oeufs-drekthar': ['Drek’Thar détruit les œufs', 'Un coup par coquille, et l’affaire est close.'],
-      'voler-oeufs': ['Emporter les deux œufs noirs', 'Lourds, fragiles, et peut-être vivants.'],
+      'roper-contournement-groupe': ['Contenir la créature et contourner l’enclos', 'Le détour est long, mais personne ne le fait seul.'],
+      'chaos-nommer': ['Donner un nom à la créature', 'Ellyjobell préfère toujours commencer par les présentations.'],
+      'detruire-oeufs': ['Bjolnir détruit les œufs', 'Aucun dragon n’en sortira. Aucun compagnon non plus, et il le sait.'],
+      'detruire-oeufs-drekthar': ['Drek’Thar détruit les œufs', 'Il donne un coup par coquille, et l’affaire est close.'],
+      'voler-oeufs': ['Emporter les deux œufs noirs', 'Ils pèsent lourd, ils se brisent d’un rien, et quelque chose y bouge peut-être.'],
       'laisser-oeufs': ['Laisser les œufs au nid', 'Le Clan passe son chemin sans y toucher.'],
-      'laisser-oeufs-ellyjobell': ['Ellyjobell apaise le nid avant de partir', 'Quitter la salle sans réveiller ce qui y dort.'],
+      'laisser-oeufs-ellyjobell': ['Ellyjobell apaise le nid avant de partir', 'Elle fredonne à voix basse, et rien ne se réveille dans la salle.'],
       'oeufs-suite': ['Chercher Frulam Mondath', 'La cheffe des pillards ne peut plus être loin.'],
-      'chaos-berceuse': ['Chanter une berceuse aux œufs', 'Un instant de douceur au milieu de la grotte.'],
+      'chaos-berceuse': ['Chanter une berceuse aux œufs', 'Au milieu de la grotte, quelqu’un se met à chanter tout bas.'],
       'mondath-retour': ['Rapporter la carte et l’ordre de transport', 'Tout part vers le nord, vers un lieu nommé Naerytar.'],
       'act2-end': ['Partir pour Elturel', 'Leosin et Ontharr Frume y attendent le Clan.'],
       // Acte III
       'elturel-arrivee': ['Entrer dans Elturel', 'Leosin attend à la taverne des Black Antlers.'],
-      'tournoi-caravane': ['Partir pour Baldur’s Gate', 'Une caravane du Culte remonte vers le nord. Il faut en être.'],
+      'tournoi-caravane': ['Partir pour Baldur’s Gate', 'Une caravane du Culte remonte vers le nord, et il faut en être.'],
       'caravane-marchands': ['Tenir son rôle et se faire des amis', 'Drek’Thar se lie aux gardes; les langues se délient autour du feu.'],
-      'caravane-espionner': ['Ellyjobell s’approche des chariots surveillés', 'De nuit, seule, au plus près des bâches.'],
-      'caravane-confronter': ['Mettre un suspect sous pression', 'Bjolnir pose les questions en face.'],
-      'caravane-dragon': ['Accuser tout le monde d’être un dragon déguisé', 'Il faut bien commencer quelque part.'],
+      'caravane-espionner': ['Ellyjobell s’approche des chariots surveillés', 'Elle attend la nuit, puis s’avance seule jusqu’aux bâches.'],
+      'caravane-confronter': ['Mettre un suspect sous pression', 'Bjolnir s’assoit en face de lui, et pose ses questions sans détour.'],
+      'caravane-dragon': ['Accuser tout le monde d’être un dragon déguisé', 'Il faut bien commencer l’enquête quelque part.'],
       'caravane-arrivee': ['Suivre le chargement au nord de Waterdeep', 'Le commandant Ardred recrute des gardes : la filature continue.'],
       'caravane-spectacle': ['Offrir un spectacle d’étincelles', 'Darrin amuse les marchands pendant que les autres écoutent.'],
       'carnath-marais': ['Prendre le tunnel avec Pressegueule', 'Il mène aux marais, et au château de Naerytar.'],
       'naerytar-reco': ['Observer les patrouilles', 'Ellyjobell cherche l’approche la moins gardée.'],
-      'naerytar-canard': ['Négocier avec un canard du marais', 'Il a l’air d’en savoir long.'],
-      'naerytar-entree': ['Entrer dans le château de Naerytar', 'Les hommes-lézards ont un plan, et des caisses assez grandes.'],
+      'naerytar-canard': ['Négocier avec un canard du marais', 'L’oiseau le regarde de travers, et semble en savoir long.'],
+      'naerytar-entree': ['Entrer dans le château de Naerytar', 'Les hommes-lézards ont un plan, et des caisses assez grandes pour y tenir.'],
       'naerytar-piste': ['Repérer le sentier des relèves', 'Sislay lit les empreintes dans la vase.'],
       'naerytar-heron': ['Confier le guet à un héron', 'Ellyjobell lui explique ce qu’est une patrouille.'],
-      'naerytar-allie': ['Se présenter comme un allié du Culte', 'Bjolnir déteste mentir. Il va falloir être bon.'],
+      'naerytar-allie': ['Se présenter comme un allié du Culte', 'Bjolnir déteste mentir. Aujourd’hui, il va falloir qu’il mente bien.'],
       'naerytar-factions': ['Faire jouer un contact des Ménestrels', 'La confiance gagnée sur la route ouvre une porte.'],
-      'naerytar-saboter': ['Briser les essieux des convois', 'Darrin retarde le trésor. La magie fera du bruit.'],
-      'naerytar-prisonniers': ['Forcer l’accès aux prisonniers', 'Drek’Thar veut briser les chaînes.'],
-      'naerytar-bouffon': ['Déclarer une inspection fiscale draconique', 'Avec beaucoup d’aplomb et aucun document.'],
-      'naerytar-escape': ['Se replier vers les sous-sols', 'Les gardes referment le cercle : gagner le portail, vite.'],
+      'naerytar-saboter': ['Briser les essieux des convois', 'Darrin retarde le trésor d’un sort, et le château entier l’entendra.'],
+      'naerytar-prisonniers': ['Forcer l’accès aux prisonniers', 'Drek’Thar a vu les chaînes, et ne regarde plus rien d’autre.'],
+      'naerytar-bouffon': ['Déclarer une inspection fiscale draconique', 'Il ne manque au Clan qu’un document officiel. L’aplomb fera le reste.'],
+      'naerytar-escape': ['Se replier vers les sous-sols', 'Les gardes referment le cercle, et le portail est la seule issue.'],
       'naerytar-portal': ['Descendre à la chambre du portail', 'Les papiers de la pièce piégée donnent le mot qui ouvre le cercle.'],
       'naerytar-pelerins': ['Passer pour des pèlerins égarés', 'Bjolnir n’a même pas besoin de mentir sur sa foi.'],
       'naerytar-betes': ['Libérer les bêtes de somme', 'Ellyjobell ouvre les enclos et laisse faire.'],
       'naerytar-caisses-chronique': ['Se cacher dans les caisses du trésor', 'Les hommes-lézards portent le Clan jusque dans la cour, puis se soulèvent.'],
-      'portal-traverse': ['Prononcer le mot et franchir le cercle', 'De l’autre côté : le froid, et un pavillon.'],
+      'portal-traverse': ['Prononcer le mot et franchir le cercle', 'De l’autre côté souffle un vent de neige, et un pavillon attend.'],
       'portal-saboter': ['Abîmer les glyphes avant de passer', 'Darrin veut que personne ne suive.'],
-      'portal-observer': ['Relever les runes avant de passer', 'Garder une trace du cercle, sans y toucher.'],
-      'chaos-portail': ['Demander poliment au portail de s’ouvrir', 'On ne sait jamais.'],
+      'portal-observer': ['Relever les runes avant de passer', 'On recopie chaque signe du cercle, sans y poser un doigt.'],
+      'chaos-portail': ['Demander poliment au portail de s’ouvrir', 'Darrin s’éclaircit la voix. On ne sait jamais.'],
       'lodge-reunion': ['Accueillir Kairon et gagner Parnast', 'Drek’Thar et Sislay font ici leurs adieux.'],
-      'skyreach-reunion': ['Accueillir Malar dans la compagnie', 'Un voleur qui connaît déjà les recoins du château.'],
-      'skyreach-return': ['Franchir la grande porte', 'Un escalier, une chambre, et des runes qui bougent.'],
-      'skyreach-convaincre': ['Bjolnir amène Blagothkus à entendre Eskarotha', 'Parler à l’orgueil du géant, puis au cœur du mari.'],
+      'skyreach-reunion': ['Accueillir Malar dans la compagnie', 'Ce voleur semi-elfe connaît déjà les recoins du château.'],
+      'skyreach-return': ['Franchir la grande porte', 'Un escalier monte vers une chambre où des runes changent de place toutes seules.'],
+      'skyreach-convaincre': ['Bjolnir amène Blagothkus à entendre Eskarotha', 'Il parle à l’orgueil du géant, puis au cœur du mari.'],
       'chaos-the': ['Demander du thé à la mesure des géants', 'Darrin tient à rester courtois chez son hôte.'],
-      'skyreach-rezmir': ['Donner l’assaut contre Rezmir', 'Deux mages rouges, une gargouille, et le Dragophone derrière eux.'],
+      'skyreach-rezmir': ['Donner l’assaut contre Rezmir', 'Deux mages rouges et une gargouille gardent la salle, et le Dragophone est derrière eux.'],
       'skyreach-proteger': ['Défendre Glazael et son trésor', 'Bjolnir plaide pour le dragon captif, seul contre tous.'],
       'skyreach-partage': ['Se servir dans le trésor', 'Les hommes du géant tiennent la bête; les coffres sont ouverts.'],
-      'act3-end': ['Rassembler les preuves', 'Un livre, des aveux, des noms : de quoi convaincre un Conseil.'],
+      'act3-end': ['Rassembler les preuves', 'Le Clan tient un livre, des aveux et des noms. Un Conseil peut-il les ignorer ?'],
       'act5-muster': ['Se présenter au Conseil de Waterdeep', 'Les portes s’ouvrent sur les puissants de la Côte.'],
       // Acte IV
       'council-open-session': ['Prendre la parole devant le Conseil', 'Cinq factions écoutent, et aucune ne pense comme sa voisine.'],
-      'council-crown-self': ['Se déclarer roi de Waterdeep', 'Le trône a l’air libre.'],
+      'council-crown-self': ['Se déclarer roi de Waterdeep', 'Le trône a l’air libre, et personne ne dit rien.'],
       'defense-honnete': ['Faire un rapport franc et complet', 'Bjolnir raconte tout, les erreurs comprises.'],
       'defense-pragmatique': ['Défendre les résultats', 'Bjolnir met en avant ce qui a marché.'],
       'defense-manipulateur': ['Arranger la vérité', 'Darrin choisit avec soin ce qu’il montre.'],
       'defense-arrogant': ['Exiger un soutien sans réserve', 'Bjolnir frappe du poing sur la table. Certains n’oublieront pas.'],
-      'strategy-metallic': ['Voter pour l’alliance avec les dragons métalliques', 'Contre une reine des dragons, chercher d’autres dragons.'],
-      'strategy-assault': ['Voter pour l’assaut', 'Frapper le Culte de front, toutes armées réunies.'],
-      'strategy-espionnage': ['Voter pour l’espionnage', 'Savoir avant de frapper.'],
-      'strategy-sabotage': ['Voter pour le sabotage', 'Couper les routes du trésor.'],
-      'diderius-retour': ['Affronter la prêtresse pour reprendre Varam', 'La négociation tourne mal. Il faut se battre dans le repaire des Yuan-ti.'],
-      'glace-explorer': ['Descendre sous l’iceberg', 'Revenir au village sans être vus, puis s’enfoncer dans la glace.'],
+      'strategy-metallic': ['Voter pour l’alliance avec les dragons métalliques', 'Pour abattre une reine des dragons, le Clan veut chercher d’autres dragons.'],
+      'strategy-assault': ['Voter pour l’assaut', 'On réunit toutes les armées, et l’on frappe le Culte de front.'],
+      'strategy-espionnage': ['Voter pour l’espionnage', 'On n’attaque pas un ennemi que l’on connaît si mal.'],
+      'strategy-sabotage': ['Voter pour le sabotage', 'Sans or, la reine des dragons attendra : on coupe les routes du trésor.'],
+      'diderius-retour': ['Affronter la prêtresse pour reprendre Varam', 'La négociation tourne mal, et les lames sortent dans le repaire des Yuan-ti.'],
+      'glace-explorer': ['Descendre sous l’iceberg', 'Il faut revenir au village sans se faire voir, puis s’enfoncer dans la glace.'],
       'glace-victoire': ['Affronter Arauthator', 'Kobolds, crapauds et chasseurs se dressent avec le Clan contre leur maître.'],
-      'conseil-dragons': ['Suivre Elia au conseil des dragons', 'Elle propose de les y porter. Sur son dos.'],
-      'dragons-conditions': ['Écouter les conditions des anciens', 'Des excuses, une dépouille, et la destruction des masques.'],
+      'conseil-dragons': ['Suivre Elia au conseil des dragons', 'Elle propose de les y porter, et c’est sur son dos qu’ils voyageront.'],
+      'dragons-conditions': ['Écouter les conditions des anciens', 'Ils réclament des excuses, une dépouille, et la destruction des masques.'],
       'dragons-persuade': ['Plaider pour l’alliance immédiate', 'Bjolnir parle au nom de ceux qui n’ont pas de crocs.'],
       'dragons-offer-alliance': ['Offrir un pacte militaire', 'Bjolnir engage la parole de la coalition.'],
       'dragons-threaten-cult': ['Présenter un plan d’encerclement', 'Bjolnir montre comment prendre le Culte en tenaille.'],
-      'dragons-ride-selfie': ['Exiger un portrait à dos de dragon', 'Le peintre devra faire vite.'],
-      'foret-temple': ['Suivre la piste jusqu’au temple caché', 'Au-delà des toiles, une cascade, et une brume verte.'],
+      'dragons-ride-selfie': ['Exiger un portrait à dos de dragon', 'Le dragon soupire. Le peintre, lui, devra faire vite.'],
+      'foret-temple': ['Suivre la piste jusqu’au temple caché', 'La piste traverse les toiles, puis une cascade, et se perd dans une brume verte.'],
       'foret-affrontement': ['Libérer les elfes et trouver le passage secret', 'Il mène à la tanière du dragon.'],
       'foret-retour': ['Abattre le dragon vert', 'Neronvein et la bête gardent la caverne. Aucun des deux ne doit s’échapper.'],
       'thay-conseil': ['Peser l’invitation de Thay', 'Même Szass Tam craint ce qui vient.'],
       'resolve-council-session': ['Compter les alliés du Clan', 'Qui se lèvera, le moment venu ?'],
-      'simulate-finale': ['Imaginer la bataille finale', 'Ce qui pourrait arriver.'],
-      'frontier-title': ['Refermer le livre', 'Revenir à la première page.']
+      'simulate-finale': ['Imaginer la bataille finale', 'Le conteur baisse la voix : voici ce qui pourrait arriver.'],
+      'frontier-title': ['Refermer le livre', 'Le conteur se tait, et l’on revient à la première page.']
     };
-    const REST_TEXT = 'Soigner les blessures et reprendre des forces. La nuit peut réserver des surprises.';
+    const REST_TEXT = 'On panse les plaies et l’on ferme un œil. La nuit peut réserver des surprises.';
     const RISK_TEXT = { injury: 'blessure', capture: 'capture', death: 'blessure grave, ou mort' };
 
     function cardText(option) {
       const [title, detail] = CARD_TEXT[option.id] ?? [];
       if (/^repos-/.test(option.id)) return { title: 'Prendre un repos', detail: REST_TEXT };
-      if (/^point-/.test(option.id)) return { title: 'Faire le point', detail: 'Se rappeler ce que le Clan a appris ici.' };
+      if (/^point-/.test(option.id)) return { title: 'Faire le point', detail: 'Le Clan s’assoit, et chacun redit ce qu’il a appris ici.' };
       return { title: option.cardTitle ?? title ?? null, detail: option.cardDetail ?? detail ?? null };
     }
     // ───────────────────────── Exploits de la chronique ─────────────────────────
@@ -9036,6 +9036,107 @@
         const score = `${record.won} épreuve${record.won > 1 ? 's' : ''} réussie${record.won > 1 ? 's' : ''} sur ${record.tried}`;
         return `${name} : ${score}.${record.best ? ` On racontera encore « ${record.best} ».` : ''}`;
       });
+    }
+    // ───────────────────────── Reprises ─────────────────────────
+    // Quand le Clan revient dans une scène après une épreuve, le conteur ne raconte pas l'arrivée une seconde fois :
+    // il dit ce qui vient d'être fait, puis ce qui reste à faire, puis où mène la route.
+    // Format : épreuve: [une fois passée, tant qu'elle reste à faire]. La phrase doit rester vraie, que le dé ait été bon ou mauvais.
+    const REPRISES = {
+      elturel_road: {
+        'ex-ogres-peage': ['Les ogres ont eu leur péage, et les chariots roulent de nouveau.', 'Deux ogres barrent toujours la route et tendent la main.'],
+        'ex-dragonnets': ['Boule et Bill dorment enfin, le ventre plein.', 'Dans leur caisse, Boule et Bill réclament qu’on s’occupe d’eux.'],
+        suite: 'Au bout de la plaine, ce second soleil brille sur Elturel, et Leosin y attend le Clan.'
+      },
+      elturel_tournament: {
+        'ex-gideon': ['Bjolnir a battu Gideon, et l’on répète son nom jusque dans les ruelles.', 'Gideon, le champion, fait craquer ses épaules et cherche Bjolnir du regard.'],
+        'ex-epreuve-magie': ['Darrin a remporté l’épreuve de magie, et le favori n’en revient pas.', 'L’épreuve de magie va s’ouvrir, et Darrin s’échauffe les doigts, ce qui inquiète ses voisins.'],
+        'ex-paris': ['Drek’Thar s’est laissé tomber en demi-finale, et recompte ses pièces à l’écart.', 'Drek’Thar, lui, étudie de près le tableau des paris.'],
+        'ex-archerie': ['Sislay a tiré ses flèches, puis s’en est allée sans attendre les juges.', null],
+        suite: 'Dans les gradins, Leosin et Ontharr Frume n’ont rien manqué. Leur mission est prête : une caravane du Culte quittera bientôt Baldur’s Gate.'
+      },
+      northern_road: {
+        'ex-chevaux': ['Les chevaux ne craignent plus le fouet, et leur maître évite Ellyjobell.', 'Un peu plus loin, un noble fouette ses chevaux, et Ellyjobell serre les poings.'],
+        'ex-perytons': ['Les pérytons sont repartis vers les nuages, moins nombreux qu’à l’aller.', 'Des ombres à bois de cerf tournent au-dessus des chariots, de plus en plus bas.'],
+        suite: 'Le convoi reprend sa route vers le nord. Le trésor du Culte roule à quelques pas, et mieux vaut ne pas le regarder trop longtemps.'
+      },
+      carnath_roadhouse: {
+        'ex-querelle': ['Dans la salle, les bancs sont revenus à leur place, et chacun boit en surveillant l’autre.', 'Dans la salle, un cultiste provoque encore Drek’Thar, et les mains descendent vers les armes.'],
+        'ex-sous-sol': ['On sait maintenant qui travaillait sous le plancher : des hommes-lézards, qui emportent l’or par un tunnel.', 'Sous le plancher, on déplace quelque chose de lourd, avec des pas mouillés.'],
+        'ex-interrogatoire': ['Les prisonniers ont parlé, et le trésor a désormais une adresse : Naerytar.', 'Quatre prisonniers savent où part le trésor, et se demandent ce que le Clan va faire d’eux.'],
+        suite: 'Au fond de la réserve, le tunnel souffle une odeur de marécage. Il n’y a pas d’autre route vers l’or.'
+      },
+      naerytar_swamp: {
+        'ex-marais': ['Le marais est derrière eux, et les longues-maisons ont ouvert leurs portes. Sous les nattes, les armes prises aux brutaciens attendent des mains.', null],
+        suite: 'Les hommes-lézards ne parlent plus de leurs morts, ils parlent du château. Il faut y entrer avant que toute la garnison ne soit debout, et quelqu’un propose des caisses.'
+      },
+      portal_chamber: {
+        'ex-deux-sorts': ['Darrin est revenu de la chambre piégée avec ses deux sorts, et refuse de dire combien de fois il a eu peur.', null],
+        suite: 'Le cercle attend dans la pierre humide. Le mot est sur le papier, et le trésor est de l’autre côté. On peut s’élancer, recopier les signes, ou veiller à ce que nul ne suive.'
+      },
+      hunting_lodge: {
+        'ex-gargouilles': ['Les gargouilles ne tourneront plus jamais la tête : il n’en reste que des éclats dans la neige, et la porte est ouverte.', 'Dehors, sur le toit, des gargouilles guettent encore ceux qui voudront ressortir.'],
+        'ex-talis': ['Talis a choisi, et trahi le Culte. Le Clan emporte une bannière à cinq bandes, deux mots de passe, et des noms que l’on ne prononce pas à voix haute.', 'Dans les cuisines, des cultistes bavardent, et l’un d’eux prononce un nom : Talis. Ellyjobell s’arrête net. Ce nom, elle le cherche depuis Verdure.'],
+        suite: 'Kairon, l’occultiste, a pris son bâton : il part avec la compagnie. Drek’Thar et Sislay, eux, regardent déjà un autre chemin, et chacun repousse le moment de se dire adieu.'
+      },
+      skyreach_castle: {
+        'ex-marchand': ['Le marchand de la taverne a dit à Kairon tout ce qu’il savait du château, de ses gardes et de son pont-levis.', null],
+        suite: 'À bord, le sol tremble encore, et la terre a disparu sous les nuages. Dans un recoin où personne ne vient, Malar, voleur de son état, attend que l’on se décide à lui parler.'
+      },
+      skyreach_chronicle: {
+        'ex-ogres-porte': ['Les ogres ont poussé, la grande porte a cédé, et un souffle froid descend de l’escalier.', null],
+        suite: 'Là-haut attend celle que Blagothkus croit avoir perdue. Si elle peut encore se faire entendre, elle dira peut-être à son mari ce qu’aucun de ces petits êtres n’oserait lui dire.'
+      },
+      skyreach_cultists: {
+        'ex-kobolds-cumulus': ['Les kobolds ont quitté les couloirs. Ils ne mourront pas pour un maître qui ne les a jamais regardés.', 'Des kobolds courent toujours dans les couloirs, les bras chargés, sans savoir ce qui se prépare.'],
+        'ex-boules-de-feu': ['Le feu a parlé le premier, et la fumée roule encore sous les voûtes.', 'En bas, les mages rouges n’ont encore rien entendu.'],
+        suite: 'Et derrière eux, Rezmir attend. Il n’y a plus de détour possible.'
+      },
+      diderius_chronicle: {
+        'ex-trolls': ['Les trolls ont laissé passer la compagnie, et la crypte est ouverte.', 'À l’entrée, les trolls barrent toujours le chemin.'],
+        'ex-spectres': ['Les spectres du passage secret se sont tus.', 'Bjolnir a délogé une brique, et derrière, des spectres murmurent parmi les runes.'],
+        'ex-yuan-ti': ['Des gardes Yuan-ti ont posé leurs lames. D’autres se sont enfoncés dans le noir.', 'Plus bas, des Yuan-ti sifflent dans les couloirs et comptent les intrus.'],
+        suite: 'Quelque part sous ces pierres, une prêtresse tient Varam, et elle n’a pas l’intention de le rendre.'
+      },
+      ice_sea_chronicle: {
+        'ex-pieuvres': ['Les pieuvres ont lâché le navire, et Lerustah a retrouvé son cap.', 'Sous la coque, deux ombres immenses remontent encore vers la lumière.'],
+        'ex-coeur-dorc': ['Bjolnir a perdu contre Cœur-d’Orc, mais il s’est relevé, et le village ne le regarde plus de la même façon.', 'Au village, Cœur-d’Orc attend Bjolnir, les bras croisés, et tout le monde veut voir cela.'],
+        'ex-tentes': ['Kairon, lui, a fouillé les tentes. Sous la plus grande, un air glacé monte du sol.', 'Pendant ce temps, personne ne garde les tentes, et Kairon l’a remarqué.'],
+        suite: 'Reste Maccath. Si elle vit encore, c’est sous la glace qu’il faut la chercher, et le capitaine n’attendra qu’une semaine.'
+      },
+      iceberg_rebellion: {
+        'ex-kobolds-glace': ['Malar a trouvé les mots, et les kobolds sont prêts à se soulever.', 'Les kobolds baissent toujours les yeux. Bjolnir a parlé, et c’est au tour de Malar.'],
+        'ex-mendneth': ['Mend’Neth est rentré chez les siens, et les chasseurs de glace ont décroché leurs harpons.', 'Mend’Neth, un chasseur du village, est blessé. Si quelqu’un le ramenait vivant, les siens écouteraient peut-être.'],
+        suite: 'Plus bas règne Arauthator, sur tout ce qu’il a pris aux autres. Le Clan compte ses amis, et se demande s’il en a assez.'
+      },
+      second_council: {
+        'ex-taern': ['Taern Hornblade a eu sa réponse. Certains, autour de la table, préféreraient ne pas l’avoir entendue.', null],
+        suite: 'Elia n’a pas élevé la voix de toute la séance. Sous ses traits se cache une envoyée des dragons métalliques, et les siens tiennent conseil. Ils veulent entendre le Clan.'
+      },
+      misty_forest_chronicle: {
+        'ex-corbeau': ['Le corbeau a parlé : Galin, son maître, a rencontré le dragon.', 'Le corbeau de Galin ne quitte toujours pas Ellyjobell des yeux.'],
+        'ex-galin': ['Galin a tout avoué. Pour sauver son village, il en a livré d’autres.', 'Et Galin ignore encore ce que son oiseau vient de raconter.'],
+        'ex-vieille-femme': ['La vieille femme de la forêt est sortie de sous son arbre, et ses amulettes pendent maintenant au cou de chacun.', 'Plus loin sous les arbres, une voix appelle au secours.'],
+        suite: 'La piste, elle, s’enfonce sous les arbres, là où l’air verdit et où les oiseaux se taisent.'
+      },
+      neronvein_chronicle: {
+        'ex-sentinelles': ['Les sentinelles ne gardent plus la cascade.', 'Derrière la cascade, des sentinelles montent toujours la garde.'],
+        'ex-eldath': ['Au milieu du lac, Eldath a retrouvé un visage, et Bjolnir marche plus droit.', 'Au milieu du lac, la statue d’Eldath attend sous sa crasse que quelqu’un se souvienne d’elle.'],
+        'ex-ettins': ['Les trois ettins se disputent encore, et ont oublié pourquoi.', 'Au sud-ouest, trois ettins se partagent six têtes et bien peu de patience.'],
+        'ex-souris': ['Dans le dortoir, un cultiste s’est recouché en maudissant les souris.', 'Dans le dortoir, un cultiste a le sommeil léger, et l’équipement des elfes est tout près.'],
+        suite: 'Plus loin, des elfes attendent derrière leurs barreaux, et un passage secret mène chez Neronvein.'
+      }
+    };
+
+    function sceneReprise(roomId) {
+      const scene = REPRISES[roomId];
+      if (!scene || gameState.lastReport) return null;
+      const done = id => gameState.resolvedOptions?.includes(`${roomId}:${id}`), { suite, ...tries } = scene;
+      const passed = Object.keys(tries).filter(done);
+      if (!passed.length) return null;
+      // On ne parle que de ce qui est encore possible : l'option existe, et ce qu'elle exige est réuni.
+      const open = new Set(computeAvailableOptions(roomId).map(option => option.id));
+      const left = Object.keys(tries).filter(id => !done(id) && open.has(id)).map(id => tries[id][1]).filter(Boolean);
+      return [passed.map(id => tries[id][0]).join(' '), left.join(' '), suite].filter(Boolean);
     }
     // Instantanés PDF réels; les valeurs calculées ci-dessous sont une projection de jeu explicite.
     const CHARACTER_SHEETS = {
@@ -9492,7 +9593,7 @@
         const pending = getD20AnimationPending(), back = findDecisionCheckpoint(), restart = !back && gameState.roomId === 'title_screen';
         return [
           { option: { id: pending ? 'dice-skip' : 'report-continue', label: pending ? 'Afficher le résultat maintenant' : gameState.lastReport.rolledBack ? 'Reprendre avant cette décision' : `Poursuivre : ${getCurrentRoom().title}` }, continuation: !pending, skipDice: pending, shortcut: 1 },
-          { option: { id: back ? 'report-back' : restart ? 'report-restart' : 'report-home', label: back ? 'Revenir avant une décision' : restart ? 'Commencer une nouvelle partie' : 'Revenir à l’accueil', intent: back ? 'Annule les conséquences de cette tentative en restaurant une décision praticable.' : restart ? 'Repartir à Verdure avec tous les compagnons du début.' : 'Conserver la sauvegarde et quitter la scène.' }, decisionBack: Boolean(back), restart, home: !back && !restart, shortcut: 2 }
+          { option: { id: back ? 'report-back' : restart ? 'report-restart' : 'report-home', label: back ? 'Revenir avant une décision' : restart ? 'Commencer une nouvelle partie' : 'Revenir à l’accueil', intent: back ? 'Le conteur reprend son récit juste avant ce choix.' : restart ? 'Repartir à Verdure avec tous les compagnons du début.' : 'Conserver la sauvegarde et quitter la scène.' }, decisionBack: Boolean(back), restart, home: !back && !restart, shortcut: 2 }
         ];
       }
       const options = getAvailableOptions(gameState.roomId);
@@ -9503,7 +9604,7 @@
           const forward = isForwardRoom(gameState.roomId, destination);
           choices.push({ direction, forward, index: -2,
             option: { id: `exit-${direction}`, label: `${forward ? 'Avancer' : 'Revenir'} : ${rooms[destination]?.title ?? EXIT_LABELS[direction]}`,
-              intent: forward ? 'Poursuivre le chemin sans autre épreuve.' : 'Revenir sur ses pas. Rien n’est perdu.' } });
+              intent: forward ? 'Le Clan reprend la route, sans chercher d’autre épreuve.' : 'Le Clan revient sur ses pas. Rien n’est perdu.' } });
         });
         // Le choix joué dans la campagne d'abord, puis la sortie qui fait avancer, puis les autres approches.
         return choices.map((choice, position) => ({ choice, position, group: choiceGroup(choice) }))
@@ -9741,7 +9842,8 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     }
 
     function getScenePresentation(room) {
-      const view = PRESENTATION.scenes[room.id];
+      const view = PRESENTATION.scenes[room.id], reprise = sceneReprise(room.id);
+      if (reprise) return { ...view, paragraphs: reprise };
       if (room.id === 'northern_road' && !flags.eggsStolen) return {...view,paragraphs:view.paragraphs.map(paragraph => /Boule|Bill|dragonnet/i.test(paragraph)
         ? 'Il n’y a pas de dragonnets à confier à la guilde, et Bjolnir prend la route avec les autres. Chacun trouve à se faire embaucher comme garde, et le Clan suit les chariots du Culte vers le nord.' : paragraph)};
       if (room.id === 'act2_confrontation' && flags.WHAT_IF_CYANWRATH_DEAD) return { ...view, hero: 'Le passage\nvers les œufs', heading: 'Le passage gardé dans la grotte', paragraphs: ['Quelqu’un aurait dû les attendre ici, la lame à la main. Mais Cyanwrath est mort lors du duel de Verdure, et la salle a perdu son maître. Le Clan la traverse sans s’attarder. Plus bas, dans la tiédeur de la grotte, il y a des œufs.'], chapterNumber: 4 };
@@ -9807,7 +9909,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       (report?.changes ?? []).forEach(change => { const li = document.createElement('li'); li.textContent = change; changes.appendChild(li); });
       document.getElementById('undoButton').hidden = ['title_screen', 'credits'].includes(room.id);
       canvas.setAttribute('aria-label', view?.location ? `Illustration en pixel art: ${view.location}` : `Illustration d’ambiance: ${shownRoom.title}`);
-      canvas.dataset.scene = PRESENTATION.scenes[shownRoom.id]?.art ?? 'keep';
+      canvas.dataset.scene = sceneArtKey(shownRoom.id);
       const direction = getActionDirection();
       document.getElementById('actionScene').hidden = pending || !direction || !uiState.preferences.effects;
       text('actionCaption', pending ? '' : direction?.caption ?? '');
@@ -10166,7 +10268,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       const add = option => { if (!result.some(existing => existing.id === option.id)) result.push(option); };
       if (usefulCount() < 2 && findDecisionCheckpoint() && !result.some(option => option.onSelect === 'decision_back')) {
         add({ id: 'navigation-back', label: 'Reconsidérer la dernière décision', onSelect: 'decision_back',
-          intent: 'Rétablit les états et les ressources d’avant la dernière épreuve ou décision praticable.' });
+          intent: 'Le conteur reprend son récit un peu plus haut, juste avant le dernier choix.' });
       }
       if (usefulCount() < 2 && roomId !== 'title_screen' && !result.some(option => option.onSelect === 'return_title')) {
         add({ id: 'navigation-home', label: 'Revenir à l’accueil', onSelect: 'return_title',
@@ -10421,7 +10523,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       writeContext(restored ? '↩ Retour au dernier checkpoint.' : 'Aucun checkpoint disponible.');
       describeCurrentRoom();
       uiState.feedback = `☠ GAME OVER — ${message} ${restored ? 'Vous retrouvez votre dernière décision.' : 'Aucun checkpoint disponible.'}`;
-      gameState.lastReport = { roomId: gameState.roomId, title: 'Cette tentative a échoué', paragraphs: [message, restored ? 'Le groupe revient à la situation qui précédait ce choix. Vous pouvez reprendre avec une autre approche ou consulter une décision antérieure.' : 'Aucun retour en arrière n’est possible ici. L’écran titre reste accessible pour commencer une nouvelle partie ou charger une sauvegarde.'], changes: [restored ? 'Les effets de cette tentative sont annulés.' : 'Retour à l’accueil; vous pourrez charger une sauvegarde ou commencer une partie.'], failed: true, rolledBack: restored };
+      gameState.lastReport = { roomId: gameState.roomId, title: 'L’histoire ne pouvait pas finir ainsi', paragraphs: [message, restored ? 'Le conteur lève la main, et remonte un peu plus haut dans son récit, juste avant ce choix. Cette fois, le Clan peut s’y prendre autrement.' : 'Aucun retour en arrière n’est possible ici. L’écran titre reste accessible pour commencer une nouvelle partie ou charger une sauvegarde.'], changes: [restored ? 'Les effets de cette tentative sont annulés.' : 'Retour à l’accueil; vous pourrez charger une sauvegarde ou commencer une partie.'], failed: true, rolledBack: restored };
       refreshInterface();
       renderFeedback();
     }
@@ -11116,12 +11218,10 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
 
     // Échec sans récit propre : annonce l'approche tentée, son coût, puis rappelle qu'elle est épuisée.
     function failureParagraphs(option, actor, message) {
-      const approach = option.label.replace(/^(Option|What If|Chronique|Mission|Décision)\s*[–—-]\s*(?:[^:]{1,30}:\s*)?/, '').trim();
-      const lowered = approach.charAt(0).toLowerCase() + approach.slice(1);
       const who = PRESENTATION.people[option.characterId]?.short ?? actor.name;
-      return [`${who} échoue dans sa tentative : ${lowered}.`,
-        message || 'La tentative n’aboutit pas.',
-        'Cette approche ne peut plus être rejouée dans cette scène; une autre reste possible, ou le Clan peut poursuivre sa route.'];
+      return [`La chance tourne le dos à ${who}.`,
+        message || 'Rien ne se passe comme prévu.',
+        'Ce chemin-là s’est refermé. Il en reste d’autres, et la route, elle, continue.'];
     }
 
     // Journal des décisions du Clan : chaque choix pris, par qui, avec quelle issue, rangé par chapitre.
@@ -11177,7 +11277,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       const success = Boolean(result?.success), story = ACTION_NARRATION[option.id];
       const actor = characters[option.characterId];
       const stateStory = success ? null : story?.failureByState?.[actor?.state] ?? (actor?.state === 'dead' ? {title: `${actor.name} ne survit pas à cette tentative`, paragraphs: [`${actor.name} ne parvient pas à mener son action à bien. Déjà blessé, il reçoit des coups auxquels il ne survit pas.`, 'Le groupe doit désormais compter avec sa mort: il ne pourra plus participer aux actions suivantes. Le retour à la décision précédente permet de reprendre avant cette tentative.']} : null);
-      const paragraphs = result?.successWithCost ? [message] : stateStory?.paragraphs ?? story?.[success ? 'success' : 'failure'] ?? (!success && actor && option.label ? failureParagraphs(option, actor, message) : null) ?? [message || (success ? 'Le groupe accomplit cette action.' : 'La tentative échoue; le groupe doit choisir une autre approche.')];
+      const paragraphs = result?.successWithCost ? [message] : stateStory?.paragraphs ?? story?.[success ? 'success' : 'failure'] ?? (!success && actor && option.label ? failureParagraphs(option, actor, message) : null) ?? [message || (success ? 'Le groupe accomplit cette action.' : 'Rien ne se passe comme prévu, et il faut trouver autre chose.')];
       const changes = [];
       Object.entries(characters).forEach(([id, c]) => {
         if (before.characters[id]?.state !== c.state) changes.push(`${c.name}: ${stateLabel(id, c.state)}.`);
@@ -11189,7 +11289,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       if (gameState.reinforcement) { changes.push(gameState.reinforcement); gameState.reinforcement = null; }
       if (gameState.roomId !== roomId) changes.push(`Suite du parcours: ${rooms[gameState.roomId].title}.`);
       if (!changes.length && !effects.length) changes.push(success ? 'L’action est accomplie. Le groupe peut poursuivre.' : 'L’objectif n’est pas encore atteint. Une autre approche reste possible.');
-      return { roomId, optionId: option.id, effects, check: result?.check ?? null, successWithCost: Boolean(result?.successWithCost), title: result?.successWithCost ? option.costTitle ?? 'L’objectif est atteint, au prix d’un effort supplémentaire' : stateStory?.title ?? story?.[success ? 'successTitle' : 'failureTitle'] ?? (success ? 'Le résultat de votre action' : 'La tentative rencontre un obstacle'), paragraphs, changes, failed: !success };
+      return { roomId, optionId: option.id, effects, check: result?.check ?? null, successWithCost: Boolean(result?.successWithCost), title: result?.successWithCost ? option.costTitle ?? 'Le Clan y parvient, non sans peine' : stateStory?.title ?? story?.[success ? 'successTitle' : 'failureTitle'] ?? (success ? 'Le Clan y parvient' : 'Rien ne se passe comme prévu'), paragraphs, changes, failed: !success };
     }
 
     function showInventory() {
@@ -11481,6 +11581,202 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       gameState.rescue = null;
       return { endedByGameOver: false, handled: true };
     }
+    // ───────────────────────── Un décor par lieu ─────────────────────────
+    // Sept lieux qui empruntaient l'image d'un autre. Même grammaire que 78-scenes-manquantes.js : aplats, plans
+    // superposés, finition commune. Le bas gauche reste dégagé pour la compagnie.
+    const LIZARD = { dark: '#2f4f3a', mid: '#4f7a4a', light: '#7fa35a', belly: '#b3b27a', crest: '#a05f4b' };
+
+    // Homme-lézard debout. face : 1 vers la droite, -1 vers la gauche. raised : 0 lance au pied, 1 lance brandie.
+    function drawLizardfolk(g, x, y, h, face = 1, raised = 0) {
+      const s = h / 40, at = points => points.map(([px, py]) => [x + px * face * s, y + py * s]), shape = (points, color) => pixelPolygon(g, at(points), color);
+      const line = (x1, y1, x2, y2, color) => { const [[a, b], [c, d]] = at([[x1, y1], [x2, y2]]); pixelLine(g, a, b, c, d, color); };
+      shape([[-4, -14], [-12, -8], [-19, -1], [-23, 0], [-14, -13], [-5, -20]], LIZARD.dark);
+      shape([[-5, -14], [-7, 0], [-1, 0], [0, -12]], LIZARD.dark); shape([[1, -14], [2, 0], [8, 0], [6, -14]], LIZARD.mid);
+      shape([[-6, -27], [5, -28], [7, -12], [-6, -12]], LIZARD.mid); shape([[1, -27], [5, -28], [7, -12], [2, -12]], LIZARD.belly);
+      shape([[-6, -15], [7, -15], [6, -9], [-7, -9]], ART.timber);
+      shape([[-4, -26], [-3, -34], [1, -39], [6, -39], [15, -35], [15, -32], [5, -30], [3, -26]], LIZARD.mid);
+      shape([[0, -38], [6, -39], [15, -35], [6, -35]], LIZARD.light); line(6, -33, 15, -33, LIZARD.dark);
+      [[-2, -36], [-5, -32], [-6, -27]].forEach(([px, py]) => shape([[px, py + 3], [px - 5, py - 2], [px + 2, py - 1]], LIZARD.crest));
+      const [[ex, ey]] = at([[6, -37]]); paint(g, ART.hot, ex, ey, Math.max(1, s * 1.6), Math.max(1, s * 1.6));
+      if (raised) { line(-3, -25, -9, -37, LIZARD.light); line(-3, -24, -9, -36, LIZARD.mid); line(-14, -31, 4, -53, ART.pathLight); shape([[2, -52], [9, -60], [6, -49]], ART.stoneLight); }
+      else { line(4, -24, 10, -19, LIZARD.light); line(4, -23, 10, -18, LIZARD.mid); line(10, 0, 10, -44, ART.pathLight); shape([[8, -43], [10, -52], [13, -43]], ART.stoneLight); }
+    }
+
+    function drawCrate(g, x, y, w, h, open = 0) {
+      if (open) { paint(g, ART.shadow, x, y - h - 2, w, 4); pixelPolygon(g, [[x + w * .25, y - h - 1], [x + w + 1, y - h - 1], [x + w + open, y - h - w * .55], [x + w * .3 + open, y - h - w * .5]], ART.wallDark); pixelLine(g, x + w * .3 + open, y - h - w * .5, x + w + open, y - h - w * .55, ART.pathLight); }
+      paint(g, ART.timber, x, y - h, w, h); paint(g, ART.wallDark, x + 1, y - h + 1, w - 2, h - 2);
+      for (let row = 1; row < 4; row++) paint(g, ART.timber, x + 1, y - h + row * h / 4, w - 2, 1);
+      [0, w - 3].forEach(dx => paint(g, ART.path, x + dx, y - h, 3, h)); paint(g, ART.pathLight, x, y - h, w, 1);
+    }
+
+    // Naerytar, la cour : les caisses s'ouvrent, le peuple des marais se soulève, les brutaciens quittent le mur.
+    function drawUprisingArt(g) {
+      drawNightSky(g); pixelPolygon(g, [[0, 104], [40, 92], [92, 100], [140, 90], [200, 98], [320, 88], [320, 150], [0, 150]], ART.tree);
+      const moss = '#4c5b51', wet = '#2f4348';
+      // Le corps de logis et ses deux tours.
+      drawTower(g, 126, 124, 74, 20); drawTower(g, 246, 124, 82, 22);
+      paint(g, ART.stoneDark, 146, 66, 100, 60); paint(g, ART.stone, 146, 66, 78, 60); for (let i = 0; i < 13; i++) paint(g, ART.stone, 146 + i * 8, 61, 5, 6);
+      for (let row = 0; row < 7; row++) for (let col = 0; col < 7; col++) paint(g, ART.stoneDark, 148 + col * 14 + row % 2 * 6, 72 + row * 8, 11, 1);
+      pixelPolygon(g, [[180, 126], [180, 100], [187, 91], [197, 88], [207, 91], [214, 100], [214, 126]], ART.shadow); pixelPolygon(g, [[185, 126], [185, 102], [197, 93], [209, 102], [209, 126]], ART.ember); pixelPolygon(g, [[190, 126], [190, 108], [197, 101], [204, 108], [204, 126]], ART.window);
+      [[158, 78], [232, 78]].forEach(([x, y]) => { paint(g, ART.shadow, x, y, 6, 11); paint(g, ART.window, x + 1, y + 1, 4, 9); paint(g, ART.shadow, x + 3, y + 1, 1, 9); });
+      // Le mur d'enceinte, de chaque côté, et la mousse qui le mange.
+      paint(g, ART.stoneDark, 0, 100, 126, 34); paint(g, ART.stoneDark, 268, 96, 52, 38); for (let i = 0; i < 16; i++) paint(g, ART.stoneDark, i * 8, 95, 5, 6); for (let i = 0; i < 7; i++) paint(g, ART.stoneDark, 269 + i * 8, 91, 5, 6);
+      for (let i = 0; i < 30; i++) paint(g, i % 3 ? moss : ART.stone, (i * 47) % 124, 104 + (i * 11) % 26, 4 + i % 5, 1); for (let i = 0; i < 12; i++) paint(g, i % 3 ? moss : ART.stone, 270 + (i * 19) % 46, 101 + (i * 7) % 28, 4 + i % 4, 1);
+      // Brutaciens en déroute sur le chemin de ronde.
+      [[64, 96, 1], [88, 97, 1], [286, 92, -1]].forEach(([x, y, d]) => { pixelDisc(g, x, y - 4, 4, moss); pixelDisc(g, x + d * 3, y - 9, 3, ART.grassLight); paint(g, ART.hot, x + d * 3, y - 12, 1, 1); paint(g, ART.hot, x + d * 5, y - 11, 1, 1); pixelLine(g, x - d * 3, y - 3, x - d * 8, y, moss); });
+      // La cour détrempée.
+      paint(g, wet, 0, 132, 320, 68); pixelPolygon(g, [[168, 126], [226, 126], [292, 200], [84, 200]], ART.path);
+      for (let i = 0; i < 52; i++) paint(g, i % 3 ? ART.wallDark : ART.grassLight, (i * 61) % 320, 136 + (i * 17) % 62, 4 + i % 6, 1);
+      [[106, 176, 26], [286, 150, 20], [178, 192, 30]].forEach(([x, y, w]) => { paint(g, ART.river, x - w / 2, y, w, 3); paint(g, ART.waterLight, x - w / 2 + 3, y, w * .5, 1); });
+      // Le peuple qui se lève, du fond vers l'avant.
+      [[150, 140, 24, 1, 1], [168, 143, 25, 1, 1], [232, 141, 24, -1, 1], [250, 144, 26, -1, 1], [270, 141, 24, -1, 0]].forEach(args => drawLizardfolk(g, ...args));
+      drawCrate(g, 176, 164, 30, 17, 9); drawCrate(g, 222, 168, 32, 18, 9); drawCrate(g, 278, 160, 24, 15); drawCrate(g, 282, 146, 20, 13);
+      [[194, 146], [204, 147], [186, 148]].forEach(([x, y], i) => paint(g, [ART.accent, ART.hot, ART.accent][i], x, y, 3, 1));
+      [[150, 172, 40, 1, 1], [268, 180, 44, -1, 1], [302, 188, 46, -1, 1], [212, 190, 42, 1, 1]].forEach(args => drawLizardfolk(g, ...args));
+      [[122, 118], [270, 116]].forEach(([x, y]) => { paint(g, ART.bark, x, y, 2, 20); paint(g, ART.ember, x - 2, y - 3, 6, 5); });
+    }
+
+    // Le pavillon, dedans : Talis sous sa capuche, la bannière aux cinq bandes, la neige à la porte.
+    function drawTalisArt(g) {
+      const log = '#5d4744', logLight = '#7a5c50';
+      paint(g, ART.timber, 0, 0, 320, 200);
+      for (let y = 0; y < 146; y += 13) { paint(g, log, 0, y, 320, 11); paint(g, logLight, 0, y + 1, 320, 2); paint(g, ART.roofDark, 0, y + 11, 320, 2); for (let i = 0; i < 6; i++) paint(g, ART.roofDark, (i * 59 + y * 7) % 316, y + 5 + i % 3, 8 + i % 7, 1); }
+      paint(g, ART.roofDark, 0, 0, 320, 12); [36, 118, 214].forEach(x => { paint(g, ART.roofDark, x, 0, 9, 146); paint(g, log, x + 2, 0, 3, 146); });
+      // La porte ouverte sur la nuit et la neige.
+      paint(g, ART.roofDark, 54, 58, 50, 90); paint(g, ART.blueDark, 58, 62, 42, 84); paint(g, ART.blue, 58, 100, 42, 20); drawPine(g, 72, 128, 40, ART.shadow); drawPine(g, 90, 126, 30, ART.shadow);
+      pixelPolygon(g, [[58, 126], [76, 121], [100, 125], [100, 147], [58, 147]], ART.blueLight); pixelPolygon(g, [[58, 134], [84, 128], [100, 132], [100, 147], [58, 147]], ART.moon);
+      pixelPolygon(g, [[104, 58], [114, 52], [114, 152], [104, 148]], ART.wallDark); paint(g, ART.accent, 107, 104, 2, 3);
+      // La fenêtre.
+      paint(g, ART.roofDark, 142, 44, 44, 40); paint(g, ART.blueDark, 145, 47, 38, 34); paint(g, ART.blue, 145, 66, 38, 15); pixelPolygon(g, [[145, 81], [145, 74], [160, 71], [183, 76], [183, 81]], ART.moon); paint(g, ART.roofDark, 163, 47, 2, 34); paint(g, ART.roofDark, 145, 62, 38, 2);
+      // Le plancher et la peau de bête.
+      paint(g, ART.wallDark, 0, 146, 320, 54); for (let i = 0; i < 11; i++) pixelLine(g, 40 + i * 26, 146, -90 + i * 52, 200, ART.timber); [157, 172, 190].forEach(y => paint(g, ART.timber, 0, y, 320, 1)); paint(g, ART.pathLight, 0, 146, 320, 1);
+      pixelPolygon(g, [[150, 168], [176, 160], [226, 160], [262, 170], [248, 184], [196, 190], [150, 182]], ART.path); pixelPolygon(g, [[162, 169], [182, 164], [222, 164], [248, 171], [236, 180], [196, 185], [160, 179]], ART.cloak);
+      // L'âtre, les bois de cerf.
+      paint(g, ART.stoneDark, 252, 74, 60, 78); for (let row = 0; row < 7; row++) for (let col = 0; col < 4; col++) paint(g, row * 3 + col & 1 ? ART.stone : ART.wallDark, 253 + col * 15 + row % 2 * 4, 76 + row * 11, 12, 9); paint(g, ART.stoneLight, 246, 68, 72, 7); paint(g, ART.stoneDark, 246, 74, 72, 2);
+      pixelPolygon(g, [[264, 152], [264, 110], [272, 100], [294, 100], [302, 110], [302, 152]], ART.shadow);
+      [[273, 24], [283, 36], [293, 26]].forEach(([x, h]) => { pixelPolygon(g, [[x - 7, 150], [x, 150 - h], [x + 7, 150]], ART.ember); pixelPolygon(g, [[x - 4, 150], [x, 153 - h * .8], [x + 4, 150]], ART.flame); pixelPolygon(g, [[x - 2, 150], [x, 151 - h * .45], [x + 2, 150]], ART.hot); }); paint(g, ART.timber, 266, 148, 34, 4);
+      [[-1], [1]].forEach(([d]) => { [[0, 58, 12, 48], [12, 48, 16, 34], [8, 51, 8, 38], [13, 45, 22, 41]].forEach(([a, b, c, e]) => { pixelLine(g, 282 + a * d, b, 282 + c * d, e, ART.moon); pixelLine(g, 282 + a * d, b + 1, 282 + c * d, e + 1, ART.wall); }); }); pixelPolygon(g, [[276, 54], [288, 54], [285, 66], [279, 66]], ART.wall);
+      // La bannière : cinq bandes, celles du livre.
+      paint(g, ART.pathLight, 193, 66, 2, 104); pixelDisc(g, 194, 65, 2, ART.accent);
+      ['#2b2430', ART.blue, '#4f7a4a', '#a8443f', ART.moon].forEach((color, i) => { for (let x = 0; x < 40; x++) paint(g, color, 192 - x, 72 + i * 8 + Math.round(Math.sin(x / 6) * 1.6), 1, 8); }); for (let y = 0; y < 40; y += 1) if (y % 3) paint(g, ART.shadow, 178, 73 + y, 1, 1);
+      // Talis, une main sur la hampe.
+      drawRobed(g, 218, 172, 78, '#4a3560', '#6f5285', '#2b2430', { side: 1 }); pixelPolygon(g, [[209, 100], [196, 108], [195, 116], [212, 112]], '#6f5285'); paint(g, ART.pathLight, 192, 108, 5, 5); paint(g, ART.accent, 209, 118, 19, 2);
+      [[20, 146, 22, 20], [6, 146, 18, 14]].forEach(([x, y, w, h]) => drawCrate(g, x, y, w, h));
+    }
+
+    // Au fond de Cumulus : Glazael sur son or, les chaînes des géants, les prises de la glace.
+    function drawHoardArt(g) {
+      iceHall(g, 146); [[70, 11], [262, 13]].forEach(([x, w]) => icePillar(g, x, 0, 152, w));
+      [[92, 46], [118, 74], [226, 60], [246, 34]].forEach(([x, y], i) => { pixelPolygon(g, [[x - 14, y - 16], [x + 10, y - 20], [x + 17, y + 6], [x + 4, y + 20], [x - 13, y + 14]], '#3f5a76'); pixelLine(g, x - 13, y - 15, x + 9, y - 19, ART.blueLight);
+        if (i % 2) { pixelLine(g, x - 7, y + 10, x + 7, y - 12, ART.stoneLight); pixelLine(g, x - 6, y + 11, x + 8, y - 11, ART.stone); pixelLine(g, x - 8, y + 2, x + 1, y + 7, ART.accent); } else { pixelDisc(g, x, y, 7, ART.stoneDark); pixelDisc(g, x, y, 5, ART.roof); pixelDisc(g, x, y, 1, ART.accent); } });
+      for (let i = 0; i < 12; i++) { const x = 34 + i * 24, h = 14 + (i * 23) % 30; pixelPolygon(g, [[x - 6, 0], [x + 6, 0], [x, h]], ART.blueLight); pixelLine(g, x + 3, 0, x, h - 2, ART.blue); }
+      pixelPolygon(g, [[96, 200], [112, 182], [138, 164], [180, 148], [240, 142], [290, 152], [320, 166], [320, 200]], ART.path); pixelPolygon(g, [[112, 200], [128, 180], [150, 162], [190, 149], [240, 143], [286, 153], [320, 168], [320, 200]], ART.accent); pixelPolygon(g, [[150, 163], [190, 150], [240, 144], [226, 156], [180, 166]], ART.hot);
+      drawGreatDragon(g, 132, 70, 1.1, { dark: '#5b7384', mid: '#a9bcc0', light: '#dfe6df', belly: ART.blueLight, membrane: '#7f9fa8' });
+      pixelPolygon(g, [[146, 200], [168, 180], [204, 164], [246, 166], [290, 174], [320, 172], [320, 200]], ART.accent);
+      for (let i = 0; i < 96; i++) { const x = 118 + (i * 47) % 200, y = 160 + (i * 13) % 40; if (y > 196 - (x - 118) * .5) paint(g, [ART.moon, ART.path, ART.flame, ART.hot][i % 4], x, y, 2, 1); }
+      // Les chaînes : du cou et d'une patte jusqu'aux anneaux du sol.
+      [[176, 94, 112, 158], [180, 100, 306, 150], [192, 160, 134, 182]].forEach(([x1, y1, x2, y2]) => { const steps = Math.round(Math.hypot(x2 - x1, y2 - y1) / 4); for (let i = 0; i <= steps; i++) { const x = x1 + (x2 - x1) * i / steps, y = y1 + (y2 - y1) * i / steps + Math.sin(i / steps * Math.PI) * 5; paint(g, i % 2 ? ART.stoneLight : ART.stoneDark, x, y, 3, 2); paint(g, ART.shadow, x, y + 2, 3, 1); } paint(g, ART.stoneDark, x2 - 3, y2 - 1, 8, 4); });
+      pixelPolygon(g, [[170, 90], [182, 86], [186, 98], [175, 103]], ART.stoneDark); pixelLine(g, 171, 91, 176, 102, ART.stoneLight);
+      [[214, 176, 7], [282, 168, 6]].forEach(([x, y, w]) => { paint(g, ART.accent, x - w / 2, y - 9, w, 5); paint(g, ART.hot, x - w / 2, y - 9, 2, 5); paint(g, ART.accent, x - 1, y - 4, 2, 4); paint(g, ART.accent, x - 3, y, 6, 1); });
+    }
+
+    // Une cavité de roche : même coupe que les autres salles sous la montagne.
+    function drawCaveShell(g, back, mid) {
+      paint(g, ART.shadow, 0, 0, 320, 200); pixelPolygon(g, [[24, 200], [38, 96], [76, 44], [130, 18], [214, 14], [274, 40], [300, 100], [312, 200]], back); pixelPolygon(g, [[62, 200], [82, 108], [120, 66], [170, 44], [228, 54], [266, 100], [282, 200]], mid);
+      [[48, 46], [70, 66], [104, 38], [128, 52], [218, 44], [244, 70], [272, 50], [298, 82]].forEach(([x, h]) => { pixelPolygon(g, [[x - 9, 0], [x + 9, 0], [x, h]], ART.shadow); pixelLine(g, x + 5, 0, x, h - 4, back); });
+    }
+
+    // Le jardin de champignons.
+    function drawFungusArt(g) {
+      const glow = '#6fb5a8', pale = '#bfe6d2', deep = '#33605f', violet = '#6b4f7a', bloom = '#9a72a4';
+      drawCaveShell(g, ART.ridge, '#30474f'); pixelPolygon(g, [[170, 140], [176, 104], [192, 88], [212, 86], [226, 100], [232, 140]], ART.night); pixelPolygon(g, [[0, 158], [90, 146], [180, 138], [250, 140], [320, 150], [320, 200], [0, 200]], ART.soil);
+      pixelPolygon(g, [[84, 200], [140, 172], [176, 154], [190, 139], [214, 139], [208, 158], [196, 178], [206, 200]], ART.path); for (let i = 0; i < 18; i++) paint(g, ART.wallDark, 122 + (i * 23) % 80, 158 + (i * 7) % 40, 4, 1);
+      const cap = (x, y, h, w, tone, light, spots) => {
+        ditherRect(g, deep, x - w - 4, y - 4, w * 2 + 8, 6); paint(g, ART.fog, x - Math.max(1, w * .18), y - h, Math.max(2, w * .4), h); paint(g, pale, x - Math.max(1, w * .18), y - h, 1, h);
+        pixelPolygon(g, [[x - w, y - h + 2], [x - w * .8, y - h - w * .45], [x - w * .3, y - h - w * .8], [x + w * .3, y - h - w * .8], [x + w * .8, y - h - w * .45], [x + w, y - h + 2]], tone); pixelPolygon(g, [[x - w * .8, y - h - w * .4], [x - w * .3, y - h - w * .8], [x + w * .2, y - h - w * .8], [x - w * .3, y - h - w * .3]], light); paint(g, light, x - w, y - h + 2, w * 2, 1);
+        for (let i = 0; i < spots; i++) paint(g, pale, x - w * .5 + i * w * .45, y - h - w * (.25 + (i % 2) * .25), 2, 1);
+      };
+      [[152, 146, 14, 7], [236, 144, 16, 8], [252, 148, 10, 6], [138, 150, 9, 5], [164, 143, 7, 4], [226, 146, 6, 4], [268, 146, 18, 9]].forEach(([x, y, h, w], i) => cap(x, y, h, w, i % 3 ? glow : violet, i % 3 ? pale : bloom, 2));
+      [[250, 176, 34, 18], [292, 186, 48, 23], [226, 188, 16, 11], [274, 194, 14, 9], [150, 186, 10, 7], [308, 160, 20, 11], [240, 196, 9, 7]].forEach(([x, y, h, w], i) => cap(x, y, h, w, i % 2 ? violet : glow, i % 2 ? bloom : pale, 3));
+      [[60, 104, 9], [74, 124, 7], [262, 88, 8], [278, 110, 9], [102, 82, 6], [246, 74, 5]].forEach(([x, y, w], i) => { pixelPolygon(g, [[x - w, y], [x - w * .5, y - w * .6], [x + w * .5, y - w * .6], [x + w, y]], i % 2 ? glow : violet); paint(g, i % 2 ? pale : bloom, x - w, y, w * 2, 1); });
+      for (let i = 0; i < 40; i++) paint(g, i % 3 ? glow : pale, 100 + (i * 67) % 200, 60 + (i * 31) % 120, 1, 1);
+    }
+
+    // L'enclos : deux statues de dragons, un rocher qui ouvre l'œil.
+    function drawRoperArt(g) {
+      const hide = '#5b5260', hideLight = '#84707a', hideDark = '#3a3644';
+      drawCaveShell(g, ART.ridge, ART.far); paint(g, ART.soil, 0, 150, 320, 50); pixelPolygon(g, [[60, 200], [122, 160], [166, 148], [246, 148], [290, 164], [320, 188], [320, 200]], ART.stoneDark);
+      for (let i = 0; i < 34; i++) paint(g, i % 3 ? ART.ridge : ART.stone, 90 + (i * 37) % 220, 154 + (i * 11) % 44, 5, 1);
+      pixelPolygon(g, [[184, 148], [186, 104], [200, 88], [220, 86], [236, 102], [240, 148]], ART.night); for (let i = 0; i < 7; i++) { paint(g, ART.timber, 184 + i * 9, 126 + i % 2 * 2, 3, 24); paint(g, ART.wallDark, 184 + i * 9, 126 + i % 2 * 2, 1, 24); } paint(g, ART.timber, 182, 133, 62, 2);
+      // Les statues.
+      const rock = { dark: ART.stoneDark, mid: ART.stone, light: ART.stoneLight, belly: ART.stone, membrane: ART.stoneDark };
+      [[184, 66, .62, true], [252, 65, .62, false]].forEach(([x, y, s, flip]) => drawGreatDragon(g, x, y, s, rock, flip)); paint(g, ART.stoneDark, 112, 119, 58, 30); paint(g, ART.stone, 109, 116, 64, 5); paint(g, ART.stoneLight, 109, 116, 64, 1); paint(g, ART.stoneDark, 258, 118, 60, 34); paint(g, ART.stone, 255, 115, 65, 5); paint(g, ART.stoneLight, 255, 115, 65, 1); [[124, 128], [146, 136], [274, 130], [296, 138]].forEach(([x, y]) => paint(g, ART.ridge, x, y, 14, 1));
+      // Les vrilles, puis la bête.
+      [[[200, 160], [174, 152], [150, 166], [124, 164], [104, 176]], [[204, 170], [182, 180], [158, 178], [140, 190]], [[238, 160], [262, 158], [276, 172], [304, 170]], [[236, 172], [254, 184], [282, 182], [308, 194]], [[212, 150], [194, 134], [176, 138], [166, 126]], [[230, 148], [246, 134], [258, 140], [268, 130]]].forEach(points => { for (let i = 1; i < points.length; i++) for (let w = 0; w < 4 - Math.min(2, i / 2); w++) pixelLine(g, points[i - 1][0], points[i - 1][1] + w, points[i][0], points[i][1] + w, w ? hide : hideLight); const [x, y] = points.at(-1); pixelDisc(g, x, y + 1, 2, hideLight); });
+      pixelPolygon(g, [[192, 190], [198, 158], [205, 132], [213, 112], [220, 102], [227, 114], [234, 134], [243, 160], [250, 190]], hide); pixelPolygon(g, [[192, 190], [198, 158], [205, 132], [213, 112], [220, 102], [216, 134], [210, 164], [208, 190]], hideLight); pixelPolygon(g, [[232, 130], [243, 160], [250, 190], [236, 190], [232, 160]], hideDark);
+      for (let i = 0; i < 16; i++) paint(g, i % 2 ? hideDark : hideLight, 204 + (i * 17) % 34, 118 + (i * 13) % 68, 4, 1);
+      pixelDisc(g, 219, 134, 7, hideDark); pixelDisc(g, 219, 134, 5, ART.moon); pixelDisc(g, 218, 134, 3, ART.flame); paint(g, ART.shadow, 217, 131, 2, 7);
+      pixelPolygon(g, [[206, 158], [219, 153], [233, 158], [230, 172], [219, 177], [209, 172]], ART.shadow); for (let i = 0; i < 5; i++) { pixelPolygon(g, [[208 + i * 5, 157], [212 + i * 5, 157], [210 + i * 5, 163]], ART.moon); pixelPolygon(g, [[210 + i * 4, 174], [213 + i * 4, 174], [212 + i * 4, 169]], ART.moon); }
+      [[136, 108], [298, 106]].forEach(([x, y]) => { paint(g, ART.bark, x, y, 2, 10); paint(g, ART.ember, x - 2, y - 3, 6, 4); });
+    }
+
+    // Le canyon vidé : quelques chasseurs, un feu, des mâts sans toile, la grotte.
+    function drawEmptyCampArt(g) {
+      drawNightSky(g); paint(g, ART.haze, 0, 74, 320, 22); paint(g, ART.glow, 0, 90, 320, 14);
+      pixelPolygon(g, [[0, 110], [54, 88], [118, 98], [170, 86], [240, 96], [320, 88], [320, 150], [0, 150]], ART.far);
+      pixelPolygon(g, [[166, 200], [172, 128], [184, 96], [202, 62], [232, 40], [276, 28], [320, 20], [320, 200]], ART.stoneDark); pixelPolygon(g, [[184, 96], [202, 62], [232, 40], [276, 28], [262, 60], [232, 76], [210, 104], [192, 140]], ART.stone); pixelPolygon(g, [[232, 40], [276, 28], [320, 20], [320, 28], [276, 38], [240, 50]], ART.stoneLight);
+      [[206, 86, 218, 118], [246, 62, 240, 88], [292, 40, 300, 84], [270, 48, 276, 70]].forEach(([a, b, c, d]) => { pixelLine(g, a, b, c, d, ART.shadow); pixelLine(g, a + 1, b, c + 1, d, ART.wallDark); });
+      pixelPolygon(g, [[228, 154], [232, 118], [244, 98], [262, 90], [280, 98], [292, 120], [296, 156]], ART.ridge); pixelPolygon(g, [[234, 154], [238, 122], [248, 104], [262, 97], [276, 105], [286, 124], [290, 156]], ART.night);
+      pixelPolygon(g, [[0, 132], [70, 126], [150, 134], [230, 150], [320, 154], [320, 200], [0, 200]], ART.soil); pixelPolygon(g, [[96, 200], [150, 172], [206, 158], [236, 153], [288, 155], [262, 168], [210, 182], [180, 200]], ART.path);
+      for (let i = 0; i < 40; i++) paint(g, i % 3 ? ART.wallDark : ART.grassLight, (i * 53) % 316, 138 + (i * 17) % 60, 4, 1);
+      // Traces du camp : ronds d'herbe couchée, mâts, piquets, une toile oubliée, l'ornière des chariots vers l'ouest.
+      [[42, 146, 26], [100, 141, 22], [150, 152, 24]].forEach(([x, y, w], i) => { paint(g, ART.path, x - w / 2, y, w, 4); paint(g, ART.pathLight, x - w / 2 + 3, y, w - 8, 1); pixelLine(g, x, y + 1, x + 2 + i, y - 26 + i * 3, ART.timber); pixelLine(g, x + 1, y + 1, x + 3 + i, y - 26 + i * 3, ART.wallDark); [-1, 1].forEach(d => paint(g, ART.timber, x + d * (w / 2 + 3), y - 3, 1, 5)); });
+      pixelPolygon(g, [[86, 142], [94, 132], [106, 136], [118, 143], [104, 146]], ART.roof); pixelLine(g, 94, 133, 104, 145, ART.roofDark); pixelLine(g, 0, 168, 96, 152, ART.wallDark); pixelLine(g, 0, 174, 100, 156, ART.wallDark);
+      // Les chasseurs autour du feu.
+      ditherRect(g, ART.ember, 172, 176, 50, 10); [[190, 181], [196, 183], [203, 181]].forEach(([x, y]) => paint(g, ART.stone, x, y, 5, 3)); pixelLine(g, 188, 180, 206, 176, ART.timber); pixelLine(g, 190, 176, 205, 181, ART.timber);
+      [[172, 182, 1, ART.cloak, ART.wallDark], [224, 183, -1, ART.roofLight, ART.roofDark], [212, 172, -1, ART.grassLight, ART.tree]].forEach(([x, y, d, light, dark]) => { pixelPolygon(g, [[x - 5, y], [x - 4, y - 10], [x + 4, y - 10], [x + 6, y]], dark); pixelPolygon(g, d > 0 ? [[x, y - 10], [x + 4, y - 10], [x + 6, y], [x + 1, y]] : [[x, y - 10], [x - 4, y - 10], [x - 5, y], [x - 1, y]], light); pixelDisc(g, x, y - 13, 3, ART.timber); paint(g, ART.pathLight, x + (d > 0 ? 0 : -2), y - 14, 3, 4); pixelLine(g, x + d * 4, y - 6, x + d * 9, y - 5, light); });
+      drawCrate(g, 142, 178, 15, 10); pixelLine(g, 236, 186, 252, 160, ART.pathLight);
+    }
+
+    // La cour de la forteresse. day : au matin, les chariots que l'on charge; sinon la nuit, les réfugiés autour des braseros.
+    function drawCourtyardArt(g, day = false) {
+      if (day) { bandSky(g, [ART.blue, ART.blueLight, ART.fog, ART.cloak, ART.moon], 96); pixelDisc(g, 74, 74, 9, ART.hot); } else drawNightSky(g);
+      const wall = day ? ART.stoneLight : ART.stone, shade = day ? ART.stone : ART.stoneDark, joint = day ? ART.stone : ART.stoneDark;
+      // Rempart du fond, chemin de ronde, donjon.
+      paint(g, shade, 0, 78, 320, 62); paint(g, wall, 0, 84, 320, 56); for (let i = 0; i < 27; i++) paint(g, shade, i * 12, 71, 8, 8);
+      for (let row = 0; row < 7; row++) for (let col = 0; col < 15; col++) paint(g, joint, col * 23 + row % 2 * 10, 90 + row * 7, 19, 1);
+      paint(g, ART.timber, 0, 100, 148, 3); for (let i = 0; i < 8; i++) paint(g, ART.timber, 6 + i * 19, 103, 2, 36); pixelPolygon(g, [[140, 100], [148, 100], [172, 140], [162, 140]], ART.timber);
+      paint(g, shade, 192, 26, 92, 114); paint(g, wall, 192, 26, 70, 114); for (let i = 0; i < 8; i++) paint(g, wall, 192 + i * 12, 19, 8, 8); for (let row = 0; row < 14; row++) for (let col = 0; col < 5; col++) paint(g, joint, 194 + col * 18 + row % 2 * 8, 33 + row * 8, 14, 1);
+      [[204, 46], [230, 46], [256, 46], [204, 72], [256, 72]].forEach(([x, y], i) => { paint(g, ART.shadow, x, y, 9, 15); paint(g, day ? ART.blueDark : (i % 3 ? ART.window : ART.ember), x + 1, y + 1, 7, 13); paint(g, ART.shadow, x + 4, y + 1, 1, 13); });
+      pixelPolygon(g, [[216, 140], [216, 108], [224, 97], [237, 92], [250, 97], [258, 108], [258, 140]], ART.shadow); pixelPolygon(g, [[221, 140], [221, 110], [228, 101], [237, 97], [246, 101], [253, 110], [253, 140]], day ? ART.timber : ART.ember); if (!day) pixelPolygon(g, [[228, 140], [228, 114], [237, 104], [246, 114], [246, 140]], ART.window); else for (let i = 0; i < 4; i++) paint(g, ART.roofDark, 226 + i * 7, 104, 1, 36);
+      // Le sol.
+      paint(g, day ? ART.path : ART.soil, 0, 138, 320, 62); pixelPolygon(g, [[214, 140], [260, 140], [300, 200], [110, 200]], day ? ART.pathLight : ART.path); for (let i = 0; i < 54; i++) paint(g, i % 3 ? ART.wallDark : (day ? ART.cloak : ART.grassLight), (i * 61) % 318, 142 + (i * 17) % 57, 4 + i % 3, 1);
+      const folk = (x, y, s, i) => { const [light, dark] = [[ART.cloak, ART.wallDark], [ART.roofLight, ART.roofDark], [ART.blueLight, ART.blueDark], [ART.grassLight, ART.tree]][i % 4]; paint(g, ART.shadow, x - 5 * s, y, 11 * s, 2); pixelPolygon(g, [[x - 4 * s, y], [x - 3 * s, y - 14 * s], [x + 3 * s, y - 14 * s], [x + 5 * s, y]], dark); pixelPolygon(g, [[x, y - 14 * s], [x + 3 * s, y - 14 * s], [x + 5 * s, y], [x + 1 * s, y]], light); pixelDisc(g, x, y - 17 * s, Math.max(2, 3 * s), ART.timber); paint(g, ART.pathLight, x - 1, y - 18 * s, 3, 4 * s); };
+      if (day) {
+        drawCaravanWagon(g, 150, 164, 1.05); drawCaravanWagon(g, 236, 176, 1.15); drawCrate(g, 212, 168, 14, 11); drawCrate(g, 206, 184, 17, 13); drawCrate(g, 224, 188, 14, 10); [[202, 162, 1, 0], [140, 176, 1.1, 2], [300, 160, .9, 3]].forEach(([x, y, s, i]) => folk(x, y, s, i));
+      } else {
+        // Le puits, la paille, les familles serrées.
+        paint(g, ART.stoneDark, 278, 152, 30, 16); paint(g, ART.stoneLight, 276, 149, 34, 4); [[279, 128], [305, 128]].forEach(([x, y]) => paint(g, ART.timber, x, y, 2, 22)); pixelPolygon(g, [[272, 130], [293, 118], [314, 130]], ART.roofDark);
+        [[150, 166, 1, 0], [160, 168, .8, 1], [142, 170, .7, 2], [196, 160, 1, 3], [206, 161, .75, 0], [186, 163, .7, 1], [262, 180, 1.2, 2], [276, 183, .85, 1], [250, 184, .8, 3], [178, 190, 1.1, 1], [190, 192, .8, 0]].forEach(([x, y, s, i]) => folk(x, y, s, i));
+        [[170, 168], [232, 176]].forEach(([x, y]) => { ditherRect(g, ART.ember, x - 14, y + 6, 30, 6); [-4, 5].forEach(d => pixelLine(g, x + d, y + 8, x + d * .4, y, ART.timber)); paint(g, ART.stoneDark, x - 6, y - 2, 13, 5); paint(g, ART.ember, x - 5, y - 3, 11, 2); });
+        [[212, 192, 24], [120, 182, 18]].forEach(([x, y, w]) => { pixelPolygon(g, [[x - w / 2, y], [x - w / 3, y - 5], [x + w / 3, y - 6], [x + w / 2, y]], ART.pathLight); for (let i = 0; i < 6; i++) paint(g, ART.moon, x - w / 3 + i * 3, y - 4 + i % 3, 2, 1); });
+      }
+    }
+    const drawDepartureArt = g => drawCourtyardArt(g, true);
+
+    // Un lieu peut changer d'image quand l'histoire y avance : la cour se soulève une fois les caisses ouvertes,
+    // et l'on entre dans le pavillon une fois les gargouilles brisées ou Talis en face de soi.
+    const ART_AFTER = {
+      castle_naerytar: [['naerytar-caisses-chronique', 'uprising']],
+      hunting_lodge: [['ex-talis', 'lodge_hall'], ['ex-gargouilles', 'lodge_hall', true]]
+    };
+    function sceneArtKey(roomId) {
+      const done = id => gameState.resolvedOptions?.includes(`${roomId}:${id}`);
+      const change = (ART_AFTER[roomId] ?? []).find(([id, , onceRead]) => done(id) && !(onceRead && gameState.lastReport));
+      return change?.[1] ?? PRESENTATION.scenes[roomId]?.art ?? 'keep';
+    }
+
+    const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt };
     // ───────────────────────── Scènes manquantes et scènes refaites ─────────────────────────
     // Même grammaire que les autres décors : aplats de la palette ART, plans superposés, puis finition commune
     // (79-finition-des-decors.js). Le bas gauche reste dégagé pour la compagnie.
@@ -11758,7 +12054,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     }
 
     const EXTRA_ART = { street: drawStreetArt, arena: drawArenaArt, giant_gate: drawGiantGateArt, rune_chamber: drawRuneChamberArt, cumulus_assault: drawAssaultArt,
-      dragon_lair: drawDragonLairArt, mondath: drawMondathArt, waterdeep: drawWaterdeepArt, thay: drawThayArt, dragon_audience: drawDragonShadowsArt };
+      dragon_lair: drawDragonLairArt, mondath: drawMondathArt, waterdeep: drawWaterdeepArt, thay: drawThayArt, dragon_audience: drawDragonShadowsArt, ...PLACE_ART };
     // ───────────────────────── Finition commune des décors ─────────────────────────
     // Chaque décor reçoit la même passe : dégradés tramés entre les bandes de ciel, une seule source de lumière,
     // ombres sur les bords et grain léger sur les aplats. Aucune couleur n'est inventée : on glisse d'une teinte
@@ -11795,7 +12091,15 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       mondath: { light: [128, 128, 100, 1], grain: .5, edge: 1 },
       waterdeep: { light: [74, 92, 190, .6], sky: 1, skyColors: ['#d59a63'], grain: .4, edge: .5 },
       thay: { light: [256, 128, 130, 1], grain: .35, edge: 1 },
-      forest: { light: [225, 130, 100, .8], grain: .5, edge: .9 }
+      forest: { light: [225, 130, 100, .8], grain: .5, edge: .9 },
+      uprising: { light: [197, 118, 110, .8], sky: 1, skyMax: 100, grain: .4, edge: .8 },
+      lodge_hall: { light: [272, 134, 140, 1], grain: .3, edge: .9 },
+      hoard: { light: [214, 150, 130, .7], grain: .3, edge: 1 },
+      fungus: { light: [212, 140, 120, .9], grain: .4, edge: 1 },
+      roper: { light: [215, 112, 110, .8], grain: .4, edge: 1 },
+      empty_camp: { light: [197, 174, 90, 1], sky: 1, skyMax: 110, grain: .4, edge: .8 },
+      courtyard: { light: [204, 164, 110, .9], sky: 1, skyMax: 90, grain: .4, edge: .8 },
+      departure: { light: [74, 74, 190, .5], sky: 1, skyColors: ['#587a8e', '#8399a0', '#84706d', '#b49970', '#e5c79d'], skyMax: 76, grain: .4, edge: .4 }
     };
     const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
     const bayerAt = (x, y) => (BAYER[(y & 3) * 4 + (x & 3)] + .5) / 16 - .5;
@@ -13365,6 +13669,14 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       carnath: [['glow', 201, 62, 26, 30], ['motes', 20, 60, 280, 110, 10], ['fog', 168, 14, 1]],
       marsh: [['fog', 132, 22, 1], ['fog', 166, 18, 2], ['fireflies', 60, 150, 40, 20, 3], ['fireflies', 240, 140, 40, 20, 3], ['ripples', 120, 176, 10], ['ripples', 210, 186, 12], ['birds', 50, 1400, 1]],
       portal: [['torch', 152, 114], ['torch', 279, 114], ['pulse', 232, 147, 40, 12], ['pulse', 232, 147, 40, 12], ['motes', 120, 60, 160, 100, 8]],
+      uprising: [['torch', 123, 116], ['torch', 271, 114], ['ripples', 106, 177, 10], ['ripples', 178, 193, 12], ['fog', 128, 14, 1], ['fireflies', 60, 150, 40, 20, 3]],
+      lodge_hall: [['fire', 283, 148, .8], ['motes', 180, 60, 110, 100, 10], ['glow', 145, 72, 38, 6, 'blueLight']],
+      hoard: [['snow', 0, 12, .4], ['glint', 214, 168, 70], ['glint', 262, 178, 90], ['glint', 176, 174, 120], ['glint', 300, 174, 100], ['fog', 180, 10, 1, 'blueLight']],
+      fungus: [['motes', 90, 50, 200, 120, 22], ['fireflies', 150, 120, 40, 20, 4], ['fireflies', 260, 130, 30, 20, 4], ['drips', 128, 52, 146, 190], ['fog', 164, 14, 1]],
+      roper: [['torch', 136, 106], ['torch', 299, 104], ['drips', 128, 52, 156, 170], ['motes', 120, 60, 160, 90, 8], ['fog', 176, 12, 1]],
+      empty_camp: [['fire', 198, 176, .8], ['smoke', 198, 168, 1], ['stars', [[40, 18], [74, 27], [131, 13], [193, 24]]], ['fog', 150, 12, 1], ['birds', 50, 1400, 1]],
+      courtyard: [['torch', 170, 166], ['torch', 233, 174], ['smoke', 170, 160, .5], ['stars', [[40, 18], [74, 27], [131, 13]]], ['pennant', 236, 12, 9, 'cloak'], ['motes', 150, 120, 120, 60, 8]],
+      departure: [['pennant', 236, 12, 9, 'roofLight'], ['birds', 36, 1100, 1], ['dust', 160, 182], ['dust', 250, 194]],
       lodge: [['snow', 0, 46, 1], ['glow', 170, 118, 12, 10], ['glow', 229, 118, 12, 10], ['glow', 265, 118, 12, 10], ['smoke', 268, 52, .6], ['stars', [[40, 18], [74, 27], [131, 13], [193, 24], [245, 16], [306, 29]]]],
       skyreach: [['clouds', 150, 4, 3, 'waterLight'], ['pennant', 226, 24, 8, 'cloak'], ['glint', 214, 70, 90], ['glint', 262, 66, 130], ['birds', 40, 1500, 1]],
       ice_cave: [['snow', 0, 24, .5], ['glint', 96, 138, 70], ['glint', 232, 150, 110], ['glint', 288, 124, 90], ['fog', 168, 14, 1, 'blueLight']],
@@ -13424,7 +13736,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
 
     function render() {
       renderD20();
-      const key = PRESENTATION.scenes[gameState.lastReport?.roomId ?? gameState.roomId]?.art ?? 'keep';
+      const key = sceneArtKey(gameState.lastReport?.roomId ?? gameState.roomId);
       const direction=getActionDirection(), progress=effectProgress();
       ctx.imageSmoothingEnabled=false;
       paint(ctx, ART.soil, 0, 0, 320, 200);
@@ -13770,12 +14082,12 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     }
 
     // Quelle boucle pour quel lieu : par salle si elle fait exception, sinon par décor.
-    const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route', hatchery_exit: 'souterrains' };
+    const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route' };
     const MUSIC_BY_ART = {
-      verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair'],
-      route: ['caravan', 'arena', 'lodge', 'ice_sea', 'waterdeep'],
-      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'forest'],
-      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave'],
+      verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair', 'courtyard', 'uprising'],
+      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'waterdeep'],
+      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'forest'],
+      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave', 'hoard'],
       conseil: ['council', 'dragon_audience', 'thay']
     };
     function musicFor(roomId, art) {

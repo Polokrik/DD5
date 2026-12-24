@@ -275,4 +275,4 @@
     }
 
     const EXTRA_ART = { street: drawStreetArt, arena: drawArenaArt, giant_gate: drawGiantGateArt, rune_chamber: drawRuneChamberArt, cumulus_assault: drawAssaultArt,
-      dragon_lair: drawDragonLairArt, mondath: drawMondathArt, waterdeep: drawWaterdeepArt, thay: drawThayArt, dragon_audience: drawDragonShadowsArt };
+      dragon_lair: drawDragonLairArt, mondath: drawMondathArt, waterdeep: drawWaterdeepArt, thay: drawThayArt, dragon_audience: drawDragonShadowsArt, ...PLACE_ART };

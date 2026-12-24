@@ -34,7 +34,15 @@
       mondath: { light: [128, 128, 100, 1], grain: .5, edge: 1 },
       waterdeep: { light: [74, 92, 190, .6], sky: 1, skyColors: ['#d59a63'], grain: .4, edge: .5 },
       thay: { light: [256, 128, 130, 1], grain: .35, edge: 1 },
-      forest: { light: [225, 130, 100, .8], grain: .5, edge: .9 }
+      forest: { light: [225, 130, 100, .8], grain: .5, edge: .9 },
+      uprising: { light: [197, 118, 110, .8], sky: 1, skyMax: 100, grain: .4, edge: .8 },
+      lodge_hall: { light: [272, 134, 140, 1], grain: .3, edge: .9 },
+      hoard: { light: [214, 150, 130, .7], grain: .3, edge: 1 },
+      fungus: { light: [212, 140, 120, .9], grain: .4, edge: 1 },
+      roper: { light: [215, 112, 110, .8], grain: .4, edge: 1 },
+      empty_camp: { light: [197, 174, 90, 1], sky: 1, skyMax: 110, grain: .4, edge: .8 },
+      courtyard: { light: [204, 164, 110, .9], sky: 1, skyMax: 90, grain: .4, edge: .8 },
+      departure: { light: [74, 74, 190, .5], sky: 1, skyColors: ['#587a8e', '#8399a0', '#84706d', '#b49970', '#e5c79d'], skyMax: 76, grain: .4, edge: .4 }
     };
     const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
     const bayerAt = (x, y) => (BAYER[(y & 3) * 4 + (x & 3)] + .5) / 16 - .5;

@@ -210,12 +210,10 @@
 
     // Échec sans récit propre : annonce l'approche tentée, son coût, puis rappelle qu'elle est épuisée.
     function failureParagraphs(option, actor, message) {
-      const approach = option.label.replace(/^(Option|What If|Chronique|Mission|Décision)\s*[–—-]\s*(?:[^:]{1,30}:\s*)?/, '').trim();
-      const lowered = approach.charAt(0).toLowerCase() + approach.slice(1);
       const who = PRESENTATION.people[option.characterId]?.short ?? actor.name;
-      return [`${who} échoue dans sa tentative : ${lowered}.`,
-        message || 'La tentative n’aboutit pas.',
-        'Cette approche ne peut plus être rejouée dans cette scène; une autre reste possible, ou le Clan peut poursuivre sa route.'];
+      return [`La chance tourne le dos à ${who}.`,
+        message || 'Rien ne se passe comme prévu.',
+        'Ce chemin-là s’est refermé. Il en reste d’autres, et la route, elle, continue.'];
     }
 
     // Journal des décisions du Clan : chaque choix pris, par qui, avec quelle issue, rangé par chapitre.
@@ -271,7 +269,7 @@
       const success = Boolean(result?.success), story = ACTION_NARRATION[option.id];
       const actor = characters[option.characterId];
       const stateStory = success ? null : story?.failureByState?.[actor?.state] ?? (actor?.state === 'dead' ? {title: `${actor.name} ne survit pas à cette tentative`, paragraphs: [`${actor.name} ne parvient pas à mener son action à bien. Déjà blessé, il reçoit des coups auxquels il ne survit pas.`, 'Le groupe doit désormais compter avec sa mort: il ne pourra plus participer aux actions suivantes. Le retour à la décision précédente permet de reprendre avant cette tentative.']} : null);
-      const paragraphs = result?.successWithCost ? [message] : stateStory?.paragraphs ?? story?.[success ? 'success' : 'failure'] ?? (!success && actor && option.label ? failureParagraphs(option, actor, message) : null) ?? [message || (success ? 'Le groupe accomplit cette action.' : 'La tentative échoue; le groupe doit choisir une autre approche.')];
+      const paragraphs = result?.successWithCost ? [message] : stateStory?.paragraphs ?? story?.[success ? 'success' : 'failure'] ?? (!success && actor && option.label ? failureParagraphs(option, actor, message) : null) ?? [message || (success ? 'Le groupe accomplit cette action.' : 'Rien ne se passe comme prévu, et il faut trouver autre chose.')];
       const changes = [];
       Object.entries(characters).forEach(([id, c]) => {
         if (before.characters[id]?.state !== c.state) changes.push(`${c.name}: ${stateLabel(id, c.state)}.`);
@@ -283,6 +281,6 @@
       if (gameState.reinforcement) { changes.push(gameState.reinforcement); gameState.reinforcement = null; }
       if (gameState.roomId !== roomId) changes.push(`Suite du parcours: ${rooms[gameState.roomId].title}.`);
       if (!changes.length && !effects.length) changes.push(success ? 'L’action est accomplie. Le groupe peut poursuivre.' : 'L’objectif n’est pas encore atteint. Une autre approche reste possible.');
-      return { roomId, optionId: option.id, effects, check: result?.check ?? null, successWithCost: Boolean(result?.successWithCost), title: result?.successWithCost ? option.costTitle ?? 'L’objectif est atteint, au prix d’un effort supplémentaire' : stateStory?.title ?? story?.[success ? 'successTitle' : 'failureTitle'] ?? (success ? 'Le résultat de votre action' : 'La tentative rencontre un obstacle'), paragraphs, changes, failed: !success };
+      return { roomId, optionId: option.id, effects, check: result?.check ?? null, successWithCost: Boolean(result?.successWithCost), title: result?.successWithCost ? option.costTitle ?? 'Le Clan y parvient, non sans peine' : stateStory?.title ?? story?.[success ? 'successTitle' : 'failureTitle'] ?? (success ? 'Le Clan y parvient' : 'Rien ne se passe comme prévu'), paragraphs, changes, failed: !success };
     }
 

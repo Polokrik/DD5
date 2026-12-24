@@ -234,12 +234,12 @@
     }
 
     // Quelle boucle pour quel lieu : par salle si elle fait exception, sinon par décor.
-    const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route', hatchery_exit: 'souterrains' };
+    const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route' };
     const MUSIC_BY_ART = {
-      verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair'],
-      route: ['caravan', 'arena', 'lodge', 'ice_sea', 'waterdeep'],
-      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'forest'],
-      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave'],
+      verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair', 'courtyard', 'uprising'],
+      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'waterdeep'],
+      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'forest'],
+      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave', 'hoard'],
       conseil: ['council', 'dragon_audience', 'thay']
     };
     function musicFor(roomId, art) {

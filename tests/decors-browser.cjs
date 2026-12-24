@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(`file://${path.resolve(__dirname, '../index.html')}`);
     const report = await page.evaluate(() => {
-      const keys = [...new Set(Object.values(PRESENTATION.scenes).map(s => s.art).filter(Boolean))];
+      const keys = [...new Set([...Object.values(PRESENTATION.scenes).map(s => s.art).filter(Boolean), ...Object.keys(EXTRA_ART)])];
       return keys.map(key => {
         const d = getSceneArt(key).getContext('2d').getImageData(0, 0, 320, 200).data, colors = new Set();
         let holes = 0;
