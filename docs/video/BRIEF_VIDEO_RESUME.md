@@ -11,7 +11,7 @@ découpage, et reste valable pour une autre version.
 | Objet | Résumer en une vidéo courte la campagne *Tyranny of Dragons* jouée par le Clan d'Estain, de l'attaque de Verdure jusqu'à l'invitation à Thay |
 | Public | Les joueurs de la campagne et leurs proches : ils connaissent l'histoire et doivent la **reconnaître** |
 | Ton | Épique et sérieux, comme une bande-annonce de chronique; aucun humour appuyé |
-| Durée | Environ 3 minutes (version actuelle : 2:55). La limite de 1 min 30 a été levée par le MJ pour laisser place aux scènes |
+| Durée | Environ 3 minutes (version actuelle : 2:57). La limite de 1 min 30 a été levée par le MJ pour laisser place aux scènes |
 | Format | 16:9, 1920×1080, 24 ou 25 i/s. Une déclinaison 9:16 est un bonus, pas un besoin |
 | Langue | Français |
 | Voix | **Un vieux conteur** (voix de synthèse, demandée par le MJ) : [NARRATION.md](NARRATION.md) |
@@ -92,23 +92,23 @@ révolte de l'iceberg. Ne pas lui en ajouter. Après chaque ajout, recompter les
 | 4 | 0:21 | Le temple encerclé : la brume cache les réfugiés. | Ellyjobell |
 | 5 | 0:26 | Les remparts : le Clan au complet tient la ligne; les flèches, puis la magie de Darrin chassent le dragon. | Le Clan |
 | 6 | 0:31 | Duel de l'aube : Drek'Thar s'effondre, les otages courent vers les siens. | Drek'Thar |
-| 7 | 0:42 | Le camp, la nuit : Sislay montre la cage; l'officier du Culte est Darrin, qui l'ouvre. **II · La piste du trésor** | Sislay, Darrin |
-| 8 | 0:52 | Second duel sous la montagne, le dernier coup en ombre. | Drek'Thar |
+| 7 | 0:43 | Le camp, la nuit : Sislay montre la cage; l'officier du Culte est Darrin, qui l'ouvre. **II · La piste du trésor** | Sislay, Darrin |
+| 8 | 0:53 | Second duel sous la montagne, le dernier coup en ombre. | Drek'Thar |
 | 9 | 0:59 | La caravane du Culte, de la plaine aux marais; deux têtes de dragonnets sortent d'une bâche, une seconde. | Le Clan |
-| 10 | 1:07 | Le feu du marais : le poisson partagé, le récit en ombres dans la fumée, puis le Clan attise le feu et les hommes-lézards se lèvent, armés. | Le Clan |
+| 10 | 1:08 | Le feu du marais : le poisson partagé, le récit en ombres dans la fumée, puis le Clan attise le feu et les hommes-lézards se lèvent, armés. | Le Clan |
 | 11 | 1:25 | Naerytar : les hommes-lézards poussent les caisses, le Clan en jaillit, tout un peuple se dresse, les sentinelles plongent derrière le mur. | Le Clan |
 | 12 | 1:35 | Le pavillon : Talis livre la bannière. **III · Les alliés** | Ellyjobell |
-| 13 | 1:42 | Drek'Thar et Sislay s'éloignent dans la neige. | — |
+| 13 | 1:43 | Drek'Thar et Sislay s'éloignent dans la neige. | — |
 | 14 | 1:45 | L'orbe s'allume devant le pavillon. **Kairon** | Kairon |
 | 15 | 1:48 | Cumulus, puis une ombre sort d'une arche. **Malar** | Malar |
 | 16 | 1:53 | Les runes d'Eskarotha, le regard du géant. | Bjolnir |
-| 17 | 2:04 | Le Draakhorn sur Waterdeep. **IV · L'appel des dragons** | — |
-| 18 | 2:08 | Le bassin de Diderius s'éveille. | Kairon |
-| 19 | 2:15 | Même mise en scène qu'à Verdure : Bjolnir parle, mais les lances se lèvent; Arauthator tombe sur son trésor. | Bjolnir, puis tous |
-| 20 | 2:29 | Le temple de la Forêt Brumeuse : Malar jaillit de la cascade et neutralise les sentinelles. | Malar |
-| 21 | 2:36 | Le dragon vert abattu dans sa caverne; un arbre retient les pierres. | Darrin |
-| 22 | 2:44 | La lettre de Thay, le Clan face à l'est. | — |
-| 23 | 2:49 | **Le Clan d'Estain** — L'histoire reste à écrire. | — |
+| 17 | 2:05 | Le Draakhorn sur Waterdeep. **IV · L'appel des dragons** | — |
+| 18 | 2:09 | Le bassin de Diderius s'éveille. | Kairon |
+| 19 | 2:16 | Même mise en scène qu'à Verdure : Bjolnir parle, mais les lances se lèvent; Arauthator tombe sur son trésor. | Bjolnir, puis tous |
+| 20 | 2:30 | Le temple de la Forêt Brumeuse : Malar jaillit de la cascade et neutralise les sentinelles. | Malar |
+| 21 | 2:38 | Le dragon vert abattu dans sa caverne; un arbre retient les pierres. | Darrin |
+| 22 | 2:46 | La lettre de Thay, le Clan face à l'est. | — |
+| 23 | 2:52 | **Le Clan d'Estain** — L'histoire reste à écrire. | — |
 
 Laissés de côté : le tournoi d'Elturel, Rezmir, les séances du Conseil, le conseil des dragons métalliques.
 

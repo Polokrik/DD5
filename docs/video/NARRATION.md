@@ -1,9 +1,10 @@
 # L'aventure du Clan d'Estain
 
 Texte du narrateur, dit comme un ménestrel devant l'âtre : on raconte une scène, on ne décrit pas une image. 423 mots,
-2:32 de voix, pour une vidéo de 2:55. La source est `tools/video/titres.js` (`NARRATION`).
+2:33 de voix, pour une vidéo de 2:57. La source est `tools/video/titres.js` (`NARRATION`).
 
-**La voix** est celle d'un vieux sage, grave et posée. Elle est synthétique, générée en local avec Qwen3-TTS (licence
+**La voix** est celle d'un grand-père qui raconte une épopée, solennelle, choisie par le MJ parmi trois. « Thay » se dit
+« Thé », à sa demande : il n'existe pas de prononciation officielle. Elle est synthétique, générée en local avec Qwen3-TTS (licence
 Apache 2.0) à partir d'une description : elle n'imite personne. Le fichier seul, calé sur la vidéo :
 [voix-du-conteur.wav](rendu/voix-du-conteur.wav). Les sous-titres : [sous-titres.srt](rendu/sous-titres.srt).
 
@@ -28,19 +29,19 @@ s'enfuient entre les tentes en feu.
 
 **0:53** — Et quand Drek'Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.
 
-**0:59** — L'or volé, lui, roule vers le nord. Le Clan se glisse dans la caravane du Culte et la suit jusqu'au fond des
+**1:00** — L'or volé, lui, roule vers le nord. Le Clan se glisse dans la caravane du Culte et la suit jusqu'au fond des
 marais.
 
 **1:08** — Là, un peuple d'hommes-lézards partage son repas avec les voyageurs, et raconte ses morts : les
 brutaciens le massacrent, et ses maîtres dragons l'ont abandonné. Le Clan écoute, puis souffle sur sa colère comme
 on souffle sur des braises, jusqu'à ce que chacun prenne les armes.
 
-**1:25** — Cachés dans les caisses du trésor, nos héros passent les portes du château. Les couvercles sautent, et
+**1:26** — Cachés dans les caisses du trésor, nos héros passent les portes du château. Les couvercles sautent, et
 derrière eux, c'est tout un peuple qui se soulève.
 
 ## Les alliés
 
-**1:35** — Plus loin, dans la neige, Ellyjobell retrouve enfin Talis, qu'elle cherchait depuis Verdure, et qui
+**1:36** — Plus loin, dans la neige, Ellyjobell retrouve enfin Talis, qu'elle cherchait depuis Verdure, et qui
 trahit le Culte. Drek'Thar et Sislay font leurs adieux, Kairon l'occultiste se joint au Clan, et dans un château
 volant, Malar le voleur surgit de l'ombre.
 
@@ -49,21 +50,21 @@ lui parle, et convainc le géant, son époux, de se retourner contre le Culte.
 
 ## L'appel des dragons
 
-**2:05** — Alors résonne le cor qui appelle les dragons.
+**2:06** — Alors résonne le cor qui appelle les dragons.
 
-**2:08** — Kairon descend dans une crypte, verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.
+**2:09** — Kairon descend dans une crypte, verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.
 
-**2:15** — Sous les glaces du Nord, d'autres kobolds servent un dragon blanc. Bjolnir leur parle, comme à Verdure.
+**2:16** — Sous les glaces du Nord, d'autres kobolds servent un dragon blanc. Bjolnir leur parle, comme à Verdure.
 Les premiers avaient jeté leurs lances, ceux-ci les lèvent, et le dragon tombe sous les coups de ses propres
 esclaves.
 
-**2:29** — Puis vient une forêt empoisonnée, où Malar bondit sur les sentinelles avant qu'elles n'aient levé le
+**2:31** — Puis vient une forêt empoisonnée, où Malar bondit sur les sentinelles avant qu'elles n'aient levé le
 petit doigt.
 
-**2:36** — Le dragon vert s'enfuit, Darrin l'abat, la caverne s'écroule, et voilà qu'un vieil arbre reprend vie pour
+**2:38** — Le dragon vert s'enfuit, Darrin l'abat, la caverne s'écroule, et voilà qu'un vieil arbre reprend vie pour
 les abriter.
 
-**2:44** — Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?
+**2:47** — Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?
 
 *(Le titre répond : « L'histoire reste à écrire. »)*
 

@@ -78,7 +78,7 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 
 ## Vidéo du prologue
 
-« Le Clan d'Estain », 2:55, vingt-trois plans en papier découpé, de Verdure à l'invitation à Thay :
+« Le Clan d'Estain », 2:57, vingt-trois plans en papier découpé, de Verdure à l'invitation à Thay :
 [docs/video/rendu](video/rendu/) (version complète, version nue et muette, voix seule, sous-titres `.srt`, images clés). Entièrement
 dessinée et animée par code dans [tools/video](../tools/video/LISEZMOI.md). Chaque héros a son coup d'éclat, Kairon
 et Malar ont chacun leur arrivée. Une voix de vieux conteur dit la [narration](video/NARRATION.md)
@@ -115,7 +115,7 @@ Rezmir n'est ni montré ni dit (point non tranché).
 - Pixel art : redessiner les sept protagonistes au niveau de détail de Langdedrosa.
 - D'autres embranchements du type « sauvetage » (au-delà de la capture), selon les retours du MJ.
 - Découper les épisodes encore condensés (Diderius, Mer de Glace) en vraies décisions.
-- Vidéo : la voix du conteur est à écouter et valider par le MJ; musique définitive ajoutée par lui au montage.
+- Vidéo : voix choisie par le MJ (la troisième, solennelle); prononciation des noms à valider à l'écoute; musique définitive ajoutée par lui au montage.
 - Musique du jeu : à écouter et valider par le MJ.
 - Continuer les interviews du MJ par petites scènes; rien après l'invitation à Thay comme joué.
 

@@ -3,9 +3,9 @@
 // s'étire d'autant ; les gestes de fond (marche, flammes) gardent leur vitesse grâce à `clock`, le temps réel du plan.
 // PACE : [temps joué, temps dessiné] quand un plan ne doit pas s'étirer partout pareil.
 const LENGTHS = {
-  colline: 5.2, verdure: 4.4, kobolds: 12.0, brume: 4.6, remparts: 4.8, duel: 11.6, camp: 10.2, revanche: 6.4,
-  route: 8.6, marais: 17.4, naerytar: 10.2, talis: 7.4, depart: 2.7, kairon: 3.0, malar: 4.6, runes: 11.6, cor: 3.8,
-  bassin: 6.8, iceberg: 13.9, sentinelles: 6.8, caverne: 8.2, thay: 5.6, titre: 5.0
+  colline: 5.2, verdure: 4.4, kobolds: 12.0, brume: 4.6, remparts: 4.8, duel: 12.0, camp: 10.2, revanche: 6.4,
+  route: 8.6, marais: 17.4, naerytar: 10.2, talis: 7.4, depart: 2.7, kairon: 3.0, malar: 4.6, runes: 11.9, cor: 3.8,
+  bassin: 6.8, iceberg: 14.9, sentinelles: 7.3, caverne: 8.2, thay: 5.6, titre: 5.0
 };
 const WRITTEN = {
   colline: 4.1, verdure: 4.4, kobolds: 10.4, brume: 3.7, remparts: 4.1, duel: 5.5, camp: 5.5, revanche: 4.0,
@@ -15,9 +15,9 @@ const WRITTEN = {
 const PACE = {
   camp: [[0, 0], [4.4, 1.2], [6.8, 2.7], [10.2, 5.5]],
   revanche: [[0, 0], [3.9, 2.6], [6.4, 4]],
-  runes: [[0, 0], [6.9, 3.3], [11.6, 6.8]],
-  duel: [[0, 0], [4.3, .42], [6.6, 2.35], [7.4, 3], [11.6, 5.5]],
-  iceberg: [[0, 0], [7.8, 5.2], [9.7, 7.9], [10.2, 8.6], [13.9, 12.6]]
+  runes: [[0, 0], [6.8, 3.3], [11.9, 6.8]],
+  duel: [[0, 0], [4.6, .42], [7.3, 2.35], [8.2, 3], [12, 5.5]],
+  iceberg: [[0, 0], [8.8, 5.2], [10.7, 7.9], [11.2, 8.6], [14.9, 12.6]]
 };
 let clock = 0;
 const FPS = 24, NAMES = Object.keys(LENGTHS), CUTS = [0];

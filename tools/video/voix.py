@@ -2,7 +2,7 @@
 #   python voix.py dire [plan ...]      dit les phrases avec Qwen3-TTS, en local : voix/brut/<plan>.flac
 #   python voix.py caler                mesure chaque prise : voix/<plan>.flac et voix.js (durées, sous-titres)
 # Il faut : pip install qwen-tts faster-whisper librosa soundfile, ffmpeg, node, et 9 Go de mémoire.
-# La voix est synthétique : elle a été décrite en mots (un vieux sage, grave et lent), elle n'imite personne.
+# La voix est synthétique : elle a été décrite en mots (un grand-père qui raconte une épopée, solennel), elle n'imite personne.
 # voix/reference.flac en garde le timbre, pour que toutes les phrases aient la même.
 import difflib, json, re, subprocess, sys, unicodedata
 from pathlib import Path
@@ -13,7 +13,7 @@ REFERENCE = ("Approchez, et écoutez l'aventure du Clan d'Estain. Ils escortaien
              "lorsque soudain retentit le rugissement d'un dragon.")
 # Les noms, écrits comme on les dit.
 SAY = {'Bjolnir': 'Biolnir', 'Drek’Thar': 'Drek-Tar', 'Ellyjobell': 'Élijobelle', 'Langdedrosa': 'Langdédrosa', 'Sislay': 'Sislé',
-       'Kairon': 'Kaïron', 'Talis': 'Talisse', 'Darrin': 'Darrine', 'Thay': 'Taï'}
+       'Kairon': 'Kaïron', 'Talis': 'Talisse', 'Darrin': 'Darrine', 'Thay': 'Thé'}
 WIDTH = 84  # signes par sous-titre, sur deux lignes au plus
 LINKS = {'et', 'que', 'où', 'sous', 'avant', 'dans', 'pour', 'qui'}
 

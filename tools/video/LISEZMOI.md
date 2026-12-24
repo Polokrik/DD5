@@ -1,6 +1,6 @@
 # Vidéo du prologue
 
-« Le Clan d'Estain », 2:55, en papier découpé. Tout est dessiné par code, sans image extérieure.
+« Le Clan d'Estain », 2:57, en papier découpé. Tout est dessiné par code, sans image extérieure.
 
 - `papier.js` : le moteur (papier, ombres, bords déchirés), les sept héros articulés, le dragon, les petits rôles.
 - `plans.js` : les vingt-trois plans, dans l'ordre, et leurs durées (`LENGTHS`), calées sur la voix. `PACE` règle le rythme
