@@ -82,7 +82,7 @@
               "dc": 14
             },
             "intent": "Suivre l’affrontement rapporté : vaincre les adversaires, capturer Rezmir et interroger le mage rouge survivant. Le D20 mesure la coordination, pas un nouveau résultat de bataille. Échec : moral −1 et chaos +1; l’enquête se poursuit.",
-            "riskText": "Cette lecture conserve les issues attestées : Rezmir est capturé puis se suicide, un mage rouge survit comme prisonnier. Le jet n’ajoute aucune mort de compagnon.",
+            "riskText": "Cette lecture conserve les issues attestées : Rezmir choisit la mort en captivité, un mage rouge survit comme prisonnier. Le jet n’ajoute aucune mort de compagnon.",
             "source": "JDR DD5 2023.xlsx — Tyranny of dragons!240:251",
             "onSuccess": {
               "gotoRoom": "skyreach_dragon",
@@ -94,7 +94,7 @@
                 "moraleGroupe": -1,
                 "chaos": 1
               },
-              "message": "L’assaut manque de coordination et éprouve le Clan. Les adversaires sont néanmoins vaincus; Rezmir est capturé puis se suicide. Le mage rouge survivant et le livre Derrière la Porte de Fer livrent les renseignements nécessaires à la poursuite de l’enquête."
+              "message": "L’assaut manque de coordination et éprouve le Clan. Les adversaires sont néanmoins vaincus; Rezmir choisit la mort en captivité. Le mage rouge survivant et le livre Derrière la Porte de Fer livrent les renseignements nécessaires à la poursuite de l’enquête."
             }
           }
         ],

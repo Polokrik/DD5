@@ -1636,7 +1636,7 @@
   "hunting_lodge": {
     "id": "hunting_lodge",
     "title": "Le pavillon de Talis",
-    "description": "Le portail mène au froid et au pavillon de Talis, amie d’enfance d’Ellyjobell. Talis accepte de trahir le Culte et indique Parnast et le château volant.",
+    "description": "Le portail mène au froid et au pavillon de Talis, qu’Ellyjobell connaît depuis l’enfance. Talis accepte de trahir le Culte et indique Parnast et le château volant.",
     "source": "JDR DD5 2023.xlsx — Tyranny of dragons!189:205",
     "objects": [
       "Talis",
@@ -1684,7 +1684,7 @@
   "skyreach_chronicle": {
     "id": "skyreach_chronicle",
     "title": "Du château volant à Waterdeep",
-    "description": "Eskarotha convainc Blagothkus de combattre le Culte. Rezmir est capturé puis se suicide. Les hommes de Blagothkus capturent Glazael. Le groupe repart vers Waterdeep, via Secomber.",
+    "description": "Eskarotha convainc Blagothkus de combattre le Culte. Rezmir choisit la mort en captivité. Les hommes de Blagothkus capturent Glazael. Le groupe repart vers Waterdeep, via Secomber.",
     "source": "JDR DD5 2023.xlsx — Tyranny of dragons!229:259",
     "objects": [
       "chronique du château volant"

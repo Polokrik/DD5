@@ -4,7 +4,7 @@
     "cult_trail": {
       "paragraphs": [
         "Au lendemain de la nuit de Verdure, le gouverneur Nighthill réunit le Clan. Les pillards sont partis avec l’or de la ville et des prisonniers, et il veut savoir où. Un jeune apprenti s’avance à son tour : son maître, le moine Leosin Erlanthar, enquêtait sur ces hommes, et personne ne l’a revu depuis l’attaque.",
-        "Ellyjobell, elle, a une autre question sur les lèvres. Elle cherche Talis, qu’elle connaît depuis l’enfance, et demande si l’apprenti ne l’aurait pas vu passer parmi les captifs. Il l’ignore. La compagnie prend donc la route avec un moine à sauver, un trésor à suivre, et cette question sans réponse.",
+        "Ellyjobell, elle, a une autre question sur les lèvres. Elle cherche Talis, qu’elle connaît depuis l’enfance, et demande si, parmi les captifs, l’apprenti n’aurait pas aperçu ce visage. Il l’ignore. La compagnie prend donc la route avec un moine à sauver, un trésor à suivre, et cette question sans réponse.",
         "Un soir, une lueur tremble entre les arbres : un feu de camp, et des pillards autour. Le combat est bref. Un survivant finit par parler, et décrit un camp au sud, au pied des falaises, où s’entasse un butin promis à la Reine des Dragons. Il y a des sentinelles, et des prisonniers. Il reste à s’en approcher sans réveiller toute une armée."
       ],
       "observations": [
@@ -611,7 +611,7 @@
           "id": "retour-preuves",
           "title": "Ce que le Clan peut rapporter",
           "paragraphs": [
-            "Les aventuriers connaissent les noms des Dragophones, la place des mages rouges dans le projet et l’existence d’un texte décrivant un sacrifice d’âmes. Rezmir a été capturé puis s’est suicidé; l’autre prisonnier, un mage rouge, a livré des informations sur les divisions de son ordre. Ces découvertes permettent de présenter au Conseil une menace plus précise que les premiers témoignages de Verdure."
+            "Les aventuriers connaissent les noms des Dragophones, la place des mages rouges dans le projet et l’existence d’un texte décrivant un sacrifice d’âmes. Rezmir a choisi la mort en captivité; l’autre prisonnier, un mage rouge, a livré des informations sur les divisions de son ordre. Ces découvertes permettent de présenter au Conseil une menace plus précise que les premiers témoignages de Verdure."
           ],
           "source": "JDR DD5 2023.xlsx — Tyranny of dragons!195;247:251"
         },
@@ -1448,7 +1448,7 @@
     "skyreach-partage": {
       "successTitle": "Le Clan emporte une part du trésor",
       "success": [
-        "Les chaînes se referment sur Glazael, et le Clan se sert. Des pièces, des bijoux, une dent en souvenir. Bjolnir a protesté, puis il s’est tu.",
+        "Les chaînes se referment sur Glazael, et le Clan se sert. Des richesses, des trophées, tout ce qui tient dans un sac. Bjolnir a protesté, puis il s’est tu.",
         "Les sacs sont lourds et les cœurs légers, ou presque. Les Ménestrels finiront bien par l’apprendre. Le nain, lui, regarde ailleurs.",
         "Blagothkus les dépose près de Secomber, à quelques jours de Waterdeep. Puis le château remonte, avec un dragon captif dans son ventre."
       ]
@@ -1562,7 +1562,7 @@
       "successTitle": "Le Clan descend dans les galeries de l’iceberg",
       "success": [
         "Au matin, le chef du village montre la mer aux étrangers. On s’en va, bien poliment. Et l’on revient, invisible et sans bruit, car Kairon et Ellyjobell ont mêlé leurs sorts. Sous la grande tente, un trou s’ouvre dans la glace.",
-        "Crampons aux pieds, le Clan descend. Des voix montent, des coups de pioche, des centaines de petites pattes. Il y a là-dessous tout un peuple au travail, et un navire entier pris dans le cœur de l’iceberg.",
+        "Crampons aux pieds, le Clan descend. Des voix montent, et le bruit de centaines de petites pattes. Il y a là-dessous tout un peuple au travail, et un navire entier pris dans le cœur de l’iceberg.",
         "Maccath est quelque part au milieu. Mais à regarder ces kobolds courber l’échine, on se demande si tous servent leur maître de bon cœur."
       ]
     },
