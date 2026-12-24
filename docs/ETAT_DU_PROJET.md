@@ -87,10 +87,12 @@ Rezmir n'est ni montré ni dit (point non tranché).
   ligne 203), Kairon arrive, Drek'Thar et Sislay partent (« Lunaaz » dans le journal = Sislay).
   Malar (= Malaar) arrive à Cumulus (ligne 226).
 - Bjolnir refuse de tuer; il obtient la reddition des kobolds à Verdure et persuade ceux de Cumulus
-  de ne pas combattre. À l'iceberg, c'est lui qui mène leur révolte contre Arauthator; le journal
-  (*Rise of Tiamat*, ligne 143) ajoute que Malar a fini de les convaincre. À Cumulus, il lit les runes naines, parle à Eskarotha et convainc Blagothkus
+  de ne pas combattre. À Cumulus, il lit les runes naines, parle à Eskarotha et convainc Blagothkus
   (orgueil des géants, prétention à dominer les dragons, opposition probable d'Eskarotha); il défend
   Glazael et refuse le partage du trésor, que les autres tentent de prendre.
+- Révolte des kobolds de l'iceberg : dans la vidéo, Bjolnir la mène, Malar à ses côtés. Dans le jeu, Bjolnir
+  tente et Malar obtient leur adhésion, comme au journal (*Rise of Tiamat*, lignes 142-143). Différence
+  voulue par le MJ : ne pas aligner l'un sur l'autre.
 - Force 17 de Bjolnir et Kairon avant les gantelets : reconstruction validée par le MJ.
 - À Naerytar, les aventuriers ont provoqué le soulèvement des hommes-lézards.
 - Sislay a eu l'idée d'infiltrer le camp des pillards pour libérer Leosin;
