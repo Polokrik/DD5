@@ -73,11 +73,12 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 
 ## Vidéo du prologue
 
-« Le Clan d'Estain », 2:50, vingt-trois plans en papier découpé, de Verdure à l'invitation à Thay :
-[docs/video/rendu](video/rendu/) (avec titres, sans titres et muette, narration `.srt`, images clés). Entièrement
+« Le Clan d'Estain », 2:55, vingt-trois plans en papier découpé, de Verdure à l'invitation à Thay :
+[docs/video/rendu](video/rendu/) (version complète, version nue et muette, voix seule, sous-titres `.srt`, images clés). Entièrement
 dessinée et animée par code dans [tools/video](../tools/video/LISEZMOI.md). Chaque héros a son coup d'éclat, Kairon
-et Malar ont chacun leur arrivée. À l'écran, seulement des titres; le récit est une [narration](video/NARRATION.md)
-que le MJ posera au montage, avec sa musique. Règles : [brief](video/BRIEF_VIDEO_RESUME.md). Le genre de Talis et de
+et Malar ont chacun leur arrivée. Une voix de vieux conteur dit la [narration](video/NARRATION.md)
+(synthèse locale, Qwen3-TTS, Apache 2.0), sous-titrée en français. La musique est provisoire : le MJ mettra la
+sienne au montage. Règles : [brief](video/BRIEF_VIDEO_RESUME.md). Le genre de Talis et de
 Rezmir n'est ni montré ni dit (point non tranché).
 
 ## Précisions du MJ (canon confirmé)
@@ -110,7 +111,7 @@ Rezmir n'est ni montré ni dit (point non tranché).
   Glazael à Cumulus; redessiner les sept protagonistes au niveau de détail de Langdedrosa.
 - D'autres embranchements du type « sauvetage » (au-delà de la capture), selon les retours du MJ.
 - Découper les épisodes encore condensés (Diderius, Mer de Glace) en vraies décisions.
-- Vidéo : voix et musique ajoutées par le MJ au montage.
+- Vidéo : la voix du conteur est à écouter et valider par le MJ; musique définitive ajoutée par lui au montage.
 - Musique du jeu : à écouter et valider par le MJ.
 - Continuer les interviews du MJ par petites scènes; rien après l'invitation à Thay comme joué.
 
