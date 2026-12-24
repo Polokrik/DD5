@@ -10,17 +10,23 @@ const TITLES = {
 };
 // La voix du narrateur : [plan, décalage dans le plan, texte]. Jamais affichée ; elle sort en .srt pour le montage.
 const NARRATION = [
-  ['colline', .4, 'Approchez, et écoutez la geste du Clan d’Estain. Ils escortaient un marchand vers Verdure, lorsque soudain retentit le rugissement d’un dragon.', 8.9],
-  ['brume', .6, 'Ellyjobell lève un brouillard si épais que les réfugiés s’échappent sous le nez des pillards, et le Clan court aux remparts repousser la bête.', 7.7],
-  ['duel', .8, 'À l’aube, Drek’Thar affronte Langdedrosa pour sauver les otages, et laisse son honneur dans la poussière.', 6.8],
-  ['camp', 1.6, 'La nuit venue, sur une idée de Sislay, Darrin se glisse déguisé dans le camp ennemi, et les prisonniers s’enfuient entre les tentes en feu.', 8.1],
-  ['revanche', 3, 'Et quand Drek’Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.', 5.3],
-  ['talis', .3, 'Au milieu des neiges, Ellyjobell retrouve enfin Talis, qui trahit le Culte. Drek’Thar et Sislay font leurs adieux, Kairon l’occultiste se joint au Clan, et Malar le voleur surgit de l’ombre.', 11.9],
-  ['runes', -.2, 'Au-dessus des nuages vole un château que porte l’âme d’une morte. Bjolnir lui parle, et le géant, son époux, se retourne contre le Culte.', 8.9],
-  ['bassin', -.4, 'Kairon verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.', 4.8],
-  ['iceberg', 0, 'Au cœur d’un iceberg, Malar harangue les kobolds, et le dragon blanc tombe sous les coups de ses propres esclaves.', 7],
+  ['colline', .5, 'Approchez, et écoutez l’aventure du Clan d’Estain. Ils escortaient un marchand vers Verdure, lorsque soudain retentit le rugissement d’un dragon.', 9],
+  ['kobolds', .2, 'Dans les rues en flammes, des kobolds encerclent une famille. Bjolnir s’interpose, refuse de tuer, et leur parle si bien que, l’un après l’autre, ils jettent leurs lances.', 11],
+  ['brume', .1, 'Au temple, Ellyjobell lève un brouillard si épais que les réfugiés s’échappent sous le nez des pillards, et le Clan court aux remparts repousser la bête.', 8.6],
+  ['duel', .3, 'À l’aube, Langdedrosa réclame un duel contre la vie de ses otages. Drek’Thar s’avance, se bat jusqu’à s’écrouler, et sauve les prisonniers, mais il laisse son honneur dans la poussière.', 11.4],
+  ['camp', 1.5, 'La nuit venue, sur une idée de Sislay, Darrin se glisse déguisé dans le camp ennemi, et les prisonniers s’enfuient entre les tentes en feu.', 8.1],
+  ['revanche', 1.8, 'Et quand Drek’Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.', 5.3],
+  ['route', 1.6, 'L’or volé, lui, roule vers le nord. Le Clan se glisse dans la caravane du Culte et la suit jusqu’au fond des marais.', 7.3],
+  ['marais', .6, 'Là, un peuple d’hommes-lézards partage son repas avec les voyageurs, et raconte ses morts : les brutaciens le massacrent, et ses maîtres dragons l’ont abandonné. Le Clan écoute, puis souffle sur sa colère comme on souffle sur des braises, jusqu’à ce que chacun prenne les armes.', 16.7],
+  ['naerytar', .4, 'Cachés dans les caisses du trésor, nos héros passent les portes du château. Les couvercles sautent, et derrière eux, c’est tout un peuple qui se soulève.', 9.2],
+  ['talis', .3, 'Plus loin, dans la neige, Ellyjobell retrouve enfin Talis, qu’elle cherchait depuis Verdure, et qui trahit le Culte. Drek’Thar et Sislay font leurs adieux, Kairon l’occultiste se joint au Clan, et dans un château volant, Malar le voleur surgit de l’ombre.', 15.8],
+  ['runes', .3, 'C’est l’âme d’une morte qui porte ce château au-dessus des nuages. Bjolnir la reconnaît dans les runes, lui parle, et convainc le géant, son époux, de se retourner contre le Culte.', 11.3],
+  ['cor', .3, 'Alors résonne le cor qui appelle les dragons.', 3],
+  ['bassin', .2, 'Kairon descend dans une crypte, verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.', 6.3],
+  ['iceberg', .3, 'Sous les glaces du Nord, d’autres kobolds servent un dragon blanc. Bjolnir leur parle, comme à Verdure. Les premiers avaient jeté leurs lances, ceux-ci les lèvent, et le dragon tombe sous les coups de ses propres esclaves.', 14],
+  ['sentinelles', .4, 'Puis vient une forêt empoisonnée, où Malar bondit sur les sentinelles avant qu’elles n’aient levé le petit doigt.', 6.4],
   ['caverne', .2, 'Le dragon vert s’enfuit, Darrin l’abat, la caverne s’écroule, et voilà qu’un vieil arbre reprend vie pour les abriter.', 7.6],
-  ['thay', .9, 'Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?', 4.1]
+  ['thay', .6, 'Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?', 4.2]
 ].map(([name, offset, text, length]) => { const start = CUTS[NAMES.indexOf(name)] + offset; return { start, end: start + length, text }; });
 
 // Lettres découpées une à une, posées sur l'image avec leur ombre.

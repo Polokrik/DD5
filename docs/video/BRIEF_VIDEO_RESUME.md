@@ -11,7 +11,7 @@ découpage, et reste valable pour une autre version.
 | Objet | Résumer en une vidéo courte la campagne *Tyranny of Dragons* jouée par le Clan d'Estain, de l'attaque de Verdure jusqu'à l'invitation à Thay |
 | Public | Les joueurs de la campagne et leurs proches : ils connaissent l'histoire et doivent la **reconnaître** |
 | Ton | Épique et sérieux, comme une bande-annonce de chronique; aucun humour appuyé |
-| Durée | **1 min 30 maximum** (version actuelle : 1:29,9) |
+| Durée | Environ 3 minutes (version actuelle : 2:50). La limite de 1 min 30 a été levée par le MJ pour laisser place aux scènes |
 | Format | 16:9, 1920×1080, 24 ou 25 i/s. Une déclinaison 9:16 est un bonus, pas un besoin |
 | Langue | Français |
 | Voix | **Un narrateur**, ajouté au montage par le MJ : [NARRATION.md](NARRATION.md) |
@@ -44,7 +44,7 @@ Les silhouettes doivent se reconnaître **sans gros plan**, à la forme. Une sil
 | **Darrin Kloumsihande** | Ensorceleur (magie sauvage) | Fin, mains ouvertes, éclats de magie détachés autour des mains | Toute la vidéo |
 | **Sislay Baite** | Demi-orque rôdeuse | Athlétique, arc courbé, rapière basse, carquois | Jusqu'au pavillon (plan 10) |
 | **Kairon Erudit** | Tieffelin occultiste | Grand, cornes, long manteau fendu, bâton, queue | À partir du plan 11 |
-| **Malar** | Semi-elfe roublard | Fin, posture basse, cape asymétrique, longue rapière | À partir du plan 12 |
+| **Malar** | Semi-elfe roublard | Fin, posture basse, cape asymétrique, longue rapière | À partir du plan 15 |
 
 Adversaires et alliés qui apparaissent :
 - **Lennithon**, dragon bleu au-dessus de Verdure : foudre bleue contre incendie orange.
@@ -74,40 +74,43 @@ Fil visuel : **une couleur par acte**.
   une scène (« lorsque soudain retentit le rugissement d'un dragon »), on ne commente pas l'image. Modèle de ton :
   l'ouverture de la [chronique](../CHRONIQUE_CAMPAGNE.md), écrite par le MJ.
 - **Ni slogans, ni légendes d'images** (« Ellyjobell et la brume »), ni suites de phrases de trois mots.
-- **Garder des silences** : 80 s de voix au plus. Pour ajouter un épisode au récit, en retirer un autre.
+- **Garder un souffle** entre deux passages : la voix ne couvre jamais toute la vidéo.
 - **À l'écran, presque rien** : grandes lettres de papier crème, deux secondes environ, jamais en bas d'écran.
 - « Tomber » se dit d'un duel perdu comme d'une mort : préférer « perdre », « périr », « abattre ». « Soulever »
   seul prête à confusion : dire « se soulever » ou « pousser à la révolte ».
 
 ## 6. Découpage
 
-Chaque héros a au moins un coup d'éclat; Bjolnir n'en a pas plus que les autres. Aucun héros ne domine : après chaque ajout, recompter
-les moments de chacun. Durées dans `tools/video/plans.js`.
+Chaque héros a au moins un coup d'éclat. Bjolnir en a trois, à la demande du MJ : les kobolds de Verdure, les runes, la
+révolte de l'iceberg. Ne pas lui en ajouter. Après chaque ajout, recompter les moments de chacun. Durées dans `tools/video/plans.js`.
 
 | # | Départ | Image et titre | À l'honneur |
 | --- | --- | --- | --- |
 | 1 | 0:00 | Le convoi s'arrête : une colonne de fumée à l'horizon. | — |
 | 2 | 0:05 | Verdure en flammes, le dragon bleu, la foudre. **I · Verdure** | — |
-| 3 | 0:09 | Le temple encerclé : la brume cache les réfugiés. | Ellyjobell |
-| 4 | 0:12,5 | Les remparts : le Clan au complet tient la ligne; les flèches, puis la magie de Darrin chassent le dragon. | Le Clan |
-| 5 | 0:17 | Duel de l'aube : Drek'Thar s'effondre, les otages courent vers les siens. | Drek'Thar |
-| 6 | 0:23 | Le camp, la nuit : Sislay montre la cage; l'officier du Culte est Darrin, qui l'ouvre. **II · La piste du trésor** | Sislay, Darrin |
-| 7 | 0:30 | Second duel sous la montagne, le dernier coup en ombre. | Drek'Thar |
-| 8 | 0:34,5 | Naerytar : le Clan jaillit des caisses, les hommes-lézards se dressent, les sentinelles plongent derrière le mur. | Le Clan |
-| 9 | 0:39,5 | Le pavillon : Talis livre la bannière. **III · Les alliés** | Ellyjobell |
-| 10 | 0:44,5 | Drek'Thar et Sislay s'éloignent dans la neige. | — |
-| 11 | 0:47 | L'orbe s'allume devant le pavillon. **Kairon** | Kairon |
-| 12 | 0:49 | Cumulus, puis une ombre sort d'une arche. **Malar** | Malar |
-| 13 | 0:53 | Les runes d'Eskarotha, le regard du géant. | Bjolnir |
-| 14 | 1:00 | Le Draakhorn sur Waterdeep. **IV · L'appel des dragons** | — |
-| 15 | 1:02,5 | Le bassin de Diderius s'éveille. | Kairon |
-| 16 | 1:07 | Les kobolds lèvent leurs piques; Arauthator tombe sur son trésor. | Malar, puis tous |
-| 17 | 1:14 | Le dragon vert abattu dans sa caverne; un arbre retient les pierres. | Darrin |
-| 18 | 1:21 | La lettre de Thay, le Clan face à l'est. | — |
-| 19 | 1:26 | **Le Clan d'Estain** — L'histoire reste à écrire. | — |
+| 3 | 0:09 | Une famille encerclée : Bjolnir s'interpose, baisse son marteau, les lances tombent une à une. | Bjolnir |
+| 4 | 0:21 | Le temple encerclé : la brume cache les réfugiés. | Ellyjobell |
+| 5 | 0:25 | Les remparts : le Clan au complet tient la ligne; les flèches, puis la magie de Darrin chassent le dragon. | Le Clan |
+| 6 | 0:30 | Duel de l'aube : Drek'Thar s'effondre, les otages courent vers les siens. | Drek'Thar |
+| 7 | 0:42 | Le camp, la nuit : Sislay montre la cage; l'officier du Culte est Darrin, qui l'ouvre. **II · La piste du trésor** | Sislay, Darrin |
+| 8 | 0:50 | Second duel sous la montagne, le dernier coup en ombre. | Drek'Thar |
+| 9 | 0:55 | La caravane du Culte, de la plaine aux marais; deux têtes de dragonnets sortent d'une bâche, une seconde. | Le Clan |
+| 10 | 1:04 | Le feu du marais : le poisson partagé, le récit en ombres dans la fumée, puis le Clan attise le feu et les hommes-lézards se lèvent, armés. | Le Clan |
+| 11 | 1:21 | Naerytar : les hommes-lézards poussent les caisses, le Clan en jaillit, tout un peuple se dresse, les sentinelles plongent derrière le mur. | Le Clan |
+| 12 | 1:31 | Le pavillon : Talis livre la bannière. **III · Les alliés** | Ellyjobell |
+| 13 | 1:38 | Drek'Thar et Sislay s'éloignent dans la neige. | — |
+| 14 | 1:41 | L'orbe s'allume devant le pavillon. **Kairon** | Kairon |
+| 15 | 1:44 | Cumulus, puis une ombre sort d'une arche. **Malar** | Malar |
+| 16 | 1:49 | Les runes d'Eskarotha, le regard du géant. | Bjolnir |
+| 17 | 2:01 | Le Draakhorn sur Waterdeep. **IV · L'appel des dragons** | — |
+| 18 | 2:05 | Le bassin de Diderius s'éveille. | Kairon |
+| 19 | 2:11 | Même mise en scène qu'à Verdure : Bjolnir parle, mais les lances se lèvent; Arauthator tombe sur son trésor. | Bjolnir, puis tous |
+| 20 | 2:26 | Le temple de la Forêt Brumeuse : Malar jaillit de la cascade et neutralise les sentinelles. | Malar |
+| 21 | 2:33 | Le dragon vert abattu dans sa caverne; un arbre retient les pierres. | Darrin |
+| 22 | 2:41 | La lettre de Thay, le Clan face à l'est. | — |
+| 23 | 2:46 | **Le Clan d'Estain** — L'histoire reste à écrire. | — |
 
-Laissés de côté pour tenir la durée : la reddition des kobolds de Verdure, le tournoi d'Elturel, la caravane
-(et donc Boule et Bill), Rezmir, le conseil des dragons métalliques.
+Laissés de côté : le tournoi d'Elturel, Rezmir, les séances du Conseil, le conseil des dragons métalliques.
 
 ## 7. Ce qui est livré
 

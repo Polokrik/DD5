@@ -1,51 +1,72 @@
-# La geste du Clan d'Estain
+# L'aventure du Clan d'Estain
 
 Texte du narrateur, à dire comme un ménestrel devant l'âtre : on raconte une scène, on ne décrit pas une image. Il
-n'est jamais affiché. 221 mots, environ 80 s à un débit posé, pour 1 min 30 de vidéo. Les temps sont dans
-[narration.srt](rendu/narration.srt); la source est `tools/video/titres.js` (`NARRATION`).
+n'est jamais affiché. 423 mots, environ 2 min 35 de voix à un débit posé, pour 2:50 de vidéo. Les temps précis sont
+dans [narration.srt](rendu/narration.srt); la source est `tools/video/titres.js` (`NARRATION`).
 
 ## Verdure
 
-**0:00** — Approchez, et écoutez la geste du Clan d'Estain. Ils escortaient un marchand vers Verdure, lorsque soudain
-retentit le rugissement d'un dragon.
+**0:00** — Approchez, et écoutez l'aventure du Clan d'Estain. Ils escortaient un marchand vers Verdure, lorsque
+soudain retentit le rugissement d'un dragon.
 
-**0:10** — Ellyjobell lève un brouillard si épais que les réfugiés s'échappent sous le nez des pillards, et le Clan
-court aux remparts repousser la bête.
+**0:09** — Dans les rues en flammes, des kobolds encerclent une famille. Bjolnir s'interpose, refuse de tuer, et
+leur parle si bien que, l'un après l'autre, ils jettent leurs lances.
 
-**0:18** — À l'aube, Drek'Thar affronte Langdedrosa pour sauver les otages, et laisse son honneur dans la poussière.
+**0:21** — Au temple, Ellyjobell lève un brouillard si épais que les réfugiés s'échappent sous le nez des pillards,
+et le Clan court aux remparts repousser la bête.
+
+**0:30** — À l'aube, Langdedrosa réclame un duel contre la vie de ses otages. Drek'Thar s'avance, se bat jusqu'à
+s'écrouler, et sauve les prisonniers, mais il laisse son honneur dans la poussière.
 
 ## La piste du trésor
 
-**0:25** — La nuit venue, sur une idée de Sislay, Darrin se glisse déguisé dans le camp ennemi, et les prisonniers
+**0:43** — La nuit venue, sur une idée de Sislay, Darrin se glisse déguisé dans le camp ennemi, et les prisonniers
 s'enfuient entre les tentes en feu.
 
-**0:33** — Et quand Drek'Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.
+**0:52** — Et quand Drek'Thar retrouve son vainqueur sous la montagne, il lui reprend son honneur.
 
-*(Le narrateur se tait : le Clan jaillit des caisses de Naerytar et tout un peuple se lève.)*
+**0:57** — L'or volé, lui, roule vers le nord. Le Clan se glisse dans la caravane du Culte et la suit jusqu'au fond des
+marais.
+
+**1:05** — Là, un peuple d'hommes-lézards partage son repas avec les voyageurs, et raconte ses morts : les
+brutaciens le massacrent, et ses maîtres dragons l'ont abandonné. Le Clan écoute, puis souffle sur sa colère comme
+on souffle sur des braises, jusqu'à ce que chacun prenne les armes.
+
+**1:22** — Cachés dans les caisses du trésor, nos héros passent les portes du château. Les couvercles sautent, et
+derrière eux, c'est tout un peuple qui se soulève.
 
 ## Les alliés
 
-**0:40** — Au milieu des neiges, Ellyjobell retrouve enfin Talis, qui trahit le Culte. Drek'Thar et Sislay font leurs
-adieux, Kairon l'occultiste se joint au Clan, et Malar le voleur surgit de l'ombre.
+**1:32** — Plus loin, dans la neige, Ellyjobell retrouve enfin Talis, qu'elle cherchait depuis Verdure, et qui
+trahit le Culte. Drek'Thar et Sislay font leurs adieux, Kairon l'occultiste se joint au Clan, et dans un château
+volant, Malar le voleur surgit de l'ombre.
 
-**0:53** — Au-dessus des nuages vole un château que porte l'âme d'une morte. Bjolnir lui parle, et le géant, son époux,
-se retourne contre le Culte.
+**1:49** — C'est l'âme d'une morte qui porte ce château au-dessus des nuages. Bjolnir la reconnaît dans les runes,
+lui parle, et convainc le géant, son époux, de se retourner contre le Culte.
 
 ## L'appel des dragons
 
-**1:02** — Kairon verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.
+**2:01** — Alors résonne le cor qui appelle les dragons.
 
-**1:07** — Au cœur d'un iceberg, Malar harangue les kobolds, et le dragon blanc tombe sous les coups de ses propres
+**2:05** — Kairon descend dans une crypte, verse son sang dans un bassin vide, et le monde se dévoile à ses yeux.
+
+**2:12** — Sous les glaces du Nord, d'autres kobolds servent un dragon blanc. Bjolnir leur parle, comme à Verdure.
+Les premiers avaient jeté leurs lances, ceux-ci les lèvent, et le dragon tombe sous les coups de ses propres
 esclaves.
 
-**1:14** — Le dragon vert s'enfuit, Darrin l'abat, la caverne s'écroule, et voilà qu'un vieil arbre reprend vie pour les
-abriter.
+**2:26** — Puis vient une forêt empoisonnée, où Malar bondit sur les sentinelles avant qu'elles n'aient levé le
+petit doigt.
 
-**1:22** — Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?
+**2:33** — Le dragon vert s'enfuit, Darrin l'abat, la caverne s'écroule, et voilà qu'un vieil arbre reprend vie pour
+les abriter.
+
+**2:41** — Et maintenant, les mages rouges de Thay les invitent. Iront-ils ?
 
 *(Le titre répond : « L'histoire reste à écrire. »)*
 
 ---
 
-Le ton vient de l'ouverture de la [chronique](../CHRONIQUE_CAMPAGNE.md), écrite par le MJ. Les faits en viennent aussi;
-l'idée d'infiltrer le camp est attribuée à Sislay par le MJ.
+Le ton vient de l'ouverture de la [chronique](../CHRONIQUE_CAMPAGNE.md), écrite par le MJ. Les faits en viennent
+aussi, avec deux précisions du MJ : l'idée d'infiltrer le camp est de Sislay, et c'est Bjolnir qui mène la révolte
+des kobolds de l'iceberg (le journal, ligne 143, dit que Malar a fini de les convaincre : il est à ses côtés à
+l'image).

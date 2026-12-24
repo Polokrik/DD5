@@ -1,16 +1,22 @@
 // Les plans du prologue, dans l'ordre. Chaque plan : (g, t, d), t en secondes depuis le début du plan.
-// WRITTEN : la durée pour laquelle chaque plan est dessiné. LENGTHS : la durée jouée, calée sur la voix ; le plan
-// ralentit ou accélère d'autant. Pour allonger ou raccourcir un plan, ne changer que LENGTHS.
+// WRITTEN : la durée pour laquelle chaque plan est dessiné. LENGTHS : la durée jouée, calée sur la voix. Le plan
+// s'étire d'autant ; les gestes de fond (marche, flammes) gardent leur vitesse grâce à `clock`, le temps réel du plan.
+// PACE : [temps joué, temps dessiné] quand un plan ne doit pas s'étirer partout pareil.
 const LENGTHS = {
-  colline: 4.8, verdure: 4.2, brume: 3.7, remparts: 4.1, duel: 6.4, camp: 6.9, revanche: 4.6,
-  naerytar: 4.8, talis: 5.0, depart: 2.3, kairon: 2.4, malar: 3.6, runes: 7.2, cor: 2.4,
-  bassin: 4.6, iceberg: 7.0, caverne: 7.0, thay: 4.8, titre: 4.1
+  colline: 5.2, verdure: 4.6, kobolds: 11.6, brume: 4.4, remparts: 4.8, duel: 11.6, camp: 8.2, revanche: 5.6,
+  route: 8.6, marais: 17.4, naerytar: 10.0, talis: 6.8, depart: 3.2, kairon: 3.0, malar: 4.6, runes: 11.8, cor: 3.8,
+  bassin: 6.6, iceberg: 14.6, sentinelles: 7.0, caverne: 7.8, thay: 5.4, titre: 4.4
 };
 const WRITTEN = {
-  colline: 4.1, verdure: 4.4, brume: 3.7, remparts: 4.1, duel: 5.5, camp: 5.5, revanche: 4.0,
-  naerytar: 5.4, talis: 6.0, depart: 2.6, kairon: 2.7, malar: 4.2, runes: 6.8, cor: 2.6,
-  bassin: 5.2, iceberg: 6.4, caverne: 7.1, thay: 5.3, titre: 4.3
+  colline: 4.1, verdure: 4.4, kobolds: 10.4, brume: 3.7, remparts: 4.1, duel: 5.5, camp: 5.5, revanche: 4.0,
+  route: 8.2, marais: 15.2, naerytar: 8.7, talis: 6.0, depart: 2.6, kairon: 2.7, malar: 4.2, runes: 6.8, cor: 2.6,
+  bassin: 5.2, iceberg: 12.6, sentinelles: 6.8, caverne: 7.1, thay: 5.3, titre: 4.3
 };
+const PACE = {
+  duel: [[0, 0], [4.2, .42], [7.4, 3], [11.6, 5.5]],
+  iceberg: [[0, 0], [8.2, 5.2], [10.3, 7.9], [10.8, 8.6], [14.6, 12.6]]
+};
+let clock = 0;
 const FPS = 24, NAMES = Object.keys(LENGTHS), CUTS = [0];
 Object.values(LENGTHS).forEach(d => CUTS.push(Math.round((CUTS.at(-1) + d) * FPS) / FPS));
 const DURATION = CUTS.at(-1);
@@ -70,10 +76,14 @@ const lid = () => bake('couvercle2', [-230, -40, 230, 20], q => { cut(q, rect(-2
 const snowSet = (g, cam) => { at(g, cam, .1, () => put(g, sky('neige', ['#2c3b56', '#46597a', '#7288a0', '#a9b9c1'], { to: 820 }))); at(g, cam, .3, () => { put(g, hills('neige', 760, '#8ea2b2', 190, { peak: true })); for (let i = 0; i < 12; i++) put(g, pine(i, '#3b5560'), 40 + i * 175, 840, { s: .8 + i % 3 * .16 }); }); };
 const lodge = () => bake('pavillon', [-560, -560, 560, 60], q => { cut(q, rect(-400, -270, 800, 300), '#7b5437', { sh: 16 }); for (let i = 0; i < 5; i++) cut(q, rect(-400, -262 + i * 56, 800, 46), i % 2 ? '#845b3c' : '#724c32', { sh: 3 }); [-290, 250].forEach(x => { cut(q, rect(x - 58, -200, 116, 104), '#4a3122', { sh: 5 }); cut(q, rect(x - 48, -190, 96, 84), '#f5c866', { sh: 0 }); cut(q, rect(x - 4, -190, 8, 84), '#4a3122', { sh: 0 }); }); cut(q, rect(-72, -220, 144, 250), '#4a3122', { sh: 6 }); cut(q, rect(-58, -206, 116, 236), '#f7cf77', { sh: 0 }); cut(q, [[-480, -250], [0, -520], [480, -250]], '#5a3a2c', { sh: 16 }); cut(q, [[-494, -262], [0, -545], [494, -262], [430, -262], [0, -476], [-430, -262]], '#eef2f0', { sh: 9, torn: 4, fibre: '#fff' }); });
 
+const brutacien = () => bake('brutacien', [-70, -130, 90, 40], k => { cut(k, line(46, 30, 56, -118, 8), C.braid, { sh: 3 }); cut(k, [[46, -112], [56, -148], [68, -112]], C.steelL, { sh: 3 }); cut(k, oval(0, 0, 40, 40, 16), '#7d6a3a', { sh: 5 }); cut(k, oval(0, -46, 44, 26, 16), '#93a34c', { sh: 6 }); cut(k, line(-28, -40, 28, -40, 4), '#4d5a28', { sh: 0 }); [-22, 22].forEach(e => { cut(k, oval(e, -70, 14, 14, 12), '#93a34c', { sh: 3 }); cut(k, oval(e + 2, -71, 6, 7, 9), C.ink, { sh: 0 }); }); });
+// Un calque posé en fondu, pour passer d'un décor à l'autre.
+const fade = (g, k, fn) => { const c = fade.c ??= canvas(W, H), q = c.getContext('2d'); q.save(); q.setTransform(1, 0, 0, 1, 0, 0); q.clearRect(0, 0, W, H); q.restore(); fn(q); g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = k; g.drawImage(c, 0, 0); g.restore(); };
+
 const SHOTS = {
   // Le convoi découvre la fumée de Verdure.
   colline: (g, t, d) => {
-    const cam = { x: 0, y: 10 - t * 2, z: 1 + t * .012 }, T = onTwos(t), stop = 1 - ease(seg(t, 2.3, 3.6)), dist = 150 * (Math.min(t, 2.3) + (t > 2.3 ? 1.6 * (1 - Math.pow(1 - seg(t, 2.3, 3.6), 2)) * .5 : 0));
+    const cam = { x: 0, y: 10 - t * 2, z: 1 + t * .012 }, T = onTwos(clock), stop = 1 - ease(seg(t, 2.3, 3.6)), dist = 150 * (Math.min(t, 2.3) + (t > 2.3 ? 1.6 * (1 - Math.pow(1 - seg(t, 2.3, 3.6), 2)) * .5 : 0));
     at(g, cam, .15, () => put(g, sky('aube', ['#2a2b49', '#43385c', '#6d4a63', '#a9605a', '#d98b58', '#efb873'], { to: 800 })));
     at(g, cam, .3, () => { put(g, hills('loin', 740, '#7a5667', 150, { peak: true })); glow(g, 1330, 720, 330, 'rgba(255,120,40,.75)', .7 + boil(t, 1, .06)); });
     at(g, cam, .35, () => { smoke(g, 1330, 716, t + 9, { n: 11, h: 660, drift: 120, s: 1.15, life: 11 }); [1290, 1330, 1364].forEach((x, i) => fire(g, x, 726, .16 + i % 2 * .08, T, i)); });
@@ -84,7 +94,7 @@ const SHOTS = {
   },
   // Verdure en flammes sous le dragon bleu.
   verdure: (g, t, d) => {
-    const hitAt = 1.8, [sx, sy] = shake(t, hitAt, 16), cam = { x: -40 + t * 16 + sx, y: sy, z: 1.03 }, T = onTwos(t);
+    const hitAt = 1.8, [sx, sy] = shake(t, hitAt, 16), cam = { x: -40 + t * 16 + sx, y: sy, z: 1.03 }, T = onTwos(clock);
     at(g, cam, .12, () => put(g, sky('feu', ['#161a33', '#232345', '#3b2c50', '#68384f', '#a34d42'], { to: 860 })));
     at(g, cam, .2, () => { glow(g, 900, 900, 1000, 'rgba(240,96,36,.6)', .75 + boil(t, 4, .06)); smoke(g, 420, 640, t + 3, { h: 560, s: 1.3, n: 8 }); smoke(g, 1240, 620, t + 6, { h: 540, s: 1.5, n: 8, drift: -50 }); });
     const p = t / d, dx = 2350 - p * 2700, dy = 418 + Math.sin(p * 5) * 34;
@@ -97,9 +107,27 @@ const SHOTS = {
     at(g, cam, 1.2, () => { put(g, house('premier', 330, 420, '#241b27', '#1a141f', false), -10, 1130); });
     flash(g, t, hitAt, .28, '#cfe8ff', .42);
   },
+  // Verdure : Bjolnir s’interpose et parle ; les lances tombent une à une. L’iceberg lui répondra en miroir.
+  kobolds: (g, t, d) => {
+    const T = onTwos(clock), hit = 3.05, [sx, sy] = shake(t, hit, 9), cam = { x: -30 + t * 6 + sx, y: sy, z: 1 + t * .008 };
+    at(g, cam, .15, () => put(g, sky('ruelle', ['#1b1f38', '#2b2947', '#4a3450', '#7d4a4c'], { to: 860 })));
+    at(g, cam, .35, () => { glow(g, 1500, 820, 700, 'rgba(240,120,50,.5)', .8 + boil(t, 4, .05)); [[120, 'a3', 230, 330], [450, 'b3', 200, 270], [830, 'd4', 240, 300], [1330, 'c3', 210, 290], [1680, 'd3', 250, 350]].forEach(([x, k, w, h], i) => put(g, house(k, w, h, ['#5f5561', '#6c5c5c'][i % 2], ['#5a333a', '#6d3a38'][i % 2]), x, 850)); smoke(g, 1420, 520, t + 4, { h: 420, n: 6 }); fire(g, 1680, 480, 1, T, 7); fire(g, 1330, 540, .7, T, 3); });
+    at(g, cam, .8, () => { put(g, groundLine('pave', 850, '#4b3b44', { amp: 16, more: (q, r) => { for (let i = 0; i < 60; i++) cut(q, oval(-200 + r() * 2300, 890 + r() * 220, 24 + r() * 26, 7 + r() * 6, 9), r() < .5 ? '#5a4852' : '#3f323c', { sh: 2 }); } })); });
+    at(g, cam, 1, () => {
+      const come = out(seg(t, 1.2, 2.3)), calm = ease(seg(t, 3.7, 4.7)), press = ease(seg(t, .1, 1.6)) - ease(seg(t, 1.9, 2.6)) * .55;
+      [[190, 940, 1.08, 1], [400, 946, 1.02, 4], [300, 966, .66, 3]].forEach(([x, y, s, i]) => put(g, villager(i), x - press * 34 + (1 - calm) * boil(t, i + 5, 5), y, { s, rot: (1 - calm) * -.05 + boil(t, i, .012) }));
+      [0, 1, 2, 3, 4, 5].forEach(i => {
+        const t0 = [5.3, 6.5, 5.9, 7.1, 7.7, 8.7][i], drop = back(seg(t, t0, t0 + .5)), lunge = i === 0 ? Math.sin(clamp(seg(t, hit - .3, hit + .35)) * Math.PI) * 130 : 0;
+        const x = 1180 + i * 128 + (i % 2) * 20 - press * 130 - lunge, y = 930 + (i % 3) * 38, fear = (1 - drop) * boil(t, i + 20, 4), hop = (1 - calm) * Math.abs(Math.sin(T * 6 + i)) * 9;
+        put(g, kobold(i), x + fear, y - hop, { flip: true, s: 1.22, rot: drop * .07 }); put(g, spear('lance', 200), x - 44 + drop * 6, y - 56 - hop + drop * 54, { rot: mix(-1.18 + boil(t, i, .03), -1.62, drop) });
+      });
+      if (come > 0) drawHero(g, 'bjolnir', mix(-320, 770, come), 975, { s: 1.68, t: T, walk: come < 1 ? T * 12 : undefined, shield: .5 - calm * 1.2, arm: mix(-.45, 1.25, calm) + (t > 4.8 ? Math.sin(T * 2.4) * .04 : 0), lean: mix(.09, 0, calm) });
+      sparks(g, 940, 800, t, hit, '#dff0ff', 22); glow(g, 760, 760, 460, 'rgba(255,226,160,.35)', calm);
+    });
+  },
   // Ellyjobell cache les réfugiés du temple dans la brume.
   brume: (g, t, d) => {
-    const T = onTwos(t), cam = { x: -24 + t * 14, y: 0, z: 1.02 + t * .014 }, spread = ease(seg(t, .25, 2.4));
+    const T = onTwos(clock), cam = { x: -24 + t * 14, y: 0, z: 1.02 + t * .014 }, spread = ease(seg(t, .25, 2.4));
     at(g, cam, .12, () => { put(g, sky('temple', ['#141b38', '#222a4e', '#3a3a5e', '#66485f', '#a25a4c'], { to: 830 })); glow(g, 1650, 820, 760, 'rgba(240,110,40,.55)', .8 + boil(t, 4, .06)); smoke(g, 1760, 700, t + 3, { h: 520, n: 7, s: 1.3, drift: -60 }); });
     at(g, cam, .4, () => { put(g, bake('sanctuaire', [-520, -640, 520, 80], q => { cut(q, rect(-440, -40, 880, 90), '#7d7480', { sh: 14 }); cut(q, rect(-400, -76, 800, 44), '#8f8590', { sh: 6 }); cut(q, rect(-350, -330, 700, 260), '#3b3448', { sh: 0 }); cut(q, [...oval(0, -210, 62, 70, 12, Math.PI, TAU), [62, -76], [-62, -76]], '#f0b757', { sh: 0 }); [-330, -200, 200, 330, -104, 104].forEach(x => cut(q, rect(x - 26, -340, 52, 270), '#a89ca6', { sh: 9 })); cut(q, rect(-400, -388, 800, 54), '#8f8590', { sh: 9 }); cut(q, [[-430, -384], [0, -560], [430, -384]], '#6b5f70', { sh: 12 }); for (let i = -2; i <= 2; i++) cut(q, [[i * 15 - 7, -404], [i * 26 - 9, -470], [i * 26 + 9, -470], [i * 15 + 7, -404]], '#d9a73f', { sh: 3 }); }), 1180, 880); });
     at(g, cam, .6, () => { put(g, groundLine('parvis', 900, '#3d3445', { amp: 14 })); [1420, 1560, 1700, 1850].forEach((x, i) => { const q = x + Math.sin(t * .9 + i * 2) * 30; put(g, soldier(i), q, 930, { s: 1.05, flip: i % 2 === 0 }); torch(g, q + 40, 730, T, 30 + i); }); });
@@ -112,7 +140,7 @@ const SHOTS = {
   },
   // L'assaut des remparts : flèches de Sislay, magie de Darrin, le dragon vire.
   remparts: (g, t, d) => {
-    const T = onTwos(t), hits = [1, 1.6, 2.3], [sx, sy] = shake(t, hits[2], 18), cam = { x: sx + 20 - t * 8, y: sy, z: 1.03 }, turned = t > 2.5;
+    const T = onTwos(clock), hits = [1, 1.6, 2.3], [sx, sy] = shake(t, hits[2], 18), cam = { x: sx + 20 - t * 8, y: sy, z: 1.03 }, turned = t > 2.5;
     const inA = out(seg(t, 0, 1.3)), away = ease(seg(t, 2.45, d)), hurt = hits.reduce((s, h) => s + Math.sin(clamp(seg(t, h, h + .4)) * Math.PI), 0), dx = mix(2450, 1590, inA) + away * 760 + hurt * 26, dy = mix(170, 350, inA) - away * 250 + Math.sin(t * 3) * 14;
     at(g, cam, .1, () => { put(g, sky('siege', ['#12172f', '#20213f', '#3a2b4c', '#6d3a4e', '#b05440'], { to: 900 })); glow(g, 1300, 1000, 1000, 'rgba(240,100,40,.6)', .8 + boil(t, 4, .06)); smoke(g, 1000, 860, t + 5, { h: 620, n: 7, s: 1.3 }); smoke(g, 1700, 820, t + 2, { h: 600, n: 7, s: 1.4, drift: -40 }); });
     at(g, cam, .3, () => [900, 1090, 1300, 1500, 1720].forEach((x, i) => { put(g, house('siege' + i, 130, 130 + i % 2 * 40, '#4a3b46', '#5c2f34'), x, 1010); if (i % 2 === 0) fire(g, x, 880, .7, T, i + 11); }));
@@ -126,7 +154,7 @@ const SHOTS = {
   },
   // Le duel de l'aube : Drek'Thar perd, les otages sont libérés.
   duel: (g, t, d) => {
-    const T = onTwos(t), blow = 2.35, [sx, sy] = shake(t, blow, 20), cam = { x: sx, y: sy, z: 1.01 + ease(seg(t, 0, blow)) * .04 - ease(seg(t, 3, 4.4)) * .03 };
+    const T = onTwos(clock), blow = 2.35, [sx, sy] = shake(t, blow, 20), cam = { x: sx, y: sy, z: 1.01 + ease(seg(t, 0, blow)) * .04 - ease(seg(t, 3, 4.4)) * .03 };
     at(g, cam, .12, () => { put(g, sky('duel', ['#3a3f66', '#6a5078', '#a9616c', '#e08a58', '#f3bd6f'], { to: 820 })); glow(g, 960, 760, 620, 'rgba(255,214,130,.8)', .8); put(g, bake('soleil', [-150, -150, 150, 150], q => cut(q, oval(0, 0, 112), '#f8dd96', { sh: 0 })), 960, 742); });
     at(g, cam, .35, () => { put(g, hills('duel', 780, '#6b4d63', 80)); put(g, fortress('duel', '#4e4356')(), 1560, 800, { s: .74 }); smoke(g, 330, 730, t + 5, { h: 430, n: 6, alpha: .8 }); });
     at(g, cam, .7, () => { put(g, groundLine('cercle', 845, '#8a5f4c', { amp: 10 })); for (let i = 0; i < 25; i++) put(g, soldier(i), 20 + i * 80, 872 + Math.sin(i / 24 * Math.PI) * -26, { s: .72 + i % 3 * .05, rot: boil(t, i, .008) }); });
@@ -144,7 +172,7 @@ const SHOTS = {
   },
   // Darrin, déguisé, ouvre la cage des prisonniers.
   camp: (g, t, d) => {
-    const T = onTwos(t), reveal = 2.55, open = back(seg(t, 2.82, 3.3)), cam = { x: -60 + ease(seg(t, .9, 2.4)) * 90, y: 0, z: 1.02 + t * .012 };
+    const T = onTwos(clock), reveal = 2.55, open = back(seg(t, 2.82, 3.3)), cam = { x: -60 + ease(seg(t, .9, 2.4)) * 90, y: 0, z: 1.02 + t * .012 };
     at(g, cam, .1, () => { put(g, sky('camp', ['#0f1428', '#19203c', '#2a2c4c', '#4a3c55'], { to: 800 })); put(g, bake('lune-camp', [-90, -90, 90, 90], q => cut(q, oval(0, 0, 62), '#e9e4c8', { sh: 0 })), 1800, 420); glow(g, 1800, 420, 260, 'rgba(230,226,190,.4)'); });
     at(g, cam, .3, () => { put(g, hills('falaises', 640, '#262439', 230, { peak: true })); });
     at(g, cam, .5, () => { [120, 420, 760, 1080, 1420, 1760].forEach((x, i) => { put(g, tent(i), x, 850, { s: .92 + i % 2 * .16 }); }); const blaze = ease(seg(t, 1.7, 2.6)); [420, 760, 120].forEach((x, i) => { if (blaze > 0) fire(g, x - 14 + i * 14, 800, 1.7 * blaze, T, i + 20); }); if (blaze > 0) smoke(g, 560, 640, t + 3, { h: 480, n: 6, alpha: blaze }); });
@@ -167,7 +195,7 @@ const SHOTS = {
   },
   // La revanche, sous la montagne. Le dernier coup n’est qu’une ombre.
   revanche: (g, t, d) => {
-    const T = onTwos(t), end = 3.4;
+    const T = onTwos(clock), end = 3.4;
     if (t < 2.6) {
       const cam = { x: Math.sin(t * .8) * 22, y: 0, z: 1.04 + t * .025 };
       at(g, cam, .3, () => { put(g, caveWall('duel', ['#15121d', '#241d2b', '#3a2b35', '#54393a'], [1.05, .82, .58])); glow(g, 300, 520, 640, 'rgba(255,140,50,.6)', .85 + boil(t, 5, .08)); glow(g, 1620, 520, 640, 'rgba(255,140,50,.6)', .85 + boil(t, 6, .08)); });
@@ -189,19 +217,64 @@ const SHOTS = {
     } else { g.fillStyle = '#050308'; g.fillRect(0, 0, W, H); }
     flash(g, t, end, .12, '#fff2d8', .9);
   },
+  // La route : la caravane du Culte emporte l’or vers le nord, puis vers les marais.
+  route: (g, t, d) => {
+    const T = onTwos(clock), v = t * 95;
+    const road = (q, dusk) => {
+      put(q, sky(dusk ? 'soir' : 'jour', dusk ? ['#3c4a63', '#66687a', '#a78a7c', '#dba66c', '#c8b27a'] : ['#6f9db0', '#8fb6ba', '#b9ccb6', '#e6d9ac'], { to: 760 }));
+      if (!dusk) put(q, bake('soleil2', [-120, -120, 120, 120], z => cut(z, oval(0, 0, 80), '#f7e3a4', { sh: 0 })), 1690, 300);
+      for (let i = 0; i < 4; i++) put(q, cloud('route' + i % 2, dusk ? '#d9b08a' : '#f1ead6'), ((i * 640 + 200 - t * 14) % 2500) - 200, 170 + i % 2 * 130, { s: .55 + i % 3 * .14, alpha: .95 });
+      const roll = (depth, period, fn) => { const o = v * depth % period; for (let x = -period; x < W + period; x += period) fn(x - o, Math.round((x + v * depth - o) / period)); };
+      put(q, hills(dusk ? 'plaine-s' : 'plaine', 700, dusk ? '#76705f' : '#8ba377', 130), -v * .12 % 300, 0);
+      roll(.4, 270, (x, i) => put(q, pine(Math.abs(i), dusk ? '#48523f' : '#5b7f54'), x, 800, { s: .62 }));
+      put(q, groundLine(dusk ? 'route-s' : 'route', 800, dusk ? '#6d6446' : '#7c9a5a', { amp: 12 }));
+      put(q, bake('chemin' + dusk, [-100, 830, W + 100, 1090], z => cut(z, [[-120, 872], [W + 120, 856], [W + 120, 1000], [-120, 1010]], dusk ? '#a98a5c' : '#d0b179', { sh: 5, torn: 4, fibre: '#e6d3a4' })));
+      const peek = dusk ? Math.sin(clamp(seg(t, 5.6, 6.7)) * Math.PI) : 0;
+      [0, 1, 2, 3].forEach(i => drawWagon(q, 330 + i * 560 - (dusk ? 120 : 40) + t * 6, 950, .82, T, { before: i === 1 && peek > 0 ? (z, b) => { [-1, 1].forEach(k => put(z, bake('dragonnet', [-60, -90, 90, 60], y => { cut(y, ribbon([[-6, 50], [-8, 6], [10, -20]], 24, 20), '#2a2833', { sh: 5 }); cut(y, [[-14, -40], [30, -44], [62, -24], [58, -12], [16, -6], [-12, -10]], '#35323f', { sh: 5 }); cut(y, [[-8, -38], [-26, -66], [6, -42]], C.cream, { sh: 2 }); cut(y, oval(20, -30, 4, 4, 8), C.eye, { sh: 0 }); }), k * 46 - 10, -186 - peek * 74 + (k > 0 ? 8 : 0), { flip: k < 0 })); } : undefined }));
+      if (!dusk) [['bjolnir', 470], ['ellyjobell', 640], ['drekthar', 810], ['sislay', 975], ['darrin', 1130]].forEach(([n, x], i) => drawHero(q, n, x + t * 10, 1046, { s: .86, t: T, walk: T * 8 + i * 1.4 }));
+      else { silhouette(q, y => { for (let i = 0; i < 26; i++) { const r = rng(i + 3), x = (i * 92 - v * 1.3 % 92); put(y, bake('roseau' + i % 3, [-20, -240, 60, 20], z => { cut(z, line(0, 0, 10 + r() * 16, -150 - r() * 70, 8, 3), '#333', { sh: 0 }); cut(z, oval(12, -170, 7, 24, 10), '#333', { sh: 0 }); }), x, 1100, { rot: Math.sin(T * 1.6 + i) * .05, s: 1.1 }); } }, '#1f2622'); wash(q, '#e8b98a', .25); }
+    };
+    const dusk = ease(seg(t, 3.7, 4.5)); if (dusk < 1) road(g, false); if (dusk > 0) fade(g, dusk, q => road(q, true));
+  },
+  // Le feu du marais : les hommes-lézards racontent, le Clan attise leur colère, le peuple se lève.
+  marais: (g, t, d) => {
+    const T = onTwos(clock), tale = ease(seg(t, 2.6, 3.5)) * (1 - ease(seg(t, 8.2, 9))), stoke = ease(seg(t, 8.8, 10.6)), stand = ease(seg(t, 9, 9.9)), roar = ease(seg(t, 12.3, 12.8)), cam = { x: -26 + t * 4, y: 12 - stoke * 12, z: 1.05 - stoke * .04 };
+    const heat = mix(.5, 1.15, stoke) + Math.sin(clamp(seg(t, 9.3, 9.9)) * Math.PI) * .5;
+    at(g, cam, .1, () => { put(g, sky('marais-nuit', ['#0b1722', '#12262e', '#1b3a3b', '#2c5148', '#48694f'], { to: 820 })); put(g, bake('lune', [-100, -100, 100, 100], q => cut(q, oval(0, 0, 74), '#e8ecc9', { sh: 0 })), 1660, 170, { s: .8 }); glow(g, 1660, 170, 300, 'rgba(220,235,190,.45)', .9); });
+    at(g, cam, .3, () => { put(g, fortress('naerytar', '#22383d')(), 330, 700, { s: .5 }); put(g, hills('marais', 740, '#1a2f31', 46)); });
+    at(g, cam, .45, () => { [[330, 1], [1590, -1]].forEach(([x, k]) => put(g, bake('longue-maison', [-420, -330, 420, 80], q => { [-300, -150, 0, 150, 300].forEach(p => cut(q, line(p, -60, p + 6, 60, 18), '#2c2018', { sh: 5 })); cut(q, rect(-340, -170, 680, 120), '#4b3826', { sh: 12 }); for (let i = 0; i < 17; i++) cut(q, rect(-336 + i * 40, -168, 32, 116), i % 2 ? '#523e2a' : '#443222', { sh: 2 }); cut(q, rect(-60, -160, 120, 110), '#1a120e', { sh: 0 }); cut(q, [[-400, -160], [-330, -300], [330, -300], [400, -160]], '#5d5a34', { sh: 14, torn: 7, fibre: '#8b8650' }); for (let i = 0; i < 20; i++) cut(q, line(-340 + i * 36, -296, -372 + i * 39, -164, 5), '#4a4829', { sh: 0 }); }), x, 850, { flip: k < 0, s: .92 })); });
+    at(g, cam, .6, () => { put(g, groundLine('tourbe', 850, '#1d2b25', { amp: 18 })); glow(g, 960, 880, 420 + heat * 520, 'rgba(255,150,60,.6)', .55 + heat * .35 + boil(t, 7, .05)); });
+    // Le récit : un théâtre d’ombres dans la fumée du feu.
+    if (tale > 0) at(g, cam, .6, () => { smoke(g, 960, 850, t + 4, { h: 330, n: 7, s: .8, alpha: tale * .8, drift: 10 }); g.save(); g.globalAlpha = tale; put(g, bake('ecran-recit', [-760, -400, 760, 420], q => { const r = rng(21), ring = (a, b, c, o) => cut(q, curve([...Array.from({ length: 18 }, (_, i) => { const w = i / 18 * TAU, k = .9 + r() * .2; return [Math.cos(w) * a * k, Math.sin(w) * b * k]; })].concat([[a * .95, 0]]), 4), c, o); ring(690, 320, '#8a4a30', { sh: 18, torn: 6, fibre: '#c98a58' }); ring(610, 268, '#c9763c', { sh: 10 }); ring(500, 216, '#eab35e', { sh: 6 }); }), 960 + boil(t, 3, 2), 400, { s: mix(.8, 1, tale) }); g.restore();
+      silhouette(g, q => { const run = seg(t, 3.2, 8.4), x0 = 1330 - run * 560;
+        put(q, bake('sol-recit', [-560, -20, 560, 60], z => cut(z, curve([[-500, 20], [-250, 4], [0, 12], [260, 0], [500, 16], [420, 46], [-420, 46], [-500, 20]], 4), '#333', { sh: 0 })), 960, 560);
+        [0, 1, 2].forEach(i => { const trip = i === 2 ? back(seg(t, 5.7, 6.2)) : 0, x = i === 2 ? Math.max(x0 + 60, 1015) : x0 - 190 - i * 120; put(q, lizard(i), x, 566 - Math.abs(Math.sin(T * 9 + i)) * 12 * (1 - trip), { s: .5, flip: true, rot: -trip * 1.45 }); });
+        [0, 1].forEach(i => put(q, brutacien(), x0 + 250 + i * 150, 530 - Math.abs(Math.sin(T * 7 + i * 1.6)) * 34, { s: 1.05, flip: true, rot: -.16 }));
+        const off = seg(t, 5.8, 8.2); drawDragon(q, 'bleu', 1130 + off * 330, 300 - off * 60, { s: .3 - off * .12, flip: true, t: T, flap: Math.sin(T * 6) }); }, '#3a1a16', tale); });
+    const rising = [1, 3, 0, 4, 2], back5 = [500, 730, 960, 1190, 1420];
+    back5.forEach((x, i) => { const up = back(seg(t, 10.2 + rising[i] * .38, 10.8 + rising[i] * .38)), beat = roar * Math.abs(Math.sin(T * 5.2)) * 18, y = 905 + (i % 2) * 10;
+      at(g, cam, .75, () => { g.save(); g.beginPath(); g.rect(-400, -400, W + 800, y + 392); g.clip(); if (up > 0) put(g, spear('trident', 260), x + 70, y - 60 - up * 70 - roar * 84 - beat + (1 - up) * 300, { rot: .08 - roar * .05, s: 1.05 }); put(g, lizard(i), x, y + (1 - up) * 118 - beat * .3, { s: 1.12, flip: i > 2, rot: boil(t, i, .01) + (1 - up) * (i > 2 ? -.05 : .05) }); g.restore(); }); });
+    at(g, cam, .85, () => { put(g, groundLine('berge-feu', 935, '#18231f', { amp: 14 })); campfire(g, 960, 985, 1.15 + heat * .55, T, 9); if (heat > .8) for (let i = 0; i < 26; i++) { const r = rng(i + 300), k = (t * (.35 + r() * .3) + r()) % 1; g.save(); g.globalAlpha = stoke * (1 - k); g.fillStyle = i % 3 ? '#ffb347' : '#ffe39a'; g.translate(960 + (r() - .5) * 260 + Math.sin(k * 7 + i) * 40, 900 - k * 760); g.rotate(i + t * 3); const z = 4 + r() * 6; g.fillRect(-z / 2, -z / 2, z, z); g.restore(); } });
+    at(g, cam, 1, () => { put(g, groundLine('vase-feu', 1010, '#0f1816', { amp: 20 })); const k = 1 - stand, talk = i => stand * Math.sin(T * 3 + i) * .05, o = i => ({ t: T, kneel: k * .85 });
+      drawHero(g, 'drekthar', 170, 1056, { s: 1.5, ...o(0), arm: mix(.5, -.55, stand) - roar * .3 }); drawHero(g, 'ellyjobell', 560, 1064, { s: 1.5, ...o(1), arm: mix(.1, -.35, stand) + talk(1) }); drawHero(g, 'bjolnir', 365, 1060, { s: 1.5, ...o(2), arm: mix(1.1, -.3, stand) + talk(2) - roar * .4, shield: -.6 });
+      drawHero(g, 'sislay', 1745, 1056, { s: 1.5, ...o(3), flip: true, arm: mix(.5, -.35, stand) }); darrin(g, 1530, 1060, { s: 1.5, ...o(4), flip: true, arm: mix(.35, -.8, ease(seg(t, 8.8, 9.4))) + talk(4), arm2: -.3 });
+      const meal = seg(t, .3, 1.5) * (1 - seg(t, 2.6, 3.1)); if (meal > 0) put(g, bake('poisson', [-90, -60, 90, 60], q => { cut(q, line(-84, 20, 84, -14, 7), C.braid, { sh: 3 }); cut(q, curve([[-46, 4], [-10, -26], [44, -18], [58, -2], [36, 18], [-14, 22], [-46, 4]], 5), '#b58a5a', { sh: 6 }); cut(q, [[-42, 4], [-74, -14], [-70, 26]], '#a37747', { sh: 4 }); cut(q, oval(38, -6, 4, 4, 8), C.ink, { sh: 0 }); }), mix(1130, 720, ease(seg(t, .5, 1.6))), 830 - Math.sin(ease(seg(t, .5, 1.6)) * Math.PI) * 60, { s: 1.15, alpha: Math.min(1, meal * 4), rot: boil(t, 4, .05) }); });
+    glow(g, 960, 700, 1300, 'rgba(255,150,60,.28)', stoke * (.8 + boil(t, 12, .1)));
+  },
   // Naerytar : le Clan jaillit des caisses, les hommes-lézards se dressent.
-  naerytar: (g, t, d) => {
-    const pop = 1.35, [sx, sy] = shake(t, pop, 12), cam = { x: -20 + t * 8 + sx, y: sy, z: 1 + t * .014 }, T = onTwos(t);
+  naerytar: (g, t0, d) => {
+    const t = t0 - 3.1, slide = (1 - out(seg(t0, 0, 2.7))) * -1750;
+    const pop = 1.35, [sx, sy] = shake(t, pop, 12), cam = { x: -20 + t * 8 + sx, y: sy, z: 1 + t * .014 }, T = onTwos(clock);
     at(g, cam, .1, () => { put(g, sky('marais', ['#0f1f2b', '#173039', '#234a4a', '#3c6656', '#6d8a63'], { to: 800 })); glow(g, 1450, 210, 360, 'rgba(220,235,190,.55)', .9); put(g, bake('lune', [-100, -100, 100, 100], q => cut(q, oval(0, 0, 74), '#e8ecc9', { sh: 0 })), 1450, 210); });
     const guards = [[2.75, 944, 0], [3.05, 742, 1]];
-    at(g, cam, .3, () => { guards.forEach(([q, x, i]) => { const start = seg(t, 1.35, 1.6), fall = ease(seg(t, q, q + .5)), y = 552 - Math.sin(start * Math.PI) * 46; if (fall < 1) put(g, bake('brutacien', [-70, -130, 90, 40], k => { cut(k, line(46, 30, 56, -118, 8), C.braid, { sh: 3 }); cut(k, [[46, -112], [56, -148], [68, -112]], C.steelL, { sh: 3 }); cut(k, oval(0, 0, 40, 40, 16), '#7d6a3a', { sh: 5 }); cut(k, oval(0, -46, 44, 26, 16), '#93a34c', { sh: 6 }); cut(k, line(-28, -40, 28, -40, 4), '#4d5a28', { sh: 0 }); [-22, 22].forEach(e => { cut(k, oval(e, -70, 14, 14, 12), '#93a34c', { sh: 3 }); cut(k, oval(e + 2, -71, 6, 7, 9), C.ink, { sh: 0 }); }); }), x, y + fall * 200, { rot: boil(t, i, .02) + (fall > 0 ? Math.sin(T * 20) * .06 : 0), s: 1.3 }); });
+    at(g, cam, .3, () => { guards.forEach(([q, x, i]) => { const start = seg(t, 1.35, 1.6), fall = ease(seg(t, q, q + .5)), y = 552 - Math.sin(start * Math.PI) * 46; if (fall < 1) put(g, brutacien(), x, y + fall * 200, { rot: boil(t, i, .02) + (fall > 0 ? Math.sin(T * 20) * .06 : 0), s: 1.3 }); });
       put(g, fortress('naerytar', '#22383d')(), 940, 760, { s: 1.02 }); put(g, hills('marais', 790, '#1c3234', 46)); });
     at(g, cam, .5, () => { put(g, bake('eau', [-200, 760, W + 200, 1100], q => { cut(q, rect(-220, 790, W + 440, 330), '#24504f', { sh: 8 }); const r = rng(4); for (let i = 0; i < 40; i++) cut(q, line(r() * W, 810 + r() * 150, r() * 10 + r() * W, 0, 0), '#000', { sh: 0 }); for (let i = 0; i < 46; i++) { const x = r() * (W + 200) - 100, y = 806 + r() * 190; cut(q, rect(x, y, 60 + r() * 130, 5), r() < .4 ? '#7fa58a' : '#1c4142', { sh: 0, edge: 0 }); } })); });
     [0, 1, 2, 3, 4, 5, 6, 7].forEach(i => { const order = [3, 5, 1, 6, 0, 4, 2, 7][i], up = back(seg(t, 2.15 + order * .14, 2.7 + order * .14)), row = i % 2, x = 150 + i * 215 + row * 30, y = 900 + row * 44, raise = ease(seg(t, 3.6, 4.1)), beat = raise * Math.abs(Math.sin(T * 5.2)) * 16;
       at(g, cam, .7 + row * .1, () => { if (up <= 0) return; g.save(); g.beginPath(); g.rect(-400, -400, W + 800, y + 390); g.clip(); put(g, spear('trident', 260), x + 74, y - 130 + (1 - up) * 340 - raise * 90 - beat, { rot: .1 - raise * .06, s: 1.1 }); put(g, lizard(i), x, y + (1 - up) * 340 - beat * .3, { s: 1.08 + row * .1, flip: i > 4, rot: boil(t, i, .01) }); g.restore(); }); });
     at(g, cam, 1, () => { put(g, groundLine('vase', 985, '#12211f', { amp: 26 }));
-      [[420, [['drekthar', 420, 1.42, {}]]], [980, [['bjolnir', 1055, 1.42, {}], ['ellyjobell', 890, 1.5, {}]]], [1530, [['darrin', 1625, 1.35, {}], ['sislayArc', 1450, 1.45, { arm: -.2, flip: true }]]]].forEach(([x, team], i) => { const p = pop + i * .16, open = ease(seg(t, .25 + i * .12, .9)) * .17 + boil(t, i + 3, .014), up = back(seg(t, p, p + .5)), fly = seg(t, p, p + .95), y = 1062;
-        glow(g, x, y - 200, 330, 'rgba(255,206,110,.75)', .6 + up * .3); put(g, bake('caisse-fond', [-230, -230, 230, 20], q => cut(q, rect(-190, -196, 380, 40), '#120d10', { sh: 0 })), x, y);
+      [[420, [['drekthar', 420, 1.42, {}]]], [980, [['bjolnir', 1055, 1.42, {}], ['ellyjobell', 890, 1.5, {}]]], [1530, [['darrin', 1625, 1.35, {}], ['sislayArc', 1450, 1.45, { arm: -.2, flip: true }]]]].forEach(([rest, team], i) => { const x = rest + slide, p = pop + i * .16, open = ease(seg(t, .25 + i * .12, .9)) * .17 + boil(t, i + 3, .014), up = back(seg(t, p, p + .5)), fly = seg(t, p, p + .95), y = 1062;
+        put(g, lizard(i + 1), x - 285, y - 6, { s: 1.16, rot: slide < -8 ? .09 + Math.sin(T * 9 + i) * .03 : boil(t, i, .012) }); glow(g, x, y - 200, 330, 'rgba(255,206,110,.75)', .6 + up * .3); put(g, bake('caisse-fond', [-230, -230, 230, 20], q => cut(q, rect(-190, -196, 380, 40), '#120d10', { sh: 0 })), x, y);
         if (t < p) put(g, bake('regards', [-120, -30, 120, 30], q => { [[-60], [36]].forEach(([k]) => [0, 24].forEach(e => cut(q, oval(k + e, 0, 6, 5, 9), C.eye, { sh: 0 }))); }), x, y - 182, { alpha: seg(t, .5, .8), sy: Math.floor(T * 2.2 + i) % 7 === 0 ? .1 : 1 });
         g.save(); g.beginPath(); g.rect(x - 700, -300, 1400, y + 130); g.rect(x - 186, y - 172, 372, 164); g.clip(); if (up > 0) team.forEach(([n, hx, s, o], k) => { const hy = y - 34 + (1 - up) * 330; n === 'darrin' ? darrin(g, hx, hy, { s, t: T, ...o }) : drawHero(g, n, hx, hy, { s, t: T + k, ...o }); }); g.restore();
         put(g, crate(), x, y);
@@ -211,7 +284,7 @@ const SHOTS = {
   },
   // Le pavillon : Ellyjobell retrouve Talis, qui livre la bannière du Culte.
   talis: (g, t, d) => {
-    const T = onTwos(t), arrive = out(seg(t, .35, 1.7)), turn = ease(seg(t, 1.35, 1.75)), give = ease(seg(t, 3, 4.1)), cam = { x: -30 + ease(seg(t, .3, 3)) * 50, y: 0, z: 1.02 + ease(seg(t, 2.4, d)) * .06 };
+    const T = onTwos(clock), arrive = out(seg(t, .35, 1.7)), turn = ease(seg(t, 1.35, 1.75)), give = ease(seg(t, 3, 4.1)), cam = { x: -30 + ease(seg(t, .3, 3)) * 50, y: 0, z: 1.02 + ease(seg(t, 2.4, d)) * .06 };
     at(g, cam, .4, () => {
       put(g, bake('chambre', [-200, -200, W + 200, H + 200], q => { cut(q, rect(-240, -240, W + 480, H + 480), '#4a3122', { sh: 0 }); for (let i = 0; i < 15; i++) cut(q, rect(-240, -170 + i * 78, W + 480, 70), i % 3 ? '#6b4a33' : '#61422e', { sh: 4 }); [-60, 640, 1290, 1960].forEach(x => cut(q, rect(x - 26, -240, 52, 1200), '#4a3122', { sh: 9 })); cut(q, rect(-240, 96, W + 480, 46), '#4a3122', { sh: 10 }); }));
       // Fenêtre sur la neige.
@@ -233,14 +306,14 @@ const SHOTS = {
   },
   // Drek’Thar et Sislay s’éloignent dans la neige.
   depart: (g, t, d) => {
-    const T = onTwos(t);
+    const T = onTwos(clock);
       const u = t, cam = { x: -10 - u * 14, y: 0, z: 1.05 }; snowSet(g, cam);
       at(g, cam, 1, () => { put(g, groundLine('neige2', 850, '#dfe7e8', { amp: 26, torn: 4, fibre: '#fff' })); for (let i = 0; i < 12; i++) put(g, bake('pas', [-20, -10, 20, 10], q => cut(q, oval(0, 0, 13, 5, 9), '#a9bac2', { sh: 0 })), 1180 + i * 92 - u * 30, 1020 + i % 2 * 20 + i * 3, { s: 1.6 }); drawHero(g, 'drekthar', 800 - u * 90, 1010, { s: 1.75, flip: true, t: T, walk: T * 6, arm: .75, lean: .04 }); drawHero(g, 'sislay', 1130 - u * 90, 1030, { s: 1.75, flip: true, t: T, walk: T * 6 + 1.2, arm: .5 }); });
       flakes(g, t + 2, 150, { wind: 90 }); g.save(); g.globalAlpha = .04 + u * .16; g.fillStyle = '#b9c8d2'; g.fillRect(0, 0, W, H); g.restore();
   },
   // Kairon sort du pavillon, l'orbe s'allume.
   kairon: (g, t, d) => {
-    const T = onTwos(t), cam = { x: 0, y: 30, z: 1.06 + t * .025 }, lit = ease(seg(t, .25, 1)); snowSet(g, cam);
+    const T = onTwos(clock), cam = { x: 0, y: 30, z: 1.06 + t * .025 }, lit = ease(seg(t, .25, 1)); snowSet(g, cam);
     at(g, cam, .8, () => { put(g, lodge(), 1360, 1010, { s: 1.5 }); glow(g, 1360, 860, 640, 'rgba(255,206,120,.7)', .85); });
     at(g, cam, 1, () => { put(g, groundLine('neige', 985, '#dfe7e8', { amp: 20, torn: 4, fibre: '#fff' }));
       const x = mix(1360, 1310, ease(seg(t, 0, 1.2))), y = 1056, s = 1.86, ox = x + 92 * s, oy = y - 340 * s;
@@ -250,7 +323,7 @@ const SHOTS = {
   },
   // Cumulus, puis Malar qui sort de l'ombre.
   malar: (g, t, d) => {
-    const T = onTwos(t);
+    const T = onTwos(clock);
     if (t < 1.55) {
       const cam = { x: -30 + t * 20, y: 12 - t * 6, z: 1 + t * .02 };
       at(g, cam, .08, () => { put(g, sky('haut', ['#1f3b63', '#3a6390', '#6f9cbc', '#a9ccd6', '#dfe9df'], { to: 900 })); });
@@ -266,7 +339,7 @@ const SHOTS = {
   // Les runes d’Eskarotha, puis le géant qui se retourne.
   runes: (g, t0, d) => {
     const t = t0 + 3.05;
-    const T = onTwos(t);
+    const T = onTwos(clock);
     const rune = i => bake('rune' + i % 7, [-30, -44, 30, 44], q => { const r = rng(i % 7 + 30), s = [[0, -36, 0, 36]]; [[0, -36, 20, -14], [20, -14, 0, 6], [0, 0, 20, 34], [0, -20, 20, -36], [-18, -20, 0, -4], [0, 14, -18, 34], [0, -6, 20, 8]].forEach((l, k) => { if ((i * 3 + k * 5 + Math.floor(r() * 3)) % 3 === 0) s.push(l); }); s.push([0, -36, 20, -12]); s.forEach(l => cut(q, line(...l, 8), '#d5f6f4', { sh: 0, edge: 0 })); });
     if (t < 6.35) {
       const u = t - 3.05, cam = { x: 0, y: 0, z: 1.02 + u * .025 };
@@ -286,7 +359,7 @@ const SHOTS = {
   },
   // Le cor des dragons.
   cor: (g, t, d) => {
-    const T = onTwos(t);
+    const T = onTwos(clock);
       const [sx, sy] = shake(t, .02, 10, 1.6), cam = { x: sx + t * 8, y: sy, z: 1.02 + t * .02 };
       at(g, cam, .1, () => put(g, sky('eaux', ['#2c2f55', '#4d4470', '#86587a', '#cc7f6a', '#efb574'], { to: 720 })));
       for (let i = 0; i < 4; i++) { const k = seg(t, i * .42, i * .42 + 2.6); if (k > 0 && k < 1) { g.save(); g.globalAlpha = (1 - k) * .85; g.lineWidth = 26 * (1 - k) + 5; g.strokeStyle = '#f0dcae'; g.shadowColor = 'rgba(20,10,30,.5)'; g.shadowBlur = 14; g.shadowOffsetY = 8; g.beginPath(); g.ellipse(1240, 420, 140 + k * 1500, 60 + k * 640, 0, 0, TAU); g.stroke(); g.restore(); } }
@@ -296,7 +369,7 @@ const SHOTS = {
   },
   // Le bassin de Diderius : le sang de Kairon ouvre la compréhension du monde.
   bassin: (g, t, d) => {
-    const T = onTwos(t), wake = 2.05, [sx, sy] = shake(t, wake, 9), cam = { x: sx + 10, y: sy, z: 1.03 + t * .012 }, pool = ease(seg(t, wake, wake + .8)), cx = 1230;
+    const T = onTwos(clock), wake = 2.05, [sx, sy] = shake(t, wake, 9), cam = { x: sx + 10, y: sy, z: 1.03 + t * .012 }, pool = ease(seg(t, wake, wake + .8)), cx = 1230;
     at(g, cam, .25, () => { put(g, caveWall('crypte', ['#14100f', '#2a1f1c', '#4a3529', '#6b4c35'], [1.08, .86, .62])); glow(g, 960, 760, 760, 'rgba(210,120,60,.45)', .8 + boil(t, 2, .06)); });
     at(g, cam, .6, () => {
       [230, 520, 1400, 1690].forEach((x, i) => put(g, bake('colonne', [-90, -780, 90, 60], q => { cut(q, rect(-52, -740, 104, 760), '#8a6a4a', { sh: 16 }); cut(q, rect(14, -740, 38, 760), '#6b4f38', { sh: 0 }); [-740, -20].forEach(y => cut(q, rect(-74, y, 148, 38), '#9c7a56', { sh: 7 })); for (let k = 0; k < 5; k++) cut(q, [[-20, -620 + k * 116], [4, -640 + k * 116], [20, -612 + k * 116], [0, -590 + k * 116]], '#4a3529', { sh: 0 }); }), x, 900, { s: i % 3 ? .86 : 1.05 })); torch(g, 660, 560, T, 4); torch(g, 1260, 560, T, 5);
@@ -319,14 +392,14 @@ const SHOTS = {
   },
   // L'iceberg : Malar soulève les kobolds, Arauthator tombe.
   iceberg: (g, t, d) => {
-    const T = onTwos(t), cut2 = 2.7;
+    const T = onTwos(clock), cut2 = 8.6, call = back(seg(t, 5.3, 5.8)), awe = 1 - ease(seg(t, 2.3, 3.2));
     if (t < cut2) {
-      const cam = { x: -20 + t * 12, y: 0, z: 1.02 + t * .015 };
+      const cam = { x: -20 + t * 5, y: 0, z: 1.02 + t * .006 };
       at(g, cam, .25, () => { put(g, cavern('glace', ['#1b3a55', '#2f5c7d', '#3f7294'], { holes: [[1000, 620, 1050, 600, '#2f5c7d'], [1050, 640, 820, 470, '#5b93b0'], [1080, 660, 560, 330, '#a5cddb']] })); glow(g, 1080, 600, 760, 'rgba(210,245,255,.55)', .85);
-        put(g, bake('navire-pris', [-420, -460, 420, 140], q => { cut(q, curve([[-360, -40], [-300, 70], [0, 100], [290, 70], [370, -70], [200, -40], [-200, -30], [-360, -40]], 5), '#4a5f6e', { sh: 12 }); [-130, 110].forEach(x => { cut(q, line(x, -30, x + 8, -400, 13, 7), '#3e5160', { sh: 5 }); cut(q, line(x - 90, -290, x + 100, -300, 8), '#3e5160', { sh: 3 }); }); cut(q, [[-420, 120], [-260, 20], [-90, 70], [60, 10], [240, 60], [420, 0], [420, 140], [-420, 140]], '#8fbccd', { sh: 8 }); }), 1130, 760, { s: .92, rot: -.05 }); });
+        put(g, bake('navire-pris', [-420, -460, 420, 140], q => { cut(q, curve([[-360, -40], [-300, 70], [0, 100], [290, 70], [370, -70], [200, -40], [-200, -30], [-360, -40]], 5), '#4a5f6e', { sh: 12 }); [-130, 110].forEach(x => { cut(q, line(x, -30, x + 8, -400, 13, 7), '#3e5160', { sh: 5 }); cut(q, line(x - 90, -290, x + 100, -300, 8), '#3e5160', { sh: 3 }); }); cut(q, [[-420, 120], [-260, 20], [-90, 70], [60, 10], [240, 60], [420, 0], [420, 140], [-420, 140]], '#8fbccd', { sh: 8 }); }), 1130, 760, { s: .92, rot: -.05 }); const by = seg(t, 0, 2.7); if (by < 1) drawDragon(g, 'blanc', mix(1980, 420, by), 330 + Math.sin(by * 5) * 40, { s: .66, t: T, flap: Math.sin(T * 6) * .8 }); });
       at(g, cam, .7, () => { put(g, groundLine('glace-sol', 850, '#7fb0c4', { amp: 18 })); });
-      for (let row = 0; row < 3; row++) at(g, cam, .72 + row * .14, () => { for (let i = 0; i < 8; i++) { const n = row * 8 + i, up = back(seg(t, .75 + (n * 7 % 24) * .055, 1.15 + (n * 7 % 24) * .055)), beat = up * Math.abs(Math.sin(T * 5.5 + (i % 3) * .4)) * 14, x = 860 + i * 160 + row * 46 - (row === 2 ? 60 : 0), y = 880 + row * 84; put(g, spear('pique', 200), x - 40, y - 70 - up * 96 - beat, { rot: mix(-1.2, -.08, up), s: .95 + row * .16 }); put(g, kobold(n), x, y - beat, { flip: true, s: 1.12 + row * .2, rot: boil(t, n, .012) }); } });
-      at(g, cam, 1.05, () => { put(g, bake('bloc-glace', [-360, -330, 360, 160], q => { cut(q, [[-330, 140], [-280, -190], [-120, -260], [170, -236], [290, -110], [340, 140]], '#5b93b0', { sh: 18 }); cut(q, [[-280, -190], [-120, -260], [170, -236], [60, -190]], '#d6ecf2', { sh: 4 }); cut(q, [[60, -190], [170, -236], [290, -110], [340, 140], [120, 140]], '#447a98', { sh: 0 }); }), 420, 1010); const call = back(seg(t, .3, .8)); glow(g, 560, 420, 460, 'rgba(255,244,200,.45)', call); drawHero(g, 'malar', 430, 800, { s: 1.95, t: T, arm: mix(.55, -.95, call) + Math.sin(T * 5.5) * .05, lean: .02 }); });
+      for (let row = 0; row < 3; row++) at(g, cam, .72 + row * .14, () => { for (let i = 0; i < 8; i++) { const n = row * 8 + i, up = back(seg(t, 5.7 + (n * 7 % 24) * .07, 6.15 + (n * 7 % 24) * .07)), beat = up * Math.abs(Math.sin(T * 5.5 + (i % 3) * .4)) * 14, x = 860 + i * 160 + row * 46 - (row === 2 ? 60 : 0), y = 880 + row * 84; put(g, spear('pique', 200), x - 40, y - 70 - up * 96 - beat, { rot: mix(-1.2, -.08, up), s: .95 + row * .16 }); put(g, kobold(n), x, y - beat + awe * 26 * (1 - up), { flip: true, s: 1.12 + row * .2, rot: boil(t, n, .012) }); } });
+      at(g, cam, 1.05, () => { put(g, bake('bloc-glace', [-360, -330, 360, 160], q => { cut(q, [[-330, 140], [-280, -190], [-120, -260], [170, -236], [290, -110], [340, 140]], '#5b93b0', { sh: 18 }); cut(q, [[-280, -190], [-120, -260], [170, -236], [60, -190]], '#d6ecf2', { sh: 4 }); cut(q, [[60, -190], [170, -236], [290, -110], [340, 140], [120, 140]], '#447a98', { sh: 0 }); }), 420, 1010); glow(g, 560, 420, 460, 'rgba(255,244,200,.45)', call); drawHero(g, 'malar', 745, 1040, { s: 1.4, t: T, arm: mix(.55, -.85, back(seg(t, 6.3, 6.8))) }); drawHero(g, 'bjolnir', 430, 800, { s: 1.95, t: T, shield: -.5, arm: mix(1.15, -.75, call) + (t < 5.3 ? Math.sin(T * 2.4) * .06 : Math.sin(T * 5.5) * .05), head: Math.sin(T * 1.7) * .03 }); });
     } else {
       const u = t - cut2, down = 2.05, fall = back(seg(u, down, down + .55)), [sx, sy] = shake(u, down + .3, 24, .8), cam = { x: sx, y: sy, z: 1.03 + u * .014 }, hurt = [.75, 1.15, 1.55].reduce((s, h) => s + Math.sin(clamp(seg(u, h, h + .35)) * Math.PI), 0);
       at(g, cam, .2, () => { put(g, cavern('repaire', ['#16283f', '#27506e', '#336483'], { holes: [[960, 560, 1100, 620, '#27506e'], [960, 560, 780, 440, '#447a98'], [960, 500, 440, 260, '#8fc0d2']] })); glow(g, 960, 480, 700, 'rgba(200,240,255,.5)', .8); });
@@ -340,9 +413,26 @@ const SHOTS = {
       flash(g, u, down + .3, .3, '#eef8ff', .6);
     }
   },
+  // La Forêt Brumeuse : Malar jaillit de la cascade avant que les sentinelles aient bougé.
+  sentinelles: (g, t, d) => {
+    const T = onTwos(clock), hits = [2.35, 3.0], stop = 3.75, [sx, sy] = shake(t, t < 2.8 ? hits[0] : hits[1], 9, .35), cam = { x: -20 + t * 8 + sx, y: sy, z: 1.02 + t * .008 };
+    at(g, cam, .1, () => { put(g, sky('brume-verte', ['#16302b', '#234a3c', '#3d6d4c', '#6d9a5c', '#a9c078'], { to: 860 })); glow(g, 1200, 300, 760, 'rgba(214,240,150,.45)', .9); });
+    at(g, cam, .3, () => { for (let i = 0; i < 11; i++) put(g, pine(i, '#24483a'), 60 + i * 190, 800, { s: 1.35 + i % 3 * .3 }); });
+    at(g, cam, .5, () => { put(g, bake('temple-elfe', [-620, -640, 620, 60], q => { cut(q, rect(-500, -400, 1000, 420), '#3b5148', { sh: 18 }); cut(q, [...oval(0, -230, 150, 170, 14, Math.PI, TAU), [150, 20], [-150, 20]], '#0f1a18', { sh: 0 }); [-430, -270, 230, 390].forEach(x => { cut(q, rect(x - 10, -420, 76, 440), '#6f8a72', { sh: 12 }); cut(q, rect(x + 38, -420, 28, 440), '#5a7461', { sh: 0 }); [-436, -8].forEach(y => cut(q, rect(x - 24, y, 104, 30), '#86a083', { sh: 6 })); }); cut(q, [[-570, -424], [0, -610], [570, -424]], '#577060', { sh: 16 }); cut(q, [[-470, -440], [0, -586], [470, -440]], '#48604f', { sh: 0 }); const r = rng(12); for (let i = 0; i < 26; i++) { const x = -540 + r() * 1080, y = -440 + r() * 60; cut(q, ribbon([[x, y], [x + 10, y + 60 + r() * 120], [x - 6, y + 110 + r() * 170]], 9, 3), ['#4f8a4a', '#3f7340'][i % 2], { sh: 3 }); } }), 1250, 880, { s: 1.02 }); glow(g, 1250, 720, 300, 'rgba(150,240,120,.55)', .75 + boil(t, 5, .08)); });
+    at(g, cam, .65, () => { put(g, bake('falaise-eau', [-260, -200, 660, 1200], q => { cut(q, [[-240, -200], [560, -200], [500, 120], [560, 420], [470, 760], [540, 1180], [-240, 1180]], '#2b3a36', { sh: 18 }); cut(q, [[60, -200], [440, -200], [420, 1000], [80, 1000]], '#7fb7b4', { sh: 0 }); }), 0, 0); for (let i = 0; i < 26; i++) { const r = rng(i + 90), k = (t * (1.1 + r() * .5) + r()) % 1; put(g, bake('filet' + i % 3, [-20, -130, 20, 130], q => cut(q, line(0, -118, 0, 118, 12, 7), ['#d6eee6', '#a8d3cc', '#eef8f0'][i % 3], { sh: 0, edge: 0 })), 78 + r() * 340, -140 + k * 1200, { alpha: .85 }); } const ready = seg(t, .9, 1.4) * (1 - seg(t, 1.75, 1.9)); if (ready > 0) { silhouette(g, q => drawHero(q, 'malar', 230, 930, { s: 1.6, t: T, kneel: .5, arm: .4 }), '#17303a', ready * .8); [0, 28].forEach(k => glow(g, 268 + k, 672, 26, 'rgba(255,240,150,1)', ready)); } });
+    at(g, cam, .9, () => { put(g, groundLine('mousse', 890, '#2a4a38', { amp: 16 }));
+      const guard = i => robe('sentinelle', '#4a5b4a', { trim: '#a9c078' }), posts = [760, 1130, 1560];
+      posts.forEach((x, i) => { const down = i < 2 ? back(seg(t, hits[i], hits[i] + .5)) : 0, y = 960 + i % 2 * 14, caught = i === 2 ? back(seg(t, stop - .15, stop + .3)) : 0, loose = i < 2 ? seg(t, hits[i], hits[i] + .8) : seg(t, stop, stop + .8);
+        put(g, spear('garde', 230), x + 58 + loose * (i < 2 ? 190 : 120), y - 60 - Math.sin(loose * Math.PI) * 260 + loose * 60, { rot: loose * (i % 2 ? 4.8 : 7.8), alpha: loose >= 1 ? 0 : 1 });
+        put(g, guard(i), x + down * 70 + caught * 60, y + down * 22, { s: 1.3, rot: down * 1.45 + caught * .14 + boil(t, i, caught ? .03 : .008), flip: i === 2 && caught > 0 }); if (i < 2) sparks(g, x, 780, t, hits[i], '#eaf8ff', 20); });
+      const path = [[1.8, 260, 940], [hits[0], 690, 990], [2.62, 720, 990], [hits[1], 1060, 990], [3.3, 1090, 990], [stop, 1330, 1000]], where = q => { let i = 0; while (i < path.length - 2 && q > path[i + 1][0]) i++; const [a, x0, y0] = path[i], [b, x1, y1] = path[i + 1], k = ease(seg(q, a, b)); return [mix(x0, x1, k), mix(y0, y1, k) - (i % 2 ? 0 : Math.sin(k * Math.PI) * [230, 0, 150, 0, 60][i]), i % 2 === 0 && k > 0 && k < 1]; };
+      if (t > 1.8) { const slash = hits.concat(stop).reduce((s, h) => s + Math.sin(clamp(seg(t, h - .16, h + .3)) * Math.PI), 0), aim = ease(seg(t, stop - .1, stop + .3)); [3, 2, 1, 0].forEach(k => { const [x, y, fast] = where(t - k * .055); if (k && !fast) return; drawHero(g, 'malar', x, y, { s: 1.62, t: T, alpha: k ? .3 - k * .06 : 1, arm: mix(.45, -.12, aim) - slash * .75 * (1 - aim), lean: fast ? .2 : .04 }); }); } });
+    at(g, cam, 1, () => { [0, 1, 2, 3, 4].forEach(i => put(g, cloud('miasme' + i % 3, '#8fb468'), (i * 520 + t * 34) % 2700 - 300, 1060 + i % 2 * 40, { s: .95, alpha: .55 })); });
+    wash(g, '#b5d68a', .14);
+  },
   // La caverne du dragon vert : Darrin l'abat, puis l'arbre retient les pierres.
   caverne: (g, t, d) => {
-    const T = onTwos(t), cut2 = 3.15;
+    const T = onTwos(clock), cut2 = 3.15;
     if (t < cut2) {
       const hit = [1.0, 1.42, 1.84], down = 1.95, crash = 2.5, k = ease(seg(t, 0, down)), f = Math.pow(seg(t, down, crash), 1.8), [sx, sy] = shake(t, crash, 30, .7), cam = { x: sx + 30, y: sy, z: 1.03 + t * .01 }, hurt = hit.reduce((s, h) => s + Math.sin(clamp(seg(t, h + .12, h + .45)) * Math.PI), 0);
       const X = mix(520, 1250, k) + f * 60, Y = mix(640, 330, k) + f * 480 + hurt * 20;
@@ -368,7 +458,7 @@ const SHOTS = {
   },
   // L’audience proposée par Thay, puis l’horizon de l’est.
   thay: (g, t, d) => {
-    const T = onTwos(t);
+    const T = onTwos(clock);
     if (t < 2.7) {
       const cam = { x: 0, y: 0, z: 1.02 + t * .022 }, give = ease(seg(t, .15, 1.4));
       at(g, cam, .2, () => { put(g, bake('cabinet', [-200, -200, W + 200, H + 200], q => { cut(q, rect(-240, -240, W + 480, H + 480), '#1a121f', { sh: 0 }); for (let i = 0; i < 12; i++) cut(q, rect(-200 + i * 200, -240, 150, 1200), i % 2 ? '#24172a' : '#2a1b30', { sh: 9 }); })); glow(g, 520, 700, 700, 'rgba(255,150,70,.5)', .8 + boil(t, 3, .07)); });
@@ -385,4 +475,5 @@ const SHOTS = {
   // Le titre.
   titre: (g, t, d) => { g.fillStyle = '#07050a'; g.fillRect(0, 0, W, H); glow(g, 960, 470, 1100, 'rgba(150,60,40,.45)', Math.max(0, 1 - t * .1) * (.8 + boil(t, 2, .05))); for (let i = 0; i < 40; i++) { const r = rng(i + 900), p = (t * (.09 + r() * .1) + r()) % 1; g.save(); g.globalAlpha = Math.sin(p * Math.PI) * .8; g.fillStyle = r() < .5 ? '#f0a04a' : '#d9602f'; g.translate(r() * W + Math.sin(t + i) * 30, H - p * H * .95); g.rotate(t + i); const q = 3 + r() * 5; g.fillRect(-q, -q / 2, q * 2, q); g.restore(); } }
 };
-const PLANS = NAMES.map(name => (g, t, d) => SHOTS[name](g, t * WRITTEN[name] / d, WRITTEN[name]));
+const drawn = (name, t, d) => { const p = PACE[name]; if (!p) return t * WRITTEN[name] / d; const i = Math.max(1, p.findIndex(q => t < q[0]) < 0 ? p.length - 1 : p.findIndex(q => t < q[0])); return mix(p[i - 1][1], p[i][1], seg(t, p[i - 1][0], p[i][0])); };
+const PLANS = NAMES.map(name => (g, t, d) => { clock = t; SHOTS[name](g, drawn(name, t, d), WRITTEN[name]); });

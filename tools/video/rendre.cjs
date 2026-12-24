@@ -41,7 +41,7 @@ const encoder = file => spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe'
     await Promise.all(enc.map(e => { e.stdin.end(); return once(e, 'close'); }));
   }));
   // Images clés : l'instant fort de chaque plan (fraction de sa durée).
-  const keys = { colline: .6, verdure: .42, duel: .42, camp: .5, revanche: .27, naerytar: .85, talis: .9, malar: .85, runes: .35, bassin: .85, iceberg: .7, caverne: .9, thay: .8, titre: .5 };
+  const keys = { colline: .6, verdure: .42, duel: .42, camp: .5, revanche: .27, naerytar: .85, talis: .9, malar: .85, runes: .35, bassin: .85, iceberg: .72, kobolds: .9, route: .72, marais: .92, sentinelles: .42, caverne: .9, thay: .8, titre: .5 };
   for (const [i, name] of info.names.entries()) fs.writeFileSync(path.join(out, 'images-cles', `${String(i + 1).padStart(2, '0')}-${name}.jpg`), Buffer.from(await first.evaluate(time => { const c = document.getElementById('c'); drawFrame(c.getContext('2d'), time); return c.toDataURL('image/jpeg', .9).slice(23); }, info.cuts[i] + (info.cuts[i + 1] - info.cuts[i]) * (keys[name] ?? .62)), 'base64'));
   await browser.close();
   // La narration à lire, minutée : un repère pour poser la voix au montage.
