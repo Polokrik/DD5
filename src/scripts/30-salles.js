@@ -2436,11 +2436,12 @@
     "exits": {},
     "options": [
       {
-        "id": "diderius-retour",
-        "label": "Rapporter au Conseil le sort de Varam et la vision de Severin",
+        "id": "diderius-entrer",
+        "label": "Entrer dans le tombeau en se couvrant le visage",
         "repeatable": true,
+        "intent": "Une pensée avertit chacun de détourner le regard; le Clan obéit et passe.",
         "onSuccess": {
-          "gotoRoom": "ice_sea_chronicle"
+          "gotoRoom": "diderius_halls"
         }
       }
     ],
@@ -2459,11 +2460,12 @@
     "exits": {},
     "options": [
       {
-        "id": "glace-explorer",
-        "label": "Descendre dans l'iceberg pour chercher Maccath",
+        "id": "glace-debarquer",
+        "label": "Débarquer sur Oyaviggaton",
         "repeatable": true,
+        "intent": "Le navire laisse le Clan au village des chasseurs de glace pour une semaine.",
         "onSuccess": {
-          "gotoRoom": "iceberg_rebellion"
+          "gotoRoom": "oyaviggaton_village"
         }
       }
     ],
@@ -2480,7 +2482,7 @@
     ],
     "objects": [],
     "exits": {},
-    "options": [{"id":"glace-victoire","label":"Revenir à Waterdeep avec Maccath après la victoire contre Arauthator","repeatable":true,"onSuccess":{"gotoRoom":"second_council"}}],
+    "options": [{"id":"glace-victoire","label":"Affronter Arauthator avec les alliés réunis dans l’iceberg","repeatable":true,"onSuccess":{"gotoRoom":"iceberg_promises"}}],
     "source": "Rise of Tiamat!133:157"
   },
   "second_council": {

@@ -7,7 +7,8 @@
       'camp-liberation', 'retour-grotte', 'revanche-drekthar', 'voler-oeufs', 'oeufs-suite', 'mondath-retour', 'act2-end', 'elturel-arrivee', 'tournoi-caravane',
       'caravane-marchands', 'caravane-arrivee', 'carnath-marais', 'naerytar-entree', 'naerytar-portal', 'portal-traverse', 'lodge-reunion',
       'skyreach-reunion', 'skyreach-return', 'skyreach-convaincre', 'skyreach-rezmir', 'skyreach-proteger', 'act3-end', 'act5-muster',
-      'council-open-session', 'defense-honnete', 'strategy-metallic', 'diderius-retour', 'glace-explorer', 'glace-victoire', 'conseil-dragons',
+      'council-open-session', 'defense-honnete', 'strategy-metallic', 'diderius-entrer', 'diderius-descendre', 'diderius-porte', 'diderius-retour',
+      'glace-debarquer', 'glace-explorer', 'galeries-marfulb', 'glace-victoire', 'promesses-confrerie', 'conseil-dragons',
       'dragons-conditions', 'foret-temple', 'foret-affrontement', 'foret-retour', 'thay-conseil', 'resolve-council-session'
     ]);
 
@@ -33,6 +34,7 @@
       { name: 'Glazael', match: 'Glazael', role: 'Dragon blanc', text: 'Il dort sur son trésor au fond de Cumulus; les hommes de Blagothkus le capturent.' },
       { name: 'Severin le Rouge', match: 'Severin', role: 'Chef des Dragophones', text: 'Talis révèle qu’il dirige les Dragophones et le projet du Culte.' },
       { name: 'Varam le Blanc', match: 'Varam', role: 'Dragophone de l’Hiver et du Froid', text: 'Le Conseil de Waterdeep lance le Clan sur sa piste.' },
+      { name: 'Ilda', match: 'Ilda', role: 'Élève de Diderius, morte depuis longtemps', text: 'Elle veille sur la bibliothèque du tombeau et demande au Clan le livre de son maître. En échange, elle lui montre Severin, le masque blanc sur le visage.' },
       { name: 'Laeral Silverhand', match: 'Laeral', role: 'À la tête de Waterdeep', text: 'Elle a remplacé Dagult Neverember à la direction de la cité.' },
       { name: 'Lerustah Half-Face', match: 'Lerustah', role: 'Capitaine du Frostskimmr', text: 'Il conduit le Clan vers les glaces du nord et lui accorde une semaine pour donner des nouvelles.' },
       { name: 'Maccath l’Écarlate', match: 'Maccath', role: 'Confrérie de l’Arcane', text: 'Disparue depuis trois ans, le Clan la retrouve dans l’iceberg; elle accepte de l’aider contre Arauthator.' },
@@ -57,8 +59,8 @@
     // Noms et lieux mis en gras dans le récit (première occurrence de chaque paragraphe).
     const HIGHLIGHT_TERMS = ['Bjolnir', 'Drek’Thar', 'Drek\'Thar', 'Ellyjobell', 'Darrin', 'Sislay', 'Kairon', 'Malar', 'Langdedrosa', 'Cyanwrath', 'Nighthill', 'Escobert', 'Linan',
       'Leosin', 'Frulam Mondath', 'Mondath', 'Ontharr', 'Ackyn Sélébon', 'Jamna', 'Azbara', 'Pressegueule', 'Talis', 'Othelstan', 'Blagothkus', 'Eskarotha', 'Rezmir', 'Glazael',
-      'Severin', 'Varam', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Boule', 'Bill',
-      'Verdure', 'Elturel', 'Baldur’s Gate', 'Waterdeep', 'Carnath', 'Naerytar', 'Parnast', 'Cumulus', 'Secomber', 'Altorn', 'Forêt Brumeuse', 'Thay',
+      'Severin', 'Varam', 'Ilda', 'Diderius', 'Yuan-ti', 'Mend’Neth', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Boule', 'Bill',
+      'Verdure', 'Elturel', 'Baldur’s Gate', 'Waterdeep', 'Carnath', 'Naerytar', 'Parnast', 'Cumulus', 'Secomber', 'Altorn', 'Oyaviggaton', 'Forêt Brumeuse', 'Thay',
       'Reine des Dragons', 'Tiamat', 'Dragophones', 'Dragophone', 'Derrière la Porte de Fer'];
     let highlightPattern = null;
     function appendRichText(parent, text) {

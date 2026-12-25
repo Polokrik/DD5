@@ -40,7 +40,8 @@
         suite: 'Kairon, l’occultiste, a pris son bâton : il part avec la compagnie. Drek’Thar et Sislay, eux, regardent déjà un autre chemin, et chacun repousse le moment de se dire adieu.'
       },
       skyreach_castle: {
-        'ex-marchand': ['Le marchand de la taverne a dit à Kairon tout ce qu’il savait du château, de ses gardes et de son pont-levis.', null],
+        'ex-marchand': ['Le marchand de la taverne a dit à Kairon tout ce qu’il savait du château, de ses gardes et de son pont-levis.', 'À la taverne, un marchand brûle toujours de dire du mal du Culte.'],
+        'ex-expertise': ['Après mûre réflexion, Darrin a établi que le château volant était magique.', 'Darrin, l’oreille contre un mur de glace, demande toujours un peu de silence.'],
         suite: 'À bord, le sol tremble encore, et la terre a disparu sous les nuages. Dans un recoin où personne ne vient, Malar, voleur de son état, attend que l’on se décide à lui parler.'
       },
       skyreach_chronicle: {
@@ -54,20 +55,56 @@
       },
       diderius_chronicle: {
         'ex-trolls': ['Les trolls ont laissé passer la compagnie, et la crypte est ouverte.', 'À l’entrée, les trolls barrent toujours le chemin.'],
-        'ex-spectres': ['Les spectres du passage secret se sont tus.', 'Bjolnir a délogé une brique, et derrière, des spectres murmurent parmi les runes.'],
-        'ex-yuan-ti': ['Des gardes Yuan-ti ont posé leurs lames. D’autres se sont enfoncés dans le noir.', 'Plus bas, des Yuan-ti sifflent dans les couloirs et comptent les intrus.'],
-        suite: 'Quelque part sous ces pierres, une prêtresse tient Varam, et elle n’a pas l’intention de le rendre.'
+        'ex-statues': ['Les statues ont écouté tous les compliments de Kairon, et n’ont rien dit.', 'Les statues, la main levée, attendent qu’on leur adresse la parole. Kairon s’éclaircit la voix.'],
+        suite: 'Derrière elles s’étendent ces ténèbres qu’il ne faut pas regarder. Le tombeau commence de l’autre côté.'
+      },
+      diderius_halls: {
+        'ex-mosaique': ['La chimère n’est plus qu’un tas de petits cailloux au milieu de la salle.', 'Malar regarde encore la porte du nord, et personne ne regarde assez le sol.'],
+        'ex-boule': ['Le tunnel est sûr, à présent, et sa boule de pierre repose en morceaux tout en bas.', 'Le tunnel attend toujours son premier visiteur.'],
+        'ex-golem': ['Sur son trône, le golem a eu son tribut, et Darrin a eu son golem.', 'Sur son trône, le golem réclame encore son tribut, et Darrin tourne autour de l’idée.'],
+        'ex-spectres': ['Les spectres du passage secret se sont tus.', 'Derrière un bouton caché, quatre spectres murmurent parmi les runes.'],
+        suite: 'Un escalier descend vers le bassin de Diderius. Des voix en montent, avec un bruit de barbes que l’on gratte.'
+      },
+      diderius_basin: {
+        'ex-cultiste': ['Le cultiste a livré son secret : c’est un des siens qui l’a frappé.', 'Le cultiste gît toujours au bord du bassin, avec sa blessure et son air étonné.'],
+        'ex-bassin': ['Le bassin a goûté le sang de Kairon, et il a répondu.', 'Le bassin est vide, et Kairon retrousse déjà sa manche.'],
+        suite: 'De Varam, pas une trace. Mais le golem connaît le chemin que les Yuan-ti ont pris, et il commence derrière le tombeau.'
+      },
+      yuan_ti_lair: {
+        'ex-yuan-ti': ['Des gardes Yuan-ti ont posé leurs lames. D’autres se sont enfoncés dans le noir.', 'Les Yuan-ti de l’entrée n’ont pas encore choisi entre la main de Bjolnir et l’ombre de Kairon.'],
+        'ex-pont': ['Le pont est franchi, et l’on ne glisse plus que par souvenir.', 'Le pont luit sous sa mousse, et le vide attend dessous.'],
+        'ex-nursery': ['La nursery est refermée, et son gardien ne poursuivra plus personne.', 'Quelque part, à une intersection, une porte mène à la nursery. Mieux vaudrait ne pas la pousser.'],
+        'ex-plaque': ['Kairon a ouvert toutes les portes, y compris celle du local à poubelles.', 'Il reste des portes fermées, et Kairon ne le supporte pas.'],
+        suite: 'Tout au fond, la prêtresse tient Varam le Blanc. Il est vivant. Il n’y a plus qu’à ne rien gâcher.'
       },
       ice_sea_chronicle: {
+        'ex-mal-de-mer': ['Bjolnir et Darrin ont fait connaissance avec la mer, et ne la saluent plus.', 'Bjolnir et Darrin, penchés sur le bastingage, n’écoutent déjà plus personne.'],
         'ex-pieuvres': ['Les pieuvres ont lâché le navire, et Lerustah a retrouvé son cap.', 'Sous la coque, deux ombres immenses remontent encore vers la lumière.'],
-        'ex-coeur-dorc': ['Bjolnir a perdu contre Cœur-d’Orc, mais il s’est relevé, et le village ne le regarde plus de la même façon.', 'Au village, Cœur-d’Orc attend Bjolnir, les bras croisés, et tout le monde veut voir cela.'],
-        'ex-tentes': ['Kairon, lui, a fouillé les tentes. Sous la plus grande, un air glacé monte du sol.', 'Pendant ce temps, personne ne garde les tentes, et Kairon l’a remarqué.'],
-        suite: 'Reste Maccath. Si elle vit encore, c’est sous la glace qu’il faut la chercher, et le capitaine n’attendra qu’une semaine.'
+        suite: 'Oyaviggaton grandit à l’horizon, blanche et bien trop régulière. Si Maccath vit encore, c’est là qu’il faut la chercher.'
+      },
+      oyaviggaton_village: {
+        'ex-capuche': ['Le village a vu les cornes de Kairon, et s’en souviendra.', 'Kairon a toujours la main sur sa capuche. Personne n’a pensé à l’arrêter.'],
+        'ex-enfants': ['Les enfants sont sous les tentes, et Ellyjobell les cherche encore des yeux.', 'Entre deux tentes, des enfants observent Ellyjobell, qui les observe aussi.'],
+        'ex-coeur-dorc': ['Bjolnir a perdu contre Cœur-d’Orc, mais il s’est relevé, et le village ne le regarde plus de la même façon.', 'Cœur-d’Orc attend Bjolnir, les bras croisés, et tout le monde veut voir cela.'],
+        'ex-tentes': ['Kairon, lui, a fouillé les tentes, et n’y a trouvé que du poisson.', 'Pendant ce temps, personne ne garde les tentes, et Kairon l’a remarqué.'],
+        'ex-brique': ['Quant à la brique magique, on a décidé de ne plus en parler.', 'Sous la grande tente, on attend que Kairon explique où il était passé.'],
+        suite: 'Au matin, le chef du village mettra gentiment tout le monde à la porte. Mais cet iceberg cache quelque chose, et le capitaine n’attendra qu’une semaine.'
+      },
+      iceberg_galleries: {
+        'ex-navire': ['Le navire garde sa place au milieu de la glace, et Kairon garde son explication.', 'Le navire trône toujours au milieu de la salle, et Kairon en fait le tour des yeux.'],
+        'ex-trolls-glace': ['Les trolls de glace ne sortiront plus des murs, et l’on a même dormi un peu.', 'Derrière les parois, on entend des trolls qui bougent.'],
+        'ex-geants': ['Dix géants ont appris au Clan ce que valent les griffes du dragon.', 'Les dix géants du givre attendent qu’on ose les regarder de près.'],
+        'ex-kobolds-glace': ['Malar a trouvé les mots, et les kobolds sont prêts à se soulever.', 'Les kobolds baissent toujours les yeux. Bjolnir a parlé, et c’est au tour de Malar.'],
+        suite: 'Reste celui par qui passent tous les ordres. On l’appelle Marfulb, et c’est un crapaud.'
       },
       iceberg_rebellion: {
-        'ex-kobolds-glace': ['Malar a trouvé les mots, et les kobolds sont prêts à se soulever.', 'Les kobolds baissent toujours les yeux. Bjolnir a parlé, et c’est au tour de Malar.'],
+        'ex-marfulb': ['Marfulb est du complot, et il en tient déjà la liste.', 'Marfulb réfléchit toujours, la tête penchée, et ne dit pas non.'],
         'ex-mendneth': ['Mend’Neth est rentré chez les siens, et les chasseurs de glace ont décroché leurs harpons.', 'Mend’Neth, un chasseur du village, est blessé. Si quelqu’un le ramenait vivant, les siens écouteraient peut-être.'],
         suite: 'Plus bas règne Arauthator, sur tout ce qu’il a pris aux autres. Le Clan compte ses amis, et se demande s’il en a assez.'
+      },
+      iceberg_promises: {
+        'ex-bateau': ['Les kobolds ont pris la mer, et l’iceberg paraît soudain bien vide.', null],
+        suite: 'Maccath et Marfulb, eux, n’ont pas bougé. Les livres sont entre eux, et chacun a posé la main dessus.'
       },
       second_council: {
         'ex-taern': ['Taern Hornblade a eu sa réponse. Certains, autour de la table, préféreraient ne pas l’avoir entendue.', null],

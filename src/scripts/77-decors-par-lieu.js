@@ -193,4 +193,5 @@
       return change?.[1] ?? PRESENTATION.scenes[roomId]?.art ?? 'keep';
     }
 
-    const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt };
+    const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt,
+      mosaic_hall: drawMosaicHallArt, basin: drawBasinArt, snake_temple: drawSnakeTempleArt, ice_village: drawIceVillageArt, ice_ship: drawIceShipArt, ice_victory: drawIceVictoryArt };

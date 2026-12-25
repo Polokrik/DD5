@@ -4544,11 +4544,12 @@
     "exits": {},
     "options": [
       {
-        "id": "diderius-retour",
-        "label": "Rapporter au Conseil le sort de Varam et la vision de Severin",
+        "id": "diderius-entrer",
+        "label": "Entrer dans le tombeau en se couvrant le visage",
         "repeatable": true,
+        "intent": "Une pensée avertit chacun de détourner le regard; le Clan obéit et passe.",
         "onSuccess": {
-          "gotoRoom": "ice_sea_chronicle"
+          "gotoRoom": "diderius_halls"
         }
       }
     ],
@@ -4567,11 +4568,12 @@
     "exits": {},
     "options": [
       {
-        "id": "glace-explorer",
-        "label": "Descendre dans l'iceberg pour chercher Maccath",
+        "id": "glace-debarquer",
+        "label": "Débarquer sur Oyaviggaton",
         "repeatable": true,
+        "intent": "Le navire laisse le Clan au village des chasseurs de glace pour une semaine.",
         "onSuccess": {
-          "gotoRoom": "iceberg_rebellion"
+          "gotoRoom": "oyaviggaton_village"
         }
       }
     ],
@@ -4588,7 +4590,7 @@
     ],
     "objects": [],
     "exits": {},
-    "options": [{"id":"glace-victoire","label":"Revenir à Waterdeep avec Maccath après la victoire contre Arauthator","repeatable":true,"onSuccess":{"gotoRoom":"second_council"}}],
+    "options": [{"id":"glace-victoire","label":"Affronter Arauthator avec les alliés réunis dans l’iceberg","repeatable":true,"onSuccess":{"gotoRoom":"iceberg_promises"}}],
     "source": "Rise of Tiamat!133:157"
   },
   "second_council": {
@@ -4706,7 +4708,7 @@
         ACT_I: ['hill_overlook', 'swift_street', 'greenest_keep', 'old_tunnel', 'mill_approach', 'sanctuary_approach', 'dragon_assault', 'duel_field'],
         ACT_II: Object.keys(ACT_II_ROOMS),
         ACT_III: ['elturel_road', 'elturel_tournament', 'northern_road', 'carnath_roadhouse', 'naerytar_swamp', 'castle_naerytar', 'portal_chamber', 'hunting_lodge', 'skyreach_castle', 'skyreach_chronicle', 'skyreach_command', 'skyreach_cultists', 'skyreach_dragon', 'act3_epilogue'],
-        ACT_IV: ['waterdeep_council_hall', 'council_defense_floor', 'council_strategy_floor', 'diderius_chronicle', 'ice_sea_chronicle', 'iceberg_rebellion', 'second_council', 'metallic_dragon_audience', 'misty_forest_chronicle', 'neronvein_chronicle', 'neronvein_battle', 'thay_invitation', 'council_resolution', 'campaign_frontier'],
+        ACT_IV: ['waterdeep_council_hall', 'council_defense_floor', 'council_strategy_floor', 'diderius_chronicle', 'diderius_halls', 'diderius_basin', 'yuan_ti_lair', 'ice_sea_chronicle', 'oyaviggaton_village', 'iceberg_galleries', 'iceberg_rebellion', 'iceberg_promises', 'second_council', 'metallic_dragon_audience', 'misty_forest_chronicle', 'neronvein_chronicle', 'neronvein_battle', 'thay_invitation', 'council_resolution', 'campaign_frontier'],
         ACT_V: ['war_council_tent', 'battle_plan_selection', 'supply_lines', 'warded_corridor', 'ritual_components', 'commander_tent', 'champion_confrontation', 'refugee_corridor', 'burning_streets_finale', 'ritual_chamber', 'campaign_end']
       },
       rosterTimeline: ROSTER_TIMELINE,
@@ -6250,7 +6252,7 @@
     "skyreach_castle": {
       "paragraphs": [
         "Après une nuit de voyage, Parnast a tout du village sans histoire : une auberge, un petit sanctuaire, quelques toits. Puis le Clan lève les yeux, et découvre une porte de pierre assez haute pour un géant, et un pont-levis à sa mesure. À la taverne, un marchand parle du Culte tout bas, et sans tendresse.",
-        "Il faut faire vite, car le château se prépare à partir. Un mot échangé avec le capitaine Othelstan, et les voilà à l’intérieur, minuscules au milieu de salles de glace où chaque marche leur arrive à la taille. Darrin promène la main sur un mur et n’a plus aucun doute : des géants ont bâti Cumulus, et leur magie y bat encore.",
+        "Il faut faire vite, car le château se prépare à partir. Un mot échangé avec le capitaine Othelstan, et les voilà à l’intérieur, minuscules au milieu de salles de glace où chaque marche leur arrive à la taille. Darrin promène déjà la main sur un mur, avec l’air de quelqu’un qui va conclure.",
         "Alors le sol tremble, et par les fenêtres, la terre s’éloigne. Le trésor du Culte vole, et le Clan vole avec lui ! Dans un recoin où personne ne vient, une ombre se détache du mur. C’est Malar, un voleur semi-elfe, et il cherche justement de la compagnie."
       ],
       "observations": [
@@ -6483,7 +6485,7 @@
       "paragraphs": [
         "Au comptoir de Boareskyr, on parle à voix basse d’un tombeau et des Yuan-ti qui rôdent autour. C’est là que repose Diderius, un mage qui lisait l’avenir dans l’eau. Si Varam a perdu son masque, on devine ce qu’il est venu demander à un mort pareil.",
         "Passé un sanctuaire abandonné, le Clan trouve un feu éteint et trois couchages vides. La terre est retournée. Quelque chose de lourd, ou quelqu’un, a été traîné vers la crypte. Les cendres ne disent pas qui dormait là.",
-        "À l’entrée, des trolls se lèvent et barrent le chemin. Derrière eux, des statues en longues tuniques tendent une main ouverte : n’avancez pas. Il faudrait être fou pour continuer. Le Clan rajuste ses sacs, et cherche comment passer."
+        "Des trolls sortent du puits et barrent le chemin. Plus loin, des statues en longues tuniques lèvent une main, et voilà qu’elles parlent : l’une d’elles serait Diderius. Kairon prépare son plus beau sourire. Derrière leurs épaules de pierre s’étend une salle toute noire, et une même pensée se glisse dans chaque tête : ces ténèbres gardent des secrets, et il faudra passer sans regarder."
       ],
       "observations": [
         {
@@ -6508,8 +6510,8 @@
     "ice_sea_chronicle": {
       "paragraphs": [
         "Remalia remercie le Clan, d’autres font la moue, et déjà une nouvelle énigme les appelle au nord, vers Luskan. Maccath l’Écarlate, magicienne de la Confrérie de l’Arcane, a disparu il y a trois ans. Elle était folle de magie draconique, et cette folie l’aurait conduite sur l’île d’Oyaviggaton. Nul ne l’a retrouvée, pas même par la magie.",
-        "Alors les compagnons embarquent sur le Frostskimmr, derrière Lerustah Half-Face, un capitaine à qui le froid a pris la moitié du visage. Bjolnir et Darrin sont malades à en mourir. Et voilà que deux ombres immenses remontent sous la coque : des pieuvres géantes ! Au-delà, l’iceberg attend, avec ses os de baleine broyés par une mâchoire énorme, et ses cadavres pris dans la glace. Le capitaine leur laisse une semaine.",
-        "Au village, les chasseurs de glace dévisagent ces étrangers sans un sourire. L’un d’eux, Cœur-d’Orc, toise Bjolnir et veut se mesurer à lui. Tout le monde ira voir le duel. Et pendant ce temps, personne ne gardera les tentes."
+        "Alors les compagnons embarquent sur le Frostskimmr, derrière Lerustah Half-Face, un capitaine à qui le froid a pris la moitié du visage. Bjolnir et Darrin sont malades à en mourir. Le capitaine raconte ses histoires, toutes très froides, et aucune ne finit bien. Et voilà que deux ombres immenses remontent sous la coque : des pieuvres géantes !",
+        "Au-delà des bourrasques, une montagne blanche flotte sur la mer. C’est Oyaviggaton. Le capitaine y laissera ses passagers une semaine, le temps de donner des nouvelles ou de manquer à l’appel, et il n’a pas l’air de trancher entre les deux."
       ],
       "observations": [
         {
@@ -6522,20 +6524,20 @@
         },
         {
           "id": "glace-entree",
-          "title": "Observer le tunnel découvert sous la tente",
+          "title": "Observer l’iceberg depuis le pont",
           "paragraphs": [
-            "Le passage rejoint l’intérieur de l’iceberg. Le Clan a envisagé depuis le bateau des cavités sous-marines et un accès par le sommet; cette ouverture lui offre maintenant une autre voie. Les parois taillées dans la glace imposeront de préparer l’équipement avant d’y engager tout le groupe."
+            "Plus on approche, plus cette montagne semble étrange. Ses pentes sont trop régulières, et l’on jurerait que des mains l’ont taillée. S’il y a un dedans, on y entrerait peut-être par le sommet, ou par des cavités sous l’eau. Personne ne se porte volontaire pour l’eau."
           ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!128:133"
+          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!129:130"
         }
       ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!96:133"
+      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!96:111"
     },
     "iceberg_rebellion": {
       "paragraphs": [
-        "Crampons aux pieds, le Clan descend dans le ventre de l’iceberg. Les galeries grouillent de kobolds au travail. Au détour d’un tunnel, un navire entier repose dans la glace, sans que personne puisse dire comment il est arrivé là. Des trolls surgissent, on se bat, on glisse, et l’on se cache dans un recoin pour reprendre haleine.",
-        "Plus bas, dix géants du givre gisent côte à côte, lacérés. Des kobolds les nettoient pour leur maître, le dragon blanc Arauthator, sous les ordres de Marfulb, chef des crapauds des glaces. Bjolnir leur parle de révolte ; ils baissent les yeux. Malar s’avance alors, car il a son idée sur la manière de s’y prendre. Et derrière une porte, le Clan retrouve Maccath, qui refuse de partir sans le savoir qu’on lui a volé.",
-        "Marfulb écoute, et ne dit pas non. Il manque encore les chasseurs du village. Mend’Neth, l’un des leurs, est blessé ; s’il rentrait chez lui debout, on croirait peut-être ceux qui l’ont relevé. Contre un dragon, dans sa propre tanière, le Clan n’aura jamais trop d’amis."
+        "Marfulb fait tourner tout l’iceberg pour un maître qui ne l’a sans doute jamais remercié. Le Clan lui parle de révolte, et le chef des crapauds des glaces écoute comme on écoute une offre : la tête penchée, sans dire non.",
+        "Par lui, on retrouve Maccath l’Écarlate, et c’est une surprise : elle est prisonnière parce qu’elle le veut bien. Il y a ici trop de savoir pour qu’elle s’en aille les mains vides. Elle aidera le Clan contre le dragon, à condition de reprendre tout ce qu’il a volé à sa confrérie.",
+        "Il manque encore les chasseurs du village. Mend’Neth, l’un des leurs, est blessé ; s’il rentrait chez lui debout, on croirait peut-être ceux qui l’ont relevé. Contre un dragon, dans sa propre tanière, le Clan n’aura jamais trop d’amis."
       ],
       "observations": [
         {
@@ -6555,7 +6557,7 @@
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!147:149"
         }
       ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!133:152"
+      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!144:152"
     },
     "second_council": {
       "paragraphs": [
@@ -7329,25 +7331,24 @@
     "diderius-retour": {
       "successTitle": "Le Clan revient avec la tête de Varam",
       "success": [
-        "On passe les statues en baissant les yeux. Une mosaïque se détache du sol et se fait chimère ; on l’abat. Dans une bibliothèque oubliée, Ilda, ancienne élève de Diderius, demande qu’on lui rapporte un livre. Puis vient une salle, et un bassin à sec. Kairon s’entaille la paume et laisse couler son sang.",
-        "Les Yuan-ti tiennent Varam. Le Clan s’enfonce dans leur repaire, arrache une reddition, se bat encore, et parvient enfin devant la prêtresse. On négocie. On y est presque. Alors quelqu’un, dans le groupe, se vante des massacres commis en chemin. Le silence tombe, une lame brille, et Varam s’effondre. Kairon appelle les ténèbres, Darrin le feu, mais la prêtresse a disparu.",
-        "Ilda retrouve son livre, et en échange, une vision s’ouvre : Severin, en pleine incantation, le masque blanc entre les mains. On est arrivé trop tard. Le Clan reprend la route de Waterdeep avec, dans un sac, la tête de Varam, et personne ne veut porter le sac."
+        "Tout au fond, entre les statues, la prêtresse attend, et Varam le Blanc respire encore à ses côtés. Elle veut bien négocier : de l’or, pour tous les siens que le Clan a tués en chemin. On discute. On y est presque. Alors quelqu’un, dans le groupe, raconte qu’on a exterminé tout le monde, et que c’était très bien. Bjolnir se retourne lentement vers ses compagnons.",
+        "Une lame brille, et Varam s’effondre. Kairon appelle les ténèbres, Darrin le feu, puis encore le feu, mais la prêtresse s’est changée en serpent et file vers la forêt. Derrière une statue, on trouve un trésor, ce qui console un peu.",
+        "Ilda retrouve le livre de son maître, et peut enfin partir en paix. Avant de se dissiper, elle offre une dernière image : Severin, en pleine incantation, le masque blanc sur le visage. On est arrivé trop tard. Le Clan reprend la route de Waterdeep avec, dans un sac, la tête de Varam, et personne ne veut porter le sac."
       ]
     },
     "glace-explorer": {
       "successTitle": "Le Clan descend dans les galeries de l’iceberg",
       "success": [
         "Au matin, le chef du village montre la mer aux étrangers. On s’en va, bien poliment. Et l’on revient, invisible et sans bruit, car Kairon et Ellyjobell ont mêlé leurs sorts. Sous la grande tente, un trou s’ouvre dans la glace.",
-        "Crampons aux pieds, le Clan descend. Des voix montent, et le bruit de centaines de petites pattes. Il y a là-dessous tout un peuple au travail, et un navire entier pris dans le cœur de l’iceberg.",
+        "On chausse les crampons, et l’on descend. Des voix montent, avec le bruit de centaines de petites pattes. Il y a là-dessous tout un peuple au travail.",
         "Maccath est quelque part au milieu. Mais à regarder ces kobolds courber l’échine, on se demande si tous servent leur maître de bon cœur."
       ]
     },
     "glace-victoire": {
-      "successTitle": "Arauthator tombe et les promesses restent à tenir",
+      "successTitle": "Arauthator tombe chez lui",
       "success": [
         "Arauthator s’éveille au milieu d’un vacarme qu’il ne comprend pas. Ses kobolds lèvent leurs lances, et elles sont tournées vers lui. Les crapauds de Marfulb leur emboîtent le pas, les chasseurs de glace dévalent les tunnels, et le Clan se bat au milieu d’eux. Le grand dragon blanc tombe chez lui, sous les coups de ceux qu’il croyait posséder.",
-        "On a crié, on a dansé, et maintenant il faut tenir ses promesses. Les kobolds veulent un bateau. Maccath réclame le savoir de sa confrérie, que Marfulb refuse de lâcher. Le Clan se gratte la tête, puis trouve : que le crapaud s’engage chez la magicienne ! Ils garderont ces livres ensemble.",
-        "Le retour se fait sur une mer enfin calme. Derrière lui, il n’y a plus de maître sous la glace. À Waterdeep, on aura du mal à les croire."
+        "On crie, on danse, on s’embrasse entre peuples qui n’ont pas trois mots en commun. Puis le bruit retombe, et l’un après l’autre, les alliés se tournent vers le Clan. C’est qu’on leur a promis des choses."
       ]
     },
     "conseil-dragons": {
@@ -7760,15 +7761,15 @@
       "intent": "Viser les transports et ressources du Culte : Gantelet +1, Enclave +1, Zhentarim +2, Seigneurs −1, confiance −1. Il s’agit d’une priorité proposée; la mission de Varam reste la prochaine étape."
     },
     "diderius-retour": {
-      "intent": "Parcourir la recherche de Varam dans la tombe et le repaire des Yuan-ti, puis lire son issue attestée : Varam tué, prêtresse enfuie, masque déjà détenu par Severin. Le récit se poursuit par la recherche de Maccath.",
-      "label": "Suivre l’enquête de Diderius jusqu’au retour au Conseil"
+      "intent": "Négocier avec la prêtresse, puis lire l’issue attestée : Varam tué, prêtresse enfuie, masque déjà détenu par Severin. Le récit se poursuit par la recherche de Maccath.",
+      "label": "Affronter la prêtresse pour reprendre Varam"
     },
     "glace-explorer": {
       "intent": "Poursuivre par le tunnel découvert sous la tente principale. Les aventuriers entrent dans les galeries de glace pour chercher Maccath; aucun nouveau duel avec Cœur-d’Orc n’est déclenché."
     },
     "glace-victoire": {
-      "intent": "Lire l’affrontement attesté contre Arauthator avec les alliés réunis, puis le règlement des promesses faites aux kobolds, à Maccath et à Marfulb. Retour ensuite à Waterdeep, sans mort de PJ ajoutée.",
-      "label": "Affronter Arauthator avec les alliés, puis tenir les promesses"
+      "intent": "Affronter Arauthator avec les alliés réunis (attesté). Le règlement des promesses se joue dans la scène suivante.",
+      "label": "Affronter Arauthator avec les alliés"
     },
     "conseil-dragons": {
       "intent": "Suivre Elia jusqu’au conseil des dragons métalliques. Ce déplacement ouvre leur audience; il ne vaut pas accord militaire."
@@ -8120,6 +8121,137 @@
     {"scope": "Route de lecture", "note": "Conserver skyreach-return commeancienID, mais modifier son gotoRoom. Ajouter les nouvelles salles à ACT_III et ADVENTURE_LEVELS7. Le chemin canonique de test devient skyreach-return,skyreach-convaincre,skyreach-rezmir,skyreach-proteger,act3-end."}
   ]
 };
+    // ───────────────────────── Diderius et la Mer de Glace, salle par salle ─────────────────────────
+    // Les chapitres 11 à 13 tenaient en trois résumés. Six scènes de plus, tirées du journal (Rise of Tiamat, lignes 18 à 157).
+    // Même forme que CUMULUS_ROOMS et BOOK_EXPANSION : la salle et ses choix ici, ses épreuves dans 47, ses reprises dans 48.
+    const NORTH_ROOMS = {
+      diderius_halls: { title: 'Sous le regard de Diderius', chapter: 11,
+        options: [{ id: 'diderius-descendre', label: 'Descendre l’escalier vers le bassin', onSuccess: { gotoRoom: 'diderius_basin' },
+          intent: 'Par le passage secret, l’escalier descend vers le bassin; des diables barbus le gardent.' }] },
+      diderius_basin: { title: 'Le bassin de divination', chapter: 11,
+        options: [{ id: 'diderius-porte', label: 'Passer la porte cachée derrière le tombeau', repeatable: true, onSuccess: { gotoRoom: 'yuan_ti_lair' },
+          intent: 'Le golem indique où les Yuan-ti ont emmené Varam et ouvre la porte.' }] },
+      yuan_ti_lair: { title: 'Le repaire des Yuan-ti', chapter: 11,
+        options: [{ id: 'diderius-retour', label: 'Affronter la prêtresse, puis rapporter au Conseil le sort de Varam', onSuccess: { gotoRoom: 'ice_sea_chronicle' } }] },
+      oyaviggaton_village: { title: 'Le village d’Oyaviggaton', chapter: 12,
+        options: [{ id: 'glace-explorer', label: 'Descendre dans l’iceberg pour chercher Maccath', onSuccess: { gotoRoom: 'iceberg_galleries' } }] },
+      iceberg_galleries: { title: 'Dans le ventre de l’iceberg', chapter: 13,
+        options: [{ id: 'galeries-marfulb', label: 'Trouver Marfulb, qui transmet les ordres du dragon', repeatable: true, onSuccess: { gotoRoom: 'iceberg_rebellion' },
+          intent: 'Le chef des crapauds des glaces connaît les lieux et sait où se trouve Maccath.' }] },
+      iceberg_promises: { title: 'Après le dragon, les promesses', chapter: 13,
+        options: [{ id: 'promesses-confrerie', label: 'Proposer à Marfulb de rejoindre la confrérie de Maccath', onSuccess: { gotoRoom: 'second_council' },
+          intent: 'Les archives et le crapaud partent ensemble à Waterdeep. Retour au Conseil.' }] }
+    };
+    Object.entries(NORTH_ROOMS).forEach(([id, room]) => { rooms[id] = { id, objects: [], exits: {}, ...room }; });
+
+    const riseOfTiamat = lines => `JDR DD5 2023.xlsx — Rise of Tiamat!${lines}`;
+    Object.assign(BOOK_EXPANSION.rooms, {
+      diderius_halls: {
+        paragraphs: [
+          'La salle a trois issues, et un sol magnifique : un chevalier de mosaïque y combat une chimère, et les petites pierres brillent comme si on venait de les poser. Malar ne regarde pas le sol. Il a vu une porte au nord, et il y court déjà.',
+          'À droite, un tunnel descend, bien trop propre pour être honnête. Plus bas, l’encens flotte entre de vieilles tapisseries qui recommandent l’humilité. Au milieu d’une bibliothèque oubliée, une femme transparente lève les yeux. C’est Ilda, l’élève de Diderius. Elle voudrait qu’on chasse les pillards du tombeau, et qu’on lui rapporte un livre de son maître.',
+          'Dans la salle du trône, un golem réclame un tribut, et Darrin réclame le golem, pour l’examiner. Et quelque part derrière un mur, des morts remuent.'
+        ],
+        observations: [
+          { id: 'tapisseries-mystril', title: 'Regarder les tapisseries', source: riseOfTiamat('45:48'),
+            paragraphs: ['Les personnages tissés ressemblent aux statues de l’entrée. Une phrase court d’un panneau à l’autre : l’humilité, à la manière de Mystril, protégera ceux qui ouvrent la voie pour chercher la connaissance. Le Clan en prend bonne note, et baisse la tête avant de franchir les portes du bas.'] },
+          { id: 'demande-ilda', title: 'Écouter Ilda', source: riseOfTiamat('48:59'),
+            paragraphs: ['L’élève de Diderius veille encore sur les livres de son maître. Elle parle des Yuan-ti qui ont envahi le tombeau, mais le nom de Varam ne lui dit rien. Le livre écrit par Diderius lui manque, et le Clan promet de le lui rapporter s’il le trouve.'] }
+        ],
+        source: riseOfTiamat('38:62')
+      },
+      diderius_basin: {
+        paragraphs: [
+          'Voici donc ce que Varam est venu chercher : le grand bassin où Diderius lisait l’avenir. Il n’y a plus d’eau dedans. Il n’y a plus de sang non plus, et l’on comprend, à y regarder de près, qu’il y en a eu.',
+          'Un cultiste gît au bord, tué de face, par quelqu’un qu’il n’avait pas songé à craindre. Autour de lui traînent des flèches marquées d’un cobra dressé. Les Yuan-ti sont passés par ici, et ils n’étaient pas les premiers.',
+          'Kairon regarde le bassin vide, puis la paume de sa main. Dans la pièce voisine, sous des dieux dont plus personne ne sait le nom, Diderius dort dans un grand sarcophage.'
+        ],
+        observations: [
+          { id: 'sarcophage-diderius', title: 'S’approcher du sarcophage', source: riseOfTiamat('68:69'),
+            paragraphs: ['D’anciens dieux défilent sur les bas-reliefs, si usés qu’on ne reconnaît plus leurs visages. Au milieu d’eux repose celui que tout le monde cherche depuis Boareskyr. C’est bien le tombeau de Diderius, et pour une fois, le Clan ne touche à rien.'] },
+          { id: 'fleches-cobra', title: 'Ramasser une flèche', source: riseOfTiamat('64:65'),
+            paragraphs: ['Un cobra dressé orne chaque flèche. Il y en a beaucoup, tirées de tous côtés, et le cultiste n’est pas mort de l’une d’elles. On s’est donc battu deux fois dans cette salle, et pas forcément entre ennemis.'] }
+        ],
+        source: riseOfTiamat('63:70')
+      },
+      yuan_ti_lair: {
+        paragraphs: [
+          'De l’autre côté de la porte, une troupe de Yuan-ti, moitié hommes, moitié serpents, regarde entrer le Clan. Bjolnir y voit une occasion de discuter. Kairon y voit un public.',
+          'Plus loin commence leur royaume, où les murs et le plafond bougent quand on ne les regarde pas. Un pont couvert de mousse y mène, et derrière lui, les couloirs se divisent. L’un d’eux descend vers la nursery, où dorment leurs petits, un autre vers le temple, et rien n’indique lequel.',
+          'Tout au fond, une prêtresse tient Varam le Blanc. Il est vivant. Il n’y a plus qu’à ne rien gâcher.'
+        ],
+        observations: [
+          { id: 'prison-vide', title: 'Jeter un œil à la prison', source: riseOfTiamat('83:84'),
+            paragraphs: ['On y gardait ceux que l’on destinait au sacrifice. Elle est vide. En bas des marches, une autre pièce grouille de serpents, et deux armures y montent la garde, avec des rubis à la place des yeux. Le Clan estime qu’il en a assez vu, et referme.'] },
+          { id: 'aveu-lezards', title: 'Questionner les hommes-lézards vaincus', source: riseOfTiamat('82:85'),
+            paragraphs: ['Ils ne savent pas grand-chose, mais ils savent l’essentiel : la prêtresse et le nain sont ensemble, dans la pièce suivante. Le nain, c’est Varam. Il ne reste qu’une porte.'] }
+        ],
+        source: riseOfTiamat('71:92')
+      },
+      oyaviggaton_village: {
+        paragraphs: [
+          'Les chasseurs de glace vivent entre leurs ancêtres et leurs bêtes sacrées, et se méfient de ce que la mer apporte. Leurs vieux ont accepté de parler. C’est déjà beaucoup, et il suffirait maintenant de ne pas leur faire peur.',
+          'Kairon réfléchit, et porte la main à sa capuche. Ellyjobell a repéré les enfants. L’un des chasseurs, Cœur-d’Orc, toise Bjolnir et veut se mesurer à lui. Tout le village ira voir le duel, et pendant ce temps, personne ne gardera les tentes.',
+          'Quant à Maccath, on ne tire rien de personne. Reste à savoir si ces gens ignorent où elle est, ou s’ils craignent de le dire.'
+        ],
+        observations: [
+          { id: 'croyances-village', title: 'Écouter les vieux du village', source: riseOfTiamat('112:121'),
+            paragraphs: ['Un marin du Frostskimmr traduit ce qu’il peut. Les chasseurs ont leur langue, leurs usages et leur foi, où les ancêtres côtoient des animaux divins. On ne leur a pas demandé leur avis sur les dieux du Sud, et ils n’ont pas l’air pressés de le donner.'] },
+          { id: 'mur-des-morts', title: 'Examiner le mur de glace', source: riseOfTiamat('113:116'),
+            paragraphs: ['Une dizaine de corps sont pris dans la glace, tout près des premières tentes. Plus bas, les os de baleine portent tous la même morsure, et l’on préfère ne pas imaginer la mâchoire. Les chasseurs passent devant sans tourner la tête, ce qui en dit long.'] }
+        ],
+        source: riseOfTiamat('112:132')
+      },
+      iceberg_galleries: {
+        paragraphs: [
+          'Le Clan avance, crampons aux pieds, dans des couloirs taillés à même la glace. Il y a des kobolds partout. Ils portent, ils frottent, ils courent, et ils ont tant à faire que quelques étrangers de plus ne les arrêtent pas.',
+          'Au détour d’un tunnel s’ouvre une salle immense, et au milieu trône un navire. Un vrai, entier, enfermé dans la montagne. Autour, de grandes créatures vont et viennent, et l’on préfère ne pas savoir ce qu’elles gardent. Kairon contemple le bateau, la tête penchée.',
+          'Plus au nord gisent dix géants du givre, lacérés par plus grand qu’eux. Des kobolds les nettoient pour leur maître, le dragon blanc Arauthator. Bjolnir les regarde travailler, et ses compagnons voient venir le moment où il voudra encore aider quelqu’un.'
+        ],
+        observations: [
+          { id: 'glace-taillee', title: 'Toucher les parois', source: riseOfTiamat('129:133'),
+            paragraphs: ['Des outils ont creusé ces couloirs, et l’on sent encore leurs dents sous le gant. Depuis le bateau, déjà, l’iceberg paraissait trop régulier pour être né tout seul. Quelqu’un s’est donné beaucoup de mal pour vivre ici.'] },
+          { id: 'ordres-kobolds', title: 'Suivre les kobolds du regard', source: riseOfTiamat('139:141'),
+            paragraphs: ['Les ordres descendent du dragon aux crapauds des glaces, et des crapauds aux kobolds, qui n’ont plus personne à qui les transmettre. Le chef des crapauds s’appelle Marfulb. Tout passe par lui, et le Clan se dit qu’une révolte pourrait suivre le même chemin.'] }
+        ],
+        source: riseOfTiamat('133:143')
+      },
+      iceberg_promises: {
+        paragraphs: [
+          'Le dragon est mort, et l’iceberg n’a plus de maître. Autour de lui campe la plus étrange armée du Nord : des kobolds, des crapauds, des chasseurs de glace et quelques aventuriers, qui se félicitent sans se comprendre.',
+          'Viennent ensuite les comptes. Les kobolds partiront volontiers, et sans histoires, mais ils veulent un bateau. Maccath réclame tout le savoir volé à sa confrérie. Marfulb, lui, veut tout garder, jusqu’à la dernière page.',
+          'Et tous se tournent vers le Clan, qui avait seulement prévu de tuer un dragon.'
+        ],
+        observations: [
+          { id: 'compte-kobolds', title: 'Écouter les kobolds', source: riseOfTiamat('153:154'),
+            paragraphs: ['Ils ne demandent ni or ni vengeance. Un bateau, et ils s’en iront gentiment. Pour un peuple qui vient de renverser un dragon, ce n’est vraiment pas cher.'] },
+          { id: 'dispute-archives', title: 'Écouter Maccath et Marfulb', source: riseOfTiamat('155:156'),
+            paragraphs: ['La magicienne veut emporter les connaissances à Waterdeep, le crapaud veut les conserver ici. Ils ont tous deux aidé le Clan, et ils ont tous deux une promesse à faire valoir. Aucun ne songe à céder, et les livres, eux, ne se coupent pas en deux.'] }
+        ],
+        source: riseOfTiamat('153:157')
+      }
+    });
+
+    Object.assign(BOOK_EXPANSION.actions, {
+      'diderius-entrer': { successTitle: 'Le Clan passe sans regarder', success: [
+        'Chacun se cache le visage, qui d’une main, qui d’un pan de cape, et l’on avance en se tenant par l’épaule. Les ténèbres sont là, tout près, et l’on sent bien qu’elles vérifient. Personne ne triche.',
+        'De l’autre côté, les torches éclairent de nouveau. On rouvre les yeux sur une grande salle, et sur un sol où un chevalier de mosaïque combat une chimère.'] },
+      'diderius-descendre': { successTitle: 'La vérité, puis les coups', success: [
+        'Un bouton caché, une pierre qui descend, une porte que Bjolnir défonce : le Clan arrive au bas de l’escalier, où l’attendent des diables barbus. On les a chargés de s’occuper des fantômes, et ils prennent la chose au sérieux. Bjolnir leur annonce, bien honnêtement, qu’il n’y a plus de fantômes. C’est vrai, et c’est la seule chose à ne pas dire.',
+        'Les diables se jettent sur lui comme des brutes. Le marteau répond, le feu suit, et la querelle ne dure pas. Au bout du couloir, l’air change, et une grande salle s’ouvre autour d’un bassin.'] },
+      'diderius-porte': { successTitle: 'Une porte, et des visages surpris', success: [
+        'Le golem n’a pas menti : les Yuan-ti ont emmené Varam dans leur repaire. Et comme on l’a payé, il montre même le chemin. Derrière le tombeau, là où il n’y avait qu’un mur, une porte apparaît.',
+        'Elle s’ouvre. De l’autre côté, toute une troupe de Yuan-ti tourne la tête vers le Clan, et l’on ne saurait dire lequel des deux groupes est le plus surpris.'] },
+      'glace-debarquer': { successTitle: 'Le Clan pose le pied sur la glace', success: [
+        'La plage est un cimetière. Des os de baleine s’y dressent de tous côtés, et chacun porte la marque des mêmes dents, bien trop grandes. Plus haut, un mur de glace retient une dizaine de morts. On a connu des accueils plus chaleureux.',
+        'Un marin de l’équipage vient pour traduire, et des vieux du village s’avancent à leur rencontre. On montre ses mains vides, on s’incline, on fait signe de paix. Tout se passe à merveille. C’est à ce moment que Kairon a une idée.'] },
+      'galeries-marfulb': { successTitle: 'Un royaume tenu par un crapaud', success: [
+        'Marfulb règne au milieu de ses crapauds des glaces, qui courent, comptent, rapportent et repartent. Rien ne traîne, personne n’attend. On a traversé des royaumes moins bien tenus que cette galerie.',
+        'Il ne sait pas se battre, et il ne s’en cache pas. Mais il connaît chaque couloir, chaque kobold et chaque humeur du dragon. Et quand on lui parle d’un iceberg où Arauthator ne donnerait plus d’ordres, il s’arrête de compter.'] },
+      'promesses-confrerie': { successTitle: 'Un crapaud entre à la Confrérie de l’Arcane', success: [
+        'Le Clan se gratte la tête, puis il trouve : que Marfulb s’engage chez Maccath ! Les livres iront à Waterdeep, le crapaud ira avec les livres, et tout restera au même endroit. On attend des cris. Il n’y en a pas. Chacun repart avec ce qu’il aime, et l’on se demande pourquoi personne n’y avait pensé plus tôt.',
+        'Le retour se fait sur une mer enfin calme. Derrière eux, il n’y a plus de maître sous la glace. À Waterdeep, on aura du mal à les croire.'] }
+    });
     // Cumulus découpé en trois scènes : la porte et les commandes, l'assaut, puis Glazael.
     const CUMULUS_ROOMS = {
       "skyreach_command": {
@@ -8303,7 +8435,8 @@
       ACTION_NARRATION[option.id] = { successTitle: 'Un choix pour le moins inattendu' };
     }));
     const POINT_ROOMS = ['leosin_return','mondath_chamber','hatchery_exit','elturel_road','elturel_tournament','carnath_roadhouse',
-      'hunting_lodge','skyreach_castle','skyreach_chronicle','diderius_chronicle','ice_sea_chronicle','iceberg_rebellion',
+      'hunting_lodge','skyreach_castle','skyreach_chronicle','diderius_chronicle','diderius_halls','diderius_basin','yuan_ti_lair',
+      'ice_sea_chronicle','oyaviggaton_village','iceberg_galleries','iceberg_rebellion','iceberg_promises',
       'second_council','misty_forest_chronicle','neronvein_chronicle','neronvein_battle','thay_invitation'];
     ['greenest_keep','cult_trail','northern_road','waterdeep_council_hall','supply_lines',...POINT_ROOMS].forEach(roomId => {
       const room = rooms[roomId];
@@ -8352,8 +8485,14 @@
   "council_defense_floor": "council",
   "council_strategy_floor": "council",
   "diderius_chronicle": "tomb",
+  "diderius_halls": "mosaic_hall",
+  "diderius_basin": "basin",
+  "yuan_ti_lair": "snake_temple",
   "ice_sea_chronicle": "ice_sea",
+  "oyaviggaton_village": "ice_village",
+  "iceberg_galleries": "ice_ship",
   "iceberg_rebellion": "ice_cave",
+  "iceberg_promises": "ice_victory",
   "second_council": "council",
   "metallic_dragon_audience": "dragon_audience",
   "misty_forest_chronicle": "forest",
@@ -8525,8 +8664,14 @@
   "council_defense_floor": 8,
   "council_strategy_floor": 8,
   "diderius_chronicle": 8,
+  "diderius_halls": 8,
+  "diderius_basin": 8,
+  "yuan_ti_lair": 8,
   "ice_sea_chronicle": 9,
+  "oyaviggaton_village": 9,
+  "iceberg_galleries": 9,
   "iceberg_rebellion": 9,
+  "iceberg_promises": 10,
   "second_council": 10,
   "metallic_dragon_audience": 10,
   "misty_forest_chronicle": 10,
@@ -8557,7 +8702,8 @@
       'camp-liberation', 'retour-grotte', 'revanche-drekthar', 'voler-oeufs', 'oeufs-suite', 'mondath-retour', 'act2-end', 'elturel-arrivee', 'tournoi-caravane',
       'caravane-marchands', 'caravane-arrivee', 'carnath-marais', 'naerytar-entree', 'naerytar-portal', 'portal-traverse', 'lodge-reunion',
       'skyreach-reunion', 'skyreach-return', 'skyreach-convaincre', 'skyreach-rezmir', 'skyreach-proteger', 'act3-end', 'act5-muster',
-      'council-open-session', 'defense-honnete', 'strategy-metallic', 'diderius-retour', 'glace-explorer', 'glace-victoire', 'conseil-dragons',
+      'council-open-session', 'defense-honnete', 'strategy-metallic', 'diderius-entrer', 'diderius-descendre', 'diderius-porte', 'diderius-retour',
+      'glace-debarquer', 'glace-explorer', 'galeries-marfulb', 'glace-victoire', 'promesses-confrerie', 'conseil-dragons',
       'dragons-conditions', 'foret-temple', 'foret-affrontement', 'foret-retour', 'thay-conseil', 'resolve-council-session'
     ]);
 
@@ -8583,6 +8729,7 @@
       { name: 'Glazael', match: 'Glazael', role: 'Dragon blanc', text: 'Il dort sur son trésor au fond de Cumulus; les hommes de Blagothkus le capturent.' },
       { name: 'Severin le Rouge', match: 'Severin', role: 'Chef des Dragophones', text: 'Talis révèle qu’il dirige les Dragophones et le projet du Culte.' },
       { name: 'Varam le Blanc', match: 'Varam', role: 'Dragophone de l’Hiver et du Froid', text: 'Le Conseil de Waterdeep lance le Clan sur sa piste.' },
+      { name: 'Ilda', match: 'Ilda', role: 'Élève de Diderius, morte depuis longtemps', text: 'Elle veille sur la bibliothèque du tombeau et demande au Clan le livre de son maître. En échange, elle lui montre Severin, le masque blanc sur le visage.' },
       { name: 'Laeral Silverhand', match: 'Laeral', role: 'À la tête de Waterdeep', text: 'Elle a remplacé Dagult Neverember à la direction de la cité.' },
       { name: 'Lerustah Half-Face', match: 'Lerustah', role: 'Capitaine du Frostskimmr', text: 'Il conduit le Clan vers les glaces du nord et lui accorde une semaine pour donner des nouvelles.' },
       { name: 'Maccath l’Écarlate', match: 'Maccath', role: 'Confrérie de l’Arcane', text: 'Disparue depuis trois ans, le Clan la retrouve dans l’iceberg; elle accepte de l’aider contre Arauthator.' },
@@ -8607,8 +8754,8 @@
     // Noms et lieux mis en gras dans le récit (première occurrence de chaque paragraphe).
     const HIGHLIGHT_TERMS = ['Bjolnir', 'Drek’Thar', 'Drek\'Thar', 'Ellyjobell', 'Darrin', 'Sislay', 'Kairon', 'Malar', 'Langdedrosa', 'Cyanwrath', 'Nighthill', 'Escobert', 'Linan',
       'Leosin', 'Frulam Mondath', 'Mondath', 'Ontharr', 'Ackyn Sélébon', 'Jamna', 'Azbara', 'Pressegueule', 'Talis', 'Othelstan', 'Blagothkus', 'Eskarotha', 'Rezmir', 'Glazael',
-      'Severin', 'Varam', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Boule', 'Bill',
-      'Verdure', 'Elturel', 'Baldur’s Gate', 'Waterdeep', 'Carnath', 'Naerytar', 'Parnast', 'Cumulus', 'Secomber', 'Altorn', 'Forêt Brumeuse', 'Thay',
+      'Severin', 'Varam', 'Ilda', 'Diderius', 'Yuan-ti', 'Mend’Neth', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Boule', 'Bill',
+      'Verdure', 'Elturel', 'Baldur’s Gate', 'Waterdeep', 'Carnath', 'Naerytar', 'Parnast', 'Cumulus', 'Secomber', 'Altorn', 'Oyaviggaton', 'Forêt Brumeuse', 'Thay',
       'Reine des Dragons', 'Tiamat', 'Dragophones', 'Dragophone', 'Derrière la Porte de Fer'];
     let highlightPattern = null;
     function appendRichText(parent, text) {
@@ -8778,9 +8925,15 @@
       'strategy-assault': ['Voter pour l’assaut', 'On réunit toutes les armées, et l’on frappe le Culte de front.'],
       'strategy-espionnage': ['Voter pour l’espionnage', 'On n’attaque pas un ennemi que l’on connaît si mal.'],
       'strategy-sabotage': ['Voter pour le sabotage', 'Sans or, la reine des dragons attendra : on coupe les routes du trésor.'],
-      'diderius-retour': ['Affronter la prêtresse pour reprendre Varam', 'La négociation tourne mal, et les lames sortent dans le repaire des Yuan-ti.'],
-      'glace-explorer': ['Descendre sous l’iceberg', 'Il faut revenir au village sans se faire voir, puis s’enfoncer dans la glace.'],
+      'diderius-entrer': ['Entrer en se cachant les yeux', 'Ces ténèbres n’aiment pas qu’on les regarde, et le Clan veut bien les croire.'],
+      'diderius-descendre': ['Descendre, et répondre aux diables barbus', 'Ils demandent des nouvelles des fantômes. Bjolnir ne sait pas mentir.'],
+      'diderius-porte': ['Passer la porte derrière le tombeau', 'Le golem sait où les Yuan-ti ont emmené Varam, et il veut bien montrer le chemin.'],
+      'diderius-retour': ['Négocier avec la prêtresse pour reprendre Varam', 'Il suffit que tout le monde, dans le groupe, pense à se taire.'],
+      'glace-debarquer': ['Débarquer sur Oyaviggaton', 'Des os de baleine, un mur de glace, et la fumée d’un village.'],
+      'glace-explorer': ['Revenir au village, et descendre sous la glace', 'Au matin, le chef met le Clan à la porte. Le Clan compte bien rentrer par une autre.'],
+      'galeries-marfulb': ['Trouver celui qui commande aux kobolds', 'Tous les ordres du dragon passent par un crapaud.'],
       'glace-victoire': ['Affronter Arauthator', 'Kobolds, crapauds et chasseurs se dressent avec le Clan contre leur maître.'],
+      'promesses-confrerie': ['Envoyer Marfulb chez Maccath, avec les livres', 'Et si le crapaud entrait à la Confrérie de l’Arcane ?'],
       'conseil-dragons': ['Suivre Elia au conseil des dragons', 'Elle propose de les y porter, et c’est sur son dos qu’ils voyageront.'],
       'dragons-conditions': ['Écouter les conditions des anciens', 'Ils réclament des excuses, une dépouille, et la destruction des masques.'],
       'dragons-persuade': ['Plaider pour l’alliance immédiate', 'Bjolnir parle au nom de ceux qui n’ont pas de crocs.'],
@@ -8810,17 +8963,20 @@
     //   actor   : compagnon nommé par la chronique (l'épreuve n'existe pas sans lui)
     //   prefer  : épreuve de groupe, ce compagnon passe devant s'il est disponible
     //   gain/cost : effets chiffrés d'une réussite ou d'un échec; injury : un échec blesse
+    //   react   : ce qu'en pense un autre compagnon (récit du conteur, vrai que le dé ait été bon ou mauvais)
     //   whatIf  : moment plausible que la chronique ne rapporte pas (pastille « Et si… »)
     const EXPLOITS = [
       // ── Chapitre 5
       { room: 'elturel_road', id: 'ex-ogres-peage', actor: 'bjolnir', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
         title: 'Négocier le péage des ogres', detail: 'Bjolnir pose son marteau et ouvre la bouche. Les ogres n’en ont pas l’habitude.',
         win: ['Le chemin se paie en paroles', 'Les deux ogres réclament leur dû en travers de la route. Bjolnir discute, plaisante, revient à la charge; le prix baisse à chaque phrase. Les chariots passent, et personne n’a levé la main.'],
-        fail: ['Le péage coûte cher', 'Bjolnir s’emmêle, les ogres s’échauffent, et le Clan finit par payer bien plus que prévu. Les chariots passent, mais les compagnons gardent un œil derrière eux.'] },
+        fail: ['Le péage coûte cher', 'Bjolnir s’emmêle, les ogres s’échauffent, et le Clan finit par payer bien plus que prévu. Les chariots passent, mais les compagnons gardent un œil derrière eux.'],
+        react: 'Drek’Thar recompte la bourse, et trouve que c’est encore trop.' },
       { room: 'elturel_road', id: 'ex-dragonnets', actor: 'bjolnir', requiresFlag: 'eggsStolen', check: ['wis', 'animalHandling', 10], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Élever Boule et Bill', detail: 'Deux dragonnets noirs ont choisi Bjolnir pour père. Ils ont faim.',
         win: ['Deux petits dragons au pas', 'Boule attend son tour, Bill presque. Bjolnir partage la viande de la chasse, gronde, félicite. Au soir, les deux dragonnets s’endorment contre son armure.'],
-        fail: ['Une éducation à reprendre', 'Boule vole dans les provisions, Bill poursuit un cheval. Il faut la moitié de la nuit pour les ramener, et leurs cris portent loin sur la plaine.'] },
+        fail: ['Une éducation à reprendre', 'Boule vole dans les provisions, Bill poursuit un cheval. Il faut la moitié de la nuit pour les ramener, et leurs cris portent loin sur la plaine.'],
+        react: 'Drek’Thar, lui, calcule ce que coûtera la viande.' },
       { room: 'elturel_tournament', id: 'ex-gideon', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Finale contre Gideon',
         title: 'Affronter Gideon en finale', detail: 'Bjolnir contre le champion du tournoi, devant toute la ville.',
         win: ['Gideon met un genou à terre', 'Les deux adversaires se jaugent, puis se heurtent. Bjolnir tient, avance d’un pas, d’un autre encore. Quand Gideon cède, la foule reprend le nom du nain.'],
@@ -8841,7 +8997,8 @@
       { room: 'northern_road', id: 'ex-chevaux', actor: 'ellyjobell', check: ['wis', 'animalHandling', 12], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Défendre les chevaux d’un noble brutal', detail: 'Le fouet claque encore. Ellyjobell a déjà quitté son chariot.',
         win: ['Les chevaux ont choisi leur camp', 'Ellyjobell se place entre le fouet et les bêtes, et leur parle à mi-voix. Les chevaux se calment; le noble, sous le regard de toute la caravane, range son fouet.'],
-        fail: ['Une querelle au milieu du convoi', 'Le noble crie, les chevaux se cabrent, la moitié du convoi s’arrête. Ellyjobell obtient gain de cause, mais les hommes du Culte ont tourné la tête.'] },
+        fail: ['Une querelle au milieu du convoi', 'Le noble crie, les chevaux se cabrent, la moitié du convoi s’arrête. Ellyjobell obtient gain de cause, mais les hommes du Culte ont tourné la tête.'],
+        react: 'Drek’Thar serait plutôt allé demander le prix des chevaux.' },
       { room: 'northern_road', id: 'ex-perytons', prefer: 'sislay', check: ['dex', null, 14, 'attack'], gain: { chaos: -1 }, injury: true, label: 'Repousser les pérytons',
         title: 'Repousser les pérytons', detail: 'Des ombres à bois de cerf tombent du ciel sur les chariots.',
         win: ['Le ciel se vide', 'Les pérytons plongent sur le convoi. Les traits du Clan les cueillent avant les chevaux, et les survivants remontent vers les nuages. La caravane repart avant midi.'],
@@ -8880,6 +9037,11 @@
         title: 'Faire parler un marchand hostile au Culte', detail: 'Kairon s’assoit à sa table, capuche baissée. L’homme a envie de se plaindre.',
         win: ['Une langue qui se délie', 'Kairon écoute plus qu’il ne parle. Le marchand raconte les convois, les gardes, les habitudes du pont-levis. Le Clan sait à quel moment se présenter à la grande porte.'],
         fail: ['Un marchand trop bavard', 'L’homme déteste le Culte, et il le dit fort. Des têtes se tournent dans la salle. Kairon apprend ce qu’il voulait, et tout Parnast sait qu’il a posé des questions.'] },
+      { room: 'skyreach_castle', id: 'ex-expertise', actor: 'darrin', check: ['int', 'arcana', 12], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Expertiser le château', detail: 'De la glace, des tours, des nuages dessous. Darrin demande un peu de silence.',
+        win: ['Le château est magique', 'Darrin observe longtemps. Il touche la glace, écoute les murs, compte les marches. Puis il se tourne vers ses compagnons et rend son verdict : ce château, qui est fait de glace et qui vole, est magique. Un peu plus tard, il ajoute que des géants l’ont bâti, et qu’ils y vivent sans doute encore.'],
+        fail: ['Une expertise de près', 'Darrin approche la langue d’un mur de glace, ce qu’il ne fallait pas faire. Une fois décollé, il rend tout de même son verdict : le château est magique. Des géants l’ont bâti, ajoute-t-il d’une voix pâteuse, et ils y vivent sans doute encore.'],
+        react: 'Kairon, de son côté, visite déjà une chambre qui n’est pas la sienne.' },
       // ── Chapitre 9
       { room: 'skyreach_chronicle', id: 'ex-ogres-porte', prefer: 'malar', check: ['wis', 'insight', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Comprendre ce que veulent les ogres',
         title: 'Convaincre les ogres d’ouvrir la porte', detail: 'Six mètres de haut. Le Clan ne la bougera pas, mais eux, oui.',
@@ -8888,51 +9050,146 @@
       { room: 'skyreach_cultists', id: 'ex-kobolds-cumulus', actor: 'bjolnir', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Tenir les kobolds à l’écart de la bataille', detail: 'Ils ne se battent pas par haine, mais par peur. Bjolnir le sait depuis Verdure.',
         win: ['Les couloirs se vident', 'Bjolnir parle aux kobolds comme il l’avait fait dans les rues de Verdure. Ils posent leurs armes et disparaissent dans les cuisines. Le Culte vient de perdre ses sentinelles.'],
-        fail: ['Une promesse à voix trop haute', 'Les kobolds acceptent de partir, mais l’un d’eux court prévenir les mages. Il n’y aura pas de surprise en bas de l’escalier.'] },
+        fail: ['Une promesse à voix trop haute', 'Les kobolds acceptent de partir, mais l’un d’eux court prévenir les mages. Il n’y aura pas de surprise en bas de l’escalier.'],
+        react: 'Kairon range le discours qu’il leur avait préparé. Il était nettement moins aimable.' },
       { room: 'skyreach_cultists', id: 'ex-boules-de-feu', prefer: 'kairon', check: ['cha', null, 16, 'attack'], gain: { chaos: -1 }, injury: true, label: 'Ouvrir le combat',
         title: 'Ouvrir le combat par le feu', detail: 'Deux boules de feu et un sort fracassant, avant que Rezmir ne lève les yeux.',
         win: ['Le feu entre le premier', 'Les flammes emplissent la salle, puis un fracas brise les rangs des gardiens. Rezmir se redresse au milieu de la fumée. Autour, il ne reste presque personne.'],
-        fail: ['L’acide répond au feu', 'Les gardiens se dispersent avant l’impact. Rezmir riposte aussitôt, et l’acide touche avant que le Clan ait trouvé un abri.'] },
+        fail: ['L’acide répond au feu', 'Les gardiens se dispersent avant l’impact. Rezmir riposte aussitôt, et l’acide touche avant que le Clan ait trouvé un abri.'],
+        react: 'Le tapis était vivant, lui aussi. On l’apprend un peu tard.' },
       // ── Chapitre 11
       { room: 'diderius_chronicle', id: 'ex-trolls', actor: 'kairon', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
         title: 'Négocier le passage avec les trolls', detail: 'Kairon rabat sa capuche. Les cornes aident, parfois.',
-        win: ['Les trolls s’écartent', 'Kairon parle bas, sans se presser, comme à de vieux voisins. Les trolls reniflent, grognent, et laissent la compagnie gagner la crypte.'],
-        fail: ['Le prix du passage', 'Les trolls acceptent, mais gardent les provisions et l’une des tentes. La nuit suivante sera froide.'] },
-      { room: 'diderius_chronicle', id: 'ex-spectres', actor: 'darrin', requires: ['darrin', 'kairon'], check: ['int', 'arcana', 14], gain: { chaos: -1 }, cost: { moraleGroupe: -1 },
+        win: ['Les trolls s’écartent', 'Kairon parle bas, sans se presser, comme à de vieux voisins. Les trolls reniflent, grognent, et redescendent dans leur puits. La crypte est à qui veut.'],
+        fail: ['Le prix du passage', 'Les trolls acceptent, mais gardent les provisions et l’une des tentes. La nuit suivante sera froide.'],
+        react: 'Bjolnir note que l’on peut donc discuter avec des trolls. Il s’en souviendra.' },
+      { room: 'diderius_chronicle', id: 'ex-statues', actor: 'kairon', check: ['cha', 'persuasion', 15], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Flatter les statues', detail: 'Elles savent des choses. Kairon sait parler aux vieilles gloires.',
+        win: ['Des statues très flattées', 'Kairon les complimente sur leur maintien, leurs drapés, leur réserve. Les statues l’écoutent jusqu’au bout, et paraissent même un peu plus droites. Elles ne lui apprennent absolument rien, mais il repart avec le sentiment d’avoir plu.'],
+        fail: ['Un monologue devant des pierres', 'Kairon les complimente sur leur maintien, puis sur leurs drapés, puis de nouveau sur leur maintien. Les statues attendent qu’il ait fini. Il n’obtient pas un mot de plus, et doit traverser le silence jusqu’à ses compagnons.'],
+        react: 'Ellyjobell, elle, avait simplement dit bonjour.' },
+      { room: 'diderius_halls', id: 'ex-mosaique', actor: 'malar', check: ['dex', null, 15, 'attack'], gain: { moraleGroupe: 1 }, injury: true, label: 'Abattre la chimère',
+        title: 'Courir vers la porte du nord', detail: 'Malar n’a pas vu la mosaïque. La mosaïque, elle, a vu Malar.',
+        win: ['La chimère retombe en petits cailloux', 'Le sol se soulève, les pierres s’assemblent, et la chimère se dresse entre Malar et sa porte. Il passe sous une tête, pique la suivante, et le reste du Clan s’occupe de la troisième. Le combat est pénible. À la fin, il n’en reste qu’un tas de petits cailloux, et une porte.'],
+        fail: ['Un combat pénible', 'La chimère se dresse avant que Malar ait touché la porte, et l’envoie rouler d’un coup de patte. Tout le Clan accourt. On frappe de la pierre, on s’y fait mal aux bras, et quand la bête s’effondre enfin, personne n’a plus très envie de savoir ce qu’il y avait au nord.'],
+        react: 'Bjolnir aurait voulu lui parler d’abord. À la chimère, s’entend.' },
+      { room: 'diderius_halls', id: 'ex-boule', actor: 'kairon', check: ['int', 'investigation', 12], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Envoyer un spectre en éclaireur', detail: 'Il faut bien que quelqu’un passe le premier dans ce tunnel. Kairon connaît quelqu’un qui est déjà mort.',
+        win: ['Le piège se trompe de victime', 'Le spectre descend le tunnel d’un pas tranquille. Au milieu, quelque chose s’enclenche : les pierres de la mosaïque se rassemblent en une énorme boule, qui dévale la pente et va s’écraser tout en bas. Le spectre n’a rien senti. Le Clan, resté sur le côté, passe après elle.'],
+        fail: ['La boule passe de justesse', 'Le spectre déclenche bien le piège, mais Kairon avait mal jugé de la pente. Une énorme boule de pierre jaillit, le Clan se plaque contre le mur, et le fracas roule jusqu’au fond du tombeau. Tout ce qui dort là-dessous sait maintenant qu’il a de la visite.'],
+        react: 'Ellyjobell a une pensée pour le spectre. Kairon n’y avait pas songé.' },
+      { room: 'diderius_halls', id: 'ex-golem', actor: 'darrin', check: ['int', 'arcana', 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
+        title: 'Examiner le golem du trône', detail: 'Un homme immense, qui parle sans ouvrir la bouche. Darrin a une théorie.',
+        win: ['De l’argile, et un peu de théâtre', 'Le tribut tombe aux pieds du trône, et le géant s’immobilise. Darrin en fait le tour, gratte, renifle, tapote un genou. Puis il rend son avis, et l’avis est complet : c’est un golem d’argile, qu’une illusion habille en homme, et un sort de Bouche Magique lui prête sa voix.'],
+        fail: ['Un examen trop rapproché', 'Le golem accepte le tribut, mais n’aime pas qu’on lui gratte le genou. Il faut ajouter quelques pièces, puis quelques autres. Darrin repart avec une bourse plus légère et une certitude : c’est de l’argile, habillée d’une illusion, et la voix vient d’un sort.'],
+        react: 'Les autres avaient surtout remarqué qu’il était grand.' },
+      { room: 'diderius_halls', id: 'ex-spectres', actor: 'darrin', requires: ['darrin', 'kairon'], check: ['int', 'arcana', 14], gain: { chaos: -1 }, cost: { moraleGroupe: -1 },
         title: 'Bannir les spectres du passage secret', detail: 'Bjolnir a délogé une brique. Derrière, des runes que Darrin et Kairon savent lire.',
-        win: ['Les morts se taisent', 'Darrin lit la première ligne, Kairon la seconde. Les runes s’allument l’une après l’autre, et les spectres se défont comme de la fumée sous une porte.'],
-        fail: ['Une lecture hésitante', 'Une syllabe manque, les spectres se ruent. Darrin et Kairon reprennent depuis le début, dos à dos. Ils les bannissent, mais aucun des deux ne dormira bien.'] },
-      { room: 'diderius_chronicle', id: 'ex-yuan-ti', actor: 'kairon', check: ['cha', 'intimidation', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        win: ['Les morts se taisent', 'Darrin lit la première ligne, Kairon la seconde. Les runes s’éteignent l’une après l’autre, et les quatre spectres se défont comme de la fumée sous une porte.'],
+        fail: ['Une lecture hésitante', 'Une syllabe manque, les spectres se ruent. Darrin et Kairon reprennent depuis le début, dos à dos. Ils les bannissent, mais aucun des deux ne dormira bien.'],
+        react: 'Bjolnir retourne démolir la porte à coups de marteau. Derrière lui, les autres ont trouvé des livres, et bouquinent tranquillement en remplissant leurs sacs.' },
+      { room: 'diderius_basin', id: 'ex-cultiste', prefer: 'malar', check: ['int', 'investigation', 12], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Examiner le corps',
+        title: 'Lire la mort du cultiste', detail: 'Une dague en dent de dragon, plantée de face. Il connaissait celui qui la tenait.',
+        win: ['Un coup entre amis', 'On retourne le corps, on regarde la plaie, on mesure le geste. Il n’a pas eu le temps d’avoir peur, car il n’avait aucune raison de se méfier. L’arme est une dent de dragon, comme en portent les siens, et les flèches au cobra viennent d’ailleurs. Voilà des ennemis qui ne s’aiment pas entre eux, et c’est toujours bon à savoir.'],
+        fail: ['Un mort peu bavard', 'Une dague en dent de dragon, un coup porté de face, des flèches au cobra : tout est là, et rien ne s’emboîte. Quand le Clan comprend enfin que la victime connaissait son assassin, les torches ont bien baissé.'] },
+      { room: 'diderius_basin', id: 'ex-bassin', actor: 'kairon', check: ['con', null, 12], gain: { moraleGroupe: 1, chaos: -1 }, cost: { moraleGroupe: -1 }, label: 'Tenir devant la vision',
+        title: 'Verser son sang dans le bassin', detail: 'Il n’y a plus d’eau. Kairon ne demande l’avis de personne, et tire son couteau.',
+        win: ['Le monde se laisse comprendre', 'Kairon s’entaille la paume et la tend au-dessus de la pierre. Le sang coule vers le centre, et avant de l’atteindre, il s’envole en vapeur. Alors tout s’éclaire. Pendant un moment, le monde se laisse lire comme un livre ouvert, et chaque chose y est à sa place.'],
+        fail: ['Un prix un peu élevé', 'Le premier filet ne suffit pas, alors Kairon en donne davantage. Le sang finit par s’envoler en vapeur, et le monde s’ouvre devant lui comme un livre. Il faut l’asseoir contre un mur pour qu’il en termine la lecture.'],
+        react: 'Ellyjobell cherchait encore un bandage propre quand ce fut fini.' },
+      { room: 'yuan_ti_lair', id: 'ex-yuan-ti', actor: 'kairon', check: ['cha', 'intimidation', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Obtenir la reddition des Yuan-ti', detail: 'Bjolnir propose la paix. Kairon montre ce qu’il en coûterait de la refuser.',
-        win: ['Les lames tombent à terre', 'Bjolnir tend une main ouverte; derrière lui, l’ombre de Kairon grandit jusqu’au plafond. Les gardes Yuan-ti déposent leurs armes. La voie du repaire est libre.'],
-        fail: ['Une reddition de façade', 'Quelques Yuan-ti se rendent. Les autres reculent dans les couloirs en sifflant l’alerte. La prêtresse sait que le Clan arrive.'] },
+        win: ['Les lames tombent à terre', 'Bjolnir tend une main ouverte; derrière lui, l’ombre de Kairon grandit jusqu’au plafond, et crache des étincelles. Les Yuan-ti déposent leurs armes. Ils racontent même tout ce qu’ils savent : la maison, la nursery, et plus loin, un temple.'],
+        fail: ['Une reddition de façade', 'Quelques Yuan-ti se rendent. Les autres reculent dans les couloirs en sifflant l’alerte. La prêtresse sait que le Clan arrive.'],
+        react: 'Bjolnir repart convaincu que la main tendue a suffi.' },
+      { room: 'yuan_ti_lair', id: 'ex-pont', actor: 'ellyjobell', check: ['wis', 'survival', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Débarrasser le pont de sa mousse', detail: 'On glisse, et le vide est juste dessous. Ellyjobell s’agenouille : une plante, même têtue, cela se raisonne.',
+        win: ['Un pont propre, et des ennemis en face', 'Ellyjobell détache la mousse par plaques, et le pont redevient un pont. C’est en levant la tête qu’elle aperçoit les hommes-lézards, de l’autre côté, qui s’avancent sans un sourire. On essaie de parler, en vain. Au moins, quand le combat s’engage, le Clan a le pied ferme.'],
+        fail: ['Un combat sur une savonnette', 'La mousse résiste, et les hommes-lézards arrivent avant qu’Ellyjobell ait fini. On leur parle, ils n’écoutent pas. Alors on se bat sur un pont à moitié nettoyé, ce qui manque de dignité des deux côtés. Le Clan l’emporte, verdi jusqu’aux genoux, et le bruit descend loin dans le repaire.'],
+        react: 'Le combat fini, elle remet la mousse à l’abri, contre un mur humide.' },
+      { room: 'yuan_ti_lair', id: 'ex-nursery', prefer: 'malar', check: ['dex', 'stealth', 14], gain: { chaos: -1 }, injury: true, label: 'Reculer sans bruit',
+        title: 'Ressortir de la nursery sur la pointe des pieds', detail: 'Mauvaise porte. Les petits dorment, et leur gardien est immense.',
+        win: ['Presque sans un bruit', 'Le Clan recule d’un pas, puis d’un autre, en retenant son souffle. Un Yuan-ti géant a tout de même ouvert un œil. Il les poursuit, avec d’autres derrière lui, et il les trouve dans le couloir, bien rangés, qui l’attendent.'],
+        fail: ['Le géant ne dormait pas', 'Quelqu’un heurte quelque chose, et le Yuan-ti géant se déroule de toute sa hauteur. Le Clan court. Il faut bien finir par se retourner, et l’on se bat dans le couloir, où le géant a le temps de frapper avant de tomber.'],
+        react: 'Bjolnir insiste pour qu’on referme la porte en partant, à cause des petits.' },
+      { room: 'yuan_ti_lair', id: 'ex-plaque', actor: 'kairon', check: ['int', 'investigation', 12], gain: { chaos: -1 }, cost: { moraleGroupe: -1 },
+        title: 'Ouvrir toutes les portes', detail: 'Kairon tient à tout visiter. C’est chez les autres que l’on apprend le plus.',
+        win: ['Des ordures, puis un piège', 'La première porte donne sur le local à poubelles. Kairon la referme avec dignité. Derrière la seconde, une dalle dépasse d’un cheveu, et il a le temps de lever la main. C’était un piège, et personne ne marchera dessus.'],
+        fail: ['Le local à poubelles', 'Kairon ouvre la première porte d’un grand geste, et le Clan découvre le local à poubelles des Yuan-ti. L’odeur les suit jusqu’à la porte suivante, où ils évitent un piège à la dernière seconde, occupés qu’ils étaient à ne plus respirer.'] },
       // ── Chapitre 12
+      { room: 'ice_sea_chronicle', id: 'ex-mal-de-mer', actor: 'bjolnir', requires: ['bjolnir', 'darrin'], check: ['con', null, 13], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Résister au mal de mer',
+        title: 'Tenir debout jusqu’au soir', detail: 'Bjolnir a combattu des dragons. Darrin a brûlé des salles entières. La mer s’en moque.',
+        win: ['Deux héros très pâles', 'Ils restent accrochés au bastingage, côte à côte, l’un gris, l’autre vert. Le nain fixe l’horizon comme on fixe un adversaire. Au soir, il avale même un quignon de pain, et l’équipage le regarde avec un respect nouveau.'],
+        fail: ['La mer gagne', 'Bjolnir tient jusqu’à midi, Darrin jusqu’au premier hareng. Après quoi on ne les voit plus que de dos. Lerustah les contemple de son demi-visage, et reprend son histoire de bêtes qui rôdent dans le froid.'],
+        react: 'Kairon, à côté d’eux, mange de très bon appétit.' },
       { room: 'ice_sea_chronicle', id: 'ex-pieuvres', actor: 'darrin', check: ['cha', null, 15, 'attack'], gain: { moraleGroupe: 1 }, injury: true, label: 'Repousser les pieuvres géantes',
         title: 'Repousser les pieuvres géantes', detail: 'Un tentacule sur le mât, un autre sur la rambarde. Darrin a le mal de mer et de quoi se défouler.',
-        win: ['La mer lâche prise', 'Les sorts de Kairon et de Darrin éclatent sous la coque. Une pieuvre coule, l’autre s’enfuit dans un nuage d’encre. Lerustah ne dit rien, mais il redresse la barre.'],
-        fail: ['Un bain très froid', 'Un tentacule arrache Darrin au pont. Il lance son sort sous l’eau, ce qu’il ne recommande à personne. Les créatures lâchent le navire, et on le repêche bleu de froid.'] },
-      { room: 'ice_sea_chronicle', id: 'ex-coeur-dorc', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Tenir tête à Cœur-d’Orc',
+        win: ['La mer lâche prise', 'Kairon et Darrin allument le ciel, la mer et une partie de la voile. Une pieuvre s’enfuit dans un nuage d’encre. L’autre est cuite à point. Lerustah ne dit rien, mais il redresse la barre.'],
+        fail: ['Un bain très froid', 'Un tentacule arrache Darrin au pont. Il lance son sort sous l’eau, ce qu’il ne recommande à personne. Une pieuvre s’enfuit, l’autre remonte cuite, et on le repêche juste après elle, bleu de froid.'],
+        react: 'Ce soir-là, il y a du calmar grillé pour tout l’équipage.' },
+      { room: 'oyaviggaton_village', id: 'ex-capuche', actor: 'kairon', check: ['cha', 'persuasion', 16], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Rassurer le village',
+        title: 'Retirer sa capuche, pour rassurer tout le monde', detail: 'Tout allait bien. Kairon pense que cela ira encore mieux quand on verra ses cornes.',
+        win: ['Un village très effrayé, puis un peu moins', 'Kairon rabat sa capuche et sourit. Le village entier recule d’un pas. On rappelle les petits, on trace des signes dans l’air, et quelqu’un laisse tomber un poisson. Kairon garde les mains ouvertes et ne bouge plus. Au bout d’un long moment, on se rapproche, mais de loin.'],
+        fail: ['Un village entier disparaît', 'Kairon rabat sa capuche et sourit. Un enfant hurle, un harpon se lève, et l’instant d’après, il n’y a plus dehors que le Clan et le vent. Il faut une bonne heure de signes de paix pour que les vieux acceptent de ressortir.'],
+        react: 'Depuis ce jour, ses compagnons gardent un œil sur cette capuche.' },
+      { room: 'oyaviggaton_village', id: 'ex-enfants', actor: 'ellyjobell', check: ['wis', 'animalHandling', 12], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Apprivoiser les enfants',
+        title: 'Jouer avec les enfants', detail: 'Ellyjobell ne parle pas leur langue. Avec les louveteaux, cela n’a jamais été un problème.',
+        win: ['Un jeu sans paroles', 'Ellyjobell s’accroupit, fait semblant de perdre sa main dans sa manche, et la retrouve. On rit autour d’elle. Cela dure le temps d’un jeu, puis les adultes accourent et ramènent tout ce petit monde sous les tentes. Quelques mains lui font encore signe entre deux peaux.'],
+        fail: ['Des enfants bien gardés', 'Ellyjobell s’approche en imitant le phoque. L’imitation est excellente, et c’est bien le problème. Les adultes arrivent en courant, ramènent les enfants sous les tentes, et nouent les peaux de l’intérieur.'] },
+      { room: 'oyaviggaton_village', id: 'ex-coeur-dorc', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Tenir tête à Cœur-d’Orc',
         title: 'Accepter le duel de Cœur-d’Orc', detail: 'Le chasseur est plus fort. Bjolnir le sait, et accepte quand même.',
         win: ['Vaincu, et respecté', 'Cœur-d’Orc l’emporte, mais il lui faut toute sa force et presque toute la matinée. Il relève Bjolnir lui-même et lui tend sa gourde. Au village, les regards changent.'],
         fail: ['Une défaite rapide', 'Cœur-d’Orc envoie Bjolnir dans la neige trois fois de suite. Le nain se relève trois fois, ce qui finit par lui valoir l’estime du chasseur. Son orgueil met plus longtemps à se remettre.'] },
-      { room: 'ice_sea_chronicle', id: 'ex-tentes', actor: 'kairon', check: ['int', 'investigation', 10], gain: { chaos: -1 }, cost: { chaos: 1 },
+      { room: 'oyaviggaton_village', id: 'ex-tentes', actor: 'kairon', check: ['int', 'investigation', 10], gain: { chaos: -1 }, cost: { chaos: 1 },
         title: 'Fouiller les tentes sous invisibilité', detail: 'Pendant que tout le village regarde le duel, personne ne regarde Kairon.',
-        win: ['Un courant d’air sous les peaux', 'Kairon passe de tente en tente sans déranger un pli. Dans la plus grande, l’air froid monte du sol. Il repart avec l’endroit exact en mémoire.'],
-        fail: ['Des traces dans la neige', 'On ne voit pas Kairon, mais on voit ses pas. Un enfant les suit du doigt. Kairon s’éclipse avec un soupçon sur la grande tente, et le village plus méfiant que jamais.'] },
+        win: ['Personne n’a rien vu', 'Kairon passe de tente en tente sans déranger un pli. Il ne trouve pas grand-chose : des peaux, des harpons, du poisson. Mais il sait maintenant qui dort où, et laquelle de ces tentes est la plus grande.'],
+        fail: ['Des traces dans la neige', 'On ne voit pas Kairon, mais on voit ses pas. Un enfant les suit du doigt. Kairon s’éclipse sans avoir trouvé grand-chose, et laisse derrière lui un village plus méfiant que jamais.'],
+        react: 'À vingt pas de là, Bjolnir défend l’honneur du groupe.' },
+      { room: 'oyaviggaton_village', id: 'ex-brique', actor: 'kairon', after: 'ex-tentes', check: ['cha', 'deception', 14], gain: { chaos: -1 }, cost: { chaos: 1 },
+        title: 'Expliquer où il était passé', detail: 'Sous la grande tente, la chamane sert du poisson cru, et tous les yeux se posent sur Kairon.',
+        win: ['L’affaire de la brique magique', 'Kairon raconte qu’il suivait un homme du village, que l’homme a disparu, et que lui-même est tombé dans un piège : une petite brique magique, couverte de picots, sur laquelle il aurait posé le pied. Il le raconte très bien. La chamane hoche la tête et lui ressert du poisson cru.'],
+        fail: ['Une brique difficile à avaler', 'Kairon parle d’un homme disparu, puis d’une petite brique magique, couverte de picots, sur laquelle il aurait posé le pied. Celui qui traduit s’arrête au milieu de la phrase et le regarde. Kairon confirme. Autour du feu, on se pousse un peu, pour laisser de la place à ce menteur.'],
+        react: 'Dans le Clan, chacun étudie son poisson avec la plus grande attention.' },
       // ── Chapitre 13
-      { room: 'iceberg_rebellion', id: 'ex-kobolds-glace', actor: 'malar', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+      { room: 'iceberg_galleries', id: 'ex-navire', actor: 'kairon', check: ['int', 'investigation', 12], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+        title: 'Comprendre le navire dans la glace', detail: 'Aucun tunnel n’est assez large. Alors par où est-il entré ?',
+        win: ['Un navire monté sur place', 'Kairon tourne autour, compte les chevilles, suit une planche du doigt. Tout cela est assemblé d’une drôle de façon. Il en conclut que le bateau n’est jamais entré : on l’a construit ici, et les kobolds y sont peut-être pour quelque chose. Personne ne trouve mieux.'],
+        fail: ['Une hypothèse, faute de mieux', 'Kairon cherche longtemps, trop longtemps, et une ronde manque de le surprendre la tête dans la coque. Il pense que des gens, ou des kobolds, ont monté ce bateau sur place. Il n’en jurerait pas.'],
+        react: 'Darrin l’examine à son tour, et confirme que c’est un bateau.' },
+      { room: 'iceberg_galleries', id: 'ex-trolls-glace', prefer: 'darrin', check: ['cha', null, 15, 'attack'], gain: { moraleGroupe: 1 }, injury: true, label: 'Combattre les trolls de glace',
+        title: 'Affronter les trolls de glace', detail: 'Ils sortent du mur, et ils ont faim. Avec ceux-là, personne ne propose de discuter.',
+        win: ['Une affaire vite réglée', 'Les trolls bondissent dans le couloir. Le Clan n’attend pas de savoir combien ils sont, et le feu remplit la galerie d’un bout à l’autre. Quand la vapeur se lève, il ne reste que des flaques, et des compagnons trempés.'],
+        fail: ['Des griffes dans la vapeur', 'Le feu frappe la glace, la galerie se remplit de vapeur, et l’on n’y voit plus rien. Une griffe en sort, au mauvais endroit. On vient à bout des trolls, mais quelqu’un saigne, et l’on cherche un coin tranquille.'],
+        react: 'Le Clan se cache ensuite dans un recoin pour dormir un peu, serré comme une portée de chiots. L’idée plaît beaucoup à Ellyjobell.' },
+      { room: 'iceberg_galleries', id: 'ex-geants', prefer: 'ellyjobell', check: ['wis', 'medicine', 12], gain: { chaos: -1 }, cost: { moraleGroupe: -1 }, label: 'Lire les blessures',
+        title: 'Examiner les dix géants du givre', detail: 'Ils étaient dix. La bête qui a fait cela était seule.',
+        win: ['La mesure du dragon', 'On mesure les plaies avec la main, puis avec le bras. Chaque coup est immense, et il en a suffi de peu. Le Clan sait maintenant à quoi s’attendre, et où il ne faudra pas se tenir.'],
+        fail: ['Un examen de trop', 'On mesure les plaies avec la main, puis avec le bras, et l’on s’arrête là. Dix géants. Le Clan repart en silence, et chacun fait le même calcul dans sa tête.'] },
+      { room: 'iceberg_galleries', id: 'ex-kobolds-glace', actor: 'malar', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Rallier les kobolds contre Arauthator', detail: 'Bjolnir a parlé de justice, sans succès. Malar va leur parler de liberté.',
         win: ['Une rumeur sous la glace', 'Malar s’accroupit à leur hauteur et parle comme on prépare un bon coup. Un kobold rit, puis dix. Avant le soir, toute la galerie sait que le maître peut tomber.'],
-        fail: ['Un ralliement à petits pas', 'Les kobolds veulent bien se révolter, à condition que d’autres commencent. Malar obtient leur accord à force de promesses, et le bruit remonte vers les crapauds des glaces.'] },
+        fail: ['Un ralliement à petits pas', 'Les kobolds veulent bien se révolter, à condition que d’autres commencent. Malar obtient leur accord à force de promesses, et le bruit remonte vers les crapauds des glaces.'],
+        react: 'Bjolnir avait dit à peu près la même chose, en plus noble.' },
+      { room: 'iceberg_rebellion', id: 'ex-marfulb', prefer: 'kairon', check: ['cha', 'persuasion', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Convaincre Marfulb',
+        title: 'Rallier Marfulb à la révolte', detail: 'Il dirige tout l’iceberg, et ne sait pas se battre. Le Clan sait se battre, et ne dirige rien.',
+        win: ['Une révolte bien organisée', 'Marfulb pose des questions précises : combien de kobolds, par quels tunnels, et qui prévient qui. Puis il hoche sa grosse tête et distribue les rôles. La révolte n’a pas commencé, et elle est déjà mieux rangée que les sacs du Clan.'],
+        fail: ['Un allié qui veut tout vérifier', 'Marfulb veut savoir ce qu’il y gagne, puis ce qu’il y perd, et fait tout répéter. Il finit par accepter. Mais des crapauds ont tendu l’oreille, et la nouvelle court un peu trop vite dans les couloirs.'] },
       { room: 'iceberg_rebellion', id: 'ex-mendneth', actor: 'bjolnir', check: ['wis', 'medicine', 10], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
         title: 'Soigner Mend’Neth et gagner les chasseurs', detail: 'Un villageois blessé. S’il rentre debout, son peuple écoutera.',
         win: ['Mend’Neth marche devant', 'Bjolnir nettoie la plaie, prie Eldath, serre le bandage. Mend’Neth regagne le village sur ses deux jambes, Marfulb à ses côtés. Les chasseurs de glace prennent leurs harpons.'],
-        fail: ['Un blessé porté à bout de bras', 'La plaie se rouvre deux fois. Bjolnir porte Mend’Neth jusqu’au village, et c’est ce geste, plus que ses mots, qui décide les chasseurs. Ils viendront, inquiets.'] },
+        fail: ['Un blessé porté à bout de bras', 'La plaie se rouvre deux fois. Bjolnir porte Mend’Neth jusqu’au village, et c’est ce geste, plus que ses mots, qui décide les chasseurs. Ils viendront, inquiets.'],
+        react: 'Kairon aurait eu quelques questions à poser au blessé. Bjolnir s’est assis entre les deux.' },
+      { room: 'iceberg_promises', id: 'ex-bateau', prefer: 'bjolnir', check: ['cha', 'persuasion', 12], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Organiser le départ des kobolds',
+        title: 'Donner un bateau aux kobolds', detail: 'Une promesse est une promesse, même quand elle a des écailles et un panier sur le dos.',
+        win: ['Le départ des kobolds', 'On compte les places, on répartit les paniers, on montre à quoi sert une rame. Les kobolds embarquent sans se bousculer, ou presque, et s’en vont gentiment, comme ils l’avaient dit.'],
+        fail: ['Beaucoup de kobolds, peu de place', 'Il y a plus de kobolds que de bancs, et chacun veut tenir la barre. Cela prend la journée, et une bonne partie de la patience du Clan. Ils s’en vont enfin, gentiment, et de travers.'],
+        react: 'Bjolnir agite la main jusqu’à ce qu’on ne les voie plus.' },
       // ── Chapitre 14
       { room: 'second_council', id: 'ex-taern', prefer: 'darrin', check: ['int', 'arcana', 14], gain: { councilReputation: { lords: 1 } }, cost: { councilReputation: { lords: -1 } }, label: 'Interroger la tête de Varam',
         title: 'Répondre à Taern au sujet de Varam', detail: 'Le Clan n’a rapporté qu’une tête. Il propose de la faire parler.',
         win: ['Une proposition que nul n’attendait', 'Une zone de vérité, un sort, une tête posée sur la table. Le Clan explique le procédé sans trembler. Taern Hornblade hoche lentement la tête : l’idée est affreuse, et elle tient.'],
-        fail: ['Un silence autour de la table', 'Le Clan sort la tête un peu trop tôt. On repousse des sièges, quelqu’un tousse. La proposition est retenue, mais Taern se demande tout haut à qui le Conseil confie ses affaires.'] },
+        fail: ['Un silence autour de la table', 'Le Clan sort la tête un peu trop tôt. On repousse des sièges, quelqu’un tousse. La proposition est retenue, mais Taern se demande tout haut à qui le Conseil confie ses affaires.'],
+        react: 'Bjolnir aurait préféré une sépulture.' },
       // ── Chapitre 15
       { room: 'misty_forest_chronicle', id: 'ex-corbeau', actor: 'ellyjobell', check: ['int', 'nature', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Interroger le corbeau de Galin', detail: 'Le gardien évite les questions. Son corbeau, lui, regarde Ellyjobell avec insistance.',
@@ -8941,7 +9198,8 @@
       { room: 'misty_forest_chronicle', id: 'ex-galin', actor: 'kairon', after: 'ex-corbeau', check: ['cha', 'intimidation', 14], gain: { councilReputation: { enclave: 1 } }, cost: { moraleGroupe: -1 },
         title: 'Confronter Galin', detail: 'Kairon ferme la porte derrière lui. Il sait déjà la réponse.',
         win: ['L’aveu du gardien', 'Kairon ne crie pas. Il répète ce que le corbeau a vu, et attend. Galin s’effondre : il a livré l’emplacement d’autres villages pour sauver le sien.'],
-        fail: ['Un aveu, et des cris', 'Galin nie, s’emporte, puis avoue enfin avoir livré d’autres villages pour sauver le sien. Tout Altorn a entendu. Certains pleurent encore quand le Clan repart.'] },
+        fail: ['Un aveu, et des cris', 'Galin nie, s’emporte, puis avoue enfin avoir livré d’autres villages pour sauver le sien. Tout Altorn a entendu. Certains pleurent encore quand le Clan repart.'],
+        react: 'Ellyjobell a emmené le corbeau dehors, pour qu’il n’entende pas.' },
       { room: 'misty_forest_chronicle', id: 'ex-vieille-femme', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Soulever le tronc',
         title: 'Libérer la vieille femme sous l’arbre', detail: 'Un appel dans les bois. Un tronc énorme. Bjolnir crache dans ses mains.',
         win: ['Le tronc se lève', 'Bjolnir glisse l’épaule sous l’écorce et pousse. L’arbre bascule. La vieille femme se relève, époussette sa robe et remet au Clan des amulettes contre les yeux du dragon.'],
@@ -8954,7 +9212,8 @@
       { room: 'neronvein_chronicle', id: 'ex-eldath', actor: 'bjolnir', check: ['wis', 'religion', 11], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
         title: 'Nettoyer la statue d’Eldath', detail: 'La déesse de Bjolnir, oubliée sous la vase, au milieu d’un temple ennemi.',
         win: ['Le regard d’Eldath', 'Bjolnir retire la mousse, une poignée après l’autre. Quand le visage apparaît, une paix profonde lui remplit la poitrine. Eldath l’a vu.'],
-        fail: ['Une prière distraite', 'Bjolnir frotte vite, l’oreille tendue vers les pas des gardes. Le visage de la déesse apparaît à demi. Il repart béni, mais avec le sentiment d’avoir bâclé.'] },
+        fail: ['Une prière distraite', 'Bjolnir frotte vite, l’oreille tendue vers les pas des gardes. Le visage de la déesse apparaît à demi. Il repart béni, mais avec le sentiment d’avoir bâclé.'],
+        react: 'Personne ne plaisante. C’est assez rare pour qu’on le remarque.' },
       { room: 'neronvein_chronicle', id: 'ex-ettins', actor: 'darrin', check: ['cha', 'deception', 15], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Une illusion pour six têtes',
         title: 'Tromper les trois ettins', detail: 'Trois géants, six têtes, et déjà une dispute. Darrin n’a qu’à souffler sur les braises.',
         win: ['Six têtes, aucun accord', 'L’illusion de Darrin murmure une insulte à l’oreille de la quatrième tête. La dispute devient générale. Le Clan passe derrière, sur la pointe des pieds.'],
@@ -8967,15 +9226,21 @@
 
     // Épreuves finales des scènes : un seul dé, aidé par les exploits réussis (+2 chacun, +4 au plus).
     const FINAL_CHECKS = {
-      'diderius-retour': { prefer: 'darrin', check: ['cha', null, 16, 'attack'], label: 'Affronter la prêtresse', supports: ['ex-spectres', 'ex-yuan-ti'],
+      'diderius-descendre': { prefer: 'bjolnir', check: ['str', null, 15, 'attack'], label: 'Repousser les diables barbus', supports: ['ex-mosaique', 'ex-boule', 'ex-golem', 'ex-spectres'],
+        failTitle: 'Les diables frappent les premiers',
+        fail: 'Au bas de l’escalier, des diables barbus demandent des nouvelles des fantômes. Bjolnir leur annonce, bien honnêtement, qu’il n’y en a plus. Il n’a pas fini sa phrase que la première lame est déjà sur lui. Le Clan accourt, on se bat dans l’escalier, et les diables finissent par tomber. Au bout du couloir s’ouvre une grande salle, autour d’un bassin.' },
+      'diderius-retour': { prefer: 'darrin', check: ['cha', null, 16, 'attack'], label: 'Affronter la prêtresse', supports: ['ex-yuan-ti', 'ex-pont', 'ex-nursery', 'ex-plaque'],
         failTitle: 'Varam est mort, la prêtresse s’enfuit',
-        fail: 'Une parole de trop, et la prêtresse frappe. Varam meurt avant que le Clan puisse l’atteindre. Le combat dans le repaire coûte cher, et elle disparaît dans les galeries. Ilda, à qui le Clan rend le livre de Diderius, lui offre une dernière vision : Severin, le masque blanc sur le visage. Il faut repartir vers Waterdeep avec la seule tête de Varam.' },
-      'glace-explorer': { prefer: 'ellyjobell', check: ['dex', 'stealth', 14], label: 'Revenir au village sans être vus', supports: ['ex-tentes', 'ex-coeur-dorc'], cost: { chaos: 1 },
+        fail: 'On négociait, et l’on y était presque. Puis quelqu’un, dans le groupe, raconte qu’on a exterminé tout le monde, et que c’était très bien. La prêtresse frappe. Varam meurt avant que le Clan puisse l’atteindre, le combat coûte cher, et elle disparaît en rampant. Ilda, à qui l’on rend le livre de Diderius, offre une dernière vision : Severin, le masque blanc sur le visage. Il faut repartir vers Waterdeep avec la seule tête de Varam.' },
+      'glace-explorer': { prefer: 'ellyjobell', check: ['dex', 'stealth', 14], label: 'Revenir au village sans être vus', supports: ['ex-enfants', 'ex-tentes', 'ex-coeur-dorc', 'ex-brique'], cost: { chaos: 1 },
         failTitle: 'Un retour moins discret que prévu',
-        fail: 'Un chien aboie, une lampe s’allume. Le Clan se glisse sous la grande tente avec le village sur les talons, trouve le tunnel et s’y laisse tomber. Au-dessus, des voix s’appellent. Il n’y a plus qu’à descendre.' },
-      'glace-victoire': { prefer: 'bjolnir', check: ['str', null, 18, 'attack'], label: 'Affronter Arauthator', supports: ['ex-kobolds-glace', 'ex-mendneth'],
+        fail: 'Au matin, le chef met gentiment le Clan à la porte. Le Clan revient aussitôt, invisible, mais pas silencieux. Un chien aboie, une lampe s’allume. On se glisse sous la grande tente avec le village sur les talons, on trouve un tunnel, et l’on s’y laisse tomber. Au-dessus, des voix s’appellent. Il n’y a plus qu’à descendre.' },
+      'glace-victoire': { prefer: 'bjolnir', check: ['str', null, 18, 'attack'], label: 'Affronter Arauthator', supports: ['ex-geants', 'ex-kobolds-glace', 'ex-marfulb', 'ex-mendneth'],
         failTitle: 'Arauthator tombe, et se venge en tombant',
-        fail: 'Le souffle du dragon blanc balaie la salle avant que les alliés aient trouvé leur place. Kobolds, crapauds et chasseurs tiennent bon autour du Clan, et Arauthator finit par s’abattre. La victoire a un prix. Il reste à tenir les promesses : un bateau pour les kobolds, des livres pour Maccath, des archives pour Marfulb.' },
+        fail: 'Le souffle du dragon blanc balaie la salle avant que les alliés aient trouvé leur place. Kobolds, crapauds et chasseurs tiennent bon autour du Clan, et Arauthator finit par s’abattre. La victoire a un prix. Et déjà, l’un après l’autre, les alliés se tournent vers ceux qui leur ont fait des promesses.' },
+      'promesses-confrerie': { prefer: 'kairon', check: ['cha', 'persuasion', 14], label: 'Mettre tout le monde d’accord', supports: ['ex-marfulb', 'ex-bateau'], cost: { moraleGroupe: -1 },
+        failTitle: 'Un accord à l’usure',
+        fail: 'Maccath et Marfulb parlent en même temps, longtemps, et chacun reprend depuis le début dès que l’autre respire. Quand le Clan propose enfin que le crapaud rejoigne la confrérie, avec les livres, on lui dit oui surtout pour pouvoir dormir. Le retour vers Waterdeep est calme. Personne, à bord, n’a plus envie de parler.' },
       'foret-retour': { prefer: 'darrin', check: ['cha', null, 17, 'attack'], label: 'Abattre le dragon en fuite', supports: ['ex-eldath', 'ex-sentinelles', 'ex-ettins', 'ex-souris'],
         failTitle: 'Le dragon vert tombe sur ses vainqueurs',
         fail: 'Neronvein succombe à un sort du dragon lui-même. La bête se retourne une dernière fois avant de fuir, et ses griffes trouvent leur cible. Les sorts l’abattent en plein élan. La caverne s’effondre; l’arbre qui reprend vie protège les survivants. Il faut les porter jusqu’au village elfe pour annoncer que la menace est tombée.' },
@@ -8983,17 +9248,38 @@
       'naerytar-caisses-chronique': { supports: ['ex-marais', 'naerytar-reco', 'naerytar-piste', 'naerytar-heron'] }
     };
 
+    // Autres chemins vers la même suite, que la chronique ne rapporte pas (pastille « Et si… »).
+    const DETOURS = [
+      { room: 'diderius_chronicle', id: 'whatif-tenebres', goto: 'diderius_halls', prefer: 'darrin', check: ['wis', 'insight', 15], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1, chaos: 1 }, label: 'Soutenir le regard des ténèbres',
+        title: 'Traverser les yeux grands ouverts', detail: 'On a dit de ne pas regarder. Quelqu’un veut savoir pourquoi.',
+        win: ['Les ténèbres baissent les yeux', 'On avance sans se cacher, et le noir se referme, curieux, tout près du visage. Rien ne parle. On devine seulement, au fond, une chose très ancienne qui attend de voir qui clignera le premier. Ce n’est pas le Clan. De l’autre côté, les torches éclairent un sol de mosaïque.'],
+        fail: ['Un secret de trop', 'On regarde, et l’on voit. Personne ne saura dire quoi, mais plusieurs nuits durant, quelqu’un se réveillera en croyant l’avoir retrouvé. On ressort en courant de l’autre côté, sur un sol de mosaïque, et l’on fait beaucoup trop de bruit.'] },
+      { room: 'oyaviggaton_village', id: 'whatif-sommet', goto: 'iceberg_galleries', prefer: 'malar', check: ['str', 'athletics', 15], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Escalader l’iceberg',
+        title: 'Entrer par le sommet de l’iceberg', detail: 'Cette montagne semble avoir été taillée. Et ce qui a des murs a peut-être un toit.',
+        win: ['Le Clan entre par le toit', 'On contourne le village et l’on grimpe jusqu’à une cheminée que le vent a polie. Les cordes descendent sans bruit. En bas, il y a des lumières, des voix, et personne n’a levé la tête.'],
+        fail: ['Une descente plus rapide que prévu', 'La corniche cède. On glisse, on rebondit, on arrive. Rien de cassé, mais toute la galerie a entendu tomber le Clan.'] },
+      { room: 'iceberg_promises', id: 'whatif-maccath', goto: 'second_council', prefer: 'darrin', check: ['cha', 'persuasion', 13], gain: { councilReputation: { lords: 1 } }, cost: { moraleGroupe: -1 }, label: 'Faire accepter le partage à Marfulb',
+        title: 'Rendre tous les livres à Maccath', detail: 'Ils ont été volés à sa confrérie. Marfulb n’aura qu’à tenir une autre bibliothèque.',
+        win: ['Le savoir rentre chez lui', 'On charge les livres un par un. Marfulb les regarde partir, puis va chercher une liste, car il en manquait trois. Maccath remercie le Clan à voix haute, ce qui ne lui arrive pas souvent, et parlera de lui à Waterdeep.'],
+        fail: ['Des caisses et des regards', 'On charge les livres un par un, sous les yeux de Marfulb, qui avait aidé le Clan pour les garder. Il ne dit rien. Il aide même à porter les caisses, et c’est bien le pire.'] },
+      { room: 'iceberg_promises', id: 'whatif-marfulb', goto: 'second_council', prefer: 'kairon', check: ['cha', 'persuasion', 16], gain: { moraleGroupe: 1 }, cost: { councilReputation: { lords: -1 } }, label: 'Faire accepter le partage à Maccath',
+        title: 'Laisser les archives à Marfulb', detail: 'Il connaît la place de chaque page. À Waterdeep, on les perdrait.',
+        win: ['Le bibliothécaire de l’iceberg', 'Maccath proteste, puis elle voit les étagères. Elle repartira avec ses notes, et reviendra lire quand elle voudra, à condition de rendre chaque livre à sa place. Marfulb a déjà rédigé le règlement.'],
+        fail: ['Une magicienne aux mains vides', 'Maccath repart sans ses livres, et ne le pardonne à personne. Elle tiendra parole devant le Conseil, car elle l’a donnée, mais elle racontera aussi cette histoire-là.'] }
+    ];
+
     const checkFrom = ([ability, skillKey, dc, kind = 'ability'], label) => ({ ability, skillKey, dc, kind, ...(label ? { label } : {}) });
-    EXPLOITS.slice().reverse().forEach(exploit => {
+    [...EXPLOITS, ...DETOURS.map(detour => ({ ...detour, whatIf: true }))].reverse().forEach(exploit => {
       const delta = change => change ? { ...(change.councilReputation ? { councilReputation: change.councilReputation } : {}), variableDelta: { moraleGroupe: change.moraleGroupe ?? 0, chaos: change.chaos ?? 0 } } : {};
       const check = checkFrom(exploit.check, exploit.label), risk = exploit.injury ? 'injury' : 'cost';
+      const passage = exploit.goto ? { gotoRoom: exploit.goto } : {};
       if (!check.label && check.skillKey) check.label = exploit.title;
       const option = { id: exploit.id, label: `${exploit.whatIf ? 'What If' : 'Chronique'} — ${exploit.title}`, cardTitle: exploit.title, cardDetail: exploit.detail,
         intent: exploit.detail, riskText: exploit.injury ? 'Un échec blesse le compagnon qui agit.' : 'Un échec coûte au groupe, sans blessure.',
         ...(exploit.actor ? { characterId: exploit.actor } : { groupAction: true, requiresAnyAvailableCharacter: true, preferredActor: exploit.prefer }),
         ...(exploit.requires ? { requiresCharacters: exploit.requires } : {}), ...(exploit.requiresFlag ? { requiresFlag: exploit.requiresFlag } : {}), ...(exploit.after ? { afterOption: exploit.after } : {}),
-        failForward: true, resolution: { dc: check.dc, risk }, check, costTitle: exploit.fail[0],
-        onSuccess: { ...delta(exploit.gain), message: exploit.win[1] }, onFailure: { ...delta(exploit.cost), message: exploit.fail[1] } };
+        failForward: true, resolution: { dc: check.dc, risk }, check, costTitle: exploit.fail[0], ...(exploit.react ? { reaction: exploit.react } : {}),
+        onSuccess: { ...delta(exploit.gain), ...passage, message: exploit.win[1] }, onFailure: { ...delta(exploit.cost), ...passage, message: exploit.fail[1] } };
       rooms[exploit.room].options.unshift(option);
       if (!exploit.whatIf) STORY_CHOICES.add(exploit.id);
       ACTION_NARRATION[exploit.id] = { successTitle: exploit.win[0], success: [exploit.win[1]], failureTitle: exploit.fail[0], failure: [exploit.fail[1]] };
@@ -9011,6 +9297,13 @@
     }));
     const castleOptions = rooms.castle_naerytar.options, crates = castleOptions.findIndex(option => option.id === 'naerytar-caisses-chronique');
     if (crates > 0) castleOptions.unshift(...castleOptions.splice(crates, 1));
+    // La réaction d'un compagnon ne se raconte que si tous ceux qu'elle nomme sont encore là pour l'avoir.
+    function companionReaction(option) {
+      if (!option?.reaction) return null;
+      const missing = Object.entries(PRESENTATION.people).some(([id, person]) => characters[id] && person.short && option.reaction.includes(person.short) && !['active', 'injured'].includes(characters[id].state));
+      return missing ? null : option.reaction;
+    }
+
     // Appuis gagnés : exploits réussis qui aident l'épreuve finale d'une scène.
     function supportBonus(option) {
       if (!option?.supports) return 0;
@@ -9019,6 +9312,27 @@
     }
     function supportedFinal(id) {
       return Object.entries(FINAL_CHECKS).find(([, final]) => final.supports.includes(id))?.[0] ?? null;
+    }
+
+    // Surnoms gagnés par les actes, bons ou mauvais dés confondus : le dernier geste marquant l'emporte.
+    // C'est le conteur qui les donne; ils se lisent dans l'onglet Personnages, le compte rendu et le bilan.
+    const EPITHETS = {
+      bjolnir: { 'swift-diplomatie': 'Celui qui parle aux kobolds', 'ex-dragonnets': 'Père de deux dragons', 'ex-gideon': 'Champion d’Elturel', 'skyreach-convaincre': 'L’Ami des géants',
+        'skyreach-proteger': 'Défenseur des dragons enchaînés', 'diderius-descendre': 'Le Nain qui ne sait pas mentir', 'ex-coeur-dorc': 'Celui qui se relève', 'ex-mendneth': 'Soigneur de tout ce qui respire',
+        'ex-eldath': 'Le Regard d’Eldath' },
+      ellyjobell: { 'ex-chevaux': 'Avocate des chevaux', 'ex-sous-sol': 'L’Oreille sous le plancher', 'ex-talis': 'Celle qui n’oublie pas un visage', 'ex-pont': 'Jardinière des ponts',
+        'ex-enfants': 'Celle que les enfants saluent', 'ex-corbeau': 'Confidente des corbeaux', 'ex-souris': 'La Souris qui passait par là' },
+      darrin: { 'swift-magie': 'L’Étincelle sans mode d’emploi', 'ex-epreuve-magie': 'Vainqueur de l’épreuve de magie', 'ex-deux-sorts': 'Emprunteur de parchemins', 'ex-expertise': 'Expert en châteaux',
+        'ex-golem': 'Expert en golems', 'ex-pieuvres': 'Grilleur de calmars', 'ex-ettins': 'Celui qui fâcha six têtes', 'foret-retour': 'Fléau du dragon vert' },
+      drekthar: { 'swift-force': 'Premier dans la rue', 'duel-campagne': 'Celui qui releva le défi', 'revanche-drekthar': 'Vainqueur de Cyanwrath', 'ex-paris': 'Le Vaincu le mieux payé d’Elturel', 'ex-gargouilles': 'Briseur de pierre' },
+      sislay: { 'ex-archerie': 'Celle qui n’attend pas les juges', 'ex-perytons': 'La Flèche qui vide le ciel' },
+      kairon: { 'ex-marchand': 'L’Oreille de Parnast', 'ex-trolls': 'Le Voisin des trolls', 'ex-statues': 'Flatteur de statues', 'ex-bassin': 'La Main au-dessus du bassin', 'ex-plaque': 'Ouvreur de toutes les portes',
+        'ex-capuche': 'L’Effroi des villages tranquilles', 'ex-brique': 'Victime de la brique magique', 'ex-galin': 'Celui à qui l’on finit par répondre' },
+      malar: { 'ex-mosaique': 'Celui qui court avant de regarder', 'ex-nursery': 'L’Ombre sur la pointe des pieds', 'ex-kobolds-glace': 'L’Agitateur de l’iceberg', 'ex-sentinelles': 'L’Ombre de la cascade' }
+    };
+    function currentEpithet(actorId) {
+      const own = EPITHETS[actorId] ?? {};
+      return (gameState.decisions ?? []).reduce((name, entry) => entry.actor === actorId && own[entry.id] ? own[entry.id] : name, null);
     }
 
     // Bilan des compagnons, lu dans la dernière scène.
@@ -9033,8 +9347,9 @@
       });
       return [...byActor].filter(([id]) => characters[id]).map(([id, record]) => {
         const name = PRESENTATION.people[id]?.short ?? characters[id].name;
+        const epithet = currentEpithet(id);
         const score = `${record.won} épreuve${record.won > 1 ? 's' : ''} réussie${record.won > 1 ? 's' : ''} sur ${record.tried}`;
-        return `${name} : ${score}.${record.best ? ` On racontera encore « ${record.best} ».` : ''}`;
+        return `${name} : ${score}.${record.best ? ` On racontera encore « ${record.best} ».` : ''}${epithet ? ` Son surnom lui est resté : « ${epithet} ».` : ''}`;
       });
     }
     // ───────────────────────── Reprises ─────────────────────────
@@ -9079,7 +9394,8 @@
         suite: 'Kairon, l’occultiste, a pris son bâton : il part avec la compagnie. Drek’Thar et Sislay, eux, regardent déjà un autre chemin, et chacun repousse le moment de se dire adieu.'
       },
       skyreach_castle: {
-        'ex-marchand': ['Le marchand de la taverne a dit à Kairon tout ce qu’il savait du château, de ses gardes et de son pont-levis.', null],
+        'ex-marchand': ['Le marchand de la taverne a dit à Kairon tout ce qu’il savait du château, de ses gardes et de son pont-levis.', 'À la taverne, un marchand brûle toujours de dire du mal du Culte.'],
+        'ex-expertise': ['Après mûre réflexion, Darrin a établi que le château volant était magique.', 'Darrin, l’oreille contre un mur de glace, demande toujours un peu de silence.'],
         suite: 'À bord, le sol tremble encore, et la terre a disparu sous les nuages. Dans un recoin où personne ne vient, Malar, voleur de son état, attend que l’on se décide à lui parler.'
       },
       skyreach_chronicle: {
@@ -9093,20 +9409,56 @@
       },
       diderius_chronicle: {
         'ex-trolls': ['Les trolls ont laissé passer la compagnie, et la crypte est ouverte.', 'À l’entrée, les trolls barrent toujours le chemin.'],
-        'ex-spectres': ['Les spectres du passage secret se sont tus.', 'Bjolnir a délogé une brique, et derrière, des spectres murmurent parmi les runes.'],
-        'ex-yuan-ti': ['Des gardes Yuan-ti ont posé leurs lames. D’autres se sont enfoncés dans le noir.', 'Plus bas, des Yuan-ti sifflent dans les couloirs et comptent les intrus.'],
-        suite: 'Quelque part sous ces pierres, une prêtresse tient Varam, et elle n’a pas l’intention de le rendre.'
+        'ex-statues': ['Les statues ont écouté tous les compliments de Kairon, et n’ont rien dit.', 'Les statues, la main levée, attendent qu’on leur adresse la parole. Kairon s’éclaircit la voix.'],
+        suite: 'Derrière elles s’étendent ces ténèbres qu’il ne faut pas regarder. Le tombeau commence de l’autre côté.'
+      },
+      diderius_halls: {
+        'ex-mosaique': ['La chimère n’est plus qu’un tas de petits cailloux au milieu de la salle.', 'Malar regarde encore la porte du nord, et personne ne regarde assez le sol.'],
+        'ex-boule': ['Le tunnel est sûr, à présent, et sa boule de pierre repose en morceaux tout en bas.', 'Le tunnel attend toujours son premier visiteur.'],
+        'ex-golem': ['Sur son trône, le golem a eu son tribut, et Darrin a eu son golem.', 'Sur son trône, le golem réclame encore son tribut, et Darrin tourne autour de l’idée.'],
+        'ex-spectres': ['Les spectres du passage secret se sont tus.', 'Derrière un bouton caché, quatre spectres murmurent parmi les runes.'],
+        suite: 'Un escalier descend vers le bassin de Diderius. Des voix en montent, avec un bruit de barbes que l’on gratte.'
+      },
+      diderius_basin: {
+        'ex-cultiste': ['Le cultiste a livré son secret : c’est un des siens qui l’a frappé.', 'Le cultiste gît toujours au bord du bassin, avec sa blessure et son air étonné.'],
+        'ex-bassin': ['Le bassin a goûté le sang de Kairon, et il a répondu.', 'Le bassin est vide, et Kairon retrousse déjà sa manche.'],
+        suite: 'De Varam, pas une trace. Mais le golem connaît le chemin que les Yuan-ti ont pris, et il commence derrière le tombeau.'
+      },
+      yuan_ti_lair: {
+        'ex-yuan-ti': ['Des gardes Yuan-ti ont posé leurs lames. D’autres se sont enfoncés dans le noir.', 'Les Yuan-ti de l’entrée n’ont pas encore choisi entre la main de Bjolnir et l’ombre de Kairon.'],
+        'ex-pont': ['Le pont est franchi, et l’on ne glisse plus que par souvenir.', 'Le pont luit sous sa mousse, et le vide attend dessous.'],
+        'ex-nursery': ['La nursery est refermée, et son gardien ne poursuivra plus personne.', 'Quelque part, à une intersection, une porte mène à la nursery. Mieux vaudrait ne pas la pousser.'],
+        'ex-plaque': ['Kairon a ouvert toutes les portes, y compris celle du local à poubelles.', 'Il reste des portes fermées, et Kairon ne le supporte pas.'],
+        suite: 'Tout au fond, la prêtresse tient Varam le Blanc. Il est vivant. Il n’y a plus qu’à ne rien gâcher.'
       },
       ice_sea_chronicle: {
+        'ex-mal-de-mer': ['Bjolnir et Darrin ont fait connaissance avec la mer, et ne la saluent plus.', 'Bjolnir et Darrin, penchés sur le bastingage, n’écoutent déjà plus personne.'],
         'ex-pieuvres': ['Les pieuvres ont lâché le navire, et Lerustah a retrouvé son cap.', 'Sous la coque, deux ombres immenses remontent encore vers la lumière.'],
-        'ex-coeur-dorc': ['Bjolnir a perdu contre Cœur-d’Orc, mais il s’est relevé, et le village ne le regarde plus de la même façon.', 'Au village, Cœur-d’Orc attend Bjolnir, les bras croisés, et tout le monde veut voir cela.'],
-        'ex-tentes': ['Kairon, lui, a fouillé les tentes. Sous la plus grande, un air glacé monte du sol.', 'Pendant ce temps, personne ne garde les tentes, et Kairon l’a remarqué.'],
-        suite: 'Reste Maccath. Si elle vit encore, c’est sous la glace qu’il faut la chercher, et le capitaine n’attendra qu’une semaine.'
+        suite: 'Oyaviggaton grandit à l’horizon, blanche et bien trop régulière. Si Maccath vit encore, c’est là qu’il faut la chercher.'
+      },
+      oyaviggaton_village: {
+        'ex-capuche': ['Le village a vu les cornes de Kairon, et s’en souviendra.', 'Kairon a toujours la main sur sa capuche. Personne n’a pensé à l’arrêter.'],
+        'ex-enfants': ['Les enfants sont sous les tentes, et Ellyjobell les cherche encore des yeux.', 'Entre deux tentes, des enfants observent Ellyjobell, qui les observe aussi.'],
+        'ex-coeur-dorc': ['Bjolnir a perdu contre Cœur-d’Orc, mais il s’est relevé, et le village ne le regarde plus de la même façon.', 'Cœur-d’Orc attend Bjolnir, les bras croisés, et tout le monde veut voir cela.'],
+        'ex-tentes': ['Kairon, lui, a fouillé les tentes, et n’y a trouvé que du poisson.', 'Pendant ce temps, personne ne garde les tentes, et Kairon l’a remarqué.'],
+        'ex-brique': ['Quant à la brique magique, on a décidé de ne plus en parler.', 'Sous la grande tente, on attend que Kairon explique où il était passé.'],
+        suite: 'Au matin, le chef du village mettra gentiment tout le monde à la porte. Mais cet iceberg cache quelque chose, et le capitaine n’attendra qu’une semaine.'
+      },
+      iceberg_galleries: {
+        'ex-navire': ['Le navire garde sa place au milieu de la glace, et Kairon garde son explication.', 'Le navire trône toujours au milieu de la salle, et Kairon en fait le tour des yeux.'],
+        'ex-trolls-glace': ['Les trolls de glace ne sortiront plus des murs, et l’on a même dormi un peu.', 'Derrière les parois, on entend des trolls qui bougent.'],
+        'ex-geants': ['Dix géants ont appris au Clan ce que valent les griffes du dragon.', 'Les dix géants du givre attendent qu’on ose les regarder de près.'],
+        'ex-kobolds-glace': ['Malar a trouvé les mots, et les kobolds sont prêts à se soulever.', 'Les kobolds baissent toujours les yeux. Bjolnir a parlé, et c’est au tour de Malar.'],
+        suite: 'Reste celui par qui passent tous les ordres. On l’appelle Marfulb, et c’est un crapaud.'
       },
       iceberg_rebellion: {
-        'ex-kobolds-glace': ['Malar a trouvé les mots, et les kobolds sont prêts à se soulever.', 'Les kobolds baissent toujours les yeux. Bjolnir a parlé, et c’est au tour de Malar.'],
+        'ex-marfulb': ['Marfulb est du complot, et il en tient déjà la liste.', 'Marfulb réfléchit toujours, la tête penchée, et ne dit pas non.'],
         'ex-mendneth': ['Mend’Neth est rentré chez les siens, et les chasseurs de glace ont décroché leurs harpons.', 'Mend’Neth, un chasseur du village, est blessé. Si quelqu’un le ramenait vivant, les siens écouteraient peut-être.'],
         suite: 'Plus bas règne Arauthator, sur tout ce qu’il a pris aux autres. Le Clan compte ses amis, et se demande s’il en a assez.'
+      },
+      iceberg_promises: {
+        'ex-bateau': ['Les kobolds ont pris la mer, et l’iceberg paraît soudain bien vide.', null],
+        suite: 'Maccath et Marfulb, eux, n’ont pas bougé. Les livres sont entre eux, et chacun a posé la main dessus.'
       },
       second_council: {
         'ex-taern': ['Taern Hornblade a eu sa réponse. Certains, autour de la table, préféreraient ne pas l’avoir entendue.', null],
@@ -9955,7 +10307,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         const person = PRESENTATION.people[id];
         const left = c.departed && c.state === 'absent';
         panel.appendChild(card(person?.name ?? c.name, `${person?.race ?? ''} · ${person?.role ?? ''}${left ? '' : ` · ${stateLabel(id, c.state)}`}`, person?.personality ?? '', portraitImage(id),
-          left ? 'A quitté le Clan.' : ''));
+          [currentEpithet(id) && `Son surnom : « ${currentEpithet(id)} ».`, left && 'A quitté le Clan.'].filter(Boolean).join(' ')));
       });
       const reached = reachedChapter(), met = NPC_SHEETS.map(sheet => ({ ...sheet, chapter: npcChapter(sheet) })).filter(sheet => sheet.chapter <= reached).sort((a, b) => a.chapter - b.chapter);
       heading('Rencontres');
@@ -11278,6 +11630,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       const actor = characters[option.characterId];
       const stateStory = success ? null : story?.failureByState?.[actor?.state] ?? (actor?.state === 'dead' ? {title: `${actor.name} ne survit pas à cette tentative`, paragraphs: [`${actor.name} ne parvient pas à mener son action à bien. Déjà blessé, il reçoit des coups auxquels il ne survit pas.`, 'Le groupe doit désormais compter avec sa mort: il ne pourra plus participer aux actions suivantes. Le retour à la décision précédente permet de reprendre avant cette tentative.']} : null);
       const paragraphs = result?.successWithCost ? [message] : stateStory?.paragraphs ?? story?.[success ? 'success' : 'failure'] ?? (!success && actor && option.label ? failureParagraphs(option, actor, message) : null) ?? [message || (success ? 'Le groupe accomplit cette action.' : 'Rien ne se passe comme prévu, et il faut trouver autre chose.')];
+      const reaction = companionReaction(option);
       const changes = [];
       Object.entries(characters).forEach(([id, c]) => {
         if (before.characters[id]?.state !== c.state) changes.push(`${c.name}: ${stateLabel(id, c.state)}.`);
@@ -11285,11 +11638,13 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       const effects = effectsDiff(before);
       const objectives = { templeEvacuated: 'Les occupants du temple sont à l’abri.', millSaved: 'Le moulin est sécurisé.', dragonRepelled: 'Le dragon est repoussé de la forteresse.', leosinSaved: 'Leosin et les prisonniers sont libérés.', cyanwrathDead: 'Cyanwrath est mort; il ne participera plus à la suite du récit.', eggsStolen: 'Le groupe emporte les deux œufs noirs.', eggsDestroyed: 'Les œufs sont détruits: ils ne pourront pas éclore.', eggsLeft: 'Les œufs restent dans la grotte.', portalDamaged: 'Le portail est endommagé.', metallicAlliance: 'Les dragons ont accepté votre proposition.' };
       Object.entries(objectives).forEach(([flag, description]) => { if (flags[flag] && !before.flags[flag]) changes.push(description); });
+      const epithet = EPITHETS[option.characterId]?.[option.id];
+      if (epithet) changes.push(`${PRESENTATION.people[option.characterId]?.short ?? actor.name} gagne un surnom : « ${epithet} ».`);
       const factions = { harpers: 'les Ménestrels', zhentarim: 'le Zhentarim', cult: 'le Culte', gauntlet: 'le Gantelet', enclave: 'l’Enclave d’Émeraude', lords: 'l’Alliance des Seigneurs' };
       if (gameState.reinforcement) { changes.push(gameState.reinforcement); gameState.reinforcement = null; }
       if (gameState.roomId !== roomId) changes.push(`Suite du parcours: ${rooms[gameState.roomId].title}.`);
       if (!changes.length && !effects.length) changes.push(success ? 'L’action est accomplie. Le groupe peut poursuivre.' : 'L’objectif n’est pas encore atteint. Une autre approche reste possible.');
-      return { roomId, optionId: option.id, effects, check: result?.check ?? null, successWithCost: Boolean(result?.successWithCost), title: result?.successWithCost ? option.costTitle ?? 'Le Clan y parvient, non sans peine' : stateStory?.title ?? story?.[success ? 'successTitle' : 'failureTitle'] ?? (success ? 'Le Clan y parvient' : 'Rien ne se passe comme prévu'), paragraphs, changes, failed: !success };
+      return { roomId, optionId: option.id, effects, check: result?.check ?? null, successWithCost: Boolean(result?.successWithCost), title: result?.successWithCost ? option.costTitle ?? 'Le Clan y parvient, non sans peine' : stateStory?.title ?? story?.[success ? 'successTitle' : 'failureTitle'] ?? (success ? 'Le Clan y parvient' : 'Rien ne se passe comme prévu'), paragraphs: reaction ? [...paragraphs, reaction] : paragraphs, changes, failed: !success };
     }
 
     function showInventory() {
@@ -11776,7 +12131,195 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       return change?.[1] ?? PRESENTATION.scenes[roomId]?.art ?? 'keep';
     }
 
-    const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt };
+    const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt,
+      mosaic_hall: drawMosaicHallArt, basin: drawBasinArt, snake_temple: drawSnakeTempleArt, ice_village: drawIceVillageArt, ice_ship: drawIceShipArt, ice_victory: drawIceVictoryArt };
+    // ───────────────────────── Décors de Diderius et de la Mer de Glace ─────────────────────────
+    // Un lieu, une image : la salle à la mosaïque, le bassin, le temple des serpents, le village, le navire, l'après-dragon.
+    // Le bas gauche reste dégagé pour la compagnie. Les fonctions sont appelées depuis PLACE_ART (77-decors-par-lieu.js).
+    const KOBOLD = { dark: '#5a3d3a', mid: '#8a5a48', light: '#b9805a' };
+    const FROST = { dark: '#5b7384', mid: '#a9bcc0', light: '#dfe6df', membrane: '#7f9fa8' };
+
+    // Kobold : museau pointu, queue, et souvent un panier. raised : lance levée.
+    function drawKobold(g, x, y, h, face = 1, load = 'none') {
+      const s = h / 16, at = points => points.map(([px, py]) => [x + px * face * s, y + py * s]), shape = (points, color) => pixelPolygon(g, at(points), color);
+      shape([[-2, -5], [-7, -2], [-9, 0], [-4, -1], [-1, -4]], KOBOLD.dark);
+      shape([[-3, -10], [3, -10], [3, -4], [3, 0], [1, 0], [0, -4], [-1, 0], [-3, 0]], KOBOLD.mid); shape([[1, -10], [3, -10], [3, -4], [1, -4]], KOBOLD.light);
+      shape([[-3, -15], [2, -16], [7, -13], [7, -11], [1, -10], [-3, -11]], KOBOLD.mid); shape([[-1, -15], [2, -16], [7, -13], [2, -13]], KOBOLD.light); shape([[-3, -15], [-5, -18], [-1, -15]], KOBOLD.dark);
+      const [[ex, ey]] = at([[2, -14]]); paint(g, ART.hot, ex, ey, 1, 1);
+      if (load === 'basket') { const [[bx, by]] = at([[-6, -14]]); paint(g, ART.path, Math.min(bx, bx + 5 * s * face), by, 5 * s, 6 * s); paint(g, ART.pathLight, Math.min(bx, bx + 5 * s * face), by, 5 * s, 1); }
+      if (load === 'spear') { const [[ax, ay], [bx, by], [cx, cy]] = at([[4, -4], [7, -26], [8, -30]]); pixelLine(g, ax, ay, bx, by, ART.pathLight); pixelLine(g, bx, by, cx, cy, ART.stoneLight); }
+    }
+
+    // Crapaud des glaces, assis ou debout.
+    function drawIceToad(g, x, y, h, face = 1) {
+      const s = h / 24, at = points => points.map(([px, py]) => [x + px * face * s, y + py * s]), shape = (points, color) => pixelPolygon(g, at(points), color);
+      shape([[-9, 0], [-11, -9], [-7, -17], [2, -20], [9, -16], [10, -7], [8, 0]], '#4f7480'); shape([[0, -18], [9, -16], [10, -7], [8, 0], [2, 0], [3, -8]], '#7fa3a8');
+      shape([[-6, -17], [-5, -23], [0, -24], [2, -19]], '#4f7480'); shape([[3, -19], [5, -24], [10, -22], [9, -16]], '#7fa3a8');
+      shape([[-1, -13], [11, -13], [10, -11], [0, -11]], ART.shadow); shape([[1, -10], [9, -10], [7, -1], [2, -1]], '#c3d2cb');
+      [[-2, -21], [7, -21]].forEach(([px, py]) => { const [[ex, ey]] = at([[px, py]]); paint(g, ART.hot, ex, ey, 2, 2); paint(g, ART.shadow, ex, ey, 1, 2); });
+      shape([[-11, 0], [-6, -4], [-2, 0]], '#4f7480'); shape([[4, 0], [9, -4], [13, 0]], '#7fa3a8');
+    }
+
+    // Chasseur de glace : fourrure, capuche ronde, harpon.
+    function drawIceHunter(g, x, y, h, face = 1, coat = ART.wallDark, harpoon = true) {
+      const s = h / 30, at = points => points.map(([px, py]) => [x + px * face * s, y + py * s]), shape = (points, color) => pixelPolygon(g, at(points), color);
+      shape([[-6, -20], [5, -20], [7, -5], [5, 0], [-6, 0], [-8, -5]], coat); shape([[1, -20], [5, -20], [7, -5], [5, 0], [2, 0]], ART.pathLight);
+      shape([[-8, -6], [7, -6], [7, -3], [-8, -3]], ART.moon); shape([[-6, -21], [-5, -28], [0, -30], [5, -28], [6, -21]], ART.moon); shape([[-2, -22], [-2, -27], [3, -27], [4, -22]], ART.wallDark);
+      const [[ex, ey]] = at([[2, -25]]); paint(g, ART.shadow, ex, ey, 1, 1);
+      if (harpoon) { const [[ax, ay], [bx, by]] = at([[9, 0], [9, -36]]); pixelLine(g, ax, ay, bx, by, ART.bark); shape([[7, -35], [9, -42], [11, -35]], ART.stoneLight); shape([[5, -16], [10, -14], [10, -12], [5, -13]], coat); }
+    }
+
+    // Diderius : le sol de mosaïque, la porte du nord, les tapisseries, le golem sur son trône.
+    function drawMosaicHallArt(g) {
+      const clay = '#8f6b52', clayLight = '#b98f6c', clayDark = '#5d4640', knight = '#8399a0', beast = '#a05f4b';
+      paint(g, ART.shadow, 0, 0, 320, 200); pixelPolygon(g, [[34, 0], [286, 0], [286, 122], [34, 122]], ART.wallDark);
+      for (let row = 0; row < 11; row++) { paint(g, ART.stoneDark, 34, row * 11 + 4, 252, 1); for (let col = 0; col < 10; col++) paint(g, ART.stoneDark, 34 + col * 26 + row % 2 * 13, row * 11 + 4, 1, 11); }
+      pixelPolygon(g, [[0, 0], [34, 0], [34, 122], [0, 170]], ART.stoneDark); pixelPolygon(g, [[286, 0], [320, 0], [320, 170], [286, 122]], ART.stoneDark);
+      pixelPolygon(g, [[34, 122], [286, 122], [320, 170], [320, 200], [0, 200], [0, 170]], ART.path); paint(g, ART.stoneDark, 34, 119, 252, 4);
+      for (let i = 0; i < 6; i++) paint(g, ART.wallDark, 0, 128 + i * i * 2.6, 320, 1); for (let i = 0; i < 13; i++) pixelLine(g, 34 + i * 21, 122, -90 + i * 41, 200, ART.wallDark);
+      // Colonnes.
+      [[40, 15], [136, 12], [208, 12], [272, 15]].forEach(([x, w]) => { paint(g, ART.stone, x, 0, w, 122); paint(g, ART.stoneLight, x, 0, 3, 122); paint(g, ART.stoneDark, x + w - 3, 0, 3, 122); paint(g, ART.cloak, x - 3, 8, w + 6, 4); paint(g, ART.cloak, x - 3, 117, w + 6, 5); });
+      // Porte du nord.
+      paint(g, ART.stoneLight, 152, 48, 52, 74); pixelPolygon(g, [[157, 122], [157, 66], [164, 56], [178, 51], [192, 56], [199, 66], [199, 122]], ART.night); paint(g, ART.timber, 159, 68, 18, 54); paint(g, ART.timber, 179, 68, 18, 54); [[161, 72], [181, 72]].forEach(([x, y]) => { for (let i = 0; i < 3; i++) paint(g, ART.bark, x + i * 5, y, 1, 48); paint(g, ART.accent, x, y + 8, 14, 1); paint(g, ART.accent, x, y + 36, 14, 1); }); paint(g, ART.hot, 174, 98, 2, 3); paint(g, ART.hot, 181, 98, 2, 3);
+      // Tapisseries : des hommes en toge, la main levée.
+      [[62, 26, ART.roof], [98, 26, '#3f5a52']].forEach(([x, w, tone]) => { paint(g, ART.accent, x - 2, 22, w + 4, 2); paint(g, tone, x, 24, w, 70); paint(g, ART.accent, x + 2, 26, 1, 66); paint(g, ART.accent, x + w - 3, 26, 1, 66); for (let i = 0; i < w; i += 3) paint(g, ART.accent, x + i, 94, 1, 4);
+        const c = x + w / 2; pixelPolygon(g, [[c - 5, 46], [c + 5, 46], [c + 7, 84], [c - 7, 84]], ART.pathLight); pixelDisc(g, c, 40, 3, ART.moon); pixelLine(g, c + 4, 48, c + 9, 34, ART.moon); pixelLine(g, c + 5, 48, c + 10, 34, ART.moon); for (let i = 0; i < 4; i++) pixelLine(g, c - 3 + i * 2, 50, c - 4 + i * 3, 82, ART.path); });
+      // Le trône et son golem.
+      pixelPolygon(g, [[216, 122], [216, 30], [226, 20], [262, 20], [272, 30], [272, 122]], ART.stoneDark); pixelPolygon(g, [[220, 122], [220, 34], [228, 25], [260, 25], [268, 34], [268, 122]], ART.stone); paint(g, ART.accent, 222, 34, 1, 60); paint(g, ART.accent, 265, 34, 1, 60);
+      pixelPolygon(g, [[226, 112], [222, 74], [228, 58], [260, 58], [266, 74], [262, 112]], clay); pixelPolygon(g, [[226, 112], [222, 74], [228, 58], [238, 58], [234, 112]], clayLight); pixelPolygon(g, [[234, 56], [235, 38], [244, 32], [253, 38], [254, 56]], clay); pixelPolygon(g, [[234, 56], [235, 38], [244, 32], [240, 56]], clayLight);
+      paint(g, ART.shadow, 238, 43, 4, 2); paint(g, ART.shadow, 247, 43, 4, 2); paint(g, ART.hot, 239, 43, 2, 1); paint(g, ART.hot, 248, 43, 2, 1); paint(g, clayDark, 240, 50, 9, 1);
+      pixelPolygon(g, [[216, 74], [226, 64], [232, 72], [226, 100], [214, 100]], clay); pixelPolygon(g, [[256, 72], [262, 64], [272, 74], [274, 100], [262, 100]], clayDark); paint(g, ART.cloak, 210, 98, 18, 5); paint(g, ART.cloak, 260, 98, 18, 5);
+      pixelPolygon(g, [[226, 108], [242, 108], [242, 134], [226, 134]], clay); pixelPolygon(g, [[246, 108], [262, 108], [262, 134], [246, 134]], clayDark); paint(g, clayLight, 226, 108, 3, 26); [[230, 80], [240, 92], [250, 76], [236, 66]].forEach(([x, y]) => pixelLine(g, x, y, x + 5, y + 7, clayDark));
+      paint(g, ART.stoneDark, 208, 132, 72, 6); paint(g, ART.stoneLight, 208, 132, 72, 1); [[216, 136], [222, 137], [270, 136]].forEach(([x, y]) => paint(g, ART.hot, x, y, 3, 1));
+      // La mosaïque, en ovale couché sur le sol.
+      const oval = (rx, ry, color) => { for (let row = -ry; row <= ry; row++) { const half = Math.floor(rx * Math.sqrt(1 - row * row / (ry * ry))); paint(g, color, 196 - half, 166 + row, half * 2, 1); } };
+      oval(100, 27, ART.stoneDark); oval(97, 25, ART.accent); oval(92, 23, ART.blueDark); oval(88, 21, ART.moon);
+      const rider = points => pixelPolygon(g, points, knight), monster = points => pixelPolygon(g, points, beast);
+      // Le chevalier : cheval cabré, lance tendue.
+      rider([[126, 176], [130, 164], [142, 160], [158, 160], [166, 152], [172, 154], [170, 160], [162, 164], [160, 170], [164, 178], [158, 178], [152, 170], [140, 171], [134, 180], [128, 180]]); pixelPolygon(g, [[144, 161], [144, 151], [148, 147], [153, 149], [154, 161]], ART.blue); paint(g, ART.stoneDark, 147, 146, 6, 5); pixelLine(g, 146, 156, 196, 160, ART.timber); pixelLine(g, 146, 157, 196, 161, ART.timber); pixelPolygon(g, [[194, 158], [203, 161], [194, 163]], ART.stoneDark);
+      // La chimère : lion, chèvre et dragon, la queue en serpent.
+      monster([[214, 178], [218, 166], [226, 160], [250, 160], [260, 166], [264, 178], [257, 178], [252, 171], [230, 172], [222, 180]]); pixelDisc(g, 217, 160, 7, ART.flame); pixelDisc(g, 217, 160, 5, beast); monster([[212, 160], [206, 163], [213, 165]]); pixelPolygon(g, [[230, 161], [231, 151], [227, 146], [234, 147], [240, 150], [239, 161]], ART.wallDark); pixelLine(g, 233, 147, 240, 142, ART.timber); pixelPolygon(g, [[244, 161], [246, 151], [240, 149], [247, 145], [254, 149], [252, 161]], ART.grass); pixelLine(g, 262, 168, 272, 160, ART.grass); pixelLine(g, 272, 160, 278, 164, ART.grass); pixelLine(g, 262, 169, 272, 161, ART.grass);
+      [[216, 159], [232, 150], [245, 149]].forEach(([x, y]) => paint(g, ART.shadow, x, y, 1, 1));
+      // Tesselles : joints fins, quelques pierres manquantes.
+      for (let y = 142; y < 192; y += 3) for (let x = 104 + (y % 2) * 2; x < 290; x += 5) { const dx = (x - 196) / 96, dy = (y - 166) / 24; if (dx * dx + dy * dy < 1 && noiseAt(x, y) > .55) paint(g, noiseAt(y, x) > .5 ? ART.path : ART.cloak, x, y, 1, 1); }
+    }
+
+    // Le bassin de divination : une cuve ronde et vide, le tombeau dans l'alcôve, un corps et des flèches.
+    function drawBasinArt(g) {
+      const stain = '#5d3f45';
+      paint(g, ART.shadow, 0, 0, 320, 200); pixelPolygon(g, [[26, 128], [26, 60], [60, 26], [118, 8], [204, 8], [262, 26], [296, 60], [296, 128]], ART.ridge);
+      for (let i = 0; i < 9; i++) pixelLine(g, 160, 2, 26 + i * 34, 128, ART.shadow); for (let row = 0; row < 5; row++) paint(g, ART.shadow, 26, 52 + row * 16, 270, 1);
+      pixelPolygon(g, [[0, 150], [26, 126], [296, 126], [320, 150], [320, 200], [0, 200]], ART.stoneDark); for (let i = 0; i < 4; i++) paint(g, ART.ridge, 0, 134 + i * i * 6, 320, 1);
+      // Alcôve du tombeau.
+      pixelPolygon(g, [[214, 126], [214, 62], [228, 46], [262, 46], [276, 62], [276, 126]], ART.night); paint(g, ART.stoneLight, 210, 60, 4, 66); paint(g, ART.stoneLight, 276, 60, 4, 66); pixelLine(g, 212, 60, 228, 43, ART.stoneLight); pixelLine(g, 228, 43, 262, 43, ART.stoneLight); pixelLine(g, 262, 43, 278, 60, ART.stoneLight);
+      paint(g, ART.stoneDark, 222, 98, 48, 28); paint(g, ART.wall, 220, 92, 52, 7); paint(g, ART.moon, 220, 92, 52, 1); paint(g, ART.wallDark, 224, 101, 44, 23); for (let i = 0; i < 5; i++) { pixelPolygon(g, [[227 + i * 8, 122], [228 + i * 8, 110], [232 + i * 8, 110], [233 + i * 8, 122]], ART.path); paint(g, ART.pathLight, 229 + i * 8, 105, 3, 4); }
+      pixelPolygon(g, [[226, 92], [230, 86], [254, 85], [264, 88], [268, 92]], ART.wall); pixelDisc(g, 260, 85, 3, ART.wall);
+      // Piliers et braseros.
+      [[56, 16], [120, 13], [186, 13]].forEach(([x, w]) => { paint(g, ART.stone, x, 14, w, 114); paint(g, ART.stoneLight, x, 14, 3, 114); paint(g, ART.stoneDark, x + w - 3, 14, 3, 114); paint(g, ART.stoneLight, x - 3, 122, w + 6, 6); paint(g, ART.stoneDark, x - 3, 127, w + 6, 2); });
+      [[92, 124], [160, 122]].forEach(([x, y]) => { paint(g, ART.bark, x - 1, y - 16, 3, 18); pixelPolygon(g, [[x - 7, y - 21], [x + 8, y - 21], [x + 5, y - 15], [x - 4, y - 15]], ART.timber); paint(g, ART.ember, x - 5, y - 23, 11, 2); });
+      // La cuve.
+      const oval = (cy, rx, ry, color) => { for (let row = -ry; row <= ry; row++) { const half = Math.floor(rx * Math.sqrt(1 - row * row / (ry * ry))); paint(g, color, 196 - half, cy + row, half * 2, 1); } };
+      oval(170, 96, 26, ART.shadow); oval(164, 96, 26, ART.stoneDark); oval(160, 96, 26, ART.stoneLight); oval(160, 90, 23, ART.wall); oval(162, 84, 20, ART.ridge); oval(165, 74, 16, ART.shadow); oval(168, 56, 10, ART.night);
+      for (let i = 0; i < 22; i++) { const a = i / 22 * Math.PI * 2; pixelLine(g, 196 + Math.cos(a) * 85, 161 + Math.sin(a) * 21, 196 + Math.cos(a) * 94, 160 + Math.sin(a) * 25, ART.wallDark); }
+      [[150, 170, 12], [214, 176, 16], [236, 164, 8], [176, 158, 9]].forEach(([x, y, w]) => { paint(g, stain, x, y, w, 1); paint(g, stain, x + 2, y + 1, w - 5, 1); });
+      // Un filet qui s'élève en vapeur.
+      for (let i = 0; i < 46; i++) { const y = 164 - i * 2.4, x = 196 + Math.sin(i * .42) * (3 + i * .22); paint(g, i % 3 ? ART.roofLight : ART.flame, x, y, i < 20 ? 2 : 1, 1); if (i % 4 === 0) paint(g, ART.hot, x + 5 - i % 7, y - 3, 1, 1); }
+      // Le cultiste et les flèches au cobra.
+      pixelPolygon(g, [[268, 190], [274, 182], [296, 181], [306, 187], [304, 193], [272, 195]], ART.roof); pixelPolygon(g, [[274, 183], [296, 181], [304, 186], [284, 187]], ART.roofLight); pixelDisc(g, 265, 189, 4, ART.roofDark); paint(g, ART.pathLight, 262, 188, 2, 3); pixelLine(g, 306, 190, 314, 194, ART.pathLight);
+      [[246, 188, 252, 172], [288, 180, 298, 164], [300, 170, 306, 156], [258, 196, 262, 182]].forEach(([x, y, x2, y2]) => { pixelLine(g, x, y, x2, y2, ART.pathLight); pixelLine(g, x2 - 1, y2 + 2, x2 + 2, y2 - 2, ART.grassLight); paint(g, ART.grassLight, x2 - 2, y2, 2, 3); });
+    }
+
+    // Le repaire : le pont moussu, les deux cobras de pierre, la prêtresse et Varam en haut des marches.
+    function drawSnakeTempleArt(g) {
+      const deep = '#1d3030', wallTone = '#36504a', stoneTone = '#55705f', lightTone = '#87a07a', moss = '#6b8f4e', ruby = '#c0504a';
+      paint(g, deep, 0, 0, 320, 200); pixelPolygon(g, [[60, 150], [60, 40], [100, 10], [290, 10], [320, 34], [320, 150]], wallTone);
+      for (let row = 0; row < 9; row++) for (let col = 0; col < 14; col++) pixelPolygon(g, [[64 + col * 19 + row % 2 * 9, 20 + row * 14], [70 + col * 19 + row % 2 * 9, 14 + row * 14], [76 + col * 19 + row % 2 * 9, 20 + row * 14], [70 + col * 19 + row % 2 * 9, 24 + row * 14]], '#2e4641');
+      pixelPolygon(g, [[60, 150], [60, 40], [30, 0], [0, 0], [0, 200], [40, 200]], deep);
+      // Porte du sanctuaire et marches.
+      pixelPolygon(g, [[166, 122], [166, 58], [180, 40], [206, 32], [232, 40], [246, 58], [246, 122]], stoneTone); pixelPolygon(g, [[172, 122], [172, 60], [184, 46], [206, 39], [228, 46], [240, 60], [240, 122]], deep); pixelPolygon(g, [[182, 122], [184, 70], [206, 52], [228, 70], [230, 122]], '#29403d');
+      for (let i = 0; i < 6; i++) { paint(g, i % 2 ? stoneTone : wallTone, 160 - i * 7, 121 + i * 5, 92 + i * 14, 5); paint(g, lightTone, 160 - i * 7, 121 + i * 5, 92 + i * 14, 1); }
+      // Cobras dressés, yeux de rubis.
+      const cobra = (x, f) => { const at = points => points.map(([px, py]) => [x + px * f, py]), shape = (points, color) => pixelPolygon(g, at(points), color);
+        shape([[-26, 146], [-26, 134], [26, 134], [26, 146]], wallTone); shape([[-26, 134], [26, 134], [24, 131], [-24, 131]], lightTone);
+        shape([[-20, 132], [-18, 118], [14, 116], [20, 124], [20, 132]], stoneTone); shape([[-14, 120], [-12, 106], [10, 104], [16, 112], [14, 120]], '#486152'); shape([[-14, 108], [-10, 104], [10, 103], [14, 107]], lightTone); shape([[-20, 120], [-14, 117], [12, 116], [18, 120]], lightTone);
+        shape([[-7, 108], [-9, 84], [-6, 68], [6, 68], [8, 84], [6, 108]], stoneTone); shape([[-7, 72], [-18, 60], [-20, 44], [-12, 30], [0, 25], [12, 30], [20, 44], [18, 60], [7, 72]], stoneTone); shape([[-7, 72], [-18, 60], [-20, 44], [-12, 30], [0, 25], [-6, 44], [-5, 64]], '#486152'); shape([[6, 34], [12, 32], [18, 44], [16, 58], [10, 66], [12, 48]], lightTone);
+        shape([[-6, 42], [0, 36], [7, 40], [14, 47], [12, 52], [2, 53], [-6, 50]], lightTone); for (let i = 0; i < 6; i++) { const [[a, b]] = at([[-3, 60 + i * 8]]); paint(g, lightTone, Math.min(a, a + 7 * f), b, 7, 2); }
+        const [[ex, ey], [tx, ty], [ux, uy]] = at([[5, 44], [13, 51], [19, 56]]); paint(g, ruby, ex, ey, 3, 2); paint(g, ART.hot, ex, ey, 1, 1); pixelLine(g, tx, ty, ux, uy, ruby); };
+      cobra(132, 1); cobra(282, -1);
+      // La prêtresse, et un nain blanc à côté d'elle.
+      drawRobed(g, 202, 122, 40, '#47603f', '#86a05a', '#1f2f28', { side: -1, hood: true, arms: .5 }); pixelPolygon(g, [[198, 98], [190, 90], [189, 80], [194, 73], [202, 70], [210, 73], [215, 80], [214, 90], [206, 98]], '#47603f'); pixelPolygon(g, [[198, 95], [194, 88], [194, 80], [202, 74], [210, 80], [210, 88], [206, 95]], '#6b8f4e'); pixelPolygon(g, [[198, 92], [197, 85], [202, 81], [207, 85], [206, 92]], '#b3b27a'); paint(g, ART.shadow, 201, 92, 3, 1); paint(g, ART.hot, 200, 88, 1, 1); paint(g, ART.hot, 203, 88, 1, 1);
+      pixelPolygon(g, [[220, 122], [221, 107], [230, 107], [232, 122]], ART.blueLight); pixelPolygon(g, [[221, 108], [222, 100], [229, 100], [230, 108]], ART.pathLight); pixelPolygon(g, [[221, 105], [230, 105], [228, 115], [225, 118], [223, 114]], ART.moon); paint(g, ART.blueDark, 220, 98, 11, 3); paint(g, ART.shadow, 223, 103, 1, 1); paint(g, ART.shadow, 227, 103, 1, 1); paint(g, ART.stoneLight, 219, 113, 13, 1);
+      // Le gouffre et le pont.
+      pixelPolygon(g, [[0, 150], [118, 150], [292, 150], [320, 156], [320, 200], [0, 200]], '#14211f'); pixelPolygon(g, [[118, 150], [294, 150], [290, 156], [124, 156]], stoneTone);
+      pixelPolygon(g, [[178, 152], [234, 152], [256, 176], [272, 200], [120, 200], [150, 176]], stoneTone); pixelPolygon(g, [[178, 152], [184, 152], [160, 178], [136, 200], [120, 200], [150, 176]], lightTone); pixelPolygon(g, [[228, 152], [234, 152], [256, 176], [272, 200], [258, 200], [244, 178]], wallTone);
+      for (let i = 0; i < 5; i++) paint(g, wallTone, 172 - i * 9, 158 + i * 9, 70 + i * 18, 1);
+      [[176, 156, 22], [206, 164, 26], [158, 176, 34], [214, 180, 38], [146, 192, 40], [200, 194, 46]].forEach(([x, y, w]) => { pixelPolygon(g, [[x, y], [x + w * .3, y - 3], [x + w * .8, y - 2], [x + w, y + 2], [x + w * .6, y + 5], [x + w * .2, y + 4]], moss); for (let i = 0; i < 5; i++) paint(g, lightTone, x + 3 + i * w / 6, y - 1 + i % 3, 2, 1); });
+      [[154, 178, 12], [244, 176, 14], [140, 196, 4], [264, 192, 8], [262, 186, 14]].forEach(([x, y, h]) => { pixelLine(g, x, y, x - 1, y + h, moss); pixelLine(g, x + 2, y, x + 2, y + h - 4, moss); });
+      // Serpents au plafond.
+      [[104, 12], [190, 10], [262, 10], [306, 28]].forEach(([x, y], i) => { let px = x, py = y; for (let k = 0; k < 6 + i % 3; k++) { const nx = x + Math.sin(k * 1.5 + i) * 5, ny = py + 4; pixelLine(g, px, py, nx, ny, moss); pixelLine(g, px + 1, py, nx + 1, ny, lightTone); px = nx; py = ny; } paint(g, ruby, px, py + 1, 2, 1); });
+    }
+
+    // Oyaviggaton : les tentes sous la montagne de glace, les os de baleine, ceux qui regardent de loin.
+    function drawIceVillageArt(g) {
+      [ART.blueDark, ART.blue, ART.blueLight, ART.fog, ART.pathLight].forEach((color, i) => paint(g, color, 0, i * 19, 320, 20)); paint(g, ART.blueLight, 0, 95, 320, 30);
+      pixelPolygon(g, [[0, 92], [22, 78], [48, 70], [72, 40], [98, 50], [124, 18], [150, 30], [172, 12], [204, 40], [232, 34], [262, 66], [292, 60], [320, 88], [320, 130], [0, 130]], ART.blueLight);
+      pixelPolygon(g, [[72, 40], [98, 50], [90, 92], [60, 104]], '#c3d2cb'); pixelPolygon(g, [[124, 18], [150, 30], [142, 84], [112, 98]], '#c3d2cb'); pixelPolygon(g, [[172, 12], [204, 40], [196, 88], [166, 92]], '#c3d2cb'); pixelPolygon(g, [[232, 34], [262, 66], [254, 100], [226, 92]], '#c3d2cb');
+      [[98, 50, 104, 100], [150, 30, 156, 96], [204, 40, 212, 100], [262, 66, 268, 108]].forEach(([a, b, c, d]) => { pixelLine(g, a, b, c, d, ART.blue); pixelLine(g, a + 1, b, c + 1, d, ART.blue); });
+      pixelPolygon(g, [[0, 118], [60, 108], [130, 114], [210, 106], [320, 116], [320, 200], [0, 200]], '#c3d2cb'); pixelPolygon(g, [[0, 150], [70, 138], [150, 144], [240, 134], [320, 142], [320, 200], [0, 200]], '#dfe6df'); [[40, 128, 60], [130, 126, 70], [230, 122, 80], [120, 160, 90], [236, 176, 70]].forEach(([x, y, w]) => { paint(g, ART.blueLight, x, y, w, 1); paint(g, ART.blueLight, x + 8, y + 2, w - 24, 1); });
+      // Le mur de glace et ses morts, à droite.
+      pixelPolygon(g, [[284, 128], [288, 74], [300, 62], [320, 58], [320, 140]], ART.blue); pixelPolygon(g, [[284, 128], [288, 74], [294, 68], [292, 130]], ART.blueLight); [[299, 84], [310, 78], [304, 104], [315, 102]].forEach(([x, y]) => { pixelDisc(g, x, y, 2, ART.blueDark); pixelPolygon(g, [[x - 3, y + 3], [x + 3, y + 3], [x + 2, y + 16], [x - 2, y + 16]], ART.blueDark); });
+      // Os de baleine.
+      const rib = (x, y, h, lean) => { let px = x, py = y; for (let i = 1; i <= 16; i++) { const t = i / 16, nx = x + lean * Math.sin(t * 2.3) * h * .42, ny = y - h * t; for (let w = 0; w < 4 - t * 3; w++) pixelLine(g, px + w, py, nx + w, ny, w ? ART.moon : ART.pathLight); px = nx; py = ny; } };
+      [[20, 146, 62, -1], [36, 150, 70, -1], [54, 154, 66, -1], [92, 150, 60, 1], [76, 146, 56, 1]].forEach(([x, y, h, lean]) => rib(x, y, h, lean)); [[30, 118], [44, 128], [88, 122]].forEach(([x, y]) => { for (let i = 0; i < 3; i++) paint(g, ART.wallDark, x + i * 3, y, 2, 3); });
+      // Tentes.
+      const tent = (x, y, w, h, tone, light) => { pixelPolygon(g, [[x - w, y], [x - w * .12, y - h], [x + w * .12, y - h], [x + w, y]], tone); pixelPolygon(g, [[x - w, y], [x - w * .12, y - h], [x, y - h], [x - w * .3, y]], light); pixelPolygon(g, [[x - w * .16, y], [x, y - h * .5], [x + w * .22, y]], ART.shadow); [[-.16, -.2], [0, 0], [.16, .2]].forEach(([a, b]) => pixelLine(g, x + a * w * .4, y - h + 1, x + b * w, y - h - 9, ART.bark)); for (let i = 1; i < 4; i++) pixelLine(g, x - w * (1 - i * .24), y - h * i * .22, x + w * (1 - i * .24), y - h * i * .22, ART.timber); };
+      tent(148, 138, 22, 34, ART.wallDark, ART.path); tent(262, 142, 24, 38, ART.wallDark, ART.path); tent(204, 152, 42, 66, ART.roofDark, ART.fog); pixelPolygon(g, [[166, 150], [180, 128], [184, 128], [174, 151]], ART.pathLight); pixelPolygon(g, [[226, 128], [234, 138], [230, 144], [222, 136]], ART.path); paint(g, ART.flame, 202, 142, 5, 9); paint(g, ART.hot, 203, 146, 3, 5);
+      // Séchoir à poisson.
+      paint(g, ART.bark, 232, 148, 2, 26); paint(g, ART.bark, 280, 148, 2, 28); paint(g, ART.bark, 230, 149, 54, 2); for (let i = 0; i < 6; i++) { pixelPolygon(g, [[238 + i * 7, 152], [241 + i * 7, 152], [242 + i * 7, 160], [239 + i * 7, 166], [237 + i * 7, 160]], i % 2 ? ART.blue : ART.stoneLight); paint(g, ART.shadow, 239 + i * 7, 154, 1, 1); }
+      // Chasseurs, et des petits qui regardent entre deux peaux.
+      drawIceHunter(g, 138, 170, 34, -1, ART.roof); drawIceHunter(g, 160, 162, 30, -1, ART.wallDark); drawIceHunter(g, 252, 190, 40, -1, ART.timber); drawIceHunter(g, 296, 182, 36, -1, ART.roof); drawIceHunter(g, 222, 164, 17, -1, ART.wallDark, false); drawIceHunter(g, 232, 168, 15, -1, ART.roof, false); drawIceHunter(g, 184, 166, 32, -1, ART.accent, false);
+      [[138, 170], [160, 162], [252, 190], [296, 182], [222, 164], [232, 168], [184, 166]].forEach(([x, y]) => paint(g, ART.blueLight, x - 8, y, 18, 1));
+    }
+
+    // Le navire au cœur de la glace, et les kobolds qui l'entretiennent.
+    function drawIceShipArt(g) {
+      iceHall(g, 138); for (let i = 0; i < 13; i++) { const x = 30 + i * 22, h = 10 + (i * 29) % 34; pixelPolygon(g, [[x - 6, 0], [x + 6, 0], [x, h]], ART.blueLight); pixelLine(g, x + 3, 0, x, h - 2, ART.blue); }
+      pixelPolygon(g, [[118, 160], [136, 146], [290, 146], [310, 160], [300, 170], [130, 170]], ART.blueLight); pixelPolygon(g, [[118, 160], [136, 146], [290, 146], [296, 150], [146, 152], [132, 162]], '#c3d2cb');
+      // Étais.
+      [[146, 170, 156, 140], [178, 172, 180, 146], [236, 172, 234, 146], [272, 170, 262, 140]].forEach(([a, b, c, d]) => { pixelLine(g, a, b, c, d, ART.bark); pixelLine(g, a + 1, b, c + 1, d, ART.path); });
+      // Coque : bordés à clin, étrave relevée, tête de drakkar.
+      pixelPolygon(g, [[116, 84], [124, 104], [140, 116], [276, 116], [294, 102], [302, 78], [306, 82], [300, 118], [282, 146], [262, 154], [160, 154], [138, 146], [122, 122]], ART.timber); pixelPolygon(g, [[122, 106], [140, 118], [276, 118], [298, 104], [296, 114], [278, 126], [140, 126], [124, 116]], ART.wallDark);
+      [[126, 124, 296, 122], [131, 132, 290, 131], [138, 141, 282, 140], [148, 149, 272, 148]].forEach(([a, b, c, d]) => { pixelLine(g, a, b, c, d, ART.path); pixelLine(g, a, b + 1, c, d + 1, ART.bark); }); for (let i = 0; i < 17; i++) paint(g, ART.accent, 134 + i * 9, 121 + i % 2 * 9, 1, 1);
+      pixelPolygon(g, [[116, 84], [110, 74], [100, 72], [98, 66], [112, 62], [122, 70], [126, 86], [124, 104]], ART.timber); pixelLine(g, 100, 71, 111, 70, ART.accent); paint(g, ART.hot, 110, 66, 2, 1); pixelPolygon(g, [[112, 62], [118, 56], [117, 66]], ART.path); pixelLine(g, 302, 78, 310, 68, ART.timber); pixelLine(g, 303, 79, 311, 69, ART.path);
+      // Boucliers, mât, voile ferlée et cordages.
+      for (let i = 0; i < 8; i++) { pixelDisc(g, 152 + i * 17, 114, 6, ART.bark); pixelDisc(g, 152 + i * 17, 114, 5, [ART.roof, ART.blue, ART.accent][i % 3]); pixelDisc(g, 152 + i * 17, 114, 1, ART.stoneLight); }
+      paint(g, ART.bark, 208, 28, 5, 82); paint(g, ART.path, 208, 28, 1, 82); paint(g, ART.bark, 158, 42, 106, 3); pixelPolygon(g, [[162, 45], [260, 45], [254, 55], [232, 52], [212, 57], [190, 52], [168, 55]], ART.cloak); for (let i = 0; i < 6; i++) paint(g, ART.wallDark, 170 + i * 16, 45, 1, 9); [[210, 28, 128, 106], [210, 28, 292, 104], [160, 44, 150, 108], [262, 44, 272, 108]].forEach(([a, b, c, d]) => pixelLine(g, a, b, c, d, ART.wallDark));
+      for (let i = 0; i < 9; i++) { const x = 164 + i * 11; pixelPolygon(g, [[x - 2, 57], [x + 2, 57], [x, 63 + i * 5 % 9]], ART.blueLight); }
+      // Kobolds au travail.
+      [[150, 178, 17, 1, 'basket'], [172, 188, 19, 1, 'basket'], [210, 182, 17, -1, 'none'], [236, 190, 20, -1, 'basket'], [268, 182, 17, 1, 'none'], [290, 192, 21, -1, 'basket'], [188, 112, 11, 1, 'none'], [240, 112, 11, -1, 'none'], [130, 192, 18, 1, 'none']].forEach(args => drawKobold(g, ...args));
+      paint(g, ART.path, 212, 172, 1, 12); paint(g, ART.pathLight, 208, 170, 9, 3); drawCrate(g, 252, 176, 13, 10); drawCrate(g, 304, 182, 14, 11);
+    }
+
+    // Après la bataille : le dragon couché, et trois alliés autour d'une pile de livres.
+    function drawIceVictoryArt(g) {
+      iceHall(g, 140); [[60, 11], [250, 13]].forEach(([x, w]) => icePillar(g, x, 0, 144, w)); for (let i = 0; i < 12; i++) { const x = 34 + i * 24, h = 12 + (i * 23) % 28; pixelPolygon(g, [[x - 6, 0], [x + 6, 0], [x, h]], ART.blueLight); pixelLine(g, x + 3, 0, x, h - 2, ART.blue); }
+      // Le dragon couché, tourné vers la gauche.
+      const shape = (points, color) => pixelPolygon(g, points, color);
+      shape([[270, 134], [292, 126], [312, 130], [320, 128], [320, 138], [296, 140], [276, 146]], FROST.mid); shape([[176, 146], [180, 122], [200, 104], [234, 98], [264, 106], [282, 126], [282, 146]], FROST.mid); shape([[180, 122], [200, 104], [234, 98], [264, 106], [246, 108], [212, 112], [192, 126]], FROST.light); shape([[178, 146], [186, 136], [240, 138], [270, 146]], ART.blueLight);
+      shape([[196, 112], [178, 114], [160, 124], [146, 134], [146, 146], [164, 144], [186, 136]], FROST.mid); shape([[196, 112], [178, 114], [160, 124], [146, 134], [160, 132], [180, 122]], FROST.light);
+      shape([[150, 132], [138, 128], [124, 133], [112, 141], [114, 147], [136, 148], [152, 145]], FROST.mid); shape([[150, 132], [138, 128], [124, 133], [116, 139], [132, 138], [148, 138]], FROST.light); shape([[148, 131], [162, 119], [156, 133]], ART.moon); shape([[142, 129], [152, 116], [149, 131]], ART.moon); pixelLine(g, 130, 137, 137, 138, ART.shadow); pixelLine(g, 114, 144, 134, 144, FROST.dark); for (let i = 0; i < 4; i++) shape([[166 + i * 10, 119 - i * 3], [173 + i * 10, 108 - i * 3], [174 + i * 10, 116 - i * 3]], ART.moon);
+      shape([[214, 110], [222, 74], [246, 50], [262, 68], [284, 58], [288, 88], [308, 98], [290, 122], [262, 126], [236, 124]], FROST.membrane); [[246, 50], [284, 58], [308, 98]].forEach(([x, y]) => { pixelLine(g, 218, 112, x, y, FROST.light); pixelLine(g, 218, 113, x, y + 1, FROST.dark); }); shape([[200, 132], [196, 146], [186, 150], [212, 150], [216, 138]], FROST.light);
+      paint(g, ART.blueDark, 114, 149, 170, 1);
+      // Kobolds en fête sur son dos et autour.
+      [[214, 104, 13, -1, 'spear'], [234, 98, 14, 1, 'spear'], [252, 104, 12, 1, 'none'], [172, 162, 16, 1, 'spear'], [288, 160, 16, -1, 'spear'], [304, 166, 17, -1, 'none'], [142, 164, 15, 1, 'none']].forEach(args => drawKobold(g, ...args)); drawIceHunter(g, 158, 172, 32, 1, ART.roof); drawIceHunter(g, 312, 190, 38, -1, ART.wallDark);
+      // Maccath, la pile de livres, Marfulb.
+      drawRobed(g, 186, 192, 44, '#7d3f42', '#a85a50', ART.shadow, { side: 1, hood: false, hair: ART.roofDark, arms: .1 });
+      const book = (x, y, w, tone) => { paint(g, tone, x, y, w, 4); paint(g, ART.moon, x + 1, y + 1, w - 2, 1); paint(g, ART.accent, x + 2, y + 2, 2, 1); };
+      [[206, 188, 26, ART.roof], [208, 184, 22, ART.blue], [205, 180, 25, ART.accent], [209, 176, 20, ART.grassLight], [207, 172, 23, ART.roofLight], [210, 168, 18, ART.blueDark], [228, 189, 14, ART.wall], [226, 185, 15, ART.roofDark]].forEach(args => book(...args)); shape([[212, 167], [218, 163], [226, 163], [228, 167]], ART.moon);
+      drawIceToad(g, 252, 192, 34, -1); paint(g, ART.moon, 236, 172, 7, 9); paint(g, ART.path, 236, 172, 1, 9); for (let i = 0; i < 3; i++) paint(g, ART.wallDark, 238, 174 + i * 2, 4, 1);
+      for (let i = 0; i < 24; i++) paint(g, i % 3 ? ART.blueLight : ART.moon, 116 + (i * 53) % 200, 152 + (i * 17) % 44, 3, 1);
+    }
+
     // ───────────────────────── Scènes manquantes et scènes refaites ─────────────────────────
     // Même grammaire que les autres décors : aplats de la palette ART, plans superposés, puis finition commune
     // (79-finition-des-decors.js). Le bas gauche reste dégagé pour la compagnie.
@@ -12092,6 +12635,12 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       waterdeep: { light: [74, 92, 190, .6], sky: 1, skyColors: ['#d59a63'], grain: .4, edge: .5 },
       thay: { light: [256, 128, 130, 1], grain: .35, edge: 1 },
       forest: { light: [225, 130, 100, .8], grain: .5, edge: .9 },
+      mosaic_hall: { light: [196, 150, 150, .8], grain: .4, edge: .9 },
+      basin: { light: [196, 140, 120, 1], grain: .4, edge: 1 },
+      snake_temple: { light: [206, 90, 130, .9], grain: .4, edge: 1 },
+      ice_village: { light: [204, 120, 170, .4], sky: 1, skyColors: ['#344c65', '#587a8e', '#8399a0', '#84706d', '#a39273'], skyMax: 96, grain: .3, edge: .3 },
+      ice_ship: { light: [210, 90, 140, .8], grain: .3, edge: .9 },
+      ice_victory: { light: [212, 140, 140, .8], grain: .3, edge: .9 },
       uprising: { light: [197, 118, 110, .8], sky: 1, skyMax: 100, grain: .4, edge: .8 },
       lodge_hall: { light: [272, 134, 140, 1], grain: .3, edge: .9 },
       hoard: { light: [214, 150, 130, .7], grain: .3, edge: 1 },
@@ -13669,6 +14218,12 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       carnath: [['glow', 201, 62, 26, 30], ['motes', 20, 60, 280, 110, 10], ['fog', 168, 14, 1]],
       marsh: [['fog', 132, 22, 1], ['fog', 166, 18, 2], ['fireflies', 60, 150, 40, 20, 3], ['fireflies', 240, 140, 40, 20, 3], ['ripples', 120, 176, 10], ['ripples', 210, 186, 12], ['birds', 50, 1400, 1]],
       portal: [['torch', 152, 114], ['torch', 279, 114], ['pulse', 232, 147, 40, 12], ['pulse', 232, 147, 40, 12], ['motes', 120, 60, 160, 100, 8]],
+      mosaic_hall: [['motes', 110, 40, 180, 110, 12], ['glint', 160, 168, 90], ['glint', 226, 156, 120], ['glint', 252, 178, 70], ['fog', 178, 10, 1]],
+      basin: [['fire', 92, 101, .6], ['fire', 160, 99, .6], ['pulse', 196, 160, 46, 10], ['motes', 170, 60, 60, 90, 16], ['fog', 178, 12, 1]],
+      snake_temple: [['drips', 90, 30, 150, 200], ['motes', 160, 50, 90, 90, 10], ['fog', 186, 12, 2], ['fireflies', 40, 150, 50, 30, 3]],
+      ice_village: [['snow', 0, 34, .8], ['smoke', 204, 78, .6], ['smoke', 148, 98, .4], ['birds', 34, 1300, 1], ['clouds', 24, 2, 1, 'fog']],
+      ice_ship: [['snow', 0, 12, .4], ['glint', 150, 154, 70], ['glint', 262, 150, 110], ['fog', 178, 12, 1, 'blueLight'], ['walkers', 130, 186, 172, 2]],
+      ice_victory: [['snow', 0, 18, .5], ['glint', 206, 108, 90], ['glint', 270, 70, 120], ['motes', 120, 60, 180, 90, 8], ['fog', 182, 10, 1, 'blueLight']],
       uprising: [['torch', 123, 116], ['torch', 271, 114], ['ripples', 106, 177, 10], ['ripples', 178, 193, 12], ['fog', 128, 14, 1], ['fireflies', 60, 150, 40, 20, 3]],
       lodge_hall: [['fire', 283, 148, .8], ['motes', 180, 60, 110, 100, 10], ['glow', 145, 72, 38, 6, 'blueLight']],
       hoard: [['snow', 0, 12, .4], ['glint', 214, 168, 70], ['glint', 262, 178, 90], ['glint', 176, 174, 120], ['glint', 300, 174, 100], ['fog', 180, 10, 1, 'blueLight']],
@@ -14085,9 +14640,9 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route' };
     const MUSIC_BY_ART = {
       verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair', 'courtyard', 'uprising'],
-      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'waterdeep'],
-      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'forest'],
-      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave', 'hoard'],
+      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'ice_village', 'waterdeep'],
+      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'mosaic_hall', 'basin', 'snake_temple', 'forest'],
+      cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave', 'ice_ship', 'ice_victory', 'hoard'],
       conseil: ['council', 'dragon_audience', 'thay']
     };
     function musicFor(roomId, art) {

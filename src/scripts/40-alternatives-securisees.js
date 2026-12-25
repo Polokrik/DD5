@@ -5,7 +5,7 @@
         ACT_I: ['hill_overlook', 'swift_street', 'greenest_keep', 'old_tunnel', 'mill_approach', 'sanctuary_approach', 'dragon_assault', 'duel_field'],
         ACT_II: Object.keys(ACT_II_ROOMS),
         ACT_III: ['elturel_road', 'elturel_tournament', 'northern_road', 'carnath_roadhouse', 'naerytar_swamp', 'castle_naerytar', 'portal_chamber', 'hunting_lodge', 'skyreach_castle', 'skyreach_chronicle', 'skyreach_command', 'skyreach_cultists', 'skyreach_dragon', 'act3_epilogue'],
-        ACT_IV: ['waterdeep_council_hall', 'council_defense_floor', 'council_strategy_floor', 'diderius_chronicle', 'ice_sea_chronicle', 'iceberg_rebellion', 'second_council', 'metallic_dragon_audience', 'misty_forest_chronicle', 'neronvein_chronicle', 'neronvein_battle', 'thay_invitation', 'council_resolution', 'campaign_frontier'],
+        ACT_IV: ['waterdeep_council_hall', 'council_defense_floor', 'council_strategy_floor', 'diderius_chronicle', 'diderius_halls', 'diderius_basin', 'yuan_ti_lair', 'ice_sea_chronicle', 'oyaviggaton_village', 'iceberg_galleries', 'iceberg_rebellion', 'iceberg_promises', 'second_council', 'metallic_dragon_audience', 'misty_forest_chronicle', 'neronvein_chronicle', 'neronvein_battle', 'thay_invitation', 'council_resolution', 'campaign_frontier'],
         ACT_V: ['war_council_tent', 'battle_plan_selection', 'supply_lines', 'warded_corridor', 'ritual_components', 'commander_tent', 'champion_confrontation', 'refugee_corridor', 'burning_streets_finale', 'ritual_chamber', 'campaign_end']
       },
       rosterTimeline: ROSTER_TIMELINE,

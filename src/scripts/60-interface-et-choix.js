@@ -451,7 +451,7 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
         const person = PRESENTATION.people[id];
         const left = c.departed && c.state === 'absent';
         panel.appendChild(card(person?.name ?? c.name, `${person?.race ?? ''} · ${person?.role ?? ''}${left ? '' : ` · ${stateLabel(id, c.state)}`}`, person?.personality ?? '', portraitImage(id),
-          left ? 'A quitté le Clan.' : ''));
+          [currentEpithet(id) && `Son surnom : « ${currentEpithet(id)} ».`, left && 'A quitté le Clan.'].filter(Boolean).join(' ')));
       });
       const reached = reachedChapter(), met = NPC_SHEETS.map(sheet => ({ ...sheet, chapter: npcChapter(sheet) })).filter(sheet => sheet.chapter <= reached).sort((a, b) => a.chapter - b.chapter);
       heading('Rencontres');

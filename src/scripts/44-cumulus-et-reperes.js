@@ -181,7 +181,8 @@
       ACTION_NARRATION[option.id] = { successTitle: 'Un choix pour le moins inattendu' };
     }));
     const POINT_ROOMS = ['leosin_return','mondath_chamber','hatchery_exit','elturel_road','elturel_tournament','carnath_roadhouse',
-      'hunting_lodge','skyreach_castle','skyreach_chronicle','diderius_chronicle','ice_sea_chronicle','iceberg_rebellion',
+      'hunting_lodge','skyreach_castle','skyreach_chronicle','diderius_chronicle','diderius_halls','diderius_basin','yuan_ti_lair',
+      'ice_sea_chronicle','oyaviggaton_village','iceberg_galleries','iceberg_rebellion','iceberg_promises',
       'second_council','misty_forest_chronicle','neronvein_chronicle','neronvein_battle','thay_invitation'];
     ['greenest_keep','cult_trail','northern_road','waterdeep_council_hall','supply_lines',...POINT_ROOMS].forEach(roomId => {
       const room = rooms[roomId];
@@ -230,8 +231,14 @@
   "council_defense_floor": "council",
   "council_strategy_floor": "council",
   "diderius_chronicle": "tomb",
+  "diderius_halls": "mosaic_hall",
+  "diderius_basin": "basin",
+  "yuan_ti_lair": "snake_temple",
   "ice_sea_chronicle": "ice_sea",
+  "oyaviggaton_village": "ice_village",
+  "iceberg_galleries": "ice_ship",
   "iceberg_rebellion": "ice_cave",
+  "iceberg_promises": "ice_victory",
   "second_council": "council",
   "metallic_dragon_audience": "dragon_audience",
   "misty_forest_chronicle": "forest",
@@ -403,8 +410,14 @@
   "council_defense_floor": 8,
   "council_strategy_floor": 8,
   "diderius_chronicle": 8,
+  "diderius_halls": 8,
+  "diderius_basin": 8,
+  "yuan_ti_lair": 8,
   "ice_sea_chronicle": 9,
+  "oyaviggaton_village": 9,
+  "iceberg_galleries": 9,
   "iceberg_rebellion": 9,
+  "iceberg_promises": 10,
   "second_council": 10,
   "metallic_dragon_audience": 10,
   "misty_forest_chronicle": 10,

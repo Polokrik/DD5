@@ -6,7 +6,7 @@ niveau de la scène. Cette projection permet de jouer les premiers chapitres san
 présenter des statistiques reconstituées comme les anciennes fiches de la table.
 
 Les extractions sont consultables dans [character-stats.json](character-stats.json).
-Les jalons, leurs pages sources et la correspondance des 57 salles figurent dans
+Les jalons, leurs pages sources et la correspondance des 63 salles figurent dans
 [level-progression.json](level-progression.json). Les numéros de page désignent les
 pages physiques des PDF, à partir de 1.
 

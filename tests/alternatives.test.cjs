@@ -93,7 +93,7 @@ test('aucune option ne confie une épreuve à un compagnon absent de l’aventur
 
 test('les scènes de chronique offrent un second choix réel, sans dé, qui laisse la scène ouverte', () => {
   const rooms = ['leosin_return','mondath_chamber','hatchery_exit','elturel_road','elturel_tournament','carnath_roadhouse','hunting_lodge',
-    'skyreach_castle','skyreach_chronicle','diderius_chronicle','ice_sea_chronicle','iceberg_rebellion','second_council',
+    'skyreach_castle','skyreach_chronicle','diderius_chronicle','diderius_halls','diderius_basin','yuan_ti_lair','ice_sea_chronicle','oyaviggaton_village','iceberg_galleries','iceberg_rebellion','iceberg_promises','second_council',
     'misty_forest_chronicle','neronvein_chronicle','neronvein_battle','thay_invitation'];
   for (const room of rooms) {
     const g = boot(); enter(g, room);

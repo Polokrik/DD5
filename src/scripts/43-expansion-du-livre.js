@@ -474,7 +474,7 @@
     "skyreach_castle": {
       "paragraphs": [
         "Après une nuit de voyage, Parnast a tout du village sans histoire : une auberge, un petit sanctuaire, quelques toits. Puis le Clan lève les yeux, et découvre une porte de pierre assez haute pour un géant, et un pont-levis à sa mesure. À la taverne, un marchand parle du Culte tout bas, et sans tendresse.",
-        "Il faut faire vite, car le château se prépare à partir. Un mot échangé avec le capitaine Othelstan, et les voilà à l’intérieur, minuscules au milieu de salles de glace où chaque marche leur arrive à la taille. Darrin promène la main sur un mur et n’a plus aucun doute : des géants ont bâti Cumulus, et leur magie y bat encore.",
+        "Il faut faire vite, car le château se prépare à partir. Un mot échangé avec le capitaine Othelstan, et les voilà à l’intérieur, minuscules au milieu de salles de glace où chaque marche leur arrive à la taille. Darrin promène déjà la main sur un mur, avec l’air de quelqu’un qui va conclure.",
         "Alors le sol tremble, et par les fenêtres, la terre s’éloigne. Le trésor du Culte vole, et le Clan vole avec lui ! Dans un recoin où personne ne vient, une ombre se détache du mur. C’est Malar, un voleur semi-elfe, et il cherche justement de la compagnie."
       ],
       "observations": [
@@ -707,7 +707,7 @@
       "paragraphs": [
         "Au comptoir de Boareskyr, on parle à voix basse d’un tombeau et des Yuan-ti qui rôdent autour. C’est là que repose Diderius, un mage qui lisait l’avenir dans l’eau. Si Varam a perdu son masque, on devine ce qu’il est venu demander à un mort pareil.",
         "Passé un sanctuaire abandonné, le Clan trouve un feu éteint et trois couchages vides. La terre est retournée. Quelque chose de lourd, ou quelqu’un, a été traîné vers la crypte. Les cendres ne disent pas qui dormait là.",
-        "À l’entrée, des trolls se lèvent et barrent le chemin. Derrière eux, des statues en longues tuniques tendent une main ouverte : n’avancez pas. Il faudrait être fou pour continuer. Le Clan rajuste ses sacs, et cherche comment passer."
+        "Des trolls sortent du puits et barrent le chemin. Plus loin, des statues en longues tuniques lèvent une main, et voilà qu’elles parlent : l’une d’elles serait Diderius. Kairon prépare son plus beau sourire. Derrière leurs épaules de pierre s’étend une salle toute noire, et une même pensée se glisse dans chaque tête : ces ténèbres gardent des secrets, et il faudra passer sans regarder."
       ],
       "observations": [
         {
@@ -732,8 +732,8 @@
     "ice_sea_chronicle": {
       "paragraphs": [
         "Remalia remercie le Clan, d’autres font la moue, et déjà une nouvelle énigme les appelle au nord, vers Luskan. Maccath l’Écarlate, magicienne de la Confrérie de l’Arcane, a disparu il y a trois ans. Elle était folle de magie draconique, et cette folie l’aurait conduite sur l’île d’Oyaviggaton. Nul ne l’a retrouvée, pas même par la magie.",
-        "Alors les compagnons embarquent sur le Frostskimmr, derrière Lerustah Half-Face, un capitaine à qui le froid a pris la moitié du visage. Bjolnir et Darrin sont malades à en mourir. Et voilà que deux ombres immenses remontent sous la coque : des pieuvres géantes ! Au-delà, l’iceberg attend, avec ses os de baleine broyés par une mâchoire énorme, et ses cadavres pris dans la glace. Le capitaine leur laisse une semaine.",
-        "Au village, les chasseurs de glace dévisagent ces étrangers sans un sourire. L’un d’eux, Cœur-d’Orc, toise Bjolnir et veut se mesurer à lui. Tout le monde ira voir le duel. Et pendant ce temps, personne ne gardera les tentes."
+        "Alors les compagnons embarquent sur le Frostskimmr, derrière Lerustah Half-Face, un capitaine à qui le froid a pris la moitié du visage. Bjolnir et Darrin sont malades à en mourir. Le capitaine raconte ses histoires, toutes très froides, et aucune ne finit bien. Et voilà que deux ombres immenses remontent sous la coque : des pieuvres géantes !",
+        "Au-delà des bourrasques, une montagne blanche flotte sur la mer. C’est Oyaviggaton. Le capitaine y laissera ses passagers une semaine, le temps de donner des nouvelles ou de manquer à l’appel, et il n’a pas l’air de trancher entre les deux."
       ],
       "observations": [
         {
@@ -746,20 +746,20 @@
         },
         {
           "id": "glace-entree",
-          "title": "Observer le tunnel découvert sous la tente",
+          "title": "Observer l’iceberg depuis le pont",
           "paragraphs": [
-            "Le passage rejoint l’intérieur de l’iceberg. Le Clan a envisagé depuis le bateau des cavités sous-marines et un accès par le sommet; cette ouverture lui offre maintenant une autre voie. Les parois taillées dans la glace imposeront de préparer l’équipement avant d’y engager tout le groupe."
+            "Plus on approche, plus cette montagne semble étrange. Ses pentes sont trop régulières, et l’on jurerait que des mains l’ont taillée. S’il y a un dedans, on y entrerait peut-être par le sommet, ou par des cavités sous l’eau. Personne ne se porte volontaire pour l’eau."
           ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!128:133"
+          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!129:130"
         }
       ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!96:133"
+      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!96:111"
     },
     "iceberg_rebellion": {
       "paragraphs": [
-        "Crampons aux pieds, le Clan descend dans le ventre de l’iceberg. Les galeries grouillent de kobolds au travail. Au détour d’un tunnel, un navire entier repose dans la glace, sans que personne puisse dire comment il est arrivé là. Des trolls surgissent, on se bat, on glisse, et l’on se cache dans un recoin pour reprendre haleine.",
-        "Plus bas, dix géants du givre gisent côte à côte, lacérés. Des kobolds les nettoient pour leur maître, le dragon blanc Arauthator, sous les ordres de Marfulb, chef des crapauds des glaces. Bjolnir leur parle de révolte ; ils baissent les yeux. Malar s’avance alors, car il a son idée sur la manière de s’y prendre. Et derrière une porte, le Clan retrouve Maccath, qui refuse de partir sans le savoir qu’on lui a volé.",
-        "Marfulb écoute, et ne dit pas non. Il manque encore les chasseurs du village. Mend’Neth, l’un des leurs, est blessé ; s’il rentrait chez lui debout, on croirait peut-être ceux qui l’ont relevé. Contre un dragon, dans sa propre tanière, le Clan n’aura jamais trop d’amis."
+        "Marfulb fait tourner tout l’iceberg pour un maître qui ne l’a sans doute jamais remercié. Le Clan lui parle de révolte, et le chef des crapauds des glaces écoute comme on écoute une offre : la tête penchée, sans dire non.",
+        "Par lui, on retrouve Maccath l’Écarlate, et c’est une surprise : elle est prisonnière parce qu’elle le veut bien. Il y a ici trop de savoir pour qu’elle s’en aille les mains vides. Elle aidera le Clan contre le dragon, à condition de reprendre tout ce qu’il a volé à sa confrérie.",
+        "Il manque encore les chasseurs du village. Mend’Neth, l’un des leurs, est blessé ; s’il rentrait chez lui debout, on croirait peut-être ceux qui l’ont relevé. Contre un dragon, dans sa propre tanière, le Clan n’aura jamais trop d’amis."
       ],
       "observations": [
         {
@@ -779,7 +779,7 @@
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!147:149"
         }
       ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!133:152"
+      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!144:152"
     },
     "second_council": {
       "paragraphs": [
@@ -1553,25 +1553,24 @@
     "diderius-retour": {
       "successTitle": "Le Clan revient avec la tête de Varam",
       "success": [
-        "On passe les statues en baissant les yeux. Une mosaïque se détache du sol et se fait chimère ; on l’abat. Dans une bibliothèque oubliée, Ilda, ancienne élève de Diderius, demande qu’on lui rapporte un livre. Puis vient une salle, et un bassin à sec. Kairon s’entaille la paume et laisse couler son sang.",
-        "Les Yuan-ti tiennent Varam. Le Clan s’enfonce dans leur repaire, arrache une reddition, se bat encore, et parvient enfin devant la prêtresse. On négocie. On y est presque. Alors quelqu’un, dans le groupe, se vante des massacres commis en chemin. Le silence tombe, une lame brille, et Varam s’effondre. Kairon appelle les ténèbres, Darrin le feu, mais la prêtresse a disparu.",
-        "Ilda retrouve son livre, et en échange, une vision s’ouvre : Severin, en pleine incantation, le masque blanc entre les mains. On est arrivé trop tard. Le Clan reprend la route de Waterdeep avec, dans un sac, la tête de Varam, et personne ne veut porter le sac."
+        "Tout au fond, entre les statues, la prêtresse attend, et Varam le Blanc respire encore à ses côtés. Elle veut bien négocier : de l’or, pour tous les siens que le Clan a tués en chemin. On discute. On y est presque. Alors quelqu’un, dans le groupe, raconte qu’on a exterminé tout le monde, et que c’était très bien. Bjolnir se retourne lentement vers ses compagnons.",
+        "Une lame brille, et Varam s’effondre. Kairon appelle les ténèbres, Darrin le feu, puis encore le feu, mais la prêtresse s’est changée en serpent et file vers la forêt. Derrière une statue, on trouve un trésor, ce qui console un peu.",
+        "Ilda retrouve le livre de son maître, et peut enfin partir en paix. Avant de se dissiper, elle offre une dernière image : Severin, en pleine incantation, le masque blanc sur le visage. On est arrivé trop tard. Le Clan reprend la route de Waterdeep avec, dans un sac, la tête de Varam, et personne ne veut porter le sac."
       ]
     },
     "glace-explorer": {
       "successTitle": "Le Clan descend dans les galeries de l’iceberg",
       "success": [
         "Au matin, le chef du village montre la mer aux étrangers. On s’en va, bien poliment. Et l’on revient, invisible et sans bruit, car Kairon et Ellyjobell ont mêlé leurs sorts. Sous la grande tente, un trou s’ouvre dans la glace.",
-        "Crampons aux pieds, le Clan descend. Des voix montent, et le bruit de centaines de petites pattes. Il y a là-dessous tout un peuple au travail, et un navire entier pris dans le cœur de l’iceberg.",
+        "On chausse les crampons, et l’on descend. Des voix montent, avec le bruit de centaines de petites pattes. Il y a là-dessous tout un peuple au travail.",
         "Maccath est quelque part au milieu. Mais à regarder ces kobolds courber l’échine, on se demande si tous servent leur maître de bon cœur."
       ]
     },
     "glace-victoire": {
-      "successTitle": "Arauthator tombe et les promesses restent à tenir",
+      "successTitle": "Arauthator tombe chez lui",
       "success": [
         "Arauthator s’éveille au milieu d’un vacarme qu’il ne comprend pas. Ses kobolds lèvent leurs lances, et elles sont tournées vers lui. Les crapauds de Marfulb leur emboîtent le pas, les chasseurs de glace dévalent les tunnels, et le Clan se bat au milieu d’eux. Le grand dragon blanc tombe chez lui, sous les coups de ceux qu’il croyait posséder.",
-        "On a crié, on a dansé, et maintenant il faut tenir ses promesses. Les kobolds veulent un bateau. Maccath réclame le savoir de sa confrérie, que Marfulb refuse de lâcher. Le Clan se gratte la tête, puis trouve : que le crapaud s’engage chez la magicienne ! Ils garderont ces livres ensemble.",
-        "Le retour se fait sur une mer enfin calme. Derrière lui, il n’y a plus de maître sous la glace. À Waterdeep, on aura du mal à les croire."
+        "On crie, on danse, on s’embrasse entre peuples qui n’ont pas trois mots en commun. Puis le bruit retombe, et l’un après l’autre, les alliés se tournent vers le Clan. C’est qu’on leur a promis des choses."
       ]
     },
     "conseil-dragons": {
@@ -1984,15 +1983,15 @@
       "intent": "Viser les transports et ressources du Culte : Gantelet +1, Enclave +1, Zhentarim +2, Seigneurs −1, confiance −1. Il s’agit d’une priorité proposée; la mission de Varam reste la prochaine étape."
     },
     "diderius-retour": {
-      "intent": "Parcourir la recherche de Varam dans la tombe et le repaire des Yuan-ti, puis lire son issue attestée : Varam tué, prêtresse enfuie, masque déjà détenu par Severin. Le récit se poursuit par la recherche de Maccath.",
-      "label": "Suivre l’enquête de Diderius jusqu’au retour au Conseil"
+      "intent": "Négocier avec la prêtresse, puis lire l’issue attestée : Varam tué, prêtresse enfuie, masque déjà détenu par Severin. Le récit se poursuit par la recherche de Maccath.",
+      "label": "Affronter la prêtresse pour reprendre Varam"
     },
     "glace-explorer": {
       "intent": "Poursuivre par le tunnel découvert sous la tente principale. Les aventuriers entrent dans les galeries de glace pour chercher Maccath; aucun nouveau duel avec Cœur-d’Orc n’est déclenché."
     },
     "glace-victoire": {
-      "intent": "Lire l’affrontement attesté contre Arauthator avec les alliés réunis, puis le règlement des promesses faites aux kobolds, à Maccath et à Marfulb. Retour ensuite à Waterdeep, sans mort de PJ ajoutée.",
-      "label": "Affronter Arauthator avec les alliés, puis tenir les promesses"
+      "intent": "Affronter Arauthator avec les alliés réunis (attesté). Le règlement des promesses se joue dans la scène suivante.",
+      "label": "Affronter Arauthator avec les alliés"
     },
     "conseil-dragons": {
       "intent": "Suivre Elia jusqu’au conseil des dragons métalliques. Ce déplacement ouvre leur audience; il ne vaut pas accord militaire."
