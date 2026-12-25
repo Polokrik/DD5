@@ -112,7 +112,7 @@ Rezmir n'est ni montré ni dit (point non tranché).
 
 ## Suite
 
-- Pixel art : redessiner les sept protagonistes au niveau de détail de Langdedrosa.
+- Pixel art : rien en attente. L'apparence des sept protagonistes convient au MJ, ne pas les redessiner sans demande.
 - D'autres embranchements du type « sauvetage » (au-delà de la capture), selon les retours du MJ.
 - Découper les épisodes encore condensés (Diderius, Mer de Glace) en vraies décisions.
 - Vidéo : voix choisie par le MJ (la troisième, solennelle); prononciation des noms à valider à l'écoute; musique définitive ajoutée par lui au montage.
