@@ -3133,7 +3133,7 @@
           "setFlags": {
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle"
+          "gotoRoom": "forest_bivouac"
         },
         "intent": "Suivre la rencontre du journal: recueillir les exigences des dragons sans prétendre que leur soutien est déjà acquis."
       },
@@ -3164,7 +3164,7 @@
             "metallicAlliance": true,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Alliance métallique"
         },
         "onFailure": {
@@ -3179,7 +3179,7 @@
             "metallicAlliance": false,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Dragons neutres"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
@@ -3212,7 +3212,7 @@
             "metallicAlliance": true,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Alliance métallique"
         },
         "onFailure": {
@@ -3226,7 +3226,7 @@
             "metallicAlliance": false,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Dragons neutres"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
@@ -3258,7 +3258,7 @@
             "metallicAlliance": true,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Alliance métallique"
         },
         "onFailure": {
@@ -3273,7 +3273,7 @@
             "metallicAlliance": false,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Dragons neutres"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
@@ -4618,7 +4618,7 @@
   },
   "misty_forest_chronicle": {
     "id": "misty_forest_chronicle",
-    "title": "Dans la Forêt Brumeuse",
+    "title": "Altorn, le village dans les arbres",
     "chapter": 15,
     "description": "Le Clan enquête sur les attaques autour d'Altorn. Ellyjobell interroge le corbeau de Galin et Kairon le confronte à ce qu'ils ont appris: le gardien a révélé l'emplacement d'autres villages pour épargner le sien.\n\nLes aventuriers suivent ensuite la piste du dragon. Après avoir secouru une vieille femme, ils reçoivent des amulettes qui les dissimulent aux animaux espions. Le chemin les conduit derrière une cascade, vers le temple occupé par Neronvein et ses alliés.",
     "paragraphs": [
@@ -4629,11 +4629,11 @@
     "exits": {},
     "options": [
       {
-        "id": "foret-temple",
-        "label": "Entrer dans le temple pour retrouver les elfes prisonniers",
+        "id": "altorn-bois",
+        "label": "Avertir le prince et suivre la piste du dragon sous les arbres",
         "repeatable": true,
         "onSuccess": {
-          "gotoRoom": "neronvein_chronicle"
+          "gotoRoom": "tangled_woods"
         }
       }
     ],
@@ -4641,7 +4641,7 @@
   },
   "neronvein_chronicle": {
     "id": "neronvein_chronicle",
-    "title": "Les prisonniers de Neronvein",
+    "title": "Le temple sous la cascade",
     "chapter": 16,
     "description": "Dans le temple, le Clan délivre les elfes et leur rend l'équipement nécessaire à leur fuite. Les documents de Neronvein révèlent que son masque a été envoyé à Severin. Le groupe emprunte un passage secret pour rejoindre le dragon.",
     "paragraphs": [
@@ -4652,11 +4652,10 @@
     "exits": {},
     "options": [
       {
-        "id": "foret-affrontement",
-        "label": "Rejoindre le récit de l'affrontement contre Neronvein et le dragon",
-        "repeatable": true,
+        "id": "temple-prisonniers",
+        "label": "Rejoindre la chambre des elfes et les convaincre de fuir",
         "onSuccess": {
-          "gotoRoom": "neronvein_battle"
+          "gotoRoom": "cult_dormitory"
         }
       }
     ],
@@ -4664,7 +4663,7 @@
   },
   "neronvein_battle": {
     "id": "neronvein_battle",
-    "title": "La forêt reprend souffle",
+    "title": "La tanière du dragon vert",
     "chapter": 17,
     "description": "Le dragon et Neronvein affrontent le Clan dans la caverne. Leur défaite permettra aux villages de sortir de la menace qui pesait sur eux.",
     "paragraphs": [
@@ -4673,7 +4672,7 @@
     ],
     "objects": [],
     "exits": {},
-    "options": [{"id":"foret-retour","label":"Revenir au Conseil pour annoncer la mort du dragon","repeatable":true,"onSuccess":{"gotoRoom":"thay_invitation"}}],
+    "options": [{"id":"foret-retour","label":"Abattre le dragon vert avant qu’il ne s’échappe","repeatable":true,"onSuccess":{"gotoRoom":"reborn_tree"}}],
     "source": "Rise of Tiamat!251:262"
   },
   "thay_invitation": {
@@ -4708,7 +4707,7 @@
         ACT_I: ['hill_overlook', 'swift_street', 'greenest_keep', 'old_tunnel', 'mill_approach', 'sanctuary_approach', 'dragon_assault', 'duel_field'],
         ACT_II: Object.keys(ACT_II_ROOMS),
         ACT_III: ['elturel_road', 'elturel_tournament', 'northern_road', 'carnath_roadhouse', 'naerytar_swamp', 'castle_naerytar', 'portal_chamber', 'hunting_lodge', 'skyreach_castle', 'skyreach_chronicle', 'skyreach_command', 'skyreach_cultists', 'skyreach_dragon', 'act3_epilogue'],
-        ACT_IV: ['waterdeep_council_hall', 'council_defense_floor', 'council_strategy_floor', 'diderius_chronicle', 'diderius_halls', 'diderius_basin', 'yuan_ti_lair', 'ice_sea_chronicle', 'oyaviggaton_village', 'iceberg_galleries', 'iceberg_rebellion', 'iceberg_promises', 'second_council', 'metallic_dragon_audience', 'misty_forest_chronicle', 'neronvein_chronicle', 'neronvein_battle', 'thay_invitation', 'council_resolution', 'campaign_frontier'],
+        ACT_IV: ['waterdeep_council_hall', 'council_defense_floor', 'council_strategy_floor', 'diderius_chronicle', 'diderius_halls', 'diderius_basin', 'yuan_ti_lair', 'ice_sea_chronicle', 'oyaviggaton_village', 'iceberg_galleries', 'iceberg_rebellion', 'iceberg_promises', 'second_council', 'metallic_dragon_audience', 'forest_bivouac', 'misty_forest_chronicle', 'tangled_woods', 'neronvein_chronicle', 'cult_dormitory', 'neronvein_chamber', 'neronvein_battle', 'reborn_tree', 'thay_invitation', 'council_resolution', 'campaign_frontier'],
         ACT_V: ['war_council_tent', 'battle_plan_selection', 'supply_lines', 'warded_corridor', 'ritual_components', 'commander_tent', 'champion_confrontation', 'refugee_corridor', 'burning_streets_finale', 'ritual_chamber', 'campaign_end']
       },
       rosterTimeline: ROSTER_TIMELINE,
@@ -6552,7 +6551,7 @@
           "id": "promesse-maccath",
           "title": "Se rappeler la condition posée par Maccath",
           "paragraphs": [
-            "La magicienne veut récupérer les connaissances prises à sa confrérie. Elle accepte d’aider le Clan contre Arauthator, mais sa délivrance ne consiste pas seulement à la conduire hors de l’iceberg. Les archives font partie de l’accord qu’elle a proposé aux aventuriers."
+            "Maccath n’a pas demandé que l’on ouvre une porte. Elle a demandé ses livres. Le dragon les a pris à sa confrérie, et elle ne quittera pas l’iceberg sans eux. C’était le marché, et elle n’a pas l’air de quelqu’un qui oublie un marché."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!147:149"
         }
@@ -6568,17 +6567,17 @@
       "observations": [
         {
           "id": "changement-waterdeep",
-          "title": "Identifier le changement à la tête de Waterdeep",
+          "title": "Regarder qui dirige Waterdeep",
           "paragraphs": [
-            "Laeral Silverhand a remplacé Dagult Neverember. On la présente comme l’une des sept sœurs, filles de Mystra. Le Clan retrouve une partie des représentants connus, mais il doit désormais présenter ses demandes à cette nouvelle dirigeante."
+            "On cherche Dagult Neverember, et c’est Laeral Silverhand qui occupe son fauteuil. Quelqu’un se penche et souffle qu’elle est l’une des sept sœurs, filles de Mystra. Les compagnons se redressent un peu. Ils avaient préparé leurs phrases pour un autre."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!159:162"
         },
         {
           "id": "foret-interdite",
-          "title": "Reprendre la demande de Delaan Winterhound",
+          "title": "Écouter Delaan Winterhound",
           "paragraphs": [
-            "Des villages de la Forêt Brumeuse ont subi des attaques de dragon. Le roi Melandrach considère l’accalmie récente comme un motif de ne pas rouvrir l’enquête. Le Clan connaît donc l’urgence signalée par l’Enclave et l’obstacle politique qui entoure son intervention, sans encore savoir ce qui s’est produit dans les villages."
+            "Delaan Winterhound parle de villages attaqués dans la Forêt Brumeuse, et sa voix ne tremble presque pas. Le dragon n’a pas reparu depuis, répond-on, et le roi Melandrach ne voit pas de raison de rouvrir l’affaire. Le Clan se regarde. Un roi qui ne veut pas savoir, c’est souvent un roi qui sait quelque chose."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!171:172"
         }
@@ -6594,126 +6593,22 @@
       "observations": [
         {
           "id": "conseil-dragons",
-          "title": "Reconnaître les cinq représentants",
+          "title": "Mettre un nom sur les cinq visages",
           "paragraphs": [
-            "Protanther est un dragon d’or et dirige ce conseil. Ileuthra est de laiton, Otaaryliakkarnos d’argent, Nymmurh de bronze et Tazmikella de cuivre. Leurs apparences humaines ne réduisent ni leur ancienneté ni l’indépendance avec laquelle ils examinent la demande du Clan."
+            "Protanther est un dragon d’or et dirige ce conseil. Ileuthra est de laiton, Otaaryliakkarnos d’argent, Nymmurh de bronze et Tazmikella de cuivre. Ils se tiennent comme des gens ordinaires, à un détail près : quand l’un d’eux tourne la tête, on recule d’un pas sans savoir pourquoi."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!175:177"
         },
         {
           "id": "autorite-clan",
-          "title": "Mesurer ce que les aventuriers peuvent engager",
+          "title": "Compter ce que l’on a le droit de promettre",
           "paragraphs": [
-            "Le Clan peut prendre une responsabilité en son nom et rapporter des demandes au Conseil de Waterdeep. Il ne peut pas présenter à la place d’un souverain des excuses qui engagent tout son peuple. Les engagements proposés doivent rester assez précis pour être transmis et négociés."
+            "Le Clan peut promettre son bras, sa route et sa parole. Il ne peut pas s’excuser à la place d’un roi, et les dragons le savent fort bien. Ils regardent justement lequel des compagnons va l’oublier le premier."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!179:181; clarification des implications, sans nouvel accord"
         }
       ],
       "source": "JDR DD5 2023.xlsx — Rise of Tiamat!173:182"
-    },
-    "misty_forest_chronicle": {
-      "paragraphs": [
-        "C’est Alagardas, le propre fils de Melandrach, qui appelle le Clan à l’aide. La route de la Forêt Brumeuse manque pourtant d’être la dernière : des cultistes fondent sur le camp avec un jeune dragon bleu, et l’on se bat jusqu’à ne plus tenir debout. Quand le silence revient, tous respirent encore, mais certains de justesse.",
-        "Puis vient Altorn, bâti sur deux étages dans les arbres, et brisé. Un dragon vert est passé. Il a tué le prêtre, il a tué la femme de Galin, le gardien du village, et tant d’autres avec eux. Il n’a rien volé. Les hameaux d’alentour ont connu le même sort, et les grandes cités, pas une égratignure.",
-        "Galin répond à peine aux questions, et regarde ailleurs. Son corbeau, lui, ne quitte pas Ellyjobell des yeux, comme s’il attendait qu’elle l’interroge. Et plus loin sous les arbres, une voix appelle au secours."
-      ],
-      "observations": [
-        {
-          "id": "altorn-degats",
-          "title": "Observer ce que l’attaque a laissé derrière elle",
-          "paragraphs": [
-            "L’attaque a tué des habitants sans s’accompagner d’un pillage du trésor. Cette différence mérite d’être relevée, mais elle ne désigne pas à elle seule un coupable parmi les survivants. Le Clan dispose d’un fait à éclaircir, pas encore d’une explication."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!187:190"
-        },
-        {
-          "id": "galin-corbeau",
-          "title": "Remarquer le corbeau de Galin",
-          "paragraphs": [
-            "Le gardien possède un corbeau. Ellyjobell peut communiquer avec les animaux et dispose ainsi d’une manière d’enquêter que ses compagnons ne partagent pas. Il faut encore l’interroger pour savoir ce que l’oiseau a vu; sa seule présence ne prouve rien contre son maître."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!191; aptitude d’Ellyjobell attestée par la scène"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!183:191"
-    },
-    "neronvein_chronicle": {
-      "paragraphs": [
-        "La forêt pourrit sur pied. L’air colle à la peau, des toiles se tendent d’un arbre à l’autre, et les bêtes qui servent le dragon passent tout près sans voir le Clan, que les amulettes d’une vieille femme dérobent à leurs yeux. Une cascade gronde. Derrière le rideau d’eau, un temple baigne dans une brume verte, et des sentinelles montent la garde.",
-        "Un prisonnier parle volontiers : il est botaniste, et ne demande qu’à soigner ces bois le jour où ils seront libres. Le maître des lieux, dit-il, se nomme Neronvein. Des elfes sont enfermés là-dedans, au milieu des cultistes et des géants.",
-        "Le Clan le laisse partir et s’avance vers le lac. Quelque chose de sombre passe sous l’eau. Au milieu se dresse une statue d’Eldath, couverte de crasse, et ni Bjolnir ni Darrin ne parviennent à en détacher les yeux. Au sud-ouest, Malar a compté trois géants. Il faudra passer sous leur nez, trouver les prisonniers, et surtout les faire sortir."
-      ],
-      "observations": [
-        {
-          "id": "temple-statut",
-          "title": "Regarder la statue au milieu du lac",
-          "paragraphs": [
-            "Bjolnir reconnaît la représentation de sa déesse, Eldath. Le lac laisse voir une masse sombre sans livrer ce qu’elle contient. La statue mérite d’être approchée et étudiée; la regarder depuis la berge ne permet pas encore de connaître le rôle du sceau ni ce qu’il retenait."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!216:220"
-        },
-        {
-          "id": "temple-geants",
-          "title": "Tenir compte des géants repérés par Malar",
-          "paragraphs": [
-            "Trois géants ont été localisés vers le sud-ouest. Leur présence peut rendre un déplacement bruyant dangereux pour les captifs comme pour leurs libérateurs. Le Clan sait où se trouve cette menace, mais doit encore choisir comment passer sans engager tout le temple à sa poursuite."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!217:222"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!197:220"
-    },
-    "neronvein_battle": {
-      "paragraphs": [
-        "Derrière un petit autel de Fenmarel Mestarine, le passage secret débouche dans une caverne immense. Neronvein attend, son trésor dans le dos. Les captifs sont loin, le masque aussi : son journal l’a dit, il l’a envoyé à Severin. On ne se bat plus ici pour un masque, on se bat pour une forêt.",
-        "Alors l’obscurité remue derrière lui, et le dragon vert déplie ses ailes. Ses serviteurs surgissent des deux côtés. Le Clan a cherché cette bête de village en village ; la voilà enfin, et elle est immense.",
-        "Dehors, des elfes courent vers les leurs. S’ils doivent rester libres, il faut que la créature ne quitte jamais cette caverne. Les compagnons se serrent les uns contre les autres, et chacun cherche ce qu’il lui reste de force."
-      ],
-      "observations": [
-        {
-          "id": "caverne-masque",
-          "title": "Se rappeler ce que révélait le journal de Neronvein",
-          "paragraphs": [
-            "Le masque n’est plus dans le temple. Les notes trouvées dans les appartements indiquent son envoi à Severin et évoquent des puissances plus grandes que Tiamat, « derrière la porte ». Le Clan dispose de cet avertissement, sans avoir encore de réponse sur ce qu’il désigne."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!241:244"
-        },
-        {
-          "id": "caverne-autel",
-          "title": "Replacer l’autel dans le chemin parcouru",
-          "paragraphs": [
-            "Le petit autel dédié à Fenmarel Mestarine se trouve sur le passage emprunté pour atteindre la salle. Les aventuriers ont gagné les lieux par cet accès caché, plutôt que par une nouvelle traversée des quartiers cultistes. Ils connaissent ainsi le chemin derrière eux lorsque le combat commence."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!238:250"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!238:252"
-    },
-    "thay_invitation": {
-      "paragraphs": [
-        "La forêt respire de nouveau, et Waterdeep a des nouvelles. Talis a rendu les armes et attend son jugement. Melandrach remercie le Clan : ses troupes, libérées de leur garde, marcheront ailleurs. Le roi des elfes accepte même de s’incliner devant les dragons métalliques, pourvu que celui des nains en fasse autant. Et il emporte l’épée de Neronvein.",
-        "On croit pouvoir souffler, mais Leosin vient chercher les compagnons. Thay leur écrit. Les mages rouges se déchirent : une faction, menée par Rath Modar, combat pour le Culte, et voici que Nyh Ilmichh, au nom de Szass Tam, propose une rencontre. Lady Silverhand voudrait que le Clan parle pour le Conseil, ou du moins qu’il escorte ceux qui parleront.",
-        "Personne ne se bouscule pour accepter. Islabus Gloomward d’Athkatla, le maître de Darrin devenu mage rouge, leur confie alors ceci : Szass Tam a peur, lui aussi, de Tiamat, et de ce qui pourrait se cacher derrière elle. Iront-ils ? Leur réponse et leur voyage restent à écrire."
-      ],
-      "observations": [
-        {
-          "id": "thay-demandes",
-          "title": "Distinguer les deux rôles proposés au Clan",
-          "paragraphs": [
-            "Lady Silverhand demande aux compagnons de représenter le Conseil, ou au minimum d’en escorter les délégués. Représenter la coalition leur donnerait la responsabilité de porter sa parole; accompagner les envoyés les chargerait d’abord de leur protection. La réponse du Clan reste à donner, et le voyage n’a pas encore commencé."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!266:272; confirmation du MJ : campagne arrêtée à cette invitation"
-        },
-        {
-          "id": "thay-factions",
-          "title": "Reprendre l’avertissement d’Islabus",
-          "paragraphs": [
-            "Rath Modar et sa faction ont rejoint les forces draconiques. Islabus rapporte les inquiétudes de Szass Tam devant Tiamat et ce qui pourrait se trouver derrière elle. La proposition de Thay ouvre donc une négociation avec une autre autorité des mages rouges, sans garantir qu’elle deviendra une alliance."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!268:274"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!259:274; confirmation du MJ dans cette conversation"
     },
     "council_resolution": {
       "paragraphs": [
@@ -6726,7 +6621,7 @@
           "id": "bilan-recit",
           "title": "Reprendre la demande restée sans réponse",
           "paragraphs": [
-            "Le Clan connaît la proposition de Thay et la demande de Lady Silverhand. Les compagnons doivent encore décider s’ils porteront la parole du Conseil ou accompagneront ses envoyés. L’audience, le voyage et les engagements qui pourraient en sortir demeurent devant eux."
+            "La lettre de Thay est toujours là, et Lady Silverhand attend toujours une réponse. Porteront-ils la parole du Conseil, ou marcheront-ils seulement à côté de ceux qui la portent ? Chacun regarde son voisin, et le voisin regarde ses bottes."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!266:274; confirmation du MJ"
         },
@@ -7400,36 +7295,6 @@
         "Le plan est beau, mais un ancien pose le doigt au milieu et demande ce qui se passe si l’ennemi ne vient pas. Bjolnir n’avait pas prévu cela.",
         "On en reparlera, disent-ils. L’Enclave et l’Alliance des Seigneurs perdent un peu de leur entrain, et la Forêt Brumeuse attend toujours."
       ]
-    },
-    "foret-temple": {
-      "successTitle": "Le Clan découvre l’entrée du temple derrière la cascade",
-      "success": [
-        "Il faut dire la vérité au prince, et elle est cruelle : pour sauver Altorn, Galin a livré les autres villages au dragon, et un inconnu masqué marchait à ses côtés. Puis le Clan passe à son cou les amulettes de la vieille femme et s’enfonce dans les bois.",
-        "Les arbres se serrent, l’air empeste. Des toiles barrent le chemin, et certains fils filent si droit vers le cœur de la forêt qu’on devine qu’une oreille est posée à l’autre bout. On les enjambe, un par un.",
-        "L’eau gronde quelque part devant eux. Derrière la cascade, un temple respire une brume verte. Sur les poitrines, les amulettes se mettent à frémir."
-      ]
-    },
-    "foret-affrontement": {
-      "successTitle": "Les captifs s’échappent et le Clan atteint la tanière",
-      "success": [
-        "Les elfes sont là, et lèvent des yeux incrédules. Bjolnir les presse de fuir, mais sans leurs armes, ils n’iraient pas loin. Alors on part les chercher, chez l’ennemi, en pleine nuit. Les plus discrets les trouvent, disparaissent avec, et reparaissent au milieu des prisonniers. L’instant d’après, les elfes courent vers les arbres. Un mage et un chevalier restent, car ils ont un compte à régler ici.",
-        "Traverser les rangs du Culte échoue, et l’on se bat. Un prisonnier finit par parler : Neronvein est un prince elfe, le propre fils du roi Melandrach. Dans ses appartements, Ellyjobell ouvre un journal, et y apprend que le masque est parti chez Severin. Derrière un mur, un passage descend vers la tanière du dragon."
-      ]
-    },
-    "foret-retour": {
-      "successTitle": "Le dragon meurt et les survivants quittent les décombres",
-      "success": [
-        "La caverne s’emplit de brume et de cris. Neronvein tombe, frappé par le sort de son propre dragon. Alors la bête comprend que la partie est perdue, et déploie ses ailes pour fuir. Darrin ne l’entend pas ainsi. Il lance un sort, puis un autre, puis tout ce qui lui reste, et le grand dragon vert s’abat dans un fracas de fin du monde.",
-        "La voûte se fend. Des blocs entiers se détachent, et l’on n’a plus le temps de courir. C’est alors qu’un vieil arbre, que l’on croyait mort, se redresse, étend ses branches au-dessus d’eux et retient la montagne.",
-        "On ressort au jour, blanc de poussière, l’épée de Neronvein sous le bras. Au village elfe, on annonce que c’est fini. La forêt mettra longtemps à guérir, mais elle peut enfin commencer."
-      ]
-    },
-    "thay-conseil": {
-      "successTitle": "L’invitation de Thay",
-      "success": [
-        "Une lettre de Thay, une demande de Lady Silverhand, et les craintes de Szass Tam. Le Clan pose tout cela sur la table et se tait.",
-        "Avant de répondre, il est bon de regarder autour de soi, et de compter ses amis. La suite tient sur des pages que personne n’a encore écrites."
-      ]
     }
   },
   "options": {
@@ -7793,7 +7658,7 @@
           "metallicAlliance": false,
           "metallicAudienceDone": true
         },
-        "gotoRoom": "misty_forest_chronicle",
+        "gotoRoom": "forest_bivouac",
         "checkpoint": "Scène 4 résolue — Dragons neutres",
         "message": "Bjolnir expose la menace et demande aux anciens de s’engager sans attendre. Son plaidoyer ne suffit pas à lever leurs réserves. L’alliance immédiate n’est pas obtenue et les appuis de l’Enclave ainsi que de l’Alliance des Seigneurs diminuent. Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur.",
         "councilReputation": {
@@ -7818,7 +7683,7 @@
           "metallicAlliance": false,
           "metallicAudienceDone": true
         },
-        "gotoRoom": "misty_forest_chronicle",
+        "gotoRoom": "forest_bivouac",
         "checkpoint": "Scène 4 résolue — Dragons neutres",
         "message": "Les anciens examinent la proposition de Bjolnir, mais jugent l’engagement prématuré. Le Clan n’obtient pas l’alliance immédiate espérée; son appui auprès de l’Alliance des Seigneurs diminue légèrement. Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur.",
         "councilReputation": {
@@ -7842,7 +7707,7 @@
           "metallicAlliance": false,
           "metallicAudienceDone": true
         },
-        "gotoRoom": "misty_forest_chronicle",
+        "gotoRoom": "forest_bivouac",
         "checkpoint": "Scène 4 résolue — Dragons neutres",
         "message": "Le plan présenté par Bjolnir ne convainc pas les anciens de s’engager. Leur décision demeure différée; l’Enclave et l’Alliance des Seigneurs accordent moins de soutien au groupe. Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur.",
         "councilReputation": {
@@ -7850,18 +7715,6 @@
           "lords": -1
         }
       }
-    },
-    "foret-temple": {
-      "intent": "Poursuivre l’enquête attestée à Altorn, puis suivre la piste jusqu’au temple. Le récit expliquera l’aveu de Galin, le secours à la vieille femme et les amulettes avant d’ouvrir la recherche des prisonniers.",
-      "label": "Enquêter à Altorn et suivre la piste du dragon"
-    },
-    "foret-affrontement": {
-      "intent": "Lire la libération attestée des elfes : retrouver leur équipement, détourner les ettins, découvrir les documents du Dragophone et rejoindre le passage secret. L’affrontement avec le dragon vient ensuite.",
-      "label": "Libérer les elfes et rejoindre Neronvein par le passage secret"
-    },
-    "foret-retour": {
-      "intent": "Lire l’issue de l’affrontement attesté : Neronvein tué par le dragon, dragon abattu par Darrin, survivants protégés de l’effondrement. Le Clan annonce ensuite la victoire avant de regagner Waterdeep.",
-      "label": "Terminer l’affrontement et annoncer la mort du dragon"
     },
     "thay-conseil": {
       "intent": "Faire le bilan des appuis acquis au fil du parcours. Ce bouton ne décide pas d’accepter l’invitation de Thay et ne raconte ni voyage ni audience.",
@@ -8252,6 +8105,184 @@
         'Le Clan se gratte la tête, puis il trouve : que Marfulb s’engage chez Maccath ! Les livres iront à Waterdeep, le crapaud ira avec les livres, et tout restera au même endroit. On attend des cris. Il n’y en a pas. Chacun repart avec ce qu’il aime, et l’on se demande pourquoi personne n’y avait pensé plus tôt.',
         'Le retour se fait sur une mer enfin calme. Derrière eux, il n’y a plus de maître sous la glace. À Waterdeep, on aura du mal à les croire.'] }
     });
+    // ───────────────────────── La Forêt Brumeuse, salle par salle ─────────────────────────
+    // Les chapitres 15 à 17 tenaient en trois résumés. Cinq scènes de plus, tirées du journal (Rise of Tiamat, lignes 183 à 262).
+    // Même forme que 43b : la salle et ses choix ici, ses épreuves dans 47, ses reprises dans 48, ses décors dans 77c.
+    const FOREST_ROOMS = {
+      forest_bivouac: { title: 'La route de la forêt', chapter: 15,
+        options: [{ id: 'bivouac-tenir', label: 'Tenir le camp contre les cultistes et le jeune dragon bleu', onSuccess: { gotoRoom: 'misty_forest_chronicle' } }] },
+      tangled_woods: { title: 'La forêt qui rétrécit', chapter: 15,
+        options: [{ id: 'foret-temple', label: 'Entrer dans le temple derrière la cascade', repeatable: true, onSuccess: { gotoRoom: 'neronvein_chronicle' },
+          intent: 'La piste traverse les toiles et mène à une cascade; un temple se cache derrière.' }] },
+      cult_dormitory: { title: 'Le dortoir des cultistes', chapter: 16,
+        options: [{ id: 'dortoir-bagarre', label: 'Traverser le groupe de cultistes avec les deux elfes', onSuccess: { gotoRoom: 'neronvein_chamber' } }] },
+      neronvein_chamber: { title: 'La chambre de Neronvein', chapter: 16,
+        options: [{ id: 'foret-affrontement', label: 'Prendre le passage secret vers la tanière du dragon', repeatable: true, onSuccess: { gotoRoom: 'neronvein_battle' },
+          intent: 'Le passage part de la chambre et débouche dans la caverne où attend Neronvein.' }] },
+      reborn_tree: { title: 'L’arbre qui revit', chapter: 17,
+        options: [{ id: 'arbre-altorn', label: 'Annoncer la mort du dragon au village elfe, puis rentrer à Waterdeep', repeatable: true, onSuccess: { gotoRoom: 'thay_invitation' },
+          intent: 'Le village apprend qu’il est sauvé. Retour à Waterdeep, où attend Melandrach.' }] }
+    };
+    Object.entries(FOREST_ROOMS).forEach(([id, room]) => { rooms[id] = { id, objects: [], exits: {}, ...room }; });
+
+    Object.assign(BOOK_EXPANSION.rooms, {
+      forest_bivouac: {
+        paragraphs: [
+          'Le roi Melandrach ne veut plus que l’on enquête dans la Forêt Brumeuse. Son fils Alagardas, lui, est venu le demander. Allez jusqu’au village d’Altorn, dit-il au Clan, et trouvez Galin, qui en est le gardien.',
+          'La nuit tombe avant que l’on voie les arbres. Une moitié du Clan plante une tente et s’allonge dans l’herbe pour regarder les étoiles. L’autre moitié dresse une palissade et une tour de guet. Chacune trouve que l’autre exagère.',
+          'Du haut de la tour, on voit alors bouger l’herbe. Des cultistes rampent vers le camp, et derrière eux avance un jeune dragon bleu, encore petit, et déjà de mauvaise humeur. Ils se croient très discrets. Il reste donc un instant, un seul, pour les attaquer avant qu’ils n’attaquent.'
+        ],
+        observations: [
+          { id: 'bivouac-camp', title: 'Faire le tour du camp', source: riseOfTiamat('184'),
+            paragraphs: ['D’un côté, la tente penche, et quelqu’un a déjà retiré ses bottes. De l’autre, on a taillé des pieux, creusé un fossé et réparti les tours de garde. On dirait que deux armées campent ici, dont une en vacances. C’est pourtant le même Clan.'] },
+          { id: 'bivouac-alagardas', title: 'Repenser à la demande d’Alagardas', source: riseOfTiamat('172, 183 et 189'),
+            paragraphs: ['Le roi des elfes a envoyé des troupes garder ses terres, et il voudrait que l’on n’en parle plus. Son propre fils passe derrière son dos pour chercher de l’aide. Quand un prince préfère s’adresser à des inconnus plutôt qu’à son père, c’est que la forêt va très mal.'] }
+        ],
+        source: riseOfTiamat('183:186')
+      },
+      misty_forest_chronicle: {
+        paragraphs: [
+          'Le paysage se ternit à chaque pas. Puis vient Altorn, bâti sur deux étages dans les grands arbres, avec son temple et ses passerelles, et l’on voit de loin qu’il est arrivé malheur. Un dragon vert est passé.',
+          'Il a tué le prêtre, il a tué la femme de Galin, le gardien du village, et tant d’autres avec eux. Il n’a rien volé. Les villages d’alentour ont connu le même sort, et les villes, pas une égratignure.',
+          'Galin répond à peine aux questions, et regarde ailleurs. Son corbeau, lui, ne quitte pas Ellyjobell des yeux, comme s’il attendait qu’elle l’interroge.'
+        ],
+        observations: [
+          { id: 'altorn-degats', title: 'Observer ce que l’attaque a laissé derrière elle', source: riseOfTiamat('187:190'),
+            paragraphs: ['On a tout brisé, et rien emporté. Un dragon qui vole de l’or, le Clan connaît, et cela se comprend. Un dragon qui passe devant sans le regarder, voilà qui empêche de dormir : il était venu pour autre chose.'] },
+          { id: 'galin-corbeau', title: 'Remarquer le corbeau de Galin', source: riseOfTiamat('191'),
+            paragraphs: ['L’oiseau ouvre le bec, le referme, et regarde son maître avant de regarder Ellyjobell. Un corbeau ne sait pas mentir. Il ne sait pas non plus se taire bien longtemps, pour peu que l’on parle sa langue.'] }
+        ],
+        source: riseOfTiamat('187:195')
+      },
+      tangled_woods: {
+        paragraphs: [
+          'La forêt est malade. Les feuilles pendent, la sève sent mauvais, et l’on marche longtemps sans entendre un oiseau. Puis un cri monte entre les troncs : une vieille femme appelle à l’aide. Bjolnir court déjà.',
+          'On marche encore des heures, on monte le camp, et il ne se passe rien, ce qui ne rassure personne. Au matin, les arbres semblent s’être rapprochés. On jurerait que la forêt rétrécit autour du Clan, et qu’elle pourrit en même temps.',
+          'Viennent alors les toiles d’araignées. Elles pendent de branche en branche, l’air colle à la peau, et certains fils filent si droit vers le cœur des bois qu’on devine qu’une oreille est posée à l’autre bout. Pour se donner du courage, on se dispute : les animaux ont-ils une âme ?'
+        ],
+        observations: [
+          { id: 'bois-nuit', title: 'Écouter la nuit', source: riseOfTiamat('201:203'),
+            paragraphs: ['Rien ne bouge, rien ne crie, et c’est bien ce qui tient tout le monde éveillé. À chaque relève, celui qui se couche jure que les arbres étaient plus loin tout à l’heure. Au matin, on compte les compagnons. Ils y sont tous. On n’ose pas compter les arbres.'] },
+          { id: 'bois-fils', title: 'Suivre un fil du regard', source: riseOfTiamat('204:206'),
+            paragraphs: ['Presque toutes ces toiles servent à prendre, et celles-là collent. Mais quelques fils sont tendus autrement : ils vibrent au moindre souffle, et ils vont tous vers le centre. Quelqu’un a accroché une sonnette à travers la forêt, et il attend qu’on la tire.'] }
+        ],
+        source: riseOfTiamat('197:207')
+      },
+      neronvein_chronicle: {
+        paragraphs: [
+          'En contrebas, des sentinelles gardent l’entrée du temple, et l’une d’elles est un noble elfe. On voudrait savoir ce qu’il fait là. Malar, lui, ne se pose pas de questions. Il mesure la distance.',
+          'Plus loin s’étend un lac, d’où semble s’échapper une masse sombre. Au milieu se dresse une statue couverte de crasse. Bjolnir s’arrête net : c’est Eldath, sa déesse, et personne n’a pris soin d’elle depuis bien longtemps.',
+          'Au sud-ouest, Malar a senti la présence de trois géants. Et quelque part au bout du temple, des elfes sont enfermés, au milieu des cultistes. Il faudra passer sous le nez des uns, trouver les autres, et surtout les faire sortir.'
+        ],
+        observations: [
+          { id: 'temple-statut', title: 'Regarder la statue au milieu du lac', source: riseOfTiamat('216:220'),
+            paragraphs: ['La crasse a mangé les traits, mais Bjolnir n’a pas besoin de les voir. Autour du socle, l’eau remue, et il n’y a pas de vent. On dirait que la statue ne décore pas ce lac : elle le surveille.'] },
+          { id: 'temple-geants', title: 'Écouter les trois géants', source: riseOfTiamat('217, 221 et 222'),
+            paragraphs: ['Ils sont trois, et ils se disputent pour six. Quand l’un d’eux se tait, sa voix continue, et l’on finit par comprendre : chacun a deux têtes, et aucune n’est du même avis que sa voisine. Ce sont des ettins. Avec un peu d’aide, cela pourrait durer.'] }
+        ],
+        source: riseOfTiamat('208:222')
+      },
+      cult_dormitory: {
+        paragraphs: [
+          'Au nord-est, deux grandes salles sont pleines de cultistes. La moitié dort. L’autre moitié ne dort pas, et c’est elle qui pose problème, car le matériel des elfes se trouve au bout du couloir, derrière tout ce monde.',
+          'On réfléchit longtemps, puis l’on devient invisible, ou bien l’on devient autre chose : Ellyjobell choisit la souris. Tout le monde se glisse entre les lits en retenant son souffle. Tout le monde, sauf le marteau de Bjolnir, qui heurte un montant et sonne comme une cloche.',
+          'Un cultiste ouvre un œil.'
+        ],
+        observations: [
+          { id: 'dortoir-dormeurs', title: 'Compter les dormeurs', source: riseOfTiamat('226'),
+            paragraphs: ['On compte les bottes au pied des lits, ce qui est plus sûr que de compter les têtes. Il y en a beaucoup trop. Endormis, ces gens ont l’air de n’importe qui, et l’un d’eux serre son oreiller. Il vaudrait mieux qu’il continue.'] },
+          { id: 'dortoir-cheffe', title: 'Regarder l’épée de la cheffe', source: riseOfTiamat('234'),
+            paragraphs: ['La cheffe des cultistes porte une longue épée, et cette épée n’est pas vide. Quand on l’observe assez longtemps, on voit remuer quelque chose dans la lame. Ce sont des âmes, et il y en a plusieurs. Chacun se promet de ne pas aller leur tenir compagnie.'] }
+        ],
+        source: riseOfTiamat('225:240')
+      },
+      neronvein_chamber: {
+        paragraphs: [
+          'Le couloir du sud mène à une chambre, et c’est sans doute celle de Neronvein. Il y a là un journal, un coffre, une amulette et une pierre noire gravée. Personne ne monte la garde, ce qui n’est jamais bon signe.',
+          'Ellyjobell va droit vers le journal. Malar va droit vers le coffre. Kairon regarde la pierre, et l’on jurerait que la pierre lui rend son regard.',
+          'Derrière l’un de ces murs, un passage descend vers le dragon. Il n’y a plus qu’à le trouver, et à se retenir de toucher à tout. Le Clan n’a jamais su se retenir.'
+        ],
+        observations: [
+          { id: 'chambre-amulette', title: 'Examiner l’amulette', source: riseOfTiamat('247'),
+            paragraphs: ['Elle porte les symboles de Khyber, un ancien clan de druides. Ces gens-là soignaient les forêts. On se demande ce que leur amulette fait chez un elfe qui empoisonne la sienne, et l’on ne trouve aucune réponse qui fasse plaisir.'] },
+          { id: 'chambre-mur', title: 'Sonder les murs', source: riseOfTiamat('238 et 249'),
+            paragraphs: ['On frappe le mur, une pierre après l’autre. Le premier sonne plein, le deuxième aussi. Le troisième répond, et un filet d’air passe au ras du sol. Il est tiède, et il sent le dragon.'] }
+        ],
+        source: riseOfTiamat('241:249')
+      },
+      neronvein_battle: {
+        paragraphs: [
+          'Neronvein accueille le Clan avec tout le mépris qu’un prince peut réunir. Il a un mot pour chacun, et aucun n’est aimable. On le croyait seul devant son trésor, et il prend grand plaisir à les laisser croire.',
+          'Alors l’obscurité remue au fond de la caverne, et le dragon vert déplie ses ailes. Des serviteurs surgissent des deux côtés. Le Clan a cherché cette bête de village en village; la voilà enfin, et elle est immense.',
+          'Dehors, des elfes courent vers les leurs. S’ils doivent rester libres, il faut que le dragon ne quitte jamais cette caverne. Les compagnons se serrent les uns contre les autres, et chacun cherche ce qu’il lui reste de force.'
+        ],
+        observations: [
+          { id: 'caverne-masque', title: 'Se rappeler ce que révélait le journal de Neronvein', source: riseOfTiamat('236, 243 et 244'),
+            paragraphs: ['Le masque n’est plus ici : il voyage vers Severin, s’il n’est pas déjà arrivé. On ne se bat donc pas pour un trésor, ni pour un masque. On se bat pour une forêt, et cela change la façon de tenir une épée.'] },
+          { id: 'caverne-autel', title: 'Regarder par où l’on est entré', source: riseOfTiamat('249:250'),
+            paragraphs: ['Derrière le Clan, il y a le petit autel de Fenmarel Mestarine, puis le passage, puis la chambre. C’est le seul chemin que l’on connaisse pour ressortir. Il est étroit, il est loin, et tout le monde vient d’y penser en même temps.'] }
+        ],
+        source: riseOfTiamat('249:252')
+      },
+      reborn_tree: {
+        paragraphs: [
+          'Le vieil arbre se redresse, étend ses branches au-dessus des compagnons et retient la montagne. Les pierres pleuvent tout autour, et pas une ne passe. Quand la poussière retombe, le bois mort est redevenu vivant, et le Clan aussi, à peu de chose près.',
+          'Le dragon vert gît sous les décombres, et son trésor brille un peu partout. Il faudrait se recueillir, penser à la forêt, remercier l’arbre. On le fera, c’est promis, dès que les sacs seront pleins.',
+          'Parmi les pierres repose l’épée de Neronvein, et elle a gardé quelque chose du dragon. Plus haut, un village attend de savoir s’il peut de nouveau dormir.'
+        ],
+        observations: [
+          { id: 'arbre-ecorce', title: 'Poser la main sur l’écorce', source: riseOfTiamat('255'),
+            paragraphs: ['Elle est tiède. Tout à l’heure, on la croyait morte, comme le reste de la forêt. Quelque chose remonte lentement sous le bois, des racines vers les branches, et l’on comprend que ce n’est pas seulement un arbre qui se réveille.'] },
+          { id: 'arbre-tresor', title: 'Regarder le trésor du dragon', source: riseOfTiamat('250 et 256'),
+            paragraphs: ['L’or a coulé entre les pierres, et il y en a jusque dans les racines. Le dragon l’avait rangé avec soin, en un seul tas, au fond de la salle. Il ne reconnaîtrait plus rien, et dans un moment, il n’y aura plus grand-chose à reconnaître.'] }
+        ],
+        source: riseOfTiamat('254:257')
+      },
+      thay_invitation: {
+        paragraphs: [
+          'La forêt respire de nouveau, et Waterdeep a des nouvelles. Talis a rendu les armes et attend son jugement. Le roi Melandrach reçoit le Clan et le remercie : ses troupes n’ont plus de dragon à guetter, et pourront marcher ailleurs. Reste ce que demandent les dragons métalliques, et ce n’est pas une petite chose. Un roi doit s’incliner.',
+          'On croit pouvoir souffler, mais Leosin vient chercher les compagnons. Le Conseil a reçu une lettre de Thay, le pays des mages rouges. Une de leurs factions, menée par Rath Modar, combat pour le Culte, et voici que Nyh Ilmichh, au nom de Szass Tam, propose une rencontre sur le plateau de Thay. Lady Silverhand voudrait que le Clan parle pour le Conseil, ou du moins qu’il escorte ceux qui parleront.',
+          'Personne ne se bouscule pour accepter. Mais sous l’une des robes rouges, Darrin a reconnu un visage : Islabus Gloomward d’Athkatla, qui fut son maître. Iront-ils ? Leur réponse et leur voyage restent à écrire.'
+        ],
+        observations: [
+          { id: 'thay-demandes', title: 'Peser ce que demande Lady Silverhand', source: `${riseOfTiamat('266:272')}; confirmation du MJ : campagne arrêtée à cette invitation`,
+            paragraphs: ['Elle propose deux rôles, et les deux font frémir. Parler pour le Conseil, c’est répondre de chaque mot devant une liche. Escorter ceux qui parlent, c’est répondre de leur vie. Elle attend, les mains croisées. Dans le Clan, on regarde beaucoup ses bottes.'] },
+          { id: 'thay-factions', title: 'Comprendre qui commande à Thay', source: riseOfTiamat('268:274'),
+            paragraphs: ['Les mages rouges ne sont pas d’accord entre eux. Rath Modar et les siens ont rejoint le Culte, et Szass Tam, la liche qui règne sur Thay, voudrait négocier. Il n’est pas devenu gentil. Il a peur, ce qui est très différent, et peut-être plus solide.'] }
+        ],
+        source: `${riseOfTiamat('259:274')}; confirmation du MJ dans cette conversation`
+      }
+    });
+
+    Object.assign(BOOK_EXPANSION.actions, {
+      'bivouac-tenir': { successTitle: 'Ellyjobell est encore debout', success: [
+        'La foudre tombe, le feu roule, les explosifs sautent, et la belle palissade ne sert bientôt plus à rien. Le jeune dragon bleu crache au milieu de tout cela. L’un après l’autre, les compagnons s’écroulent. Quand la fumée se lève, une seule silhouette tient encore debout au milieu du camp, et elle n’est pas bien grande.',
+        'C’est Ellyjobell. Elle regarde à gauche, elle regarde à droite, et il n’y a plus un ennemi nulle part. Alors elle va de l’un à l’autre, relève ceux qui veulent bien se relever, et gronde ceux qui ne veulent pas. On a gagné, dit quelqu’un, allongé sur le dos. Au matin, le Clan reprend la route d’Altorn, en boitant.'] },
+      'altorn-bois': { successTitle: 'Altorn sait, et la forêt se referme', success: [
+        'Il faut dire la vérité au prince, et elle est cruelle : pour sauver Altorn, Galin a livré les autres villages au dragon. Un homme masqué accompagnait la bête, et il devait venir des marais, vers le sud-est. Le village entend tout. Personne ne crie, et c’est pire.',
+        'Le Clan ne reste pas pour voir la suite. Il ramasse ses affaires et s’enfonce sous les arbres, et la forêt se referme derrière lui comme une porte que l’on pousse doucement.'] },
+      'foret-temple': { successTitle: 'Le Clan passe derrière la cascade', success: [
+        'On écarte la dernière toile, et voici une cascade, qui tombe dans un bassin dont personne ne voit le fond. Derrière le rideau d’eau, un temple respire une brume verte. Il a dû être beau, autrefois.',
+        'Sur les poitrines, les amulettes de la vieille femme se mettent à frémir. Elles étaient là pour cacher le Clan aux bêtes du dragon, et si elles se réveillent, c’est que les bêtes ne sont pas loin. On baisse la tête, on passe sous l’eau, et l’on retient son souffle.'] },
+      'temple-prisonniers': { successTitle: 'Les elfes relèvent la tête', success: [
+        'La porte est ouverte. Derrière, des elfes sont assis le long des murs, et pas un n’a essayé de sortir. Bjolnir entre, pose son marteau, et parle. Il parle de leur forêt, de ce dragon que l’on peut vaincre, et de cette porte qui est juste là. Il parle comme on tend la main.',
+        'Quand il se tait, un elfe se lève, puis un autre. Ils veulent bien s’enfuir, et même surveiller la sortie. Mais ils n’iront pas loin les mains vides, et leurs armes sont au nord, chez les cultistes. Le Clan repart les chercher, et contourne une seconde fois les ettins, qui n’ont toujours pas fini.'] },
+      'dortoir-bagarre': { successTitle: 'Deux prisonniers, et beaucoup de réponses', success: [
+        'Évidemment, cela finit en bagarre. Les lits volent, la cheffe tire sa longue épée, et le mage et le chevalier elfes règlent leurs comptes en même temps que le Clan. Quand le calme revient, il ne reste que deux cultistes pour répondre aux questions. Ils répondent très vite.',
+        'Neronvein est un prince elfe, le propre fils du roi Melandrach, et il méprise son père. Il garde des esclaves par plaisir, il veut ruiner les terres des siens, et depuis quelque temps, il semble se détourner de Tiamat. Son masque a quitté les lieux. Mais un passage secret part de sa chambre et descend jusqu’à la tanière du dragon. On laisse les deux bavards sous la garde des elfes, et l’on prend le couloir du sud.'] },
+      'foret-affrontement': { successTitle: 'Le passage descend vers le dragon', success: [
+        'Un pan de mur s’efface. On descend, on se tait, et l’on débouche dans une petite salle où se dresse un autel. Il est dédié à Fenmarel Mestarine, qui veille sur les elfes bannis. On se demande combien de fois un prince s’est agenouillé ici.',
+        'La salle suivante est immense. Un elfe y attend, seul, devant un tas d’or. Il regarde entrer le Clan, et il n’a pas l’air surpris.'] },
+      'foret-retour': { successTitle: 'Le dragon vert s’abat, et la caverne avec lui', success: [
+        'La caverne s’emplit de brume et de cris. Neronvein tombe, frappé par le sort de son propre dragon. Alors la bête comprend que la partie est perdue, et déploie ses ailes pour fuir. Darrin ne l’entend pas ainsi. Il lance un sort, puis un autre, puis tout ce qui lui reste, et le grand dragon vert s’abat dans un fracas de fin du monde.',
+        'La voûte se fend. Des blocs entiers se détachent, et l’on n’a plus le temps de courir. On se couche, on ferme les yeux, on attend. Et derrière les compagnons, dans le noir, un vieil arbre que l’on croyait mort remue ses racines.'] },
+      'arbre-altorn': { successTitle: 'Un village qui peut dormir', success: [
+        'Le Clan remonte vers le village elfe, blanc de poussière, les sacs très lourds. On voudrait lui demander d’où vient ce bruit de pièces, et l’on n’ose pas. Le dragon est mort, annonce-t-il. Il faut le répéter trois fois avant que quelqu’un se permette de sourire.',
+        'La forêt mettra longtemps à guérir, mais elle peut enfin commencer. Quelque part sous les arbres, un botaniste sait ce qu’il lui reste à faire. Le Clan, lui, repart pour Waterdeep, où un roi l’attend. Il faudra lui parler de dragons, d’excuses, et de son fils.'] },
+      'thay-conseil': { successTitle: 'L’invitation de Thay', success: [
+        'Un roi qui s’inclinera si un autre roi s’incline, une lettre de Thay, une demande de Lady Silverhand, et la peur de Szass Tam. Le Clan pose tout cela sur la table et se tait.',
+        'Avant de répondre, il est bon de regarder autour de soi, et de compter ses amis. La suite tient sur des pages que personne n’a encore écrites.'] }
+    });
     // Cumulus découpé en trois scènes : la porte et les commandes, l'assaut, puis Glazael.
     const CUMULUS_ROOMS = {
       "skyreach_command": {
@@ -8437,7 +8468,7 @@
     const POINT_ROOMS = ['leosin_return','mondath_chamber','hatchery_exit','elturel_road','elturel_tournament','carnath_roadhouse',
       'hunting_lodge','skyreach_castle','skyreach_chronicle','diderius_chronicle','diderius_halls','diderius_basin','yuan_ti_lair',
       'ice_sea_chronicle','oyaviggaton_village','iceberg_galleries','iceberg_rebellion','iceberg_promises',
-      'second_council','misty_forest_chronicle','neronvein_chronicle','neronvein_battle','thay_invitation'];
+      'second_council','forest_bivouac','misty_forest_chronicle','tangled_woods','neronvein_chronicle','cult_dormitory','neronvein_chamber','neronvein_battle','reborn_tree','thay_invitation'];
     ['greenest_keep','cult_trail','northern_road','waterdeep_council_hall','supply_lines',...POINT_ROOMS].forEach(roomId => {
       const room = rooms[roomId];
       if (!room || !Number.isInteger(room.chapter) || room.options.some(option => option.onSelect === 'rest_company')) return;
@@ -8495,9 +8526,14 @@
   "iceberg_promises": "ice_victory",
   "second_council": "council",
   "metallic_dragon_audience": "dragon_audience",
-  "misty_forest_chronicle": "forest",
-  "neronvein_chronicle": "forest",
+  "forest_bivouac": "bivouac",
+  "misty_forest_chronicle": "altorn",
+  "tangled_woods": "webs",
+  "neronvein_chronicle": "sunken_temple",
+  "cult_dormitory": "dormitory",
+  "neronvein_chamber": "prince_chamber",
   "neronvein_battle": "dragon_lair",
+  "reborn_tree": "reborn_tree",
   "thay_invitation": "thay",
   "council_resolution": "council"
 };
@@ -8596,7 +8632,7 @@
         paragraphs:['Vous avez endommagé les glyphes du portail avant de partir. Personne ne vous suivra par ce chemin.']},
       {id:'portail-releve',rooms:['hunting_lodge'],flags:{portalObserved:true},
         paragraphs:['Vous avez gardé vos relevés du cercle. Vous avez choisi d’étudier le passage et de le laisser intact.']},
-      {id:'alliance-metallique',rooms:['misty_forest_chronicle','council_resolution'],flags:{metallicAlliance:true},
+      {id:'alliance-metallique',rooms:['forest_bivouac','council_resolution'],flags:{metallicAlliance:true},
         paragraphs:['Votre plaidoyer a obtenu l’alliance des dragons métalliques. Le Clan ne se battra pas seul.']},
       {id:'dragon-protege',rooms:['act3_epilogue'],flags:{skyreachDragonProtected:true},
         paragraphs:['Au trésor de Glazael, vous avez privilégié la protection du captif. Les Ménestrels s’en souviendront.']},
@@ -8674,9 +8710,14 @@
   "iceberg_promises": 10,
   "second_council": 10,
   "metallic_dragon_audience": 10,
+  "forest_bivouac": 10,
   "misty_forest_chronicle": 10,
+  "tangled_woods": 10,
   "neronvein_chronicle": 11,
+  "cult_dormitory": 11,
+  "neronvein_chamber": 11,
   "neronvein_battle": 11,
+  "reborn_tree": 12,
   "thay_invitation": 12,
   "council_resolution": 12,
   "campaign_frontier": 12,
@@ -8704,7 +8745,7 @@
       'skyreach-reunion', 'skyreach-return', 'skyreach-convaincre', 'skyreach-rezmir', 'skyreach-proteger', 'act3-end', 'act5-muster',
       'council-open-session', 'defense-honnete', 'strategy-metallic', 'diderius-entrer', 'diderius-descendre', 'diderius-porte', 'diderius-retour',
       'glace-debarquer', 'glace-explorer', 'galeries-marfulb', 'glace-victoire', 'promesses-confrerie', 'conseil-dragons',
-      'dragons-conditions', 'foret-temple', 'foret-affrontement', 'foret-retour', 'thay-conseil', 'resolve-council-session'
+      'dragons-conditions', 'bivouac-tenir', 'altorn-bois', 'foret-temple', 'temple-prisonniers', 'dortoir-bagarre', 'foret-affrontement', 'foret-retour', 'arbre-altorn', 'thay-conseil', 'resolve-council-session'
     ]);
 
     // Personnages rencontrés : uniquement ce que la chronique rapporte. Une fiche apparaît dans le journal
@@ -8737,7 +8778,9 @@
       { name: 'Arauthator', match: 'Arauthator', role: 'Dragon de l’iceberg', text: 'Les kobolds et les crapauds des glaces le servent; le Clan l’affronte avec les alliés réunis dans l’iceberg.' },
       { name: 'Cœur-d’Orc', match: 'Cœur-d’Orc', role: 'Chasseur des glaces', text: 'Il bat Bjolnir en duel, mais le combat laisse place à une estime réciproque.' },
       { name: 'Elia', match: 'Elia', role: 'Représentante des dragons métalliques', text: 'Elle porte le Clan jusqu’au conseil des dragons métalliques.' },
-      { name: 'Galin', match: 'Galin', role: 'Gardien d’Altorn', text: 'Il a perdu sa femme dans l’attaque de son village par un dragon vert; il guide le Clan dans la Forêt Brumeuse.' },
+      { name: 'Le roi Melandrach', match: 'Melandrach', role: 'Roi des elfes', text: 'Il ne voulait plus que l’on enquête dans la Forêt Brumeuse, et son propre fils a demandé l’aide du Clan. Les dragons métalliques attendent de lui des excuses.' },
+      { name: 'Alagardas', match: 'Alagardas', role: 'Prince elfe, fils de Melandrach', text: 'Il envoie le Clan jusqu’à Altorn et lui demande de trouver Galin.' },
+      { name: 'Galin', match: 'Galin', role: 'Gardien d’Altorn', text: 'Il a perdu sa femme dans l’attaque de son village par un dragon vert. Son corbeau en sait plus long que lui n’en dit.' },
       { name: 'Neronvein', match: 'Neronvein', role: 'Dragophone, ancien prince elfe', text: 'Il commande le temple de la Forêt Brumeuse; son masque a quitté les lieux.' },
       { name: 'Islabus Gloomward', match: 'Islabus', role: 'Mage rouge, ancien maître de Darrin', text: 'Il porte au Clan l’invitation à Thay et l’inquiétude de Szass Tam face à Tiamat.' }
     ];
@@ -8754,7 +8797,7 @@
     // Noms et lieux mis en gras dans le récit (première occurrence de chaque paragraphe).
     const HIGHLIGHT_TERMS = ['Bjolnir', 'Drek’Thar', 'Drek\'Thar', 'Ellyjobell', 'Darrin', 'Sislay', 'Kairon', 'Malar', 'Langdedrosa', 'Cyanwrath', 'Nighthill', 'Escobert', 'Linan',
       'Leosin', 'Frulam Mondath', 'Mondath', 'Ontharr', 'Ackyn Sélébon', 'Jamna', 'Azbara', 'Pressegueule', 'Talis', 'Othelstan', 'Blagothkus', 'Eskarotha', 'Rezmir', 'Glazael',
-      'Severin', 'Varam', 'Ilda', 'Diderius', 'Yuan-ti', 'Mend’Neth', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Boule', 'Bill',
+      'Severin', 'Varam', 'Ilda', 'Diderius', 'Yuan-ti', 'Mend’Neth', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Alagardas', 'Melandrach', 'Eldath', 'Fenmarel Mestarine', 'Khyber', 'Szass Tam', 'Boule', 'Bill',
       'Verdure', 'Elturel', 'Baldur’s Gate', 'Waterdeep', 'Carnath', 'Naerytar', 'Parnast', 'Cumulus', 'Secomber', 'Altorn', 'Oyaviggaton', 'Forêt Brumeuse', 'Thay',
       'Reine des Dragons', 'Tiamat', 'Dragophones', 'Dragophone', 'Derrière la Porte de Fer'];
     let highlightPattern = null;
@@ -8940,9 +8983,14 @@
       'dragons-offer-alliance': ['Offrir un pacte militaire', 'Bjolnir engage la parole de la coalition.'],
       'dragons-threaten-cult': ['Présenter un plan d’encerclement', 'Bjolnir montre comment prendre le Culte en tenaille.'],
       'dragons-ride-selfie': ['Exiger un portrait à dos de dragon', 'Le dragon soupire. Le peintre, lui, devra faire vite.'],
-      'foret-temple': ['Suivre la piste jusqu’au temple caché', 'La piste traverse les toiles, puis une cascade, et se perd dans une brume verte.'],
-      'foret-affrontement': ['Libérer les elfes et trouver le passage secret', 'Il mène à la tanière du dragon.'],
+      'bivouac-tenir': ['Tenir le camp jusqu’au bout', 'Il y a des cultistes devant, un jeune dragon au-dessus, et plus grand-chose derrière.'],
+      'altorn-bois': ['Dire la vérité au prince, et partir', 'La piste du dragon s’enfonce sous les arbres, là où les oiseaux se taisent.'],
+      'foret-temple': ['Passer derrière la cascade', 'L’eau cache un temple, et le temple respire une brume verte.'],
+      'temple-prisonniers': ['Parler aux elfes prisonniers', 'La porte est ouverte, et personne n’ose sortir. Bjolnir a quelque chose à leur dire.'],
+      'dortoir-bagarre': ['Régler l’affaire à coups de marteau', 'On a essayé la discrétion. Tout le monde a pu voir ce que cela donnait.'],
+      'foret-affrontement': ['Prendre le passage secret', 'Il part de la chambre, et il descend vers le dragon.'],
       'foret-retour': ['Abattre le dragon vert', 'Neronvein et la bête gardent la caverne. Aucun des deux ne doit s’échapper.'],
+      'arbre-altorn': ['Annoncer la nouvelle au village', 'Le dragon est mort. Il reste à le dire à ceux qui n’osent plus l’espérer.'],
       'thay-conseil': ['Peser l’invitation de Thay', 'Même Szass Tam craint ce qui vient.'],
       'resolve-council-session': ['Compter les alliés du Clan', 'Qui se lèvera, le moment venu ?'],
       'simulate-finale': ['Imaginer la bataille finale', 'Le conteur baisse la voix : voici ce qui pourrait arriver.'],
@@ -9191,37 +9239,127 @@
         fail: ['Un silence autour de la table', 'Le Clan sort la tête un peu trop tôt. On repousse des sièges, quelqu’un tousse. La proposition est retenue, mais Taern se demande tout haut à qui le Conseil confie ses affaires.'],
         react: 'Bjolnir aurait préféré une sépulture.' },
       // ── Chapitre 15
+      { room: 'forest_bivouac', id: 'ex-palissade', prefer: 'bjolnir', check: ['wis', 'survival', 12], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Fortifier le camp',
+        title: 'Mettre tout le monde d’accord sur le camp', detail: 'Les uns veulent une tente et des étoiles, les autres une tour de guet.',
+        win: ['Un camp pour tous les goûts', 'On fait les deux, voilà tout. La tente se dresse au milieu, la palissade autour, la tour par-dessus, et ceux qui voulaient regarder les étoiles montent la garde tout en haut. Ce sont même eux qui voient bouger l’herbe les premiers.'],
+        fail: ['Une palissade, et un grand trou', 'Chacun construit son camp, et les deux moitiés ne se rejoignent pas. Au milieu de la palissade, il reste un trou assez large pour une charrette. On se promet de s’en occuper le lendemain matin.'],
+        react: 'Ellyjobell, elle, a très bien choisi son buisson.' },
+      { room: 'forest_bivouac', id: 'ex-embuscade', prefer: 'darrin', check: ['cha', null, 14, 'attack'], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Frapper les premiers',
+        title: 'Attaquer avant d’être attaqués', detail: 'Les cultistes rampent encore. Darrin a déjà les mains qui chauffent.',
+        win: ['L’embuscade change de camp', 'Les cultistes rampent vers un camp endormi, et c’est le camp qui leur tombe dessus. La foudre éclate, le feu suit, et quelque chose explose qui n’était peut-être pas prévu. Ils étaient venus surprendre. C’est assez vexant.'],
+        fail: ['Une surprise pour tout le monde', 'Le sort part un battement de cœur trop tôt. Tout s’allume : l’herbe, la tente, la nuit. Les cultistes se relèvent en hurlant, le jeune dragon aussi, et l’on se regarde un instant de part et d’autre, très bien éclairés.'],
+        react: 'Bjolnir signale que des gens dormaient dans cette tente.' },
+      { room: 'misty_forest_chronicle', id: 'ex-ruines', prefer: 'darrin', check: ['int', 'investigation', 12], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Lire les traces',
+        title: 'Examiner les ruines d’Altorn', detail: 'Un dragon est passé. Il reste à comprendre ce qu’il voulait.',
+        win: ['Un voleur qui ne vole rien', 'On marche de maison en maison, et l’on compte. Il manque des toits, il manque des gens, et il ne manque pas une pièce. Ce dragon n’est pas venu chercher de l’or. Mais il savait où frapper, et il faut bien que quelqu’un le lui ait dit.'],
+        fail: ['Des traces bien piétinées', 'On cherche des traces, et l’on en trouve beaucoup : ce sont surtout les siennes. Il faut tout recommencer, sous les yeux de villageois qui voudraient qu’on les laisse pleurer. On finit par comprendre que rien n’a été volé, et que c’est bien le plus inquiétant.'],
+        react: 'Kairon, lui, n’examine pas les ruines. Il examine Galin.' },
       { room: 'misty_forest_chronicle', id: 'ex-corbeau', actor: 'ellyjobell', check: ['int', 'nature', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Interroger le corbeau de Galin', detail: 'Le gardien évite les questions. Son corbeau, lui, regarde Ellyjobell avec insistance.',
-        win: ['L’oiseau a tout vu', 'Ellyjobell tend le bras; le corbeau s’y pose. Il raconte à sa façon le grand vert, le masque, et son maître qui parlait. Galin a rencontré le dragon.'],
+        win: ['L’oiseau a tout vu', 'Ellyjobell tend le bras; le corbeau s’y pose. Il raconte à sa façon le grand vert, et son maître qui lui parlait. Galin a rencontré le dragon.'],
         fail: ['Un corbeau difficile à suivre', 'L’oiseau parle par morceaux, et trop fort. Ellyjobell finit par comprendre que Galin a rencontré le dragon. Galin, de loin, a compris aussi.'] },
       { room: 'misty_forest_chronicle', id: 'ex-galin', actor: 'kairon', after: 'ex-corbeau', check: ['cha', 'intimidation', 14], gain: { councilReputation: { enclave: 1 } }, cost: { moraleGroupe: -1 },
         title: 'Confronter Galin', detail: 'Kairon ferme la porte derrière lui. Il sait déjà la réponse.',
-        win: ['L’aveu du gardien', 'Kairon ne crie pas. Il répète ce que le corbeau a vu, et attend. Galin s’effondre : il a livré l’emplacement d’autres villages pour sauver le sien.'],
-        fail: ['Un aveu, et des cris', 'Galin nie, s’emporte, puis avoue enfin avoir livré d’autres villages pour sauver le sien. Tout Altorn a entendu. Certains pleurent encore quand le Clan repart.'],
+        win: ['L’aveu du gardien', 'Kairon ne crie pas. Il répète ce que le corbeau a vu, et attend, et ce qu’il fait en attendant, on préfère ne pas le raconter. Galin s’effondre : il a livré l’emplacement d’autres villages pour sauver le sien. Le dragon n’était pas seul, dit-il encore. Un homme masqué marchait avec lui.'],
+        fail: ['Un aveu, et des cris', 'Galin nie, s’emporte, et Kairon insiste, plus qu’il ne faudrait. L’homme finit par avouer : il a livré d’autres villages pour sauver le sien, et un inconnu masqué accompagnait le dragon. Dehors, on a entendu crier, et l’on commence à regarder la porte.'],
         react: 'Ellyjobell a emmené le corbeau dehors, pour qu’il n’entende pas.' },
-      { room: 'misty_forest_chronicle', id: 'ex-vieille-femme', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Soulever le tronc',
+      { room: 'tangled_woods', id: 'ex-vieille-femme', actor: 'bjolnir', check: ['str', 'athletics', 14], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Soulever le tronc',
         title: 'Libérer la vieille femme sous l’arbre', detail: 'Un appel dans les bois. Un tronc énorme. Bjolnir crache dans ses mains.',
-        win: ['Le tronc se lève', 'Bjolnir glisse l’épaule sous l’écorce et pousse. L’arbre bascule. La vieille femme se relève, époussette sa robe et remet au Clan des amulettes contre les yeux du dragon.'],
-        fail: ['Un arbre têtu', 'Le tronc retombe une fois, et Bjolnir avec lui. Il faut s’y mettre à plusieurs. La vieille femme donne tout de même ses amulettes, avec un conseil sur la façon de plier les genoux.'] },
+        win: ['Le tronc se lève', 'Bjolnir glisse l’épaule sous l’écorce et pousse. L’arbre bascule. La vieille femme se relève, époussette sa robe de druide et remet au Clan des amulettes : ceux qui les portent, dit-elle, les bêtes du dragon ne les voient pas.'],
+        fail: ['Un arbre têtu', 'Le tronc retombe une fois, et Bjolnir avec lui. Il faut s’y mettre à plusieurs. La vieille druide donne tout de même ses amulettes, qui cachent leur porteur aux bêtes du dragon, avec un conseil sur la façon de plier les genoux.'],
+        react: 'Ellyjobell présente ses excuses à l’arbre.' },
+      { room: 'tangled_woods', id: 'ex-ames', actor: 'ellyjobell', requires: ['bjolnir'], check: ['cha', 'persuasion', 10], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Défendre l’âme des animaux',
+        title: 'Trancher la question de l’âme des animaux', detail: 'Quelqu’un a dit que les bêtes n’en avaient pas. Il l’a dit devant Ellyjobell.',
+        win: ['Un débat vite refermé', 'Ellyjobell pose une question, Bjolnir en pose une autre, et l’on n’entend plus que les toiles qui gouttent. Personne ne trouve rien à répondre. Les bêtes ont une âme, l’affaire est entendue, et le débat a duré moins longtemps qu’une pomme.'],
+        fail: ['Un débat qui fait trembler les fils', 'Ellyjobell répond, Bjolnir répond plus fort, et bientôt tout le monde a raison en même temps. Ils finissent par l’emporter, car on ne trouve rien à leur opposer. Mais les fils ont tremblé, et quelque chose, au loin, sait maintenant qu’ils ont une opinion.'],
+        react: 'Kairon ouvre la bouche, regarde Bjolnir, et la referme.' },
+      { room: 'tangled_woods', id: 'ex-toiles', prefer: 'malar', check: ['dex', 'acrobatics', 14], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Franchir les toiles',
+        title: 'Traverser les toiles sans toucher un fil', detail: 'Les fils les plus droits servent d’alarme. Tous les autres collent.',
+        win: ['Une danse entre les fils', 'On passe un par un. On se plie, on saute, on roule, et quelqu’un traverse même sur les mains, sans qu’on lui ait rien demandé. Pas un fil ne tremble. De l’autre côté, on entend gronder de l’eau.'],
+        fail: ['Collés les uns aux autres', 'On se plie, on saute, et l’on reste collé. Il faut tirer le premier, puis celui qui tirait le premier. Un fil vibre, longtemps, et s’en va prévenir quelqu’un. Quand on se retrouve enfin de l’autre côté, on a des toiles jusque dans les bottes, et l’on entend gronder de l’eau.'],
+        react: 'Bjolnir préfère ne pas raconter comment son armure est passée.' },
       // ── Chapitre 16
       { room: 'neronvein_chronicle', id: 'ex-sentinelles', actor: 'malar', check: ['dex', 'stealth', 18], gain: { chaos: -1 }, cost: { chaos: 1 },
         title: 'Neutraliser les sentinelles', detail: 'Elles regardent la cascade. Malar est déjà derrière.',
-        win: ['Aucune n’a crié', 'Une cape traverse la brume. Une sentinelle s’assoit, puis une autre, sans un bruit. Quand le reste du Clan passe la cascade, Malar essuie sa rapière et désigne l’entrée.'],
-        fail: ['Un cri, un seul', 'Malar en couche trois. La quatrième a le temps d’appeler. L’écho se perd dans le bruit de l’eau, peut-être.'] },
+        win: ['Aucune n’a crié', 'Une cape traverse la brume. Une sentinelle s’assoit, puis une autre, sans un bruit. Quand le reste du Clan arrive, Malar essuie sa rapière. Il en a gardé une en vie, pour la conversation.'],
+        fail: ['Un cri, un seul', 'Malar en couche trois. La quatrième a le temps d’appeler, et l’écho se perd dans le bruit de l’eau, peut-être. La cinquième lève les mains : elle veut bien parler.'] },
+      { room: 'neronvein_chronicle', id: 'ex-botaniste', prefer: 'bjolnir', after: 'ex-sentinelles', check: ['wis', 'insight', 12], gain: { councilReputation: { enclave: 1 } }, cost: { moraleGroupe: -1 }, label: 'Savoir si l’homme dit vrai',
+        title: 'Décider du sort du botaniste', detail: 'Le prisonnier de Malar jure qu’il ne s’occupe que des plantes.',
+        win: ['Un homme qui aime les arbres', 'Il parle de la forêt avant de parler de lui, et c’est ce qui décide tout le monde. Le maître des lieux se nomme Neronvein, dit-il; il y a des cultistes, des géants, et des elfes enfermés. Il ne sait pas se battre, mais quand les bois seront libres, il saura les soigner. On lui ouvre le passage, et il file entre les arbres.'],
+        fail: ['Un prisonnier que l’on croit à moitié', 'On lui fait tout répéter, et il s’embrouille, car il tremble. Le maître des lieux se nomme Neronvein; il y a des cultistes, des géants, et des elfes enfermés. On finit par le laisser partir. Il court très vite pour un innocent, et l’on y pense encore un bon moment.'],
+        react: 'Kairon range ses questions, une par une.' },
       { room: 'neronvein_chronicle', id: 'ex-eldath', actor: 'bjolnir', check: ['wis', 'religion', 11], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 },
-        title: 'Nettoyer la statue d’Eldath', detail: 'La déesse de Bjolnir, oubliée sous la vase, au milieu d’un temple ennemi.',
-        win: ['Le regard d’Eldath', 'Bjolnir retire la mousse, une poignée après l’autre. Quand le visage apparaît, une paix profonde lui remplit la poitrine. Eldath l’a vu.'],
+        title: 'Nettoyer la statue d’Eldath', detail: 'La déesse de Bjolnir, oubliée sous la crasse, au milieu d’un temple ennemi.',
+        win: ['Le regard d’Eldath', 'Bjolnir retire la crasse, une poignée après l’autre. Quand le visage apparaît, une paix profonde lui remplit la poitrine. Eldath l’a vu.'],
         fail: ['Une prière distraite', 'Bjolnir frotte vite, l’oreille tendue vers les pas des gardes. Le visage de la déesse apparaît à demi. Il repart béni, mais avec le sentiment d’avoir bâclé.'],
         react: 'Personne ne plaisante. C’est assez rare pour qu’on le remarque.' },
+      { room: 'neronvein_chronicle', id: 'ex-communion', actor: 'darrin', after: 'ex-eldath', check: ['int', 'arcana', 13], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Écouter la statue',
+        title: 'Communier avec Eldath', detail: 'Bjolnir a nettoyé la statue. Darrin pose la main dessus à son tour.',
+        win: ['Ce que garde la déesse', 'Darrin pose la main sur la pierre, et pour une fois, il ne dit rien. Quand il la retire, il est un peu pâle. Cette statue n’est pas un ornement, explique-t-il. On l’a placée là pour sceller quelque chose, et ce quelque chose vient d’un autre plan.'],
+        fail: ['Une réponse en plusieurs morceaux', 'Darrin pose la main sur la pierre, et tout arrive en même temps : de l’eau, du froid, une voix qu’il ne peut pas suivre. Il recule, trempé jusqu’aux coudes. La statue a scellé quelque chose venu d’un autre plan, dit-il. Quant à savoir si elle le scelle encore, il préférerait ne pas répondre.'],
+        react: 'Bjolnir a surtout retenu que la déesse parlait à Darrin.' },
       { room: 'neronvein_chronicle', id: 'ex-ettins', actor: 'darrin', check: ['cha', 'deception', 15], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Une illusion pour six têtes',
         title: 'Tromper les trois ettins', detail: 'Trois géants, six têtes, et déjà une dispute. Darrin n’a qu’à souffler sur les braises.',
         win: ['Six têtes, aucun accord', 'L’illusion de Darrin murmure une insulte à l’oreille de la quatrième tête. La dispute devient générale. Le Clan passe derrière, sur la pointe des pieds.'],
         fail: ['Une illusion un peu pâle', 'La sixième tête trouve la chose bizarre. Le temps qu’elle convainque les cinq autres, le Clan est passé, mais les ettins cherchent maintenant quelqu’un.'] },
-      { room: 'neronvein_chronicle', id: 'ex-souris', actor: 'ellyjobell', check: ['dex', 'stealth', 12], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
+      { room: 'cult_dormitory', id: 'ex-souris', actor: 'ellyjobell', check: ['dex', 'stealth', 12], gain: { moraleGroupe: 1 }, cost: { chaos: 1 },
         title: 'Devenir une souris pour couvrir le vacarme', detail: 'Bjolnir vient de cogner un lit avec son marteau. Quelqu’un se réveille.',
-        win: ['Ce n’était qu’une souris', 'Kairon imite un plat qui tombe; une petite souris traverse la pièce en courant, l’air coupable. Le cultiste grogne, se retourne et se rendort.'],
-        fail: ['Une souris très poursuivie', 'Le cultiste déteste les souris. Ellyjobell court sous trois lits avant de lui échapper. Le Clan retrouve l’équipement des elfes, mais plus personne ne dort vraiment.'] }
+        win: ['Ce n’était qu’une souris', 'Une illusion de Kairon fait tomber toute une vaisselle dans le noir, et une petite souris traverse la pièce en courant, l’air coupable. Le cultiste grogne, se retourne et se rendort.'],
+        fail: ['Une souris très poursuivie', 'Une illusion de Kairon fait tomber toute une vaisselle dans le noir, et une petite souris traverse la pièce. Mais le cultiste déteste les souris. Ellyjobell court sous trois lits avant de lui échapper. Le Clan gagne le couloir, et plus personne ne dort vraiment.'],
+        react: 'Bjolnir tient son marteau à deux mains jusqu’au bout du couloir.' },
+      { room: 'cult_dormitory', id: 'ex-materiel', prefer: 'malar', check: ['dex', 'sleightOfHand', 14], gain: { moraleGroupe: 1 }, cost: { chaos: 1 }, label: 'Emporter le matériel sans bruit',
+        title: 'Rendre leurs armes aux elfes', detail: 'Tout est au bout du couloir. Il suffit de le prendre, et de disparaître avec.',
+        win: ['Un déménagement très discret', 'On en discute longuement, puis les plus furtifs y vont pendant que les autres discutent encore. Ils prennent tout et s’évanouissent avec. L’instant d’après, ils reparaissent au milieu des prisonniers. Les elfes s’arment et s’enfuient. Un mage et un chevalier restent, car ils ont un compte à régler ici.'],
+        fail: ['Une épée tombe, puis toutes les autres', 'On en discute longuement, et l’on aurait dû discuter aussi de qui porterait quoi. Une épée glisse, puis tout le tas. Les plus furtifs ramassent à pleins bras et disparaissent juste avant que la porte s’ouvre. Les elfes s’arment et s’enfuient. Un mage et un chevalier restent, car ils ont un compte à régler ici.'] },
+      { room: 'cult_dormitory', id: 'ex-imposture', prefer: 'kairon', after: 'ex-materiel', check: ['cha', 'deception', 18], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Passer pour des cultistes',
+        title: 'Se mêler aux cultistes', detail: 'Il suffit d’avoir l’air méchant, et d’avancer comme si l’on était chez soi.',
+        win: ['Presque de vrais cultistes', 'On avance l’air méchant, et cela marche. On salue, on grogne, on traverse la moitié de la salle. Puis quelqu’un demande au chevalier elfe depuis combien de temps il sert la reine des dragons, et le chevalier elfe répond franchement.'],
+        fail: ['Un échec royal', 'On avance l’air méchant. Mais un chevalier elfe marche au milieu du groupe, très droit, et le mage a encore les poignets marqués par ses liens. Les cultistes les regardent passer. Il s’écoule un temps assez long. Puis tout le monde tire son épée.'],
+        react: 'Malar, lui, était déjà de l’autre côté de la salle.' },
+      { room: 'neronvein_chamber', id: 'ex-journal', actor: 'ellyjobell', check: ['int', 'investigation', 12], gain: { councilReputation: { harpers: 1 } }, cost: { chaos: 1 },
+        title: 'Lire le journal de Neronvein', detail: 'Un prince qui écrit le soir a toujours quelque chose à cacher.',
+        win: ['Un masque déjà parti', 'Ellyjobell tourne les pages avec soin. Le masque attendait au puits du dragon, écrit Neronvein, et il a été envoyé à Severin. Plus loin, il ne parle presque plus de Tiamat. Il existe, écrit-il, de plus grandes puissances derrière la porte.'],
+        fail: ['Des pages lues trop vite', 'Ellyjobell lit vite, car elle croit entendre des pas. Elle saute des pages, revient, en déchire une. Elle est sûre d’une chose : le masque est parti chez Severin. Et d’une autre, qu’elle préférerait avoir mal lue : il y aurait de plus grandes puissances que Tiamat, derrière la porte.'],
+        react: 'On voudrait savoir de quelle porte il s’agit. Personne ne se dépêche de le demander.' },
+      { room: 'neronvein_chamber', id: 'ex-coffre', actor: 'malar', check: ['dex', 'sleightOfHand', 15], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Désamorcer le coffre',
+        title: 'Ouvrir le coffre piégé', detail: 'Malar a vu le piège. Il a vu aussi le poids du coffre.',
+        win: ['Un partage à la manière de Malar', 'Un fil, une lame, un souffle : le piège s’endort. Malar ouvre, regarde, et ses poches deviennent un peu plus lourdes. Puis il s’écarte avec un beau sourire, et laisse à Darrin le soin de chercher les objets magiques.'],
+        fail: ['Un coffre qui se défend', 'Le piège part, Malar aussi, et c’est lui qui va le plus vite. Il jure, recommence, ouvre enfin. On s’inquiète pour sa main. Elle va très bien : elle est déjà au fond du coffre. Darrin n’a plus qu’à chercher la magie là où il reste de la place.'],
+        react: 'Darrin le remercie de lui avoir laissé le plus intéressant.' },
+      { room: 'neronvein_chamber', id: 'ex-obsidienne', prefer: 'kairon', check: ['int', 'arcana', 13], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Déchiffrer l’infernal',
+        title: 'Comprendre la pierre d’obsidienne', detail: 'Des caractères infernaux y sont gravés, et ils ont l’air frais.',
+        win: ['Une pierre qui porte la voix', 'On tourne la pierre à la lumière, et les lettres se mettent en ordre. Elle sert à parler de loin à quelqu’un. À qui, elle ne le dit pas. On l’enveloppe dans trois épaisseurs de tissu, et l’on chuchote autour d’elle jusqu’au soir.'],
+        fail: ['Une pierre qui écoute', 'On lit les lettres à voix haute, ce qui n’était pas la meilleure idée. C’est une pierre de communication, et l’on se demande aussitôt si quelqu’un, de l’autre côté, vient d’entendre tout ce que le Clan pense de lui.'],
+        react: 'Darrin l’examine à son tour, et confirme qu’elle est noire.' },
+      // ── Chapitre 17
+      { room: 'neronvein_battle', id: 'ex-serviteurs', prefer: 'malar', check: ['dex', null, 14, 'attack'], gain: { moraleGroupe: 1 }, injury: true, label: 'Repousser les serviteurs',
+        title: 'Tenir les serviteurs à distance', detail: 'Ils arrivent des deux côtés, et le dragon n’a pas encore soufflé.',
+        win: ['Un cercle autour du Clan', 'Les serviteurs de Neronvein surgissent de partout, petits, rapides, et bien trop nombreux. On se met dos à dos. Ils trouvent des lames à gauche, des sorts à droite, et aucun passage au milieu. Quand ils reculent, il ne reste que deux ennemis à regarder, et ce sont les pires.'],
+        fail: ['Débordés des deux côtés', 'Les serviteurs de Neronvein surgissent de partout, petits, rapides, et bien trop nombreux. On se met dos à dos un instant trop tard, et une lame trouve le vide entre deux compagnons. On les repousse, mais le dragon a eu tout le temps de choisir sa cible.'] },
+      { room: 'neronvein_battle', id: 'ex-prince', whatIf: true, prefer: 'bjolnir', check: ['cha', 'persuasion', 17], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1 }, label: 'Parler au fils de Melandrach',
+        title: 'Parler à Neronvein de son père', detail: 'Quelque part, un roi a perdu un fils. Il est là, et il tient une épée.',
+        win: ['Un silence, au milieu du mépris', 'Neronvein riait. Il ne rit plus. Pendant un instant, il n’y a dans cette caverne qu’un fils à qui l’on parle de son père. Puis le dragon gronde derrière lui, et l’instant est passé. Mais sa main hésite un peu quand il lève l’épée.'],
+        fail: ['Un nom qu’il ne fallait pas dire', 'Au nom de Melandrach, Neronvein crache par terre. Il a quitté ce trône, ces arbres et ce père, et il compte bien les voir brûler tous les trois. Le dragon, derrière lui, trouve que l’on a assez parlé.'] },
+      { room: 'reborn_tree', id: 'ex-pillage', prefer: 'malar', check: ['int', 'investigation', 11], gain: { moraleGroupe: 1 }, cost: { councilReputation: { enclave: -1 } }, label: 'Fouiller sans perdre de temps',
+        title: 'Piller la caverne, indécemment', detail: 'Il y a un temps pour le recueillement. Ce sera un peu plus tard.',
+        win: ['Des sacs bien remplis', 'On soulève des pierres, on retourne des coffres, on se passe les pièces de main en main. Le Clan ne laisse derrière lui que ce qui était trop lourd, et encore, il a fallu en discuter. L’arbre regarde tout cela sans rien dire.'],
+        fail: ['Des pillards sous les pierres', 'On fouille trop vite, et une pierre roule, puis dix. Le Clan ressort à quatre pattes, des pièces plein les bottes. Dans la forêt, on en parlera, et pas toujours comme il faudrait : les sauveurs d’Altorn, dira-t-on, sonnaient beaucoup en marchant.'],
+        react: 'Ellyjobell remplit ses poches en expliquant que la nature reprend ses droits.' },
+      { room: 'reborn_tree', id: 'ex-epee', prefer: 'darrin', check: ['int', 'arcana', 14], gain: { councilReputation: { lords: 1 } }, cost: { chaos: 1 }, label: 'Sonder la magie de l’épée',
+        title: 'Examiner l’épée de Neronvein', detail: 'Son maître est mort, et le dragon aussi. Elle, on ne sait pas.',
+        win: ['Une lame qui se souvient du dragon', 'On la tourne, on l’écoute, on la compare à ce que l’on sait des dragons. Cette épée est liée au pouvoir de la bête, et la mort de la bête n’y a rien changé. On la roule dans une cape, et l’on se dit qu’un roi saura peut-être quoi en faire.'],
+        fail: ['Une lame de mauvaise humeur', 'On la prend par la poignée, ce qu’elle n’apprécie pas. Une odeur de marais emplit la caverne, et l’on passe un moment à tousser. Elle est liée au pouvoir du dragon, voilà une chose établie. On la roule dans une cape, et personne ne veut porter la cape.'],
+        react: 'Kairon propose de la garder, au cas où. On la confie à quelqu’un d’autre.' },
+      { room: 'thay_invitation', id: 'ex-melandrach', prefer: 'bjolnir', check: ['cha', 'persuasion', 15], gain: { councilReputation: { lords: 1 } }, cost: { councilReputation: { lords: -1 } }, label: 'Demander à un roi de s’incliner',
+        title: 'Obtenir les excuses de Melandrach', detail: 'Les dragons veulent que le roi des elfes courbe la tête. Il faut trouver comment le dire.',
+        win: ['Un roi accepte, à une condition', 'On lui parle du Dracorage, des masques, et de ce qui viendra si personne ne cède. Melandrach écoute jusqu’au bout. Il s’inclinera devant les dragons, dit-il, pourvu que le roi des nains s’incline aussi. Puis il tend la main vers l’épée de Neronvein, et la garde.'],
+        fail: ['Un oui du bout des lèvres', 'On a préparé de belles phrases, et quelqu’un commence par la dernière. Melandrach regarde longtemps l’épée de Neronvein. Il s’inclinera, dit-il enfin, si le roi des nains s’incline aussi. Il prend l’épée, et l’audience est terminée.'],
+        react: 'Ellyjobell se demande déjà qui ira l’annoncer au roi des nains.' },
+      { room: 'thay_invitation', id: 'ex-islabus', actor: 'darrin', check: ['wis', 'insight', 12], gain: { councilReputation: { harpers: 1 } }, cost: { moraleGroupe: -1 }, label: 'Savoir si le maître dit vrai',
+        title: 'Écouter Islabus, son ancien maître', detail: 'Darrin l’a connu avant la robe rouge.',
+        win: ['La peur d’une liche', 'Islabus Gloomward a changé de robe, mais pas de façon d’annoncer les mauvaises nouvelles, et Darrin la reconnaît. Szass Tam a peur de Tiamat, dit le mage, et de ce qui se cache derrière elle. Son ancien élève le regarde, et sait qu’il ne ment pas. Il aurait préféré.'],
+        fail: ['Un maître difficile à lire', 'Islabus Gloomward explique que Szass Tam a peur de Tiamat, et de ce qui se cache derrière elle. Prévient-il, ou récite-t-il ? Darrin n’arrive pas à trancher. Il redevient un élève, un instant, celui qui n’osait pas faire répéter la leçon.'],
+        react: 'Kairon trouve que le rouge lui va bien.' }
     ];
 
     // Épreuves finales des scènes : un seul dé, aidé par les exploits réussis (+2 chacun, +4 au plus).
@@ -9241,9 +9379,18 @@
       'promesses-confrerie': { prefer: 'kairon', check: ['cha', 'persuasion', 14], label: 'Mettre tout le monde d’accord', supports: ['ex-marfulb', 'ex-bateau'], cost: { moraleGroupe: -1 },
         failTitle: 'Un accord à l’usure',
         fail: 'Maccath et Marfulb parlent en même temps, longtemps, et chacun reprend depuis le début dès que l’autre respire. Quand le Clan propose enfin que le crapaud rejoigne la confrérie, avec les livres, on lui dit oui surtout pour pouvoir dormir. Le retour vers Waterdeep est calme. Personne, à bord, n’a plus envie de parler.' },
-      'foret-retour': { prefer: 'darrin', check: ['cha', null, 17, 'attack'], label: 'Abattre le dragon en fuite', supports: ['ex-eldath', 'ex-sentinelles', 'ex-ettins', 'ex-souris'],
+      'bivouac-tenir': { prefer: 'ellyjobell', check: ['con', null, 13], label: 'Rester debout', supports: ['ex-palissade', 'ex-embuscade'],
+        failTitle: 'Une victoire à genoux',
+        fail: 'La foudre tombe, le feu roule, et le jeune dragon bleu crache au milieu de tout cela. Les compagnons s’écroulent l’un après l’autre. Ellyjobell tient plus longtemps que tout le monde, et quand le dernier cultiste s’effondre, elle finit à genoux, une main dans l’herbe. On a gagné. Il faut un moment pour s’en apercevoir. Au matin, la route d’Altorn paraît beaucoup plus longue.' },
+      'temple-prisonniers': { prefer: 'bjolnir', check: ['cha', 'persuasion', 15], label: 'Donner du courage aux elfes', supports: ['ex-sentinelles', 'ex-botaniste', 'ex-communion', 'ex-ettins'], cost: { moraleGroupe: -1 },
+        failTitle: 'Un discours un peu long',
+        fail: 'La porte est ouverte, et des elfes sont assis derrière. Bjolnir commence par Verdure, continue par la grotte, s’attarde sur l’iceberg, et perd tout le monde quelque part en chemin. Un elfe lève la main pour demander où est la sortie. Finalement, ils veulent bien s’enfuir, et même surveiller la porte. Mais leurs armes sont au nord, chez les cultistes. Le Clan repart les chercher, et contourne une seconde fois les ettins.' },
+      'dortoir-bagarre': { prefer: 'bjolnir', check: ['str', null, 15, 'attack'], label: 'Mener la bagarre', supports: ['ex-souris', 'ex-materiel', 'ex-imposture'],
+        failTitle: 'Une bagarre qui commence mal',
+        fail: 'Évidemment, cela finit en bagarre, et elle commence mal. La longue épée de la cheffe trouve sa cible avant que le premier lit soit tombé. Le mage et le chevalier elfes viennent à la rescousse, le Clan cogne, et il ne reste bientôt que deux cultistes pour répondre aux questions. Neronvein est le fils du roi Melandrach, disent-ils, et son masque a quitté les lieux. Mais un passage secret relie sa chambre à la tanière du dragon.' },
+      'foret-retour': { prefer: 'darrin', check: ['cha', null, 17, 'attack'], label: 'Abattre le dragon en fuite', supports: ['ex-eldath', 'ex-obsidienne', 'ex-serviteurs', 'ex-prince'],
         failTitle: 'Le dragon vert tombe sur ses vainqueurs',
-        fail: 'Neronvein succombe à un sort du dragon lui-même. La bête se retourne une dernière fois avant de fuir, et ses griffes trouvent leur cible. Les sorts l’abattent en plein élan. La caverne s’effondre; l’arbre qui reprend vie protège les survivants. Il faut les porter jusqu’au village elfe pour annoncer que la menace est tombée.' },
+        fail: 'Neronvein succombe à un sort du dragon lui-même. La bête se retourne une dernière fois avant de fuir, et ses griffes trouvent leur cible. Les sorts l’abattent en plein élan, et la caverne se met à tomber avec elle. On traîne le blessé à l’écart, on se couche sur lui, on attend les pierres. Dans le noir, derrière les compagnons, un vieil arbre que l’on croyait mort remue ses racines.' },
       'skyreach-rezmir': { supports: ['ex-kobolds-cumulus', 'ex-boules-de-feu'] },
       'naerytar-caisses-chronique': { supports: ['ex-marais', 'naerytar-reco', 'naerytar-piste', 'naerytar-heron'] }
     };
@@ -9265,7 +9412,19 @@
       { room: 'iceberg_promises', id: 'whatif-marfulb', goto: 'second_council', prefer: 'kairon', check: ['cha', 'persuasion', 16], gain: { moraleGroupe: 1 }, cost: { councilReputation: { lords: -1 } }, label: 'Faire accepter le partage à Maccath',
         title: 'Laisser les archives à Marfulb', detail: 'Il connaît la place de chaque page. À Waterdeep, on les perdrait.',
         win: ['Le bibliothécaire de l’iceberg', 'Maccath proteste, puis elle voit les étagères. Elle repartira avec ses notes, et reviendra lire quand elle voudra, à condition de rendre chaque livre à sa place. Marfulb a déjà rédigé le règlement.'],
-        fail: ['Une magicienne aux mains vides', 'Maccath repart sans ses livres, et ne le pardonne à personne. Elle tiendra parole devant le Conseil, car elle l’a donnée, mais elle racontera aussi cette histoire-là.'] }
+        fail: ['Une magicienne aux mains vides', 'Maccath repart sans ses livres, et ne le pardonne à personne. Elle tiendra parole devant le Conseil, car elle l’a donnée, mais elle racontera aussi cette histoire-là.'] },
+      { room: 'forest_bivouac', id: 'whatif-dragonneau', goto: 'misty_forest_chronicle', prefer: 'bjolnir', check: ['wis', 'animalHandling', 15], gain: { moraleGroupe: 1 }, cost: { moraleGroupe: -1, chaos: 1 }, label: 'Apprivoiser un jeune dragon bleu',
+        title: 'Offrir à souper au jeune dragon bleu', detail: 'Il est petit, il est de mauvaise humeur, et Bjolnir n’a jamais su passer devant un petit dragon.',
+        win: ['Le dragonneau change d’avis', 'On s’avance les mains vides, ou presque : elles tiennent un gros morceau de viande. Le jeune dragon renifle, regarde les cultistes qui le poussent en avant, regarde la viande, et se retourne contre ceux qui poussent. Ils ne s’attardent pas. Lui non plus, d’ailleurs : il s’envole, tout seul, et le ventre plein. À l’aube, le Clan prend la route d’Altorn.'],
+        fail: ['Il a pris la viande, puis la manche', 'On s’avance avec un gros morceau de viande. Le jeune dragon prend la viande, puis il prend la manche, puis il souffle. On se bat jusqu’au matin, sans plan et presque sans palissade, et les cultistes finissent par lâcher prise. Sur la route d’Altorn, personne ne parle plus d’adoption.'] },
+      { room: 'misty_forest_chronicle', id: 'whatif-secret', goto: 'tangled_woods', after: 'ex-galin', prefer: 'ellyjobell', check: ['cha', 'deception', 13], gain: { moraleGroupe: 1 }, cost: { councilReputation: { enclave: -1 } }, label: 'Se taire sans se trahir',
+        title: 'Garder le secret de Galin', detail: 'Il a trahi pour sauver les siens. Faut-il vraiment que tout Altorn le sache ?',
+        win: ['Un silence que l’on emporte', 'Le Clan ne dit rien au prince, et Galin comprend. Il ne remercie pas. Il hoche la tête, une fois, comme un homme à qui l’on vient de rendre quelque chose de très lourd. Le corbeau se tait aussi. On s’enfonce sous les arbres avec un secret de plus, et l’on marche un peu moins vite.'],
+        fail: ['Un secret mal gardé', 'Le Clan ne dit rien au prince, mais il le dit mal. On se regarde trop, on répond trop vite, et le prince comprend qu’on lui cache quelque chose. Altorn l’apprendra, et d’une autre bouche. On s’enfonce sous les arbres sans se retourner.'] },
+      { room: 'cult_dormitory', id: 'whatif-dortoir', goto: 'neronvein_chamber', prefer: 'malar', check: ['dex', 'sleightOfHand', 15], gain: { chaos: -1 }, cost: { chaos: 1 }, label: 'Fermer sans réveiller',
+        title: 'Enfermer les cultistes dans leur dortoir', detail: 'La moitié dort déjà. Il suffirait de fermer à clé.',
+        win: ['Le Clan ferme la porte', 'On tourne la clé, doucement, puis on la garde. De l’autre côté, la moitié des cultistes dort, et l’autre moitié n’a rien remarqué. L’un d’eux finit par parler à travers le bois : il veut bien dire que Neronvein est un prince elfe, et qu’un passage secret part de sa chambre, si on le laisse finir sa nuit. Les elfes montent la garde devant la porte, et le Clan prend le couloir du sud.'],
+        fail: ['Une clé dans la mauvaise serrure', 'La clé tourne, grince et casse. De l’autre côté, on essaie la poignée, puis l’épaule, puis la hache. Le Clan pousse un coffre contre la porte et court. Au tournant, il renverse un cultiste qui arrivait en sens inverse, et qui explique le passage secret beaucoup plus vite que prévu.'] }
     ];
 
     const checkFrom = ([ability, skillKey, dc, kind = 'ability'], label) => ({ ability, skillKey, dc, kind, ...(label ? { label } : {}) });
@@ -9319,16 +9478,16 @@
     const EPITHETS = {
       bjolnir: { 'swift-diplomatie': 'Celui qui parle aux kobolds', 'ex-dragonnets': 'Père de deux dragons', 'ex-gideon': 'Champion d’Elturel', 'skyreach-convaincre': 'L’Ami des géants',
         'skyreach-proteger': 'Défenseur des dragons enchaînés', 'diderius-descendre': 'Le Nain qui ne sait pas mentir', 'ex-coeur-dorc': 'Celui qui se relève', 'ex-mendneth': 'Soigneur de tout ce qui respire',
-        'ex-eldath': 'Le Regard d’Eldath' },
+        'temple-prisonniers': 'La Voix des prisonniers', 'ex-eldath': 'Le Regard d’Eldath' },
       ellyjobell: { 'ex-chevaux': 'Avocate des chevaux', 'ex-sous-sol': 'L’Oreille sous le plancher', 'ex-talis': 'Celle qui n’oublie pas un visage', 'ex-pont': 'Jardinière des ponts',
-        'ex-enfants': 'Celle que les enfants saluent', 'ex-corbeau': 'Confidente des corbeaux', 'ex-souris': 'La Souris qui passait par là' },
+        'ex-enfants': 'Celle que les enfants saluent', 'bivouac-tenir': 'La Dernière debout', 'ex-corbeau': 'Confidente des corbeaux', 'ex-ames': 'Avocate de toutes les bêtes', 'ex-souris': 'La Souris qui passait par là' },
       darrin: { 'swift-magie': 'L’Étincelle sans mode d’emploi', 'ex-epreuve-magie': 'Vainqueur de l’épreuve de magie', 'ex-deux-sorts': 'Emprunteur de parchemins', 'ex-expertise': 'Expert en châteaux',
-        'ex-golem': 'Expert en golems', 'ex-pieuvres': 'Grilleur de calmars', 'ex-ettins': 'Celui qui fâcha six têtes', 'foret-retour': 'Fléau du dragon vert' },
+        'ex-golem': 'Expert en golems', 'ex-pieuvres': 'Grilleur de calmars', 'ex-communion': 'Celui à qui la statue a répondu', 'ex-ettins': 'Celui qui fâcha six têtes', 'foret-retour': 'Fléau du dragon vert' },
       drekthar: { 'swift-force': 'Premier dans la rue', 'duel-campagne': 'Celui qui releva le défi', 'revanche-drekthar': 'Vainqueur de Cyanwrath', 'ex-paris': 'Le Vaincu le mieux payé d’Elturel', 'ex-gargouilles': 'Briseur de pierre' },
       sislay: { 'ex-archerie': 'Celle qui n’attend pas les juges', 'ex-perytons': 'La Flèche qui vide le ciel' },
       kairon: { 'ex-marchand': 'L’Oreille de Parnast', 'ex-trolls': 'Le Voisin des trolls', 'ex-statues': 'Flatteur de statues', 'ex-bassin': 'La Main au-dessus du bassin', 'ex-plaque': 'Ouvreur de toutes les portes',
-        'ex-capuche': 'L’Effroi des villages tranquilles', 'ex-brique': 'Victime de la brique magique', 'ex-galin': 'Celui à qui l’on finit par répondre' },
-      malar: { 'ex-mosaique': 'Celui qui court avant de regarder', 'ex-nursery': 'L’Ombre sur la pointe des pieds', 'ex-kobolds-glace': 'L’Agitateur de l’iceberg', 'ex-sentinelles': 'L’Ombre de la cascade' }
+        'ex-capuche': 'L’Effroi des villages tranquilles', 'ex-brique': 'Victime de la brique magique', 'ex-galin': 'Celui à qui l’on finit par répondre', 'ex-imposture': 'Le Faux Cultiste' },
+      malar: { 'ex-mosaique': 'Celui qui court avant de regarder', 'ex-nursery': 'L’Ombre sur la pointe des pieds', 'ex-kobolds-glace': 'L’Agitateur de l’iceberg', 'ex-sentinelles': 'L’Ombre de la cascade', 'ex-coffre': 'Celui qui compte l’argent tout seul', 'ex-pillage': 'Celui qui sonne en marchant' }
     };
     function currentEpithet(actorId) {
       const own = EPITHETS[actorId] ?? {};
@@ -9464,18 +9623,57 @@
         'ex-taern': ['Taern Hornblade a eu sa réponse. Certains, autour de la table, préféreraient ne pas l’avoir entendue.', null],
         suite: 'Elia n’a pas élevé la voix de toute la séance. Sous ses traits se cache une envoyée des dragons métalliques, et les siens tiennent conseil. Ils veulent entendre le Clan.'
       },
+      forest_bivouac: {
+        'ex-palissade': ['Le camp a trouvé sa forme, avec une tente, une palissade, et des avis partagés.', 'La moitié du Clan tient toujours à sa palissade, et l’autre moitié à ses étoiles.'],
+        'ex-embuscade': ['Les premiers cultistes ont été reçus avec du feu et de la foudre.', 'Dans l’herbe, les cultistes rampent encore, et ne se doutent de rien.'],
+        suite: 'Mais il en vient d’autres, et le jeune dragon bleu prend son élan. Cette fois, il va falloir tenir.'
+      },
       misty_forest_chronicle: {
+        'ex-ruines': ['On a fait le tour des ruines : rien n’a été volé, et le dragon savait où frapper.', 'Personne n’a encore cherché ce que le dragon était venu faire.'],
         'ex-corbeau': ['Le corbeau a parlé : Galin, son maître, a rencontré le dragon.', 'Le corbeau de Galin ne quitte toujours pas Ellyjobell des yeux.'],
         'ex-galin': ['Galin a tout avoué. Pour sauver son village, il en a livré d’autres.', 'Et Galin ignore encore ce que son oiseau vient de raconter.'],
-        'ex-vieille-femme': ['La vieille femme de la forêt est sortie de sous son arbre, et ses amulettes pendent maintenant au cou de chacun.', 'Plus loin sous les arbres, une voix appelle au secours.'],
         suite: 'La piste, elle, s’enfonce sous les arbres, là où l’air verdit et où les oiseaux se taisent.'
       },
+      tangled_woods: {
+        'ex-vieille-femme': ['La vieille druide est sortie de sous son arbre, et ses amulettes pendent maintenant au cou de chacun.', 'Entre les troncs, la vieille femme appelle toujours au secours.'],
+        'ex-ames': ['On ne discute plus de l’âme des bêtes : elles en ont une.', 'Quelqu’un prétend encore que les bêtes n’ont pas d’âme, et Ellyjobell s’est retournée.'],
+        'ex-toiles': ['Les toiles sont derrière, et l’on entend gronder une cascade.', 'Devant, les toiles barrent toujours le chemin, et leurs fils n’attendent qu’un faux pas.'],
+        suite: 'Tous ces fils mènent quelque part, et l’air qui en vient sent la vase et le dragon.'
+      },
       neronvein_chronicle: {
-        'ex-sentinelles': ['Les sentinelles ne gardent plus la cascade.', 'Derrière la cascade, des sentinelles montent toujours la garde.'],
+        'ex-sentinelles': ['Les sentinelles ne gardent plus l’entrée.', 'À l’entrée du temple, des sentinelles montent toujours la garde.'],
+        'ex-botaniste': ['Le botaniste est parti sous les arbres, avec sa peur et ses plantes.', 'Le prisonnier de Malar attend que l’on décide de son sort.'],
         'ex-eldath': ['Au milieu du lac, Eldath a retrouvé un visage, et Bjolnir marche plus droit.', 'Au milieu du lac, la statue d’Eldath attend sous sa crasse que quelqu’un se souvienne d’elle.'],
+        'ex-communion': ['Darrin sait ce que la statue a scellé, et regarde l’eau autrement.', 'Darrin tourne autour de la statue, une main déjà levée.'],
         'ex-ettins': ['Les trois ettins se disputent encore, et ont oublié pourquoi.', 'Au sud-ouest, trois ettins se partagent six têtes et bien peu de patience.'],
-        'ex-souris': ['Dans le dortoir, un cultiste s’est recouché en maudissant les souris.', 'Dans le dortoir, un cultiste a le sommeil léger, et l’équipement des elfes est tout près.'],
-        suite: 'Plus loin, des elfes attendent derrière leurs barreaux, et un passage secret mène chez Neronvein.'
+        suite: 'Plus loin, une porte est ouverte. Derrière, des elfes attendent, et n’osent pas la franchir.'
+      },
+      cult_dormitory: {
+        'ex-souris': ['Le cultiste s’est recouché en maudissant les souris.', 'Le cultiste cherche toujours des yeux ce qui l’a réveillé.'],
+        'ex-materiel': ['Les elfes ont retrouvé leurs armes, et la plupart sont déjà loin. Un mage et un chevalier sont restés.', 'Au bout du couloir, le matériel des elfes attend que l’on vienne le chercher.'],
+        'ex-imposture': ['On a voulu passer pour des cultistes, et les cultistes ne l’ont pas cru.', 'Il reste une salle à traverser, et quelqu’un propose de se déguiser.'],
+        suite: 'La cheffe a posé la main sur sa longue épée. Il est sans doute trop tard pour s’excuser.'
+      },
+      neronvein_chamber: {
+        'ex-journal': ['Le journal a livré son secret : le masque est parti chez Severin.', 'Le journal est resté ouvert sur la table, et Ellyjobell le voit d’ici.'],
+        'ex-coffre': ['Le coffre est ouvert. Il y manque déjà quelque chose, et l’on évite de demander quoi à Malar.', 'Le coffre est fermé, et cela rend Malar très malheureux.'],
+        'ex-obsidienne': ['La pierre d’obsidienne est emballée, et l’on parle bas à côté d’elle.', 'La pierre noire porte des signes que l’on n’aime pas beaucoup.'],
+        suite: 'Un filet d’air passe sous l’un des murs. Le passage secret est là, et tout en bas, quelque chose respire.'
+      },
+      neronvein_battle: {
+        'ex-serviteurs': ['Les serviteurs ont reculé, et gardent leurs distances.', 'Des deux côtés, les serviteurs se rapprochent.'],
+        'ex-prince': ['On a nommé Melandrach devant son fils, et quelque chose a bougé dans son regard.', null],
+        suite: 'Il reste Neronvein, qui lève son épée, et derrière lui le dragon vert, qui lève la tête.'
+      },
+      reborn_tree: {
+        'ex-pillage': ['Les sacs sont pleins, et l’on n’en est pas très fier. On n’en est pas très malheureux non plus.', 'Le trésor du dragon brille toujours entre les pierres.'],
+        'ex-epee': ['L’épée de Neronvein est roulée dans une cape, et la cape change souvent d’épaule.', 'L’épée de Neronvein attend que quelqu’un ose la ramasser.'],
+        suite: 'Plus haut, les elfes n’ont entendu qu’un grand fracas. Ils ne savent pas encore qui a gagné.'
+      },
+      thay_invitation: {
+        'ex-melandrach': ['Melandrach s’inclinera, si le roi des nains s’incline aussi, et l’épée de son fils est restée chez lui.', 'Melandrach n’a encore rien dit des excuses que réclament les dragons.'],
+        'ex-islabus': ['Islabus a parlé, et Darrin ne quitte plus sa robe rouge des yeux.', 'Islabus Gloomward attend dans sa robe rouge, et cherche le regard de son ancien élève.'],
+        suite: 'L’invitation de Thay est toujours sur la table. Personne ne veut la toucher le premier.'
       }
     };
 
@@ -12123,7 +12321,8 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     // et l'on entre dans le pavillon une fois les gargouilles brisées ou Talis en face de soi.
     const ART_AFTER = {
       castle_naerytar: [['naerytar-caisses-chronique', 'uprising']],
-      hunting_lodge: [['ex-talis', 'lodge_hall'], ['ex-gargouilles', 'lodge_hall', true]]
+      hunting_lodge: [['ex-talis', 'lodge_hall'], ['ex-gargouilles', 'lodge_hall', true]],
+      tangled_woods: [['ex-toiles', 'forest', true]]
     };
     function sceneArtKey(roomId) {
       const done = id => gameState.resolvedOptions?.includes(`${roomId}:${id}`);
@@ -12132,7 +12331,8 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     }
 
     const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt,
-      mosaic_hall: drawMosaicHallArt, basin: drawBasinArt, snake_temple: drawSnakeTempleArt, ice_village: drawIceVillageArt, ice_ship: drawIceShipArt, ice_victory: drawIceVictoryArt };
+      mosaic_hall: drawMosaicHallArt, basin: drawBasinArt, snake_temple: drawSnakeTempleArt, ice_village: drawIceVillageArt, ice_ship: drawIceShipArt, ice_victory: drawIceVictoryArt,
+      bivouac: drawBivouacArt, altorn: drawAltornArt, webs: drawWebsArt, sunken_temple: drawSunkenTempleArt, dormitory: drawDormitoryArt, prince_chamber: drawPrinceChamberArt, reborn_tree: drawRebornTreeArt };
     // ───────────────────────── Décors de Diderius et de la Mer de Glace ─────────────────────────
     // Un lieu, une image : la salle à la mosaïque, le bassin, le temple des serpents, le village, le navire, l'après-dragon.
     // Le bas gauche reste dégagé pour la compagnie. Les fonctions sont appelées depuis PLACE_ART (77-decors-par-lieu.js).
@@ -12320,6 +12520,211 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       for (let i = 0; i < 24; i++) paint(g, i % 3 ? ART.blueLight : ART.moon, 116 + (i * 53) % 200, 152 + (i * 17) % 44, 3, 1);
     }
 
+    // ───────────────────────── Décors de la Forêt Brumeuse ─────────────────────────
+    // Le bivouac, Altorn dans les arbres, les bois aux toiles, le temple sous la cascade, le dortoir, la chambre du prince, l'arbre qui revit.
+    // Même règle que 77b : un lieu, une image, et le bas gauche dégagé pour la compagnie.
+    const WOOD = { night: '#1b2f2e', deep: '#27433f', mid: '#35564c', moss: '#46695a', leaf: '#6f9f63', pale: '#b3b27a' };
+    const YOUNG_BLUE = { dark: '#2b4159', mid: '#40688a', light: '#6f9ab5', belly: '#a9b7ad', membrane: '#35557a' };
+
+    // Tronc : écorce à gauche dans l'ombre, liseré clair à droite, racines évasées si roots.
+    function drawTrunk(g, x, top, base, w, { roots = 0, dark = ART.timber, mid = ART.bark, light = ART.wallDark } = {}) {
+      pixelPolygon(g, [[x - w / 2, top], [x + w / 2, top], [x + w / 2, base - roots], [x + w / 2 + roots, base], [x - w / 2 - roots, base], [x - w / 2, base - roots]], mid);
+      pixelPolygon(g, [[x - w / 2, top], [x - w / 5, top], [x - w / 4, base], [x - w / 2 - roots, base], [x - w / 2, base - roots]], dark);
+      paint(g, light, x + w / 2 - 2, top, 1, base - top - roots);
+      for (let i = 0; i < (base - top) / 13; i++) pixelLine(g, x - w / 6 + (i * 7 % Math.max(2, w / 2)), top + i * 13 + 3, x - w / 6 + (i * 5 % Math.max(2, w / 2)), top + i * 13 + 11, i % 3 ? dark : light);
+    }
+    function drawCanopy(g, x, y, r, dark, mid, light) {
+      [[-.8, .15, .7], [.75, .1, .75], [0, -.2, .95], [-.35, .45, .6], [.4, .45, .6]].forEach(([dx, dy, k]) => pixelDisc(g, x + dx * r, y + dy * r, Math.round(r * k), dark));
+      [[-.6, -.05, .5], [.5, -.12, .55], [0, -.4, .62]].forEach(([dx, dy, k]) => pixelDisc(g, x + dx * r, y + dy * r, Math.round(r * k), mid));
+      for (let i = 0; i < r * 1.4; i++) paint(g, light, x - r + (i * 17 % (r * 2)), y - r * .75 + (i * 11 % Math.max(3, r)), 2, 1);
+    }
+    // Toile : rayons vers des points d'accroche, puis des cordes affaissées de l'un à l'autre.
+    function drawWeb(g, cx, cy, anchors, rings, color, dew) {
+      anchors.forEach(([x, y]) => pixelLine(g, cx, cy, x, y, color));
+      for (let r = 1; r <= rings; r++) anchors.forEach(([x, y], i) => {
+        const next = anchors[(i + 1) % anchors.length], k = r / (rings + 1), ax = cx + (x - cx) * k, ay = cy + (y - cy) * k, bx = cx + (next[0] - cx) * k, by = cy + (next[1] - cy) * k;
+        const mx = (ax + bx) / 2 + (cx - (ax + bx) / 2) * .14, my = (ay + by) / 2 + (cy - (ay + by) / 2) * .14; pixelLine(g, ax, ay, mx, my, color); pixelLine(g, mx, my, bx, by, color);
+        if ((i + r) % 3 === 0) paint(g, dew, mx, my, 1, 1);
+      });
+    }
+
+    // Le bivouac : une tente qui penche, une palissade très droite, une tour de guet, et le jeune dragon bleu sur la butte.
+    function drawBivouacArt(g) {
+      drawNightSky(g); pixelPolygon(g, [[0, 112], [36, 98], [84, 104], [130, 95], [190, 104], [250, 94], [320, 102], [320, 140], [0, 140]], ART.tree);
+      for (let i = 0; i < 17; i++) drawPine(g, 6 + i * 19, 122 + i % 3 * 3, 26 + i * 7 % 17, i % 2 ? ART.tree : ART.shadow);
+      pixelPolygon(g, [[0, 118], [46, 112], [104, 122], [170, 126], [320, 122], [320, 200], [0, 200]], ART.grass); pixelPolygon(g, [[0, 146], [80, 140], [170, 146], [320, 140], [320, 200], [0, 200]], ART.soil);
+      drawGreatDragon(g, 8, 78, .5, YOUNG_BLUE);
+      // Les cultistes dans l'herbe haute.
+      [[84, 134, 1], [104, 141, 1], [70, 143, 1], [126, 137, 1]].forEach(([x, y]) => { pixelPolygon(g, [[x - 9, y + 3], [x - 5, y - 3], [x + 2, y - 4], [x + 4, y + 3]], ART.roofDark); pixelDisc(g, x + 5, y - 3, 3, ART.roof); paint(g, ART.shadow, x + 5, y - 4, 3, 3); paint(g, ART.hot, x + 7, y - 3, 1, 1); pixelLine(g, x + 3, y + 2, x + 13, y - 1, ART.stoneLight); });
+      // Tour de guet.
+      [[250, 142, 256, 62], [286, 142, 280, 62], [262, 136, 264, 62], [275, 136, 273, 62]].forEach(([a, b, c, d], i) => { pixelLine(g, a, b, c, d, i < 2 ? ART.wallDark : ART.timber); pixelLine(g, a + 1, b, c + 1, d, ART.bark); });
+      [[251, 118, 284, 96], [285, 118, 252, 96], [254, 92, 282, 72], [283, 92, 254, 72]].forEach(line => pixelLine(g, ...line, ART.timber));
+      paint(g, ART.wallDark, 244, 60, 48, 4); paint(g, ART.path, 244, 60, 48, 1); for (let i = 0; i < 8; i++) paint(g, i % 2 ? ART.timber : ART.wallDark, 245 + i * 6, 47, 4, 13); paint(g, ART.path, 244, 50, 48, 1);
+      pixelPolygon(g, [[240, 36], [268, 22], [296, 36]], ART.roofDark); pixelPolygon(g, [[268, 22], [296, 36], [276, 36]], ART.roof); paint(g, ART.timber, 247, 36, 2, 12); paint(g, ART.timber, 288, 36, 2, 12); pixelPolygon(g, [[260, 48], [262, 41], [270, 41], [272, 48]], ART.blueDark); paint(g, ART.pathLight, 264, 36, 5, 5); paint(g, ART.stoneDark, 263, 34, 7, 3); paint(g, ART.shadow, 264, 38, 1, 1); pixelLine(g, 275, 49, 275, 29, ART.stoneLight);
+      // Palissade : des pieux bien taillés, et le trou.
+      for (let i = 0; i < 28; i++) { const x = 136 + i * 7, y = 152 - Math.sin(i / 27 * Math.PI) * 9, h = 25 + i * 5 % 4; if (i === 9 || i === 10) continue; pixelPolygon(g, [[x, y + 3], [x, y - h + 6], [x + 3, y - h], [x + 6, y - h + 6], [x + 6, y + 3]], i % 3 ? ART.wallDark : ART.path); paint(g, ART.timber, x, y - h + 6, 1, h - 3); paint(g, ART.pathLight, x + 3, y - h + 2, 1, 5); }
+      for (let i = 0; i < 27; i++) { if (i > 7 && i < 11) continue; const y = 138 - Math.sin(i / 27 * Math.PI) * 9; paint(g, ART.cloak, 136 + i * 7, y, 7, 1); paint(g, ART.timber, 136 + i * 7, y + 1, 7, 1); }
+      // Le côté bohème : la tente, le linge, les bottes.
+      pixelPolygon(g, [[134, 180], [162, 138], [206, 176], [198, 183], [140, 186]], ART.cloak); pixelPolygon(g, [[162, 138], [206, 176], [198, 183], [170, 184]], ART.path); pixelPolygon(g, [[149, 184], [161, 152], [168, 184]], ART.shadow); pixelLine(g, 162, 134, 164, 184, ART.timber); pixelLine(g, 162, 138, 128, 183, ART.pathLight); pixelLine(g, 204, 175, 216, 183, ART.pathLight);
+      pixelLine(g, 164, 137, 226, 146, ART.pathLight); [[186, 141, ART.roofLight], [198, 143, ART.blueLight], [210, 145, ART.pathLight]].forEach(([x, y, c]) => pixelPolygon(g, [[x, y], [x + 8, y + 1], [x + 7, y + 11], [x + 1, y + 10]], c));
+      [[178, 188], [184, 189]].forEach(([x, y]) => { paint(g, ART.timber, x, y - 5, 3, 6); paint(g, ART.timber, x, y, 5, 2); });
+      // Le feu et les affaires.
+      pixelDisc(g, 238, 178, 10, ART.shadow); [[229, 180], [233, 184], [241, 185], [247, 181], [245, 175], [232, 174]].forEach(([x, y]) => paint(g, ART.stone, x, y, 5, 3)); pixelLine(g, 232, 181, 246, 176, ART.timber); pixelLine(g, 233, 176, 246, 181, ART.bark); paint(g, ART.ember, 235, 178, 7, 2);
+      drawCrate(g, 284, 184, 20, 15); drawCrate(g, 266, 190, 15, 11);
+      for (let i = 0; i < 60; i++) paint(g, i % 3 ? ART.grassLight : ART.grass, i * 47 % 320, 142 + i * 29 % 56, 1, 3);
+    }
+
+    // Altorn : deux étages de maisons dans les arbres, éventrées, et Galin en bas avec son corbeau.
+    function drawAltornArt(g) {
+      const sky = ['#414553', '#505b62', '#727477', '#84706d'];
+      sky.forEach((color, i) => paint(g, color, 0, i * 34, 320, 34)); paint(g, ART.fog, 0, 130, 320, 20);
+      for (let i = 0; i < 14; i++) drawTrunk(g, 8 + i * 25, 0, 140, 5 + i * 3 % 4, { dark: ART.dusk, mid: ART.dusk, light: ART.stoneDark });
+      pixelPolygon(g, [[0, 138], [80, 132], [200, 138], [320, 130], [320, 200], [0, 200]], WOOD.deep); pixelPolygon(g, [[0, 162], [110, 152], [220, 158], [320, 150], [320, 200], [0, 200]], ART.soil); pixelPolygon(g, [[112, 200], [150, 172], [196, 160], [230, 160], [214, 176], [206, 200]], ART.path);
+      // Passerelles, derrière les grands troncs.
+      const bridge = (x1, y1, x2, y2, sag, cut) => { for (let i = 0; i <= 24; i++) { const k = i / 24; if (cut && k > .42 && k < .62) continue; const x = x1 + (x2 - x1) * k, y = y1 + (y2 - y1) * k + Math.sin(k * Math.PI) * sag; paint(g, i % 2 ? ART.wallDark : ART.path, x, y, 4, 2); paint(g, ART.pathLight, x, y - 8, 3, 1); if (i % 4 === 0) paint(g, ART.timber, x, y - 8, 1, 8); } };
+      bridge(76, 74, 146, 70, 9); bridge(168, 70, 246, 62, 10, true); bridge(168, 122, 250, 118, 8); bridge(70, 124, 146, 122, 7);
+      drawTrunk(g, 58, 0, 172, 26, { roots: 12 }); drawTrunk(g, 157, 0, 164, 30, { roots: 14 }); drawTrunk(g, 266, 0, 172, 38, { roots: 18 });
+      // Maisons sur leurs plates-formes.
+      const house = (x, y, w, h, ruin) => {
+        paint(g, ART.timber, x - 5, y, w + 10, 4); paint(g, ART.path, x - 5, y, w + 10, 1); pixelLine(g, x - 2, y + 4, x + w * .3, y + 17, ART.timber); pixelLine(g, x + w + 2, y + 4, x + w * .7, y + 17, ART.timber);
+        paint(g, ART.wallDark, x, y - h, w, h); paint(g, ART.wall, x, y - h, w * .62, h); for (let i = 0; i < w; i += 7) paint(g, ART.timber, x + i, y - h, 1, h); paint(g, ART.shadow, x + w * .36, y - h * .62, 6, h * .62); paint(g, ART.shadow, x + w * .72, y - h * .7, 5, 5);
+        pixelPolygon(g, [[x - 5, y - h + 1], [x + w * .5, y - h - 13], [x + w + 5, y - h + 1]], ART.cloak); pixelPolygon(g, [[x + w * .5, y - h - 13], [x + w + 5, y - h + 1], [x + w * .6, y - h + 1]], ART.path); for (let i = 0; i < 5; i++) pixelLine(g, x + w * .5, y - h - 12, x - 3 + i * w / 4, y - h, ART.path);
+        if (ruin) { pixelPolygon(g, [[x + w * .46, y - h - 14], [x + w + 7, y - h - 3], [x + w + 4, y - h * .35], [x + w * .8, y - h * .55], [x + w * .66, y - h * .2], [x + w * .5, y - h * .6]], ART.shadow); [[.55, .9], [.7, 1.1], [.86, .8]].forEach(([k, m]) => pixelLine(g, x + w * k, y - h * .3, x + w * (k + .06), y - h * m - 5, ART.timber)); for (let i = 0; i < 3; i++) pixelLine(g, x + w * .5 + i * 6, y - h - 9 + i * 3, x + w * .62 + i * 6, y - h * .3 + i * 2, WOOD.leaf); }
+      };
+      house(142, 68, 32, 20, true); house(248, 60, 38, 22, false); house(140, 120, 34, 22, false); house(246, 116, 42, 24, true); house(44, 72, 28, 18, true); house(42, 122, 30, 20, false);
+      // Échelles.
+      [[164, 124, 163], [274, 120, 170], [274, 64, 92]].forEach(([x, y0, y1]) => { paint(g, ART.pathLight, x, y0, 1, y1 - y0); paint(g, ART.pathLight, x + 7, y0, 1, y1 - y0); for (let y = y0 + 3; y < y1; y += 5) paint(g, ART.path, x, y, 8, 1); });
+      // Feuillage : terne, avec des trous.
+      [[20, 8, 26], [98, 4, 30], [206, 2, 32], [306, 10, 30], [150, -6, 26]].forEach(([x, y, r]) => drawCanopy(g, x, y, r, WOOD.night, WOOD.deep, WOOD.mid));
+      // Le petit temple, fendu.
+      pixelPolygon(g, [[196, 158], [196, 140], [210, 131], [224, 140], [224, 158]], ART.stoneDark); pixelPolygon(g, [[194, 141], [210, 129], [226, 141]], ART.stone); paint(g, ART.stoneLight, 198, 141, 2, 17); paint(g, ART.stoneLight, 220, 141, 2, 17); paint(g, ART.shadow, 206, 145, 8, 13); pixelLine(g, 211, 130, 216, 157, ART.shadow);
+      // Décombres.
+      [[118, 176, 24], [222, 186, 30], [292, 190, 22], [178, 192, 18]].forEach(([x, y, w], i) => { pixelLine(g, x, y, x + w, y - 5, ART.timber); pixelLine(g, x + 3, y - 6, x + w - 4, y + 2, ART.wallDark); paint(g, i % 2 ? ART.cloak : ART.wall, x + 6, y - 1, 8, 3); });
+      // Galin et son corbeau.
+      drawRobed(g, 246, 184, 38, WOOD.mid, WOOD.moss, WOOD.night, { side: -1, hood: false, skin: ART.pathLight, hair: ART.wallDark }); pixelLine(g, 236, 185, 234, 150, ART.pathLight);
+      pixelPolygon(g, [[250, 152], [256, 147], [263, 150], [268, 157], [259, 156]], ART.night); pixelDisc(g, 255, 147, 2, ART.night); paint(g, ART.accent, 251, 147, 2, 1); paint(g, ART.moon, 254, 146, 1, 1);
+    }
+
+    // Les bois aux toiles : des troncs qui se resserrent, des fils tendus vers le cœur, une lueur verte au fond.
+    function drawWebsArt(g) {
+      const silk = '#8f9c90', bright = '#cfd6bf';
+      paint(g, WOOD.night, 0, 0, 320, 200); pixelPolygon(g, [[96, 0], [262, 0], [244, 150], [118, 150]], WOOD.deep); pixelPolygon(g, [[140, 30], [222, 22], [216, 150], [146, 150]], WOOD.mid); pixelPolygon(g, [[162, 62], [200, 58], [200, 150], [164, 150]], WOOD.moss);
+      for (let i = 0; i < 9; i++) drawTrunk(g, 104 + i * 18, 0, 146 + i % 2 * 5, 5 + i * 5 % 5, { dark: WOOD.night, mid: WOOD.deep, light: WOOD.mid });
+      pixelPolygon(g, [[0, 156], [90, 146], [180, 144], [320, 150], [320, 200], [0, 200]], ART.soil); pixelPolygon(g, [[96, 200], [146, 170], [170, 148], [196, 148], [206, 170], [232, 200]], WOOD.deep); pixelPolygon(g, [[124, 200], [160, 168], [176, 150], [190, 150], [190, 172], [204, 200]], ART.path);
+      // Troncs tordus du premier plan.
+      const gnarled = (x, lean, w, flip) => { pixelPolygon(g, [[x, 0], [x + w, 0], [x + w + lean, 70], [x + w + lean * .3, 130], [x + w + 14, 200], [x - 10, 200], [x + lean * .2, 128], [x + lean, 72]], ART.bark); pixelPolygon(g, [[x, 0], [x + w * .35, 0], [x + w * .35 + lean, 70], [x + w * .3 + lean * .3, 130], [x, 200], [x - 10, 200], [x + lean * .2, 128], [x + lean, 72]], ART.timber); for (let i = 0; i < 6; i++) pixelLine(g, x + w * .5 + lean * (i < 3 ? i / 3 : 1 - i / 6), i * 30 + 6, x + w * .6 + lean * (i < 3 ? (i + 1) / 3 : 1 - (i + 1) / 7), i * 30 + 26, ART.wallDark); [[56, 26], [90, -20]].forEach(([y, up]) => { const dx = flip ? -34 : 34; pixelPolygon(g, [[x + w * .5 + lean, y], [x + w * .5 + lean + dx, y - up], [x + w * .5 + lean + dx * 1.3, y - up - 10], [x + w * .5 + lean + dx * .9, y - up + 3], [x + w * .5 + lean, y + 9]], ART.bark); }); };
+      gnarled(22, 14, 24, false); gnarled(252, -14, 28, true); gnarled(302, -6, 26, true);
+      // L'arbre tombé.
+      pixelPolygon(g, [[214, 186], [312, 160], [320, 162], [320, 180], [222, 198]], ART.bark); pixelPolygon(g, [[214, 186], [312, 160], [320, 162], [320, 167], [218, 191]], ART.wallDark); pixelDisc(g, 218, 192, 7, ART.path); pixelDisc(g, 218, 192, 4, ART.timber); pixelDisc(g, 218, 192, 2, ART.path); [[250, 176, 244, 156], [276, 169, 284, 150], [298, 164, 294, 146]].forEach(line => pixelLine(g, ...line, ART.bark));
+      // Toiles, puis les fils d'alarme.
+      drawWeb(g, 82, 52, [[48, 14], [92, 2], [128, 26], [124, 74], [92, 104], [52, 88]], 5, silk, bright); drawWeb(g, 236, 66, [[206, 30], [244, 20], [262, 52], [258, 98], [226, 116], [200, 82]], 5, silk, bright); drawWeb(g, 160, 26, [[134, 2], [186, 0], [196, 30], [170, 54], [136, 44]], 4, silk, bright); drawWeb(g, 288, 122, [[270, 92], [306, 98], [308, 134], [284, 152], [266, 132]], 3, silk, bright);
+      [[0, 118], [36, 178], [320, 60], [306, 190], [118, 0], [96, 162]].forEach(([x, y]) => pixelLine(g, x, y, 182, 104, bright));
+      [[182, 104, 4], [60, 122, 5], [240, 132, 4]].forEach(([x, y, r], i) => { if (!i) return; pixelDisc(g, x, y, r, silk); pixelPolygon(g, [[x - r, y], [x + r, y], [x + 2, y + r * 2.6], [x - 2, y + r * 2.6]], silk); for (let k = 0; k < 4; k++) pixelLine(g, x - r + 1, y - 2 + k * 3, x + r - 1, y + k * 3, bright); });
+      for (let i = 0; i < 44; i++) paint(g, i % 3 ? WOOD.mid : WOOD.moss, i * 53 % 320, 154 + i * 17 % 44, 3, 1);
+    }
+
+    // Le temple sous la cascade : le rideau d'eau, le lac, Eldath au milieu, la brume verte.
+    function drawSunkenTempleArt(g) {
+      const mist = '#6f9063', fall = '#a9bcc0';
+      drawCaveShell(g, WOOD.deep, '#30474f');
+      // La cascade et le jour derrière.
+      pixelPolygon(g, [[24, 0], [82, 0], [88, 140], [18, 140]], ART.blue); pixelPolygon(g, [[32, 0], [74, 0], [78, 140], [28, 140]], ART.blueLight); for (let i = 0; i < 12; i++) pixelLine(g, 30 + i * 4, 0, 28 + i * 4.6, 140, i % 3 ? fall : ART.waterLight); pixelPolygon(g, [[8, 0], [26, 0], [20, 60], [24, 146], [0, 150], [0, 0]], ART.stoneDark); pixelPolygon(g, [[80, 0], [98, 0], [102, 70], [94, 142], [86, 142], [88, 60]], ART.stoneDark); pixelLine(g, 96, 4, 100, 70, ART.stone);
+      // Colonnade.
+      paint(g, ART.stoneDark, 110, 34, 210, 12); paint(g, ART.stone, 110, 34, 210, 7); paint(g, ART.stoneLight, 110, 34, 210, 1); for (let i = 0; i < 14; i++) paint(g, ART.stoneDark, 114 + i * 15, 37, 8, 2); paint(g, ART.night, 116, 46, 204, 82);
+      [122, 160, 246, 286].forEach((x, i) => { paint(g, ART.stone, x, 46, 13, 84); paint(g, ART.stoneLight, x, 46, 3, 84); paint(g, ART.stoneDark, x + 9, 46, 4, 84); [5, 7].forEach(dx => paint(g, ART.stoneDark, x + dx, 52, 1, 72)); paint(g, ART.stoneLight, x - 3, 46, 19, 4); paint(g, ART.stoneLight, x - 3, 126, 19, 4); for (let k = 0; k < 7; k++) paint(g, k % 2 ? WOOD.moss : WOOD.leaf, x + Math.sin(k * 1.3 + i) * 5 + 5, 50 + k * 10, 3, 5); });
+      pixelPolygon(g, [[182, 128], [182, 74], [190, 62], [210, 56], [230, 62], [238, 74], [238, 128]], ART.shadow); pixelPolygon(g, [[190, 128], [190, 78], [210, 64], [230, 78], [230, 128]], WOOD.night);
+      // Ettins au loin : trois dos, six têtes.
+      [[268, 126, 22], [304, 128, 24], [147, 126, 21]].forEach(([x, y, h]) => { pixelPolygon(g, [[x - 8, y], [x - 9, y - h * .7], [x + 9, y - h * .7], [x + 8, y]], ART.dusk); pixelDisc(g, x - 5, y - h * .86, 4, ART.dusk); pixelDisc(g, x + 5, y - h * .9, 4, ART.dusk); paint(g, ART.ember, x - 6, y - h * .88, 1, 1); paint(g, ART.ember, x + 4, y - h * .92, 1, 1); });
+      // Le lac.
+      pixelPolygon(g, [[0, 142], [100, 132], [320, 130], [320, 200], [0, 200]], ART.stoneDark); pixelPolygon(g, [[84, 148], [150, 136], [320, 136], [320, 192], [180, 190], [104, 172]], ART.river); pixelPolygon(g, [[128, 152], [210, 144], [300, 148], [306, 178], [210, 184], [142, 170]], ART.blueDark); pixelPolygon(g, [[160, 160], [214, 152], [272, 158], [262, 176], [204, 180], [172, 172]], ART.night);
+      for (let i = 0; i < 26; i++) paint(g, i % 3 ? ART.waterLight : ART.blue, 104 + i * 41 % 206, 140 + i * 13 % 48, 5 + i % 5, 1);
+      // Eldath sur son socle, les mains ouvertes, à moitié sous la crasse.
+      const statue = ART.wall, lit = ART.moon, grime = WOOD.mid;
+      pixelPolygon(g, [[186, 168], [192, 154], [230, 154], [236, 168]], ART.stone); paint(g, ART.stoneLight, 192, 154, 38, 2); paint(g, ART.stoneDark, 186, 166, 50, 3);
+      pixelPolygon(g, [[196, 154], [201, 118], [204, 98], [218, 98], [222, 118], [227, 154]], statue); pixelPolygon(g, [[196, 154], [201, 118], [204, 98], [210, 98], [207, 154]], lit); pixelPolygon(g, [[202, 104], [201, 86], [205, 79], [211, 76], [217, 79], [221, 86], [220, 104]], ART.path); pixelPolygon(g, [[205, 86], [208, 82], [214, 82], [217, 86], [216, 93], [211, 98], [206, 93]], lit); pixelPolygon(g, [[212, 82], [214, 82], [217, 86], [216, 93], [211, 98]], statue); paint(g, ART.path, 207, 88, 3, 1); paint(g, ART.path, 213, 88, 3, 1); paint(g, ART.path, 210, 94, 3, 1); paint(g, statue, 208, 97, 6, 3);
+      pixelPolygon(g, [[204, 102], [190, 118], [180, 120], [180, 123], [193, 123], [206, 112]], lit); pixelPolygon(g, [[218, 102], [232, 118], [242, 120], [242, 123], [229, 123], [216, 112]], statue); [[200, 130], [205, 118], [214, 126], [221, 140], [211, 144]].forEach(([x, y]) => pixelLine(g, x, y, x - 1, y + 12, ART.path));
+      [[202, 84, 9], [218, 92, 7], [200, 112, 6], [222, 126, 6], [204, 140, 9], [218, 148, 8]].forEach(([x, y, h], i) => { paint(g, grime, x, y, 3 + i % 2, h); paint(g, WOOD.night, x + 1, y + h - 2, 1, 4); });
+      // Brume verte et berge.
+      [[96, 132, 90], [170, 128, 110], [250, 134, 70], [120, 186, 120]].forEach(([x, y, w]) => { for (let i = 0; i < w; i += 2) paint(g, mist, x + i, y + (i / 2 % 4), 1, 1); });
+      pixelPolygon(g, [[0, 158], [70, 150], [112, 172], [150, 186], [190, 200], [0, 200]], WOOD.deep); for (let i = 0; i < 22; i++) paint(g, i % 2 ? WOOD.moss : WOOD.mid, i * 29 % 130, 160 + i * 11 % 38, 3, 1);
+    }
+
+    // Le dortoir : deux rangées de lits, des bosses sous les couvertures, un œil ouvert, une souris dans la lumière.
+    function drawDormitoryArt(g) {
+      const blanket = ['#5d3f45', '#4a4a60', '#5a5341'], fold = ['#7d5457', '#66667e', '#79705a'];
+      paint(g, ART.shadow, 0, 0, 320, 200); pixelPolygon(g, [[44, 16], [276, 16], [276, 116], [44, 116]], ART.stoneDark); for (let row = 0; row < 9; row++) { paint(g, ART.ridge, 44, 24 + row * 11, 232, 1); for (let col = 0; col < 9; col++) paint(g, ART.ridge, 44 + col * 28 + row % 2 * 14, 24 + row * 11, 1, 11); }
+      pixelPolygon(g, [[0, 0], [44, 16], [44, 116], [0, 160]], ART.ridge); pixelPolygon(g, [[320, 0], [276, 16], [276, 116], [320, 160]], ART.ridge); pixelPolygon(g, [[0, 0], [320, 0], [276, 16], [44, 16]], ART.timber); for (let i = 0; i < 6; i++) pixelPolygon(g, [[20 + i * 56, 0], [28 + i * 56, 0], [72 + i * 36, 16], [66 + i * 36, 16]], ART.bark);
+      pixelPolygon(g, [[44, 116], [276, 116], [320, 160], [320, 200], [0, 200], [0, 160]], ART.roofDark); for (let i = 0; i < 12; i++) pixelLine(g, 44 + i * 21, 116, -70 + i * 42, 200, ART.timber); pixelPolygon(g, [[140, 116], [182, 116], [226, 200], [96, 200]], ART.wallDark); for (let i = 0; i < 5; i++) paint(g, ART.stoneDark, 140 - i * i * 2.4, 122 + i * i * 4.2, 44 + i * i * 5, 1);
+      // La porte du couloir, éclairée.
+      paint(g, ART.stone, 138, 54, 46, 62); pixelPolygon(g, [[143, 116], [143, 68], [150, 60], [172, 60], [179, 68], [179, 116]], ART.path); pixelPolygon(g, [[148, 116], [148, 74], [174, 74], [174, 116]], ART.accent); drawCrate(g, 150, 116, 12, 9); drawCrate(g, 163, 116, 10, 13); pixelLine(g, 166, 103, 170, 84, ART.stoneLight); pixelLine(g, 170, 103, 173, 82, ART.stoneLight);
+      // La bannière à cinq bandes.
+      paint(g, ART.accent, 72, 28, 32, 2); ['#25272d', '#40688a', '#3f7350', '#8e4038', '#d9d6c5'].forEach((color, i) => { paint(g, color, 74 + i * 6, 30, 5, 44 + (i % 2) * 4); }); paint(g, ART.accent, 216, 28, 32, 2); ['#25272d', '#40688a', '#3f7350', '#8e4038', '#d9d6c5'].forEach((color, i) => { paint(g, color, 218 + i * 6, 30, 5, 44 + (i % 2) * 4); });
+      // Un lit vu de trois quarts : montants, matelas, dormeur.
+      const bed = (x, y, s, side, tone, awake) => {
+        const at = points => points.map(([px, py]) => [x + px * s * side, y + py * s]), shape = (points, color) => pixelPolygon(g, at(points), color);
+        shape([[-2, 0], [44, 0], [56, 16], [6, 16]], ART.shadow); shape([[0, -11], [40, -11], [52, 6], [6, 6]], ART.timber); shape([[6, 6], [52, 6], [52, 14], [6, 14]], ART.bark); shape([[2, -14], [40, -14], [51, 2], [8, 2]], ART.wall);
+        shape([[14, -15], [40, -15], [52, 2], [52, 8], [24, 8]], blanket[tone]); shape([[16, -17], [28, -23], [40, -19], [48, -4], [34, -8], [24, -4]], fold[tone]); shape([[14, -15], [18, -15], [28, 8], [24, 8]], ART.pathLight);
+        const [[hx, hy]] = at([[9, -14]]); pixelDisc(g, hx, hy, Math.max(3, 4.6 * s), tone === 1 ? ART.timber : ART.roof); paint(g, ART.pathLight, hx - 2 * s, hy - s, 4 * s, 4 * s);
+        if (awake) { paint(g, ART.moon, hx - 1, hy, 3, 2); paint(g, ART.shadow, hx + 1, hy, 1, 2); } else paint(g, ART.shadow, hx - 1, hy + 1, 3, 1);
+        shape([[-3, -26], [0, -26], [2, 14], [-1, 14]], ART.wallDark); shape([[51, -14], [54, -14], [55, 16], [52, 16]], ART.wallDark); const [[bx, by]] = at([[30, 18]]); [0, 5].forEach(dx => { paint(g, ART.shadow, bx + dx, by - 4, 3, 5); paint(g, ART.shadow, bx + dx, by, 5, 2); });
+      };
+      bed(112, 122, .62, -1, 1); bed(212, 122, .62, 1, 0); bed(100, 142, .8, -1, 2); bed(222, 144, .82, 1, 1, true); bed(238, 176, 1.12, 1, 0);
+      // La souris, prise dans la lumière, et la vaisselle qui n'existe pas.
+      const mx = 168, my = 164; pixelDisc(g, mx, my, 5, ART.fog); pixelDisc(g, mx + 1, my - 1, 3, ART.wall); pixelDisc(g, mx - 6, my - 1, 3, ART.wall); [[-8, -5], [-4, -5]].forEach(([dx, dy]) => pixelDisc(g, mx + dx, my + dy, 1, ART.roofLight)); paint(g, ART.shadow, mx - 7, my - 1, 1, 1); paint(g, ART.roofLight, mx - 10, my, 1, 1); pixelLine(g, mx + 5, my + 2, mx + 14, my - 2, ART.roofLight); pixelLine(g, mx + 14, my - 2, mx + 18, my + 2, ART.roofLight); paint(g, ART.shadow, mx - 6, my + 5, 13, 1);
+      // Lanternes.
+      [[118, 34], [204, 34]].forEach(([x, y]) => { paint(g, ART.shadow, x, 16, 1, y - 16); paint(g, ART.timber, x - 3, y, 7, 2); paint(g, ART.window, x - 2, y + 2, 5, 7); paint(g, ART.hot, x - 1, y + 3, 3, 4); paint(g, ART.timber, x - 3, y + 9, 7, 1); });
+    }
+
+    // La chambre de Neronvein : un lit de prince, un bureau, un coffre, la pierre noire, et un pan de mur qui bâille.
+    function drawPrinceChamberArt(g) {
+      const silk = '#3f7350', silkLight = '#6f9f63', silkDark = '#22463a', rune = '#b5463c';
+      paint(g, ART.shadow, 0, 0, 320, 200); paint(g, ART.stoneDark, 22, 0, 276, 128); for (let row = 0; row < 10; row++) { paint(g, ART.ridge, 22, 8 + row * 13, 276, 1); for (let col = 0; col < 9; col++) paint(g, ART.ridge, 22 + col * 34 + row % 2 * 17, 8 + row * 13, 1, 13); }
+      paint(g, ART.wallDark, 0, 128, 320, 72); pixelPolygon(g, [[22, 128], [298, 128], [320, 156], [320, 200], [0, 200], [0, 156]], ART.wallDark); for (let i = 0; i < 12; i++) pixelLine(g, 22 + i * 25, 128, -60 + i * 42, 200, ART.stoneDark); [136, 150, 172].forEach(y => paint(g, ART.stoneDark, 0, y, 320, 1)); paint(g, ART.timber, 22, 124, 276, 4);
+      // Boiseries en arc, racines qui passent au travers.
+      [58, 150, 242].forEach(x => { paint(g, ART.path, x, 0, 5, 126); paint(g, ART.pathLight, x, 0, 1, 126); pixelLine(g, x + 2, 34, x + 26, 6, ART.path); pixelLine(g, x + 2, 34, x - 22, 6, ART.path); }); [[34, 0, 7], [128, 0, 9], [214, 0, 8], [286, 0, 6]].forEach(([x0, y0, n], i) => { let x = x0, y = y0; for (let k = 0; k < n; k++) { const nx = x + (k + i) % 3 * 5 - 5, ny = y + 11; pixelLine(g, x, y, nx, ny, WOOD.night); pixelLine(g, x + 1, y, nx + 1, ny, WOOD.mid); if (k % 2) paint(g, WOOD.leaf, nx - 2, ny - 3, 3, 2); x = nx; y = ny; } });
+      // Le lit à baldaquin.
+      paint(g, ART.timber, 166, 44, 3, 104); paint(g, ART.timber, 232, 44, 3, 104); pixelPolygon(g, [[160, 46], [164, 34], [236, 34], [240, 46]], silkDark); paint(g, silk, 160, 46, 80, 8); for (let i = 0; i < 10; i++) pixelPolygon(g, [[160 + i * 8, 54], [168 + i * 8, 54], [164 + i * 8, 59]], i % 2 ? silk : silkLight);
+      paint(g, WOOD.night, 169, 56, 63, 62); pixelPolygon(g, [[166, 50], [182, 50], [178, 84], [172, 138], [164, 142]], silk); pixelPolygon(g, [[166, 50], [172, 50], [170, 92], [168, 140], [164, 142]], silkLight); pixelPolygon(g, [[236, 50], [220, 50], [224, 84], [230, 138], [238, 142]], silkDark); pixelLine(g, 228, 54, 233, 138, silk);
+      pixelPolygon(g, [[172, 116], [230, 116], [240, 146], [164, 146]], ART.wall); pixelPolygon(g, [[172, 120], [231, 120], [240, 146], [164, 146]], silk); pixelPolygon(g, [[172, 120], [231, 120], [233, 126], [171, 126]], silkLight); paint(g, ART.moon, 180, 110, 18, 8); paint(g, ART.moon, 204, 110, 18, 8); paint(g, ART.timber, 164, 146, 76, 6); paint(g, ART.path, 164, 146, 76, 1);
+      // Le bureau, la chandelle, le journal ouvert.
+      pixelPolygon(g, [[86, 138], [148, 138], [154, 146], [80, 146]], ART.path); paint(g, ART.pathLight, 86, 138, 62, 1); paint(g, ART.timber, 80, 146, 74, 5); [[84, 151], [146, 151]].forEach(([x, y]) => paint(g, ART.timber, x, y, 5, 16)); pixelPolygon(g, [[104, 143], [106, 136], [117, 138], [128, 136], [131, 143], [118, 144]], ART.moon); pixelLine(g, 117, 138, 118, 144, ART.path); for (let i = 0; i < 3; i++) { paint(g, ART.path, 108, 138 + i * 2, 7, 1); paint(g, ART.path, 120, 138 + i * 2, 7, 1); } paint(g, ART.moon, 92, 128, 3, 11); paint(g, ART.accent, 89, 139, 9, 2); pixelLine(g, 136, 142, 144, 126, ART.stoneLight);
+      // Le coffre.
+      paint(g, ART.shadow, 184, 184, 44, 4); paint(g, ART.timber, 184, 166, 42, 19); pixelPolygon(g, [[184, 166], [187, 157], [223, 157], [226, 166]], ART.roof); paint(g, ART.roofLight, 187, 157, 36, 1); [184, 203, 222].forEach(x => paint(g, ART.accent, x, 158, 4, 27)); paint(g, ART.accent, 184, 166, 42, 2); paint(g, ART.hot, 202, 166, 6, 7); paint(g, ART.shadow, 204, 169, 2, 3); pixelLine(g, 226, 172, 236, 178, ART.stoneLight);
+      // La pierre d'obsidienne et l'amulette.
+      paint(g, ART.stone, 252, 150, 26, 22); paint(g, ART.stoneLight, 249, 146, 32, 5); paint(g, ART.stoneDark, 272, 151, 6, 21); pixelPolygon(g, [[257, 146], [255, 132], [262, 120], [271, 124], [275, 136], [272, 146]], '#14161f'); pixelPolygon(g, [[257, 146], [255, 132], [262, 120], [263, 132], [261, 146]], ART.dusk); [[265, 128, 268, 131], [268, 131, 265, 134], [265, 137, 270, 137], [267, 137, 266, 142]].forEach(line => pixelLine(g, ...line, rune)); pixelDisc(g, 284, 153, 3, ART.accent); pixelDisc(g, 284, 153, 1, silkLight); pixelLine(g, 281, 150, 276, 146, ART.accent);
+      // Le passage : un pan de mur écarté, une lueur verte.
+      pixelPolygon(g, [[286, 128], [286, 62], [314, 54], [314, 138]], ART.night); pixelPolygon(g, [[290, 130], [290, 68], [298, 65], [298, 133]], WOOD.moss); pixelPolygon(g, [[293, 131], [293, 74], [297, 73], [297, 132]], WOOD.leaf); pixelPolygon(g, [[300, 134], [300, 58], [320, 50], [320, 142]], ART.stone); pixelLine(g, 300, 58, 300, 134, ART.stoneLight);
+      // Tapis.
+      pixelPolygon(g, [[106, 176], [170, 172], [182, 196], [96, 198]], silkDark); pixelPolygon(g, [[112, 179], [167, 175], [175, 193], [105, 195]], silk); pixelPolygon(g, [[124, 182], [158, 180], [163, 189], [120, 191]], silkDark);
+    }
+
+    // L'arbre qui revit : la voûte ouverte, les branches qui portent les blocs, l'or dans les racines, le dragon sous les pierres.
+    function drawRebornTreeArt(g) {
+      const bark = '#5a4a3f', barkLight = '#8c7459', gold = ART.accent;
+      paint(g, WOOD.night, 0, 0, 320, 200); pixelPolygon(g, [[0, 200], [0, 60], [40, 22], [96, 0], [262, 0], [306, 30], [320, 62], [320, 200]], WOOD.deep);
+      pixelPolygon(g, [[104, 0], [236, 0], [286, 172], [70, 172]], WOOD.mid); pixelPolygon(g, [[132, 0], [210, 0], [240, 172], [112, 172]], WOOD.moss); pixelPolygon(g, [[152, 0], [190, 0], [206, 172], [142, 172]], '#5c7d64');
+      pixelPolygon(g, [[0, 168], [80, 158], [180, 154], [320, 160], [320, 200], [0, 200]], ART.soil);
+      // Le dragon vert sous les pierres.
+      const scale = '#3f7350', scaleLight = '#6f9f63', scaleDark = '#22463a';
+      pixelPolygon(g, [[268, 140], [262, 100], [284, 112], [298, 90], [308, 112], [320, 108], [320, 152]], '#5f7a48'); [[262, 100], [298, 90], [308, 112]].forEach(([x, y]) => { pixelLine(g, 290, 146, x, y, scaleLight); pixelLine(g, 291, 146, x + 1, y, scaleDark); });
+      pixelPolygon(g, [[248, 180], [256, 152], [280, 138], [308, 140], [320, 148], [320, 186], [252, 188]], scaleDark); pixelPolygon(g, [[252, 178], [260, 154], [282, 141], [306, 142], [320, 150], [320, 180]], scale); pixelPolygon(g, [[260, 154], [282, 141], [306, 142], [318, 149], [286, 148], [266, 158]], scaleLight); for (let i = 0; i < 5; i++) pixelLine(g, 270 + i * 9, 158 + i % 2 * 2, 276 + i * 9, 164 + i % 2 * 2, scaleDark);
+      pixelPolygon(g, [[262, 158], [248, 154], [236, 160], [230, 170], [240, 178], [256, 174], [266, 172]], scaleDark); pixelPolygon(g, [[262, 160], [248, 157], [238, 162], [234, 170], [242, 175], [256, 171], [264, 169]], scale); pixelPolygon(g, [[256, 171], [242, 175], [236, 170], [246, 170], [258, 166]], WOOD.pale);
+      pixelPolygon(g, [[246, 166], [234, 162], [220, 166], [204, 174], [196, 180], [197, 186], [214, 188], [234, 186], [246, 180]], scaleDark); pixelPolygon(g, [[244, 167], [234, 164], [221, 168], [206, 175], [198, 180], [214, 181], [232, 181], [243, 177]], scale); pixelPolygon(g, [[234, 164], [221, 168], [206, 175], [214, 175], [226, 171]], scaleLight); pixelPolygon(g, [[198, 183], [214, 184], [232, 183], [230, 187], [212, 188], [200, 187]], WOOD.pale);
+      [[202, 183], [208, 184], [214, 184], [220, 184]].forEach(([x, y]) => paint(g, ART.moon, x, y - 1, 2, 3)); pixelLine(g, 221, 173, 227, 172, scaleDark); paint(g, scaleDark, 201, 179, 2, 1); [[232, 164, 246, 146], [238, 165, 256, 152]].forEach(([x, y, x2, y2]) => { pixelPolygon(g, [[x - 3, y], [x + 4, y + 2], [x2, y2]], ART.pathLight); pixelLine(g, x + 3, y + 1, x2, y2, ART.path); });
+      // L'arbre.
+      pixelPolygon(g, [[146, 172], [152, 120], [150, 84], [158, 62], [184, 62], [190, 86], [190, 122], [200, 172], [222, 182], [196, 180], [182, 188], [172, 178], [158, 188], [148, 180], [122, 186]], bark); pixelPolygon(g, [[176, 62], [184, 62], [190, 86], [190, 122], [200, 172], [184, 172], [180, 120]], barkLight); [[158, 80, 156, 166], [166, 70, 168, 170], [174, 92, 178, 168]].forEach(line => pixelLine(g, ...line, ART.timber)); pixelDisc(g, 167, 118, 5, ART.timber); pixelDisc(g, 168, 118, 3, ART.shadow);
+      const limb = points => { for (let i = 0; i < points.length - 1; i++) { const [x1, y1, w1] = points[i], [x2, y2, w2] = points[i + 1]; pixelPolygon(g, [[x1, y1 - w1], [x2, y2 - w2], [x2, y2 + w2], [x1, y1 + w1]], bark); pixelLine(g, x1, y1 - w1, x2, y2 - w2, barkLight); } };
+      limb([[160, 84, 9], [120, 58, 7], [78, 48, 5], [36, 56, 3]]); limb([[180, 84, 9], [222, 56, 7], [266, 48, 5], [306, 58, 3]]); limb([[164, 72, 8], [146, 38, 5], [116, 22, 3]]); limb([[178, 72, 8], [198, 36, 5], [232, 22, 3]]);
+      // Les blocs que les branches retiennent.
+      const rock = (x, y, r) => { pixelPolygon(g, [[x - r, y + r * .3], [x - r * .7, y - r * .6], [x - r * .1, y - r * .85], [x + r * .7, y - r * .5], [x + r, y + r * .2], [x + r * .5, y + r * .75], [x - r * .5, y + r * .7]], ART.stoneDark); pixelPolygon(g, [[x - r * .7, y - r * .6], [x - r * .1, y - r * .85], [x + r * .7, y - r * .5], [x + r * .1, y - r * .15], [x - r * .5, y - r * .1]], ART.stone); pixelLine(g, x - r * .7, y - r * .6, x - r * .1, y - r * .85, ART.stoneLight); };
+      [[52, 30, 21], [92, 24, 16], [20, 42, 15], [262, 26, 22], [298, 34, 18], [226, 6, 13], [120, 6, 13]].forEach(([x, y, r]) => rock(x, y, r)); [[44, 176, 9], [122, 190, 7], [290, 180, 17], [262, 192, 10], [272, 140, 10], [308, 162, 12]].forEach(([x, y, r]) => rock(x, y, r));
+      // Les feuilles neuves : elles repartent des branches, par touffes.
+      [[92, 56, 15], [58, 54, 11], [126, 42, 12], [144, 26, 11], [208, 42, 12], [246, 54, 15], [284, 56, 11], [198, 24, 11], [169, 48, 15], [30, 62, 7], [310, 64, 7]].forEach(([x, y, r]) => drawCanopy(g, x, y, r, scaleDark, scale, scaleLight));
+      [[112, 56], [74, 60], [152, 44], [188, 42], [226, 56], [268, 60], [170, 60]].forEach(([x, y], i) => { for (let k = 0; k < 6; k++) paint(g, k % 2 ? WOOD.pale : scaleLight, x - 6 + (k * 5 + i * 3) % 14, y - 4 + k * 3 % 9, 2, 1); });
+      // L'or dans les racines, l'épée plantée.
+      pixelPolygon(g, [[128, 190], [150, 180], [182, 184], [190, 196], [130, 198]], gold); for (let i = 0; i < 46; i++) paint(g, [ART.hot, ART.moon, ART.path, gold][i % 4], 122 + i * 31 % 84, 178 + i * 7 % 20, 2, 1); [[232, 193], [276, 197], [208, 194]].forEach(([x, y]) => { paint(g, gold, x, y, 9, 2); paint(g, ART.hot, x + 2, y - 1, 3, 1); });
+      pixelLine(g, 140, 186, 134, 152, ART.stoneLight); pixelLine(g, 141, 186, 135, 152, scaleLight); pixelLine(g, 127, 156, 142, 153, gold); pixelLine(g, 134, 152, 132, 144, ART.timber); paint(g, scaleLight, 131, 142, 3, 3);
+    }
     // ───────────────────────── Scènes manquantes et scènes refaites ─────────────────────────
     // Même grammaire que les autres décors : aplats de la palette ART, plans superposés, puis finition commune
     // (79-finition-des-decors.js). Le bas gauche reste dégagé pour la compagnie.
@@ -12641,6 +13046,13 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       ice_village: { light: [204, 120, 170, .4], sky: 1, skyColors: ['#344c65', '#587a8e', '#8399a0', '#84706d', '#a39273'], skyMax: 96, grain: .3, edge: .3 },
       ice_ship: { light: [210, 90, 140, .8], grain: .3, edge: .9 },
       ice_victory: { light: [212, 140, 140, .8], grain: .3, edge: .9 },
+      bivouac: { light: [238, 172, 110, 1], sky: 1, skyMax: 110, grain: .4, edge: .7 },
+      altorn: { light: [212, 90, 170, .4], sky: 1, skyColors: ['#505b62', '#727477', '#84706d'], skyMax: 128, grain: .4, edge: .5 },
+      webs: { light: [182, 104, 120, .8], grain: .4, edge: 1 },
+      sunken_temple: { light: [206, 118, 130, .7], grain: .4, edge: .9 },
+      dormitory: { light: [160, 100, 130, .9], grain: .35, edge: 1 },
+      prince_chamber: { light: [94, 126, 150, .9], grain: .35, edge: .9 },
+      reborn_tree: { light: [170, 60, 150, .8], grain: .35, edge: .8 },
       uprising: { light: [197, 118, 110, .8], sky: 1, skyMax: 100, grain: .4, edge: .8 },
       lodge_hall: { light: [272, 134, 140, 1], grain: .3, edge: .9 },
       hoard: { light: [214, 150, 130, .7], grain: .3, edge: 1 },
@@ -14224,6 +14636,13 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       ice_village: [['snow', 0, 34, .8], ['smoke', 204, 78, .6], ['smoke', 148, 98, .4], ['birds', 34, 1300, 1], ['clouds', 24, 2, 1, 'fog']],
       ice_ship: [['snow', 0, 12, .4], ['glint', 150, 154, 70], ['glint', 262, 150, 110], ['fog', 178, 12, 1, 'blueLight'], ['walkers', 130, 186, 172, 2]],
       ice_victory: [['snow', 0, 18, .5], ['glint', 206, 108, 90], ['glint', 270, 70, 120], ['motes', 120, 60, 180, 90, 8], ['fog', 182, 10, 1, 'blueLight']],
+      bivouac: [['fire', 238, 174, .9], ['smoke', 238, 166, .7], ['stars', [[40, 18], [74, 27], [131, 13], [193, 24]]], ['fireflies', 200, 140, 60, 20, 3], ['fog', 126, 12, 1]],
+      altorn: [['smoke', 160, 44, .6], ['smoke', 274, 84, .5], ['leaves', 8], ['birds', 40, 1500, 1], ['fog', 142, 14, 1]],
+      webs: [['fog', 140, 20, 1], ['fog', 176, 14, 2], ['glint', 82, 52, 90], ['glint', 236, 66, 130], ['drips', 128, 26, 160, 170], ['motes', 140, 40, 90, 90, 10]],
+      sunken_temple: [['fog', 128, 14, 1], ['fog', 178, 14, 2], ['ripples', 170, 178, 12], ['ripples', 270, 160, 14], ['drips', 212, 62, 150, 210], ['motes', 180, 60, 70, 80, 12]],
+      dormitory: [['glow', 110, 32, 16, 12], ['glow', 196, 32, 16, 12], ['motes', 110, 40, 110, 90, 10]],
+      prince_chamber: [['torch', 93, 125], ['pulse', 265, 134, 12, 8], ['motes', 150, 40, 90, 90, 8]],
+      reborn_tree: [['motes', 120, 10, 100, 150, 20], ['leaves', 6], ['glint', 160, 186, 70], ['glint', 276, 194, 110], ['glint', 137, 160, 130], ['fog', 180, 12, 1]],
       uprising: [['torch', 123, 116], ['torch', 271, 114], ['ripples', 106, 177, 10], ['ripples', 178, 193, 12], ['fog', 128, 14, 1], ['fireflies', 60, 150, 40, 20, 3]],
       lodge_hall: [['fire', 283, 148, .8], ['motes', 180, 60, 110, 100, 10], ['glow', 145, 72, 38, 6, 'blueLight']],
       hoard: [['snow', 0, 12, .4], ['glint', 214, 168, 70], ['glint', 262, 178, 90], ['glint', 176, 174, 120], ['glint', 300, 174, 100], ['fog', 180, 10, 1, 'blueLight']],
@@ -14640,8 +15059,8 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
     const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route' };
     const MUSIC_BY_ART = {
       verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair', 'courtyard', 'uprising'],
-      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'ice_village', 'waterdeep'],
-      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'mosaic_hall', 'basin', 'snake_temple', 'forest'],
+      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'ice_village', 'waterdeep', 'bivouac', 'altorn', 'reborn_tree'],
+      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'mosaic_hall', 'basin', 'snake_temple', 'forest', 'webs', 'sunken_temple', 'dormitory', 'prince_chamber'],
       cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave', 'ice_ship', 'ice_victory', 'hoard'],
       conseil: ['council', 'dragon_audience', 'thay']
     };

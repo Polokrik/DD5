@@ -774,7 +774,7 @@
           "id": "promesse-maccath",
           "title": "Se rappeler la condition posée par Maccath",
           "paragraphs": [
-            "La magicienne veut récupérer les connaissances prises à sa confrérie. Elle accepte d’aider le Clan contre Arauthator, mais sa délivrance ne consiste pas seulement à la conduire hors de l’iceberg. Les archives font partie de l’accord qu’elle a proposé aux aventuriers."
+            "Maccath n’a pas demandé que l’on ouvre une porte. Elle a demandé ses livres. Le dragon les a pris à sa confrérie, et elle ne quittera pas l’iceberg sans eux. C’était le marché, et elle n’a pas l’air de quelqu’un qui oublie un marché."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!147:149"
         }
@@ -790,17 +790,17 @@
       "observations": [
         {
           "id": "changement-waterdeep",
-          "title": "Identifier le changement à la tête de Waterdeep",
+          "title": "Regarder qui dirige Waterdeep",
           "paragraphs": [
-            "Laeral Silverhand a remplacé Dagult Neverember. On la présente comme l’une des sept sœurs, filles de Mystra. Le Clan retrouve une partie des représentants connus, mais il doit désormais présenter ses demandes à cette nouvelle dirigeante."
+            "On cherche Dagult Neverember, et c’est Laeral Silverhand qui occupe son fauteuil. Quelqu’un se penche et souffle qu’elle est l’une des sept sœurs, filles de Mystra. Les compagnons se redressent un peu. Ils avaient préparé leurs phrases pour un autre."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!159:162"
         },
         {
           "id": "foret-interdite",
-          "title": "Reprendre la demande de Delaan Winterhound",
+          "title": "Écouter Delaan Winterhound",
           "paragraphs": [
-            "Des villages de la Forêt Brumeuse ont subi des attaques de dragon. Le roi Melandrach considère l’accalmie récente comme un motif de ne pas rouvrir l’enquête. Le Clan connaît donc l’urgence signalée par l’Enclave et l’obstacle politique qui entoure son intervention, sans encore savoir ce qui s’est produit dans les villages."
+            "Delaan Winterhound parle de villages attaqués dans la Forêt Brumeuse, et sa voix ne tremble presque pas. Le dragon n’a pas reparu depuis, répond-on, et le roi Melandrach ne voit pas de raison de rouvrir l’affaire. Le Clan se regarde. Un roi qui ne veut pas savoir, c’est souvent un roi qui sait quelque chose."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!171:172"
         }
@@ -816,126 +816,22 @@
       "observations": [
         {
           "id": "conseil-dragons",
-          "title": "Reconnaître les cinq représentants",
+          "title": "Mettre un nom sur les cinq visages",
           "paragraphs": [
-            "Protanther est un dragon d’or et dirige ce conseil. Ileuthra est de laiton, Otaaryliakkarnos d’argent, Nymmurh de bronze et Tazmikella de cuivre. Leurs apparences humaines ne réduisent ni leur ancienneté ni l’indépendance avec laquelle ils examinent la demande du Clan."
+            "Protanther est un dragon d’or et dirige ce conseil. Ileuthra est de laiton, Otaaryliakkarnos d’argent, Nymmurh de bronze et Tazmikella de cuivre. Ils se tiennent comme des gens ordinaires, à un détail près : quand l’un d’eux tourne la tête, on recule d’un pas sans savoir pourquoi."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!175:177"
         },
         {
           "id": "autorite-clan",
-          "title": "Mesurer ce que les aventuriers peuvent engager",
+          "title": "Compter ce que l’on a le droit de promettre",
           "paragraphs": [
-            "Le Clan peut prendre une responsabilité en son nom et rapporter des demandes au Conseil de Waterdeep. Il ne peut pas présenter à la place d’un souverain des excuses qui engagent tout son peuple. Les engagements proposés doivent rester assez précis pour être transmis et négociés."
+            "Le Clan peut promettre son bras, sa route et sa parole. Il ne peut pas s’excuser à la place d’un roi, et les dragons le savent fort bien. Ils regardent justement lequel des compagnons va l’oublier le premier."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!179:181; clarification des implications, sans nouvel accord"
         }
       ],
       "source": "JDR DD5 2023.xlsx — Rise of Tiamat!173:182"
-    },
-    "misty_forest_chronicle": {
-      "paragraphs": [
-        "C’est Alagardas, le propre fils de Melandrach, qui appelle le Clan à l’aide. La route de la Forêt Brumeuse manque pourtant d’être la dernière : des cultistes fondent sur le camp avec un jeune dragon bleu, et l’on se bat jusqu’à ne plus tenir debout. Quand le silence revient, tous respirent encore, mais certains de justesse.",
-        "Puis vient Altorn, bâti sur deux étages dans les arbres, et brisé. Un dragon vert est passé. Il a tué le prêtre, il a tué la femme de Galin, le gardien du village, et tant d’autres avec eux. Il n’a rien volé. Les hameaux d’alentour ont connu le même sort, et les grandes cités, pas une égratignure.",
-        "Galin répond à peine aux questions, et regarde ailleurs. Son corbeau, lui, ne quitte pas Ellyjobell des yeux, comme s’il attendait qu’elle l’interroge. Et plus loin sous les arbres, une voix appelle au secours."
-      ],
-      "observations": [
-        {
-          "id": "altorn-degats",
-          "title": "Observer ce que l’attaque a laissé derrière elle",
-          "paragraphs": [
-            "L’attaque a tué des habitants sans s’accompagner d’un pillage du trésor. Cette différence mérite d’être relevée, mais elle ne désigne pas à elle seule un coupable parmi les survivants. Le Clan dispose d’un fait à éclaircir, pas encore d’une explication."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!187:190"
-        },
-        {
-          "id": "galin-corbeau",
-          "title": "Remarquer le corbeau de Galin",
-          "paragraphs": [
-            "Le gardien possède un corbeau. Ellyjobell peut communiquer avec les animaux et dispose ainsi d’une manière d’enquêter que ses compagnons ne partagent pas. Il faut encore l’interroger pour savoir ce que l’oiseau a vu; sa seule présence ne prouve rien contre son maître."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!191; aptitude d’Ellyjobell attestée par la scène"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!183:191"
-    },
-    "neronvein_chronicle": {
-      "paragraphs": [
-        "La forêt pourrit sur pied. L’air colle à la peau, des toiles se tendent d’un arbre à l’autre, et les bêtes qui servent le dragon passent tout près sans voir le Clan, que les amulettes d’une vieille femme dérobent à leurs yeux. Une cascade gronde. Derrière le rideau d’eau, un temple baigne dans une brume verte, et des sentinelles montent la garde.",
-        "Un prisonnier parle volontiers : il est botaniste, et ne demande qu’à soigner ces bois le jour où ils seront libres. Le maître des lieux, dit-il, se nomme Neronvein. Des elfes sont enfermés là-dedans, au milieu des cultistes et des géants.",
-        "Le Clan le laisse partir et s’avance vers le lac. Quelque chose de sombre passe sous l’eau. Au milieu se dresse une statue d’Eldath, couverte de crasse, et ni Bjolnir ni Darrin ne parviennent à en détacher les yeux. Au sud-ouest, Malar a compté trois géants. Il faudra passer sous leur nez, trouver les prisonniers, et surtout les faire sortir."
-      ],
-      "observations": [
-        {
-          "id": "temple-statut",
-          "title": "Regarder la statue au milieu du lac",
-          "paragraphs": [
-            "Bjolnir reconnaît la représentation de sa déesse, Eldath. Le lac laisse voir une masse sombre sans livrer ce qu’elle contient. La statue mérite d’être approchée et étudiée; la regarder depuis la berge ne permet pas encore de connaître le rôle du sceau ni ce qu’il retenait."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!216:220"
-        },
-        {
-          "id": "temple-geants",
-          "title": "Tenir compte des géants repérés par Malar",
-          "paragraphs": [
-            "Trois géants ont été localisés vers le sud-ouest. Leur présence peut rendre un déplacement bruyant dangereux pour les captifs comme pour leurs libérateurs. Le Clan sait où se trouve cette menace, mais doit encore choisir comment passer sans engager tout le temple à sa poursuite."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!217:222"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!197:220"
-    },
-    "neronvein_battle": {
-      "paragraphs": [
-        "Derrière un petit autel de Fenmarel Mestarine, le passage secret débouche dans une caverne immense. Neronvein attend, son trésor dans le dos. Les captifs sont loin, le masque aussi : son journal l’a dit, il l’a envoyé à Severin. On ne se bat plus ici pour un masque, on se bat pour une forêt.",
-        "Alors l’obscurité remue derrière lui, et le dragon vert déplie ses ailes. Ses serviteurs surgissent des deux côtés. Le Clan a cherché cette bête de village en village ; la voilà enfin, et elle est immense.",
-        "Dehors, des elfes courent vers les leurs. S’ils doivent rester libres, il faut que la créature ne quitte jamais cette caverne. Les compagnons se serrent les uns contre les autres, et chacun cherche ce qu’il lui reste de force."
-      ],
-      "observations": [
-        {
-          "id": "caverne-masque",
-          "title": "Se rappeler ce que révélait le journal de Neronvein",
-          "paragraphs": [
-            "Le masque n’est plus dans le temple. Les notes trouvées dans les appartements indiquent son envoi à Severin et évoquent des puissances plus grandes que Tiamat, « derrière la porte ». Le Clan dispose de cet avertissement, sans avoir encore de réponse sur ce qu’il désigne."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!241:244"
-        },
-        {
-          "id": "caverne-autel",
-          "title": "Replacer l’autel dans le chemin parcouru",
-          "paragraphs": [
-            "Le petit autel dédié à Fenmarel Mestarine se trouve sur le passage emprunté pour atteindre la salle. Les aventuriers ont gagné les lieux par cet accès caché, plutôt que par une nouvelle traversée des quartiers cultistes. Ils connaissent ainsi le chemin derrière eux lorsque le combat commence."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!238:250"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!238:252"
-    },
-    "thay_invitation": {
-      "paragraphs": [
-        "La forêt respire de nouveau, et Waterdeep a des nouvelles. Talis a rendu les armes et attend son jugement. Melandrach remercie le Clan : ses troupes, libérées de leur garde, marcheront ailleurs. Le roi des elfes accepte même de s’incliner devant les dragons métalliques, pourvu que celui des nains en fasse autant. Et il emporte l’épée de Neronvein.",
-        "On croit pouvoir souffler, mais Leosin vient chercher les compagnons. Thay leur écrit. Les mages rouges se déchirent : une faction, menée par Rath Modar, combat pour le Culte, et voici que Nyh Ilmichh, au nom de Szass Tam, propose une rencontre. Lady Silverhand voudrait que le Clan parle pour le Conseil, ou du moins qu’il escorte ceux qui parleront.",
-        "Personne ne se bouscule pour accepter. Islabus Gloomward d’Athkatla, le maître de Darrin devenu mage rouge, leur confie alors ceci : Szass Tam a peur, lui aussi, de Tiamat, et de ce qui pourrait se cacher derrière elle. Iront-ils ? Leur réponse et leur voyage restent à écrire."
-      ],
-      "observations": [
-        {
-          "id": "thay-demandes",
-          "title": "Distinguer les deux rôles proposés au Clan",
-          "paragraphs": [
-            "Lady Silverhand demande aux compagnons de représenter le Conseil, ou au minimum d’en escorter les délégués. Représenter la coalition leur donnerait la responsabilité de porter sa parole; accompagner les envoyés les chargerait d’abord de leur protection. La réponse du Clan reste à donner, et le voyage n’a pas encore commencé."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!266:272; confirmation du MJ : campagne arrêtée à cette invitation"
-        },
-        {
-          "id": "thay-factions",
-          "title": "Reprendre l’avertissement d’Islabus",
-          "paragraphs": [
-            "Rath Modar et sa faction ont rejoint les forces draconiques. Islabus rapporte les inquiétudes de Szass Tam devant Tiamat et ce qui pourrait se trouver derrière elle. La proposition de Thay ouvre donc une négociation avec une autre autorité des mages rouges, sans garantir qu’elle deviendra une alliance."
-          ],
-          "source": "JDR DD5 2023.xlsx — Rise of Tiamat!268:274"
-        }
-      ],
-      "source": "JDR DD5 2023.xlsx — Rise of Tiamat!259:274; confirmation du MJ dans cette conversation"
     },
     "council_resolution": {
       "paragraphs": [
@@ -948,7 +844,7 @@
           "id": "bilan-recit",
           "title": "Reprendre la demande restée sans réponse",
           "paragraphs": [
-            "Le Clan connaît la proposition de Thay et la demande de Lady Silverhand. Les compagnons doivent encore décider s’ils porteront la parole du Conseil ou accompagneront ses envoyés. L’audience, le voyage et les engagements qui pourraient en sortir demeurent devant eux."
+            "La lettre de Thay est toujours là, et Lady Silverhand attend toujours une réponse. Porteront-ils la parole du Conseil, ou marcheront-ils seulement à côté de ceux qui la portent ? Chacun regarde son voisin, et le voisin regarde ses bottes."
           ],
           "source": "JDR DD5 2023.xlsx — Rise of Tiamat!266:274; confirmation du MJ"
         },
@@ -1622,36 +1518,6 @@
         "Le plan est beau, mais un ancien pose le doigt au milieu et demande ce qui se passe si l’ennemi ne vient pas. Bjolnir n’avait pas prévu cela.",
         "On en reparlera, disent-ils. L’Enclave et l’Alliance des Seigneurs perdent un peu de leur entrain, et la Forêt Brumeuse attend toujours."
       ]
-    },
-    "foret-temple": {
-      "successTitle": "Le Clan découvre l’entrée du temple derrière la cascade",
-      "success": [
-        "Il faut dire la vérité au prince, et elle est cruelle : pour sauver Altorn, Galin a livré les autres villages au dragon, et un inconnu masqué marchait à ses côtés. Puis le Clan passe à son cou les amulettes de la vieille femme et s’enfonce dans les bois.",
-        "Les arbres se serrent, l’air empeste. Des toiles barrent le chemin, et certains fils filent si droit vers le cœur de la forêt qu’on devine qu’une oreille est posée à l’autre bout. On les enjambe, un par un.",
-        "L’eau gronde quelque part devant eux. Derrière la cascade, un temple respire une brume verte. Sur les poitrines, les amulettes se mettent à frémir."
-      ]
-    },
-    "foret-affrontement": {
-      "successTitle": "Les captifs s’échappent et le Clan atteint la tanière",
-      "success": [
-        "Les elfes sont là, et lèvent des yeux incrédules. Bjolnir les presse de fuir, mais sans leurs armes, ils n’iraient pas loin. Alors on part les chercher, chez l’ennemi, en pleine nuit. Les plus discrets les trouvent, disparaissent avec, et reparaissent au milieu des prisonniers. L’instant d’après, les elfes courent vers les arbres. Un mage et un chevalier restent, car ils ont un compte à régler ici.",
-        "Traverser les rangs du Culte échoue, et l’on se bat. Un prisonnier finit par parler : Neronvein est un prince elfe, le propre fils du roi Melandrach. Dans ses appartements, Ellyjobell ouvre un journal, et y apprend que le masque est parti chez Severin. Derrière un mur, un passage descend vers la tanière du dragon."
-      ]
-    },
-    "foret-retour": {
-      "successTitle": "Le dragon meurt et les survivants quittent les décombres",
-      "success": [
-        "La caverne s’emplit de brume et de cris. Neronvein tombe, frappé par le sort de son propre dragon. Alors la bête comprend que la partie est perdue, et déploie ses ailes pour fuir. Darrin ne l’entend pas ainsi. Il lance un sort, puis un autre, puis tout ce qui lui reste, et le grand dragon vert s’abat dans un fracas de fin du monde.",
-        "La voûte se fend. Des blocs entiers se détachent, et l’on n’a plus le temps de courir. C’est alors qu’un vieil arbre, que l’on croyait mort, se redresse, étend ses branches au-dessus d’eux et retient la montagne.",
-        "On ressort au jour, blanc de poussière, l’épée de Neronvein sous le bras. Au village elfe, on annonce que c’est fini. La forêt mettra longtemps à guérir, mais elle peut enfin commencer."
-      ]
-    },
-    "thay-conseil": {
-      "successTitle": "L’invitation de Thay",
-      "success": [
-        "Une lettre de Thay, une demande de Lady Silverhand, et les craintes de Szass Tam. Le Clan pose tout cela sur la table et se tait.",
-        "Avant de répondre, il est bon de regarder autour de soi, et de compter ses amis. La suite tient sur des pages que personne n’a encore écrites."
-      ]
     }
   },
   "options": {
@@ -2015,7 +1881,7 @@
           "metallicAlliance": false,
           "metallicAudienceDone": true
         },
-        "gotoRoom": "misty_forest_chronicle",
+        "gotoRoom": "forest_bivouac",
         "checkpoint": "Scène 4 résolue — Dragons neutres",
         "message": "Bjolnir expose la menace et demande aux anciens de s’engager sans attendre. Son plaidoyer ne suffit pas à lever leurs réserves. L’alliance immédiate n’est pas obtenue et les appuis de l’Enclave ainsi que de l’Alliance des Seigneurs diminuent. Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur.",
         "councilReputation": {
@@ -2040,7 +1906,7 @@
           "metallicAlliance": false,
           "metallicAudienceDone": true
         },
-        "gotoRoom": "misty_forest_chronicle",
+        "gotoRoom": "forest_bivouac",
         "checkpoint": "Scène 4 résolue — Dragons neutres",
         "message": "Les anciens examinent la proposition de Bjolnir, mais jugent l’engagement prématuré. Le Clan n’obtient pas l’alliance immédiate espérée; son appui auprès de l’Alliance des Seigneurs diminue légèrement. Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur.",
         "councilReputation": {
@@ -2064,7 +1930,7 @@
           "metallicAlliance": false,
           "metallicAudienceDone": true
         },
-        "gotoRoom": "misty_forest_chronicle",
+        "gotoRoom": "forest_bivouac",
         "checkpoint": "Scène 4 résolue — Dragons neutres",
         "message": "Le plan présenté par Bjolnir ne convainc pas les anciens de s’engager. Leur décision demeure différée; l’Enclave et l’Alliance des Seigneurs accordent moins de soutien au groupe. Le Clan peut poursuivre son enquête dans la Forêt Brumeuse. L’échec a un coût diplomatique, sans blessure physique de l’orateur.",
         "councilReputation": {
@@ -2072,18 +1938,6 @@
           "lords": -1
         }
       }
-    },
-    "foret-temple": {
-      "intent": "Poursuivre l’enquête attestée à Altorn, puis suivre la piste jusqu’au temple. Le récit expliquera l’aveu de Galin, le secours à la vieille femme et les amulettes avant d’ouvrir la recherche des prisonniers.",
-      "label": "Enquêter à Altorn et suivre la piste du dragon"
-    },
-    "foret-affrontement": {
-      "intent": "Lire la libération attestée des elfes : retrouver leur équipement, détourner les ettins, découvrir les documents du Dragophone et rejoindre le passage secret. L’affrontement avec le dragon vient ensuite.",
-      "label": "Libérer les elfes et rejoindre Neronvein par le passage secret"
-    },
-    "foret-retour": {
-      "intent": "Lire l’issue de l’affrontement attesté : Neronvein tué par le dragon, dragon abattu par Darrin, survivants protégés de l’effondrement. Le Clan annonce ensuite la victoire avant de regagner Waterdeep.",
-      "label": "Terminer l’affrontement et annoncer la mort du dragon"
     },
     "thay-conseil": {
       "intent": "Faire le bilan des appuis acquis au fil du parcours. Ce bouton ne décide pas d’accepter l’invitation de Thay et ne raconte ni voyage ni audience.",

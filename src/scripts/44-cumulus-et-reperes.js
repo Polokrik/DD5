@@ -183,7 +183,7 @@
     const POINT_ROOMS = ['leosin_return','mondath_chamber','hatchery_exit','elturel_road','elturel_tournament','carnath_roadhouse',
       'hunting_lodge','skyreach_castle','skyreach_chronicle','diderius_chronicle','diderius_halls','diderius_basin','yuan_ti_lair',
       'ice_sea_chronicle','oyaviggaton_village','iceberg_galleries','iceberg_rebellion','iceberg_promises',
-      'second_council','misty_forest_chronicle','neronvein_chronicle','neronvein_battle','thay_invitation'];
+      'second_council','forest_bivouac','misty_forest_chronicle','tangled_woods','neronvein_chronicle','cult_dormitory','neronvein_chamber','neronvein_battle','reborn_tree','thay_invitation'];
     ['greenest_keep','cult_trail','northern_road','waterdeep_council_hall','supply_lines',...POINT_ROOMS].forEach(roomId => {
       const room = rooms[roomId];
       if (!room || !Number.isInteger(room.chapter) || room.options.some(option => option.onSelect === 'rest_company')) return;
@@ -241,9 +241,14 @@
   "iceberg_promises": "ice_victory",
   "second_council": "council",
   "metallic_dragon_audience": "dragon_audience",
-  "misty_forest_chronicle": "forest",
-  "neronvein_chronicle": "forest",
+  "forest_bivouac": "bivouac",
+  "misty_forest_chronicle": "altorn",
+  "tangled_woods": "webs",
+  "neronvein_chronicle": "sunken_temple",
+  "cult_dormitory": "dormitory",
+  "neronvein_chamber": "prince_chamber",
   "neronvein_battle": "dragon_lair",
+  "reborn_tree": "reborn_tree",
   "thay_invitation": "thay",
   "council_resolution": "council"
 };
@@ -342,7 +347,7 @@
         paragraphs:['Vous avez endommagé les glyphes du portail avant de partir. Personne ne vous suivra par ce chemin.']},
       {id:'portail-releve',rooms:['hunting_lodge'],flags:{portalObserved:true},
         paragraphs:['Vous avez gardé vos relevés du cercle. Vous avez choisi d’étudier le passage et de le laisser intact.']},
-      {id:'alliance-metallique',rooms:['misty_forest_chronicle','council_resolution'],flags:{metallicAlliance:true},
+      {id:'alliance-metallique',rooms:['forest_bivouac','council_resolution'],flags:{metallicAlliance:true},
         paragraphs:['Votre plaidoyer a obtenu l’alliance des dragons métalliques. Le Clan ne se battra pas seul.']},
       {id:'dragon-protege',rooms:['act3_epilogue'],flags:{skyreachDragonProtected:true},
         paragraphs:['Au trésor de Glazael, vous avez privilégié la protection du captif. Les Ménestrels s’en souviendront.']},
@@ -420,9 +425,14 @@
   "iceberg_promises": 10,
   "second_council": 10,
   "metallic_dragon_audience": 10,
+  "forest_bivouac": 10,
   "misty_forest_chronicle": 10,
+  "tangled_woods": 10,
   "neronvein_chronicle": 11,
+  "cult_dormitory": 11,
+  "neronvein_chamber": 11,
   "neronvein_battle": 11,
+  "reborn_tree": 12,
   "thay_invitation": 12,
   "council_resolution": 12,
   "campaign_frontier": 12,

@@ -1025,7 +1025,7 @@
           "setFlags": {
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle"
+          "gotoRoom": "forest_bivouac"
         },
         "intent": "Suivre la rencontre du journal: recueillir les exigences des dragons sans prétendre que leur soutien est déjà acquis."
       },
@@ -1056,7 +1056,7 @@
             "metallicAlliance": true,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Alliance métallique"
         },
         "onFailure": {
@@ -1071,7 +1071,7 @@
             "metallicAlliance": false,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Dragons neutres"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
@@ -1104,7 +1104,7 @@
             "metallicAlliance": true,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Alliance métallique"
         },
         "onFailure": {
@@ -1118,7 +1118,7 @@
             "metallicAlliance": false,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Dragons neutres"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
@@ -1150,7 +1150,7 @@
             "metallicAlliance": true,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Alliance métallique"
         },
         "onFailure": {
@@ -1165,7 +1165,7 @@
             "metallicAlliance": false,
             "metallicAudienceDone": true
           },
-          "gotoRoom": "misty_forest_chronicle",
+          "gotoRoom": "forest_bivouac",
           "checkpoint": "Scène 4 résolue — Dragons neutres"
         },
         "riskText": "Un échec peut blesser l'intervenant.",
@@ -2510,7 +2510,7 @@
   },
   "misty_forest_chronicle": {
     "id": "misty_forest_chronicle",
-    "title": "Dans la Forêt Brumeuse",
+    "title": "Altorn, le village dans les arbres",
     "chapter": 15,
     "description": "Le Clan enquête sur les attaques autour d'Altorn. Ellyjobell interroge le corbeau de Galin et Kairon le confronte à ce qu'ils ont appris: le gardien a révélé l'emplacement d'autres villages pour épargner le sien.\n\nLes aventuriers suivent ensuite la piste du dragon. Après avoir secouru une vieille femme, ils reçoivent des amulettes qui les dissimulent aux animaux espions. Le chemin les conduit derrière une cascade, vers le temple occupé par Neronvein et ses alliés.",
     "paragraphs": [
@@ -2521,11 +2521,11 @@
     "exits": {},
     "options": [
       {
-        "id": "foret-temple",
-        "label": "Entrer dans le temple pour retrouver les elfes prisonniers",
+        "id": "altorn-bois",
+        "label": "Avertir le prince et suivre la piste du dragon sous les arbres",
         "repeatable": true,
         "onSuccess": {
-          "gotoRoom": "neronvein_chronicle"
+          "gotoRoom": "tangled_woods"
         }
       }
     ],
@@ -2533,7 +2533,7 @@
   },
   "neronvein_chronicle": {
     "id": "neronvein_chronicle",
-    "title": "Les prisonniers de Neronvein",
+    "title": "Le temple sous la cascade",
     "chapter": 16,
     "description": "Dans le temple, le Clan délivre les elfes et leur rend l'équipement nécessaire à leur fuite. Les documents de Neronvein révèlent que son masque a été envoyé à Severin. Le groupe emprunte un passage secret pour rejoindre le dragon.",
     "paragraphs": [
@@ -2544,11 +2544,10 @@
     "exits": {},
     "options": [
       {
-        "id": "foret-affrontement",
-        "label": "Rejoindre le récit de l'affrontement contre Neronvein et le dragon",
-        "repeatable": true,
+        "id": "temple-prisonniers",
+        "label": "Rejoindre la chambre des elfes et les convaincre de fuir",
         "onSuccess": {
-          "gotoRoom": "neronvein_battle"
+          "gotoRoom": "cult_dormitory"
         }
       }
     ],
@@ -2556,7 +2555,7 @@
   },
   "neronvein_battle": {
     "id": "neronvein_battle",
-    "title": "La forêt reprend souffle",
+    "title": "La tanière du dragon vert",
     "chapter": 17,
     "description": "Le dragon et Neronvein affrontent le Clan dans la caverne. Leur défaite permettra aux villages de sortir de la menace qui pesait sur eux.",
     "paragraphs": [
@@ -2565,7 +2564,7 @@
     ],
     "objects": [],
     "exits": {},
-    "options": [{"id":"foret-retour","label":"Revenir au Conseil pour annoncer la mort du dragon","repeatable":true,"onSuccess":{"gotoRoom":"thay_invitation"}}],
+    "options": [{"id":"foret-retour","label":"Abattre le dragon vert avant qu’il ne s’échappe","repeatable":true,"onSuccess":{"gotoRoom":"reborn_tree"}}],
     "source": "Rise of Tiamat!251:262"
   },
   "thay_invitation": {

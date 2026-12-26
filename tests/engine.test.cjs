@@ -39,6 +39,7 @@ test('chaque option et chaque salle peuvent être exécutées avec des D20 de 20
           resetCampaignState(); gameState.roomId = ${JSON.stringify(id)};
           prepareCurrentRoom(); describeCurrentRoom(); createCheckpoint('test');
           const option = rooms[gameState.roomId].options[${i}];
+          if (option.afterOption) gameState.resolvedOptions.push(gameState.roomId + ':' + option.afterOption);
           const playable = option.groupAction ? getAvailableOptions(gameState.roomId).find(o => o.id === option.id) : option;
           if (!playable) throw new Error('Option collective sans acteur disponible: ' + option.id);
           applyOptionEffects(playable); describeCurrentRoom(); render();
@@ -368,8 +369,8 @@ test('les étapes sourcées sont visitées dans l’ordre et les anciennes sauve
   const ordered=['old_tunnel','sanctuary_approach','mill_approach','dragon_assault','duel_field',
     'leosin_return','act2_confrontation','egg_chamber','mondath_chamber','elturel_road',
     'elturel_tournament','northern_road','carnath_roadhouse','diderius_chronicle',
-    'ice_sea_chronicle','iceberg_rebellion','second_council','metallic_dragon_audience','misty_forest_chronicle',
-    'neronvein_chronicle','neronvein_battle','thay_invitation','campaign_frontier'];
+    'ice_sea_chronicle','iceberg_rebellion','second_council','metallic_dragon_audience','forest_bivouac','misty_forest_chronicle',
+    'tangled_woods','neronvein_chronicle','cult_dormitory','neronvein_chamber','neronvein_battle','reborn_tree','thay_invitation','campaign_frontier'];
   assert.deepEqual(visited.filter((id,i)=>ordered.includes(id)&&visited.indexOf(id)===i),ordered);
   assert.equal(g.run('acts.unlocked.includes("ACT_V")'),false);
   const saved=JSON.parse(g.storage.get('clanDestain.save.v1'));

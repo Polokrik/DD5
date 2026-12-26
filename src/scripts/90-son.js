@@ -237,8 +237,8 @@
     const MUSIC_BY_ROOM = { title_screen: 'conseil', credits: 'conseil', campaign_frontier: 'conseil', leosin_return: 'route' };
     const MUSIC_BY_ART = {
       verdure: ['verdure', 'street', 'keep', 'wall', 'temple', 'mill', 'duel', 'cave_duel', 'cumulus_assault', 'dragon_lair', 'courtyard', 'uprising'],
-      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'ice_village', 'waterdeep'],
-      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'mosaic_hall', 'basin', 'snake_temple', 'forest'],
+      route: ['caravan', 'arena', 'lodge', 'lodge_hall', 'departure', 'empty_camp', 'ice_sea', 'ice_village', 'waterdeep', 'bivouac', 'altorn', 'reborn_tree'],
+      souterrains: ['tunnel', 'cult_camp', 'hatchery', 'fungus', 'roper', 'mondath', 'carnath', 'marsh', 'portal', 'tomb', 'mosaic_hall', 'basin', 'snake_temple', 'forest', 'webs', 'sunken_temple', 'dormitory', 'prince_chamber'],
       cumulus: ['skyreach', 'giant_gate', 'rune_chamber', 'ice_cave', 'ice_ship', 'ice_victory', 'hoard'],
       conseil: ['council', 'dragon_audience', 'thay']
     };

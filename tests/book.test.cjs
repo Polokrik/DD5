@@ -130,7 +130,7 @@ test('les échecs de discours et de négociation coûtent de la confiance sans b
         assert.equal(g.run('gameState.roomId'), 'council_strategy_floor', `${id}: audience terminée même sur échec`);
         assert.equal(g.run('flags.councilDefenseDone'), true, id);
       } else {
-        assert.equal(g.run('gameState.roomId'), 'misty_forest_chronicle', `${id}: la campagne poursuit après le refus`);
+        assert.equal(g.run('gameState.roomId'), 'forest_bivouac', `${id}: la campagne poursuit après le refus`);
         assert.equal(g.run('flags.metallicAudienceDone'), true, id);
         assert.equal(g.run('flags.metallicAlliance'), false, `${id}: le refus ne devient pas une alliance`);
       }

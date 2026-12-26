@@ -6,7 +6,7 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
 ## Contenu
 
 - **Cinq actes jouables** de l'attaque de Verdure à l'invitation à Thay (fin de la campagne réelle),
-  63 scènes plus la mission de sauvetage. Chronique intégrée de 18 chapitres
+  68 scènes plus la mission de sauvetage. Chronique intégrée de 18 chapitres
   ([CHRONIQUE_CAMPAGNE.md](CHRONIQUE_CAMPAGNE.md)).
 - **Choix « Chronique »** (ce qui a été joué) et **choix « Et si… »** (parcours alternatif assumé),
   plus des **provocations** humoristiques sans gravité (effet léger, jouables une fois par scène).
@@ -14,7 +14,11 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   bassin, repaire des Yuan-ti, navire, village, ventre de l'iceberg, révolte, promesses (`43b-diderius-et-mer-de-glace.js`).
   Source : journal *Rise of Tiamat*, lignes 18 à 157. Les anciennes sauvegardes restent valables : ne jamais supprimer
   l'identifiant d'une observation existante.
-- **44 scènes étoffées** avec 88 observations facultatives (lecture sans dé ni coût).
+- **La Forêt Brumeuse** (chapitres 15 à 17) se joue en neuf scènes, au lieu de quatre : bivouac, Altorn, bois aux toiles,
+  temple sous la cascade, dortoir, chambre de Neronvein, tanière, arbre qui revit, retour à Waterdeep
+  (`43c-foret-brumeuse.js`). Source : journal *Rise of Tiamat*, lignes 183 à 274. Le comportement de Kairon envers
+  Galin reste suggéré.
+- **49 scènes étoffées** avec 98 observations facultatives (lecture sans dé ni coût).
 - **Bataille finale hypothétique** (acte V) présente dans le code mais masquée aux joueurs :
   `index.html?whatif=1` pour la tester.
 
@@ -24,7 +28,7 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   Sur téléphone, un bouton collé en bas d'écran mène aux choix.
 - **Cartes** : un titre, une phrase d'intention (`src/scripts/46-textes-des-cartes.js`), puis les chances
   de réussite et les conséquences. Aucun vocabulaire de méthode (« checkpoint », « variante ») à l'écran.
-- **Décors** : 45 décors, tous passés par la même finition (`79-finition-des-decors.js` : dégradés tramés,
+- **Décors** : 52 décors, tous passés par la même finition (`79-finition-des-decors.js` : dégradés tramés,
   une source de lumière, bords assombris, grain léger). Scènes ajoutées ou refaites dans
   `78-scenes-manquantes.js` : rue de Verdure, arène d'Elturel, porte des ogres, chambre des runes, assaut de
   Cumulus, tanière du dragon vert, appartements de Mondath, Waterdeep, invitation de Thay, conseil des dragons.
@@ -37,13 +41,13 @@ de fonctionnalité ou de règle. Les instructions de travail sont dans [AGENTS.m
   de l'aventure officielle, distincts des valeurs des fiches ([STATISTIQUES_DD5.md](STATISTIQUES_DD5.md)).
 - **Un décor par lieu** (`src/scripts/77-decors-par-lieu.js`) : cour de la forteresse (nuit et matin du départ), camp
   évacué, jardin de champignons, antre du tentaculeur, soulèvement de Naerytar, intérieur du pavillon, trésor de
-  Glazael. Diderius et la Mer de Glace ont les leurs dans `77b-decors-du-nord.js`. `ART_AFTER` change l'image d'une salle quand l'histoire y avance.
+  Glazael. Diderius et la Mer de Glace ont les leurs dans `77b-decors-du-nord.js`, la Forêt Brumeuse dans `77c-decors-de-la-foret.js`. `ART_AFTER` change l'image d'une salle quand l'histoire y avance.
 - **Reprises** (`src/scripts/48-reprises.js`) : après une épreuve, la scène dit ce qui est fait et ce qui reste à faire,
   au lieu de raconter l'arrivée une seconde fois. Toute nouvelle épreuve a besoin de sa phrase (test `reprises`).
-- **Exploits de la chronique** (`src/scripts/47-exploits-de-la-chronique.js`) : 54 épreuves aux actes III
+- **Exploits de la chronique** (`src/scripts/47-exploits-de-la-chronique.js`) : 72 épreuves aux actes III
   et IV, tirées des gestes attribués aux compagnons. L'issue reste celle de la campagne, le dé change la
   manière et le prix. Un exploit réussi aide l'épreuve finale de la scène (+2, +4 au plus). Les combats
-  finaux (prêtresse, Arauthator, dragon vert) blessent en cas d'échec. Bilan par compagnon à la dernière scène.
+  finaux (prêtresse, Arauthator, bivouac, dortoir, dragon vert) blessent en cas d'échec. Bilan par compagnon à la dernière scène.
 - **Réactions** (`react` dans une épreuve) : après le geste de l'un, une phrase du conteur dit ce qu'en pense ou ce que
   fait un autre compagnon. C'est de la mise en scène, jamais une citation. Elle disparaît si le compagnon nommé n'est plus là.
 - **Surnoms** (`EPITHETS`) : un geste marquant donne un surnom à son auteur, que le dé soit bon ou mauvais; le dernier compte.
@@ -125,7 +129,7 @@ Rezmir n'est ni montré ni dit (point non tranché).
 - Pixel art : rien en attente. L'apparence des sept protagonistes convient au MJ, ne pas les redessiner sans demande.
 - D'autres embranchements du type « sauvetage » (au-delà de la capture), selon les retours du MJ.
 - Relire avec les joueurs les réactions et les surnoms : ils sont de la main du conteur, pas du journal.
-- Forêt Brumeuse (chapitres 15 à 17) : à passer au même traitement que Diderius et la Mer de Glace, si le MJ le souhaite.
+- Actes III et IV : le découpage est fini. Avant d'en ajouter, faire jouer un joueur et noter où il décroche.
 - Vidéo : voix choisie par le MJ (la troisième, solennelle); prononciation des noms à valider à l'écoute; musique définitive ajoutée par lui au montage.
 - Musique du jeu : à écouter et valider par le MJ.
 - Continuer les interviews du MJ par petites scènes; rien après l'invitation à Thay comme joué.

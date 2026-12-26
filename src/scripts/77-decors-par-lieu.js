@@ -185,7 +185,8 @@
     // et l'on entre dans le pavillon une fois les gargouilles brisées ou Talis en face de soi.
     const ART_AFTER = {
       castle_naerytar: [['naerytar-caisses-chronique', 'uprising']],
-      hunting_lodge: [['ex-talis', 'lodge_hall'], ['ex-gargouilles', 'lodge_hall', true]]
+      hunting_lodge: [['ex-talis', 'lodge_hall'], ['ex-gargouilles', 'lodge_hall', true]],
+      tangled_woods: [['ex-toiles', 'forest', true]]
     };
     function sceneArtKey(roomId) {
       const done = id => gameState.resolvedOptions?.includes(`${roomId}:${id}`);
@@ -194,4 +195,5 @@
     }
 
     const PLACE_ART = { uprising: drawUprisingArt, lodge_hall: drawTalisArt, hoard: drawHoardArt, fungus: drawFungusArt, roper: drawRoperArt, empty_camp: drawEmptyCampArt, courtyard: g => drawCourtyardArt(g), departure: drawDepartureArt,
-      mosaic_hall: drawMosaicHallArt, basin: drawBasinArt, snake_temple: drawSnakeTempleArt, ice_village: drawIceVillageArt, ice_ship: drawIceShipArt, ice_victory: drawIceVictoryArt };
+      mosaic_hall: drawMosaicHallArt, basin: drawBasinArt, snake_temple: drawSnakeTempleArt, ice_village: drawIceVillageArt, ice_ship: drawIceShipArt, ice_victory: drawIceVictoryArt,
+      bivouac: drawBivouacArt, altorn: drawAltornArt, webs: drawWebsArt, sunken_temple: drawSunkenTempleArt, dormitory: drawDormitoryArt, prince_chamber: drawPrinceChamberArt, reborn_tree: drawRebornTreeArt };

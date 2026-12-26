@@ -110,18 +110,57 @@
         'ex-taern': ['Taern Hornblade a eu sa réponse. Certains, autour de la table, préféreraient ne pas l’avoir entendue.', null],
         suite: 'Elia n’a pas élevé la voix de toute la séance. Sous ses traits se cache une envoyée des dragons métalliques, et les siens tiennent conseil. Ils veulent entendre le Clan.'
       },
+      forest_bivouac: {
+        'ex-palissade': ['Le camp a trouvé sa forme, avec une tente, une palissade, et des avis partagés.', 'La moitié du Clan tient toujours à sa palissade, et l’autre moitié à ses étoiles.'],
+        'ex-embuscade': ['Les premiers cultistes ont été reçus avec du feu et de la foudre.', 'Dans l’herbe, les cultistes rampent encore, et ne se doutent de rien.'],
+        suite: 'Mais il en vient d’autres, et le jeune dragon bleu prend son élan. Cette fois, il va falloir tenir.'
+      },
       misty_forest_chronicle: {
+        'ex-ruines': ['On a fait le tour des ruines : rien n’a été volé, et le dragon savait où frapper.', 'Personne n’a encore cherché ce que le dragon était venu faire.'],
         'ex-corbeau': ['Le corbeau a parlé : Galin, son maître, a rencontré le dragon.', 'Le corbeau de Galin ne quitte toujours pas Ellyjobell des yeux.'],
         'ex-galin': ['Galin a tout avoué. Pour sauver son village, il en a livré d’autres.', 'Et Galin ignore encore ce que son oiseau vient de raconter.'],
-        'ex-vieille-femme': ['La vieille femme de la forêt est sortie de sous son arbre, et ses amulettes pendent maintenant au cou de chacun.', 'Plus loin sous les arbres, une voix appelle au secours.'],
         suite: 'La piste, elle, s’enfonce sous les arbres, là où l’air verdit et où les oiseaux se taisent.'
       },
+      tangled_woods: {
+        'ex-vieille-femme': ['La vieille druide est sortie de sous son arbre, et ses amulettes pendent maintenant au cou de chacun.', 'Entre les troncs, la vieille femme appelle toujours au secours.'],
+        'ex-ames': ['On ne discute plus de l’âme des bêtes : elles en ont une.', 'Quelqu’un prétend encore que les bêtes n’ont pas d’âme, et Ellyjobell s’est retournée.'],
+        'ex-toiles': ['Les toiles sont derrière, et l’on entend gronder une cascade.', 'Devant, les toiles barrent toujours le chemin, et leurs fils n’attendent qu’un faux pas.'],
+        suite: 'Tous ces fils mènent quelque part, et l’air qui en vient sent la vase et le dragon.'
+      },
       neronvein_chronicle: {
-        'ex-sentinelles': ['Les sentinelles ne gardent plus la cascade.', 'Derrière la cascade, des sentinelles montent toujours la garde.'],
+        'ex-sentinelles': ['Les sentinelles ne gardent plus l’entrée.', 'À l’entrée du temple, des sentinelles montent toujours la garde.'],
+        'ex-botaniste': ['Le botaniste est parti sous les arbres, avec sa peur et ses plantes.', 'Le prisonnier de Malar attend que l’on décide de son sort.'],
         'ex-eldath': ['Au milieu du lac, Eldath a retrouvé un visage, et Bjolnir marche plus droit.', 'Au milieu du lac, la statue d’Eldath attend sous sa crasse que quelqu’un se souvienne d’elle.'],
+        'ex-communion': ['Darrin sait ce que la statue a scellé, et regarde l’eau autrement.', 'Darrin tourne autour de la statue, une main déjà levée.'],
         'ex-ettins': ['Les trois ettins se disputent encore, et ont oublié pourquoi.', 'Au sud-ouest, trois ettins se partagent six têtes et bien peu de patience.'],
-        'ex-souris': ['Dans le dortoir, un cultiste s’est recouché en maudissant les souris.', 'Dans le dortoir, un cultiste a le sommeil léger, et l’équipement des elfes est tout près.'],
-        suite: 'Plus loin, des elfes attendent derrière leurs barreaux, et un passage secret mène chez Neronvein.'
+        suite: 'Plus loin, une porte est ouverte. Derrière, des elfes attendent, et n’osent pas la franchir.'
+      },
+      cult_dormitory: {
+        'ex-souris': ['Le cultiste s’est recouché en maudissant les souris.', 'Le cultiste cherche toujours des yeux ce qui l’a réveillé.'],
+        'ex-materiel': ['Les elfes ont retrouvé leurs armes, et la plupart sont déjà loin. Un mage et un chevalier sont restés.', 'Au bout du couloir, le matériel des elfes attend que l’on vienne le chercher.'],
+        'ex-imposture': ['On a voulu passer pour des cultistes, et les cultistes ne l’ont pas cru.', 'Il reste une salle à traverser, et quelqu’un propose de se déguiser.'],
+        suite: 'La cheffe a posé la main sur sa longue épée. Il est sans doute trop tard pour s’excuser.'
+      },
+      neronvein_chamber: {
+        'ex-journal': ['Le journal a livré son secret : le masque est parti chez Severin.', 'Le journal est resté ouvert sur la table, et Ellyjobell le voit d’ici.'],
+        'ex-coffre': ['Le coffre est ouvert. Il y manque déjà quelque chose, et l’on évite de demander quoi à Malar.', 'Le coffre est fermé, et cela rend Malar très malheureux.'],
+        'ex-obsidienne': ['La pierre d’obsidienne est emballée, et l’on parle bas à côté d’elle.', 'La pierre noire porte des signes que l’on n’aime pas beaucoup.'],
+        suite: 'Un filet d’air passe sous l’un des murs. Le passage secret est là, et tout en bas, quelque chose respire.'
+      },
+      neronvein_battle: {
+        'ex-serviteurs': ['Les serviteurs ont reculé, et gardent leurs distances.', 'Des deux côtés, les serviteurs se rapprochent.'],
+        'ex-prince': ['On a nommé Melandrach devant son fils, et quelque chose a bougé dans son regard.', null],
+        suite: 'Il reste Neronvein, qui lève son épée, et derrière lui le dragon vert, qui lève la tête.'
+      },
+      reborn_tree: {
+        'ex-pillage': ['Les sacs sont pleins, et l’on n’en est pas très fier. On n’en est pas très malheureux non plus.', 'Le trésor du dragon brille toujours entre les pierres.'],
+        'ex-epee': ['L’épée de Neronvein est roulée dans une cape, et la cape change souvent d’épaule.', 'L’épée de Neronvein attend que quelqu’un ose la ramasser.'],
+        suite: 'Plus haut, les elfes n’ont entendu qu’un grand fracas. Ils ne savent pas encore qui a gagné.'
+      },
+      thay_invitation: {
+        'ex-melandrach': ['Melandrach s’inclinera, si le roi des nains s’incline aussi, et l’épée de son fils est restée chez lui.', 'Melandrach n’a encore rien dit des excuses que réclament les dragons.'],
+        'ex-islabus': ['Islabus a parlé, et Darrin ne quitte plus sa robe rouge des yeux.', 'Islabus Gloomward attend dans sa robe rouge, et cherche le regard de son ancien élève.'],
+        suite: 'L’invitation de Thay est toujours sur la table. Personne ne veut la toucher le premier.'
       }
     };
 

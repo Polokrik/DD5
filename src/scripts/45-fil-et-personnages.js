@@ -9,7 +9,7 @@
       'skyreach-reunion', 'skyreach-return', 'skyreach-convaincre', 'skyreach-rezmir', 'skyreach-proteger', 'act3-end', 'act5-muster',
       'council-open-session', 'defense-honnete', 'strategy-metallic', 'diderius-entrer', 'diderius-descendre', 'diderius-porte', 'diderius-retour',
       'glace-debarquer', 'glace-explorer', 'galeries-marfulb', 'glace-victoire', 'promesses-confrerie', 'conseil-dragons',
-      'dragons-conditions', 'foret-temple', 'foret-affrontement', 'foret-retour', 'thay-conseil', 'resolve-council-session'
+      'dragons-conditions', 'bivouac-tenir', 'altorn-bois', 'foret-temple', 'temple-prisonniers', 'dortoir-bagarre', 'foret-affrontement', 'foret-retour', 'arbre-altorn', 'thay-conseil', 'resolve-council-session'
     ]);
 
     // Personnages rencontrés : uniquement ce que la chronique rapporte. Une fiche apparaît dans le journal
@@ -42,7 +42,9 @@
       { name: 'Arauthator', match: 'Arauthator', role: 'Dragon de l’iceberg', text: 'Les kobolds et les crapauds des glaces le servent; le Clan l’affronte avec les alliés réunis dans l’iceberg.' },
       { name: 'Cœur-d’Orc', match: 'Cœur-d’Orc', role: 'Chasseur des glaces', text: 'Il bat Bjolnir en duel, mais le combat laisse place à une estime réciproque.' },
       { name: 'Elia', match: 'Elia', role: 'Représentante des dragons métalliques', text: 'Elle porte le Clan jusqu’au conseil des dragons métalliques.' },
-      { name: 'Galin', match: 'Galin', role: 'Gardien d’Altorn', text: 'Il a perdu sa femme dans l’attaque de son village par un dragon vert; il guide le Clan dans la Forêt Brumeuse.' },
+      { name: 'Le roi Melandrach', match: 'Melandrach', role: 'Roi des elfes', text: 'Il ne voulait plus que l’on enquête dans la Forêt Brumeuse, et son propre fils a demandé l’aide du Clan. Les dragons métalliques attendent de lui des excuses.' },
+      { name: 'Alagardas', match: 'Alagardas', role: 'Prince elfe, fils de Melandrach', text: 'Il envoie le Clan jusqu’à Altorn et lui demande de trouver Galin.' },
+      { name: 'Galin', match: 'Galin', role: 'Gardien d’Altorn', text: 'Il a perdu sa femme dans l’attaque de son village par un dragon vert. Son corbeau en sait plus long que lui n’en dit.' },
       { name: 'Neronvein', match: 'Neronvein', role: 'Dragophone, ancien prince elfe', text: 'Il commande le temple de la Forêt Brumeuse; son masque a quitté les lieux.' },
       { name: 'Islabus Gloomward', match: 'Islabus', role: 'Mage rouge, ancien maître de Darrin', text: 'Il porte au Clan l’invitation à Thay et l’inquiétude de Szass Tam face à Tiamat.' }
     ];
@@ -59,7 +61,7 @@
     // Noms et lieux mis en gras dans le récit (première occurrence de chaque paragraphe).
     const HIGHLIGHT_TERMS = ['Bjolnir', 'Drek’Thar', 'Drek\'Thar', 'Ellyjobell', 'Darrin', 'Sislay', 'Kairon', 'Malar', 'Langdedrosa', 'Cyanwrath', 'Nighthill', 'Escobert', 'Linan',
       'Leosin', 'Frulam Mondath', 'Mondath', 'Ontharr', 'Ackyn Sélébon', 'Jamna', 'Azbara', 'Pressegueule', 'Talis', 'Othelstan', 'Blagothkus', 'Eskarotha', 'Rezmir', 'Glazael',
-      'Severin', 'Varam', 'Ilda', 'Diderius', 'Yuan-ti', 'Mend’Neth', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Boule', 'Bill',
+      'Severin', 'Varam', 'Ilda', 'Diderius', 'Yuan-ti', 'Mend’Neth', 'Laeral Silverhand', 'Lerustah', 'Maccath', 'Marfulb', 'Arauthator', 'Cœur-d’Orc', 'Galin', 'Neronvein', 'Islabus', 'Alagardas', 'Melandrach', 'Eldath', 'Fenmarel Mestarine', 'Khyber', 'Szass Tam', 'Boule', 'Bill',
       'Verdure', 'Elturel', 'Baldur’s Gate', 'Waterdeep', 'Carnath', 'Naerytar', 'Parnast', 'Cumulus', 'Secomber', 'Altorn', 'Oyaviggaton', 'Forêt Brumeuse', 'Thay',
       'Reine des Dragons', 'Tiamat', 'Dragophones', 'Dragophone', 'Derrière la Porte de Fer'];
     let highlightPattern = null;
