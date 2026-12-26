@@ -275,8 +275,16 @@
       const heading = document.getElementById('sceneTitle');
       heading.setAttribute('tabindex', '-1');
       heading.focus?.({ preventScroll: true });
-document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behavior: 'auto' });
-      const list = document.getElementById('decisions'); if (list) list.scrollTop = 0;
+      document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behavior: 'auto' });
+      ['decisions', 'context'].forEach(id => { const column = document.getElementById(id); if (column) column.scrollTop = 0; });
+    }
+
+    // Sur ordinateur, le dé et les conséquences s'affichent dans la colonne des choix, là où l'on vient de cliquer,
+    // et l'action se joue dans l'image. Sur téléphone, tout reste dans le récit, sous l'image.
+    function placeResultPanels(wide) {
+      const [check, action, effects, changes] = ['checkPanel', 'actionScene', 'reportEffects', 'reportChanges'].map(id => document.getElementById(id));
+      if (wide) { document.getElementById('decisionTitle').after(check, effects, changes); document.getElementById('gameCanvas').after(action); }
+      else { document.getElementById('sceneTitle').after(check, action); document.getElementById('observationPanel').after(effects, changes); }
     }
 
     function getSceneObservations(roomId = gameState.roomId) {

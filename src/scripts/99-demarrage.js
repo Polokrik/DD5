@@ -4,7 +4,9 @@
       onClick('companyButton', openCompany);
       onClick('ambianceButton',()=>{syncAmbianceControls();showDialog('ambianceDialog');});
       document.getElementById('diceSetting').addEventListener('change',event=>{uiState.preferences.diceAnimation=event.target.checked;applyAmbiancePreferences();});
-      onClick('replayActionButton',()=>{startSceneEffect();document.getElementById('actionScene').scrollIntoView?.({block:'center',behavior:'auto'});});
+      onClick('replayActionButton',()=>{startSceneEffect();document.getElementById('actionScene').scrollIntoView?.({block:'nearest',behavior:'auto'});});
+      const wideScreen=window.matchMedia?.('(min-width: 821px)');
+      if(wideScreen?.addEventListener){placeResultPanels(wideScreen.matches);wideScreen.addEventListener('change',event=>placeResultPanels(event.matches));}
       document.getElementById('effectsSetting').addEventListener('change',event=>{uiState.preferences.effects=event.target.checked;applyAmbiancePreferences();});
       document.getElementById('partySetting').addEventListener('change',event=>{uiState.preferences.party=event.target.checked;applyAmbiancePreferences();});
       document.getElementById('motionSetting').addEventListener('change',event=>{uiState.preferences.motion=event.target.value==='reduced'?'reduced':'auto';applyAmbiancePreferences();});

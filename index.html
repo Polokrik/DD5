@@ -200,6 +200,48 @@
     .import-body p { font-size: 15px; line-height: 1.7; }
     #importPayload { width: 100%; min-height: 170px; resize: vertical; color: var(--ink); background: #faf7ef; border: 1px solid #b9ad9a; padding: 12px; font-size: 14px; }
     #importResult { font-size: 14px; margin: 16px 0; }
+    #sceneTitle:focus { outline: none; }
+    /* Ordinateur : tout tient dans la fenêtre. Seuls un récit ou une liste trop longs défilent, chacun dans sa colonne, avec une ombre pour le signaler. */
+    @media (min-width: 821px) {
+      .scene-coordinate { z-index: 1; }
+      .stage .action-scene { position: absolute; inset: 0; margin: 0; border-radius: 0; }
+      .stage .action-scene canvas { height: 100%; max-height: none; }
+      .stage .action-scene figcaption { position: absolute; inset: auto 0 0; padding: 3px 14px; background: #1c2a33e6; }
+      .decision-column .check-panel { margin: 0 0 12px; padding: 12px 16px; }
+      .decision-column .check-main { margin: 6px 0; }
+      .decision-column .report-effects { margin: 0 0 12px; } .decision-column .report-changes { margin: 0 0 12px; padding: 9px 14px 9px 30px; border-radius: 4px; line-height: 1.6; }
+    }
+    @media (min-width: 821px) and (min-height: 560px) {
+      .masthead { height: 60px; }
+      .book { height: calc(100dvh - 74px); grid-template-rows: minmax(0, 1fr); }
+      .scene-column { display: flex; flex-direction: column; max-height: 100%; min-height: 0; }
+      .stage, .company-rail { flex-shrink: 0; }
+      .decision-column { position: static; max-height: 100%; }
+      .journal-sheet { min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+      .journal-sheet, .decision-column { background: linear-gradient(var(--paper) 40%, #f0ece300) top / 100% 36px no-repeat local, linear-gradient(#f0ece300, var(--paper) 60%) bottom / 100% 36px no-repeat local, linear-gradient(#17252d2e, #17252d00) top / 100% 11px no-repeat scroll, linear-gradient(#17252d00, #17252d2e) bottom / 100% 11px no-repeat scroll, var(--paper); }
+    }
+    /* Écrans peu hauts (portables) : image plus petite, compagnie à sa droite, et la place rendue au récit. */
+    @media (min-width: 821px) and (min-height: 560px) and (max-height: 1000px) {
+      .scene-column { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+      .stage { width: 480px; border-radius: 6px 0 0 0; }
+      .company-rail { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 6px; padding: 10px 12px; border-radius: 0 6px 0 0; height: 0; min-height: 100%; }
+      .party-list { flex-direction: column; flex-wrap: nowrap; gap: 6px; min-height: 0; overflow-y: auto; scrollbar-width: none; }
+      .company-rail .portrait { width: 24px; height: 30px; }
+      .status-strip { flex-basis: auto; }
+      .journal-sheet { grid-column: 1 / -1; padding: 14px 24px 16px; }
+      h1 { font-size: 28px; margin: 1px 0 2px; }
+      h2 { font-size: 18px; margin-bottom: 10px; }
+      .prose { font-size: 17px; line-height: 1.5; max-width: none; }
+      .prose p { margin-bottom: 10px; }
+      .decision-column { padding: 14px 18px 12px; }
+      .decision-title { margin-bottom: 9px; }
+      .choice-list { gap: 7px; }
+      .choice-card { padding: 8px 12px; }
+      .sheet-footer { margin-top: 8px; }
+    }
+    @media (min-width: 1081px) and (min-height: 560px) and (max-height: 760px) { .stage { width: 400px; } .party-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 12px 8px; } .journal-sheet { padding-top: 10px; padding-bottom: 12px; } .prose { line-height: 1.45; } h2 { margin-bottom: 7px; } }
+    @media (min-width: 1081px) and (min-height: 560px) and (max-height: 670px) { .stage { width: 336px; } }
+    @media (min-width: 821px) and (min-height: 560px) and (max-height: 800px) { .decision-strip { display: none; } }
     @media (max-width: 1080px) {
       .game-shell { width: calc(100% - 36px); }
       .book { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 18px; }
@@ -207,6 +249,7 @@
       .decision-column { padding: 16px; }
       .top-nav { gap: 18px; }
     }
+    @media (min-width: 821px) and (max-width: 1080px) and (min-height: 560px) and (max-height: 1000px) { .stage { width: auto; } .scene-column { grid-template-columns: minmax(0, 1fr) 100px; } .company-rail { padding: 8px 10px; } .party-list { display: grid; grid-template-columns: repeat(2, 24px); align-content: start; gap: 6px 14px; } .party-person strong, .party-person small { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
     @media (max-width: 820px) {
       .game-shell { width: 100%; }
       .masthead { height: 58px; padding: 0 14px; gap: 12px; }
@@ -10329,8 +10372,16 @@
       const heading = document.getElementById('sceneTitle');
       heading.setAttribute('tabindex', '-1');
       heading.focus?.({ preventScroll: true });
-document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behavior: 'auto' });
-      const list = document.getElementById('decisions'); if (list) list.scrollTop = 0;
+      document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behavior: 'auto' });
+      ['decisions', 'context'].forEach(id => { const column = document.getElementById(id); if (column) column.scrollTop = 0; });
+    }
+
+    // Sur ordinateur, le dé et les conséquences s'affichent dans la colonne des choix, là où l'on vient de cliquer,
+    // et l'action se joue dans l'image. Sur téléphone, tout reste dans le récit, sous l'image.
+    function placeResultPanels(wide) {
+      const [check, action, effects, changes] = ['checkPanel', 'actionScene', 'reportEffects', 'reportChanges'].map(id => document.getElementById(id));
+      if (wide) { document.getElementById('decisionTitle').after(check, effects, changes); document.getElementById('gameCanvas').after(action); }
+      else { document.getElementById('sceneTitle').after(check, action); document.getElementById('observationPanel').after(effects, changes); }
     }
 
     function getSceneObservations(roomId = gameState.roomId) {
@@ -15076,7 +15127,9 @@ document.getElementById('gameCanvas').scrollIntoView?.({ block: 'nearest', behav
       onClick('companyButton', openCompany);
       onClick('ambianceButton',()=>{syncAmbianceControls();showDialog('ambianceDialog');});
       document.getElementById('diceSetting').addEventListener('change',event=>{uiState.preferences.diceAnimation=event.target.checked;applyAmbiancePreferences();});
-      onClick('replayActionButton',()=>{startSceneEffect();document.getElementById('actionScene').scrollIntoView?.({block:'center',behavior:'auto'});});
+      onClick('replayActionButton',()=>{startSceneEffect();document.getElementById('actionScene').scrollIntoView?.({block:'nearest',behavior:'auto'});});
+      const wideScreen=window.matchMedia?.('(min-width: 821px)');
+      if(wideScreen?.addEventListener){placeResultPanels(wideScreen.matches);wideScreen.addEventListener('change',event=>placeResultPanels(event.matches));}
       document.getElementById('effectsSetting').addEventListener('change',event=>{uiState.preferences.effects=event.target.checked;applyAmbiancePreferences();});
       document.getElementById('partySetting').addEventListener('change',event=>{uiState.preferences.party=event.target.checked;applyAmbiancePreferences();});
       document.getElementById('motionSetting').addEventListener('change',event=>{uiState.preferences.motion=event.target.value==='reduced'?'reduced':'auto';applyAmbiancePreferences();});
